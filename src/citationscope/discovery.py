@@ -1,0 +1,198 @@
+from __future__ import annotations
+
+import hashlib
+import math
+import random
+
+from .llm import Model
+from .models import Citation, Decision, Paper, Representative, Scope, normalized, same_paper
+from .scholarly import Scholarly
+from .store import Store
+
+TOPICS = {
+    "科学语言模型": ("chemical", "scientific", "scieval", "chemistry", "chemfdm"),
+    "多模态与交互": ("multimodal", "multi modal", "mobile gui", "meta gui", "visual", "interaction"),
+    "语音与音频": ("speech", "acoustic", "audio", "speaker", "keyword spotting", "asr", "text to speech"),
+    "对话系统": ("dialogue", "dialog", "conversational", "spoken language understanding"),
+    "语言模型与语义解析": ("language model", "semantic parsing", "text to sql", "slot filling"),
+}
+
+
+def domain(paper: Paper) -> str:
+    title = " " + normalized(paper.title) + " "
+    topic = " " + normalized(paper.topic) + " "
+    for text in (title, topic):
+        for name, terms in TOPICS.items():
+            if any(f" {term} " in text for term in terms):
+                return name
+    return "其他"
+
+
+def representative_shortlist(works: list[tuple[Paper, str]], scope: Scope) -> list[dict]:
+    scores = [math.log1p(paper.cited_by_count) for paper, _ in works if paper.cited_by_count is not None]
+    top = max(scores, default=1) or 1
+    rows = []
+    for paper, attribution in works:
+        area = domain(paper)
+        count = paper.cited_by_count
+        rate = count / max(1, scope.to_year - (paper.year or scope.to_year) + 1) if count is not None else None
+        home = any(marker in attribution for marker in ("同时收录于学者主页", "主页列出该作", "学者主页条目"))
+        public = bool(paper.pdf_links or paper.arxiv_id or paper.doi.startswith(("10.18653/", "10.21437/")))
+        survey = any(token in f" {normalized(paper.title)} "
+                     for token in (" survey ", " a review ", " systematic review "))
+        contribution_signal = (1.0 if home else .88) * (.72 if survey else 1.0)
+        fields = [(25, contribution_signal), (15, 1.0 if public else .3)]
+        if count is not None:
+            fields.extend([(35, math.log1p(count) / top), (25, min(1.0, math.log1p(rate) / 4))])
+        score = sum(weight * value for weight, value in fields) / sum(weight for weight, _ in fields)
+        if count is None:
+            score *= .70
+        if scope.focus and normalized(scope.focus) in normalized(f"{paper.title} {paper.topic} {area}"):
+            score += .15
+        rows.append({"paper": paper.model_dump(mode="json"), "key": paper.key, "domain": area,
+                     "score": round(score, 6), "annualized_count": rate, "homepage_match": home,
+                     "public_link_signal": public, "survey_title": survey, "attribution": attribution})
+    return sorted(rows, key=lambda row: (row["score"], row["paper"]["cited_by_count"] or 0, row["key"]), reverse=True)
+
+
+def select_representatives(works: list[tuple[Paper, str]], scope: Scope, model: Model) -> tuple[list[Representative], list[dict]]:
+    ranked = representative_shortlist(works, scope)
+    explored = ranked[:max(12, scope.representatives)]
+    by_key = {row["key"]: row for row in explored}
+    result = model.ask("representative_selection", {
+        "count": min(scope.representatives, len(explored)), "focus": scope.focus,
+        "candidates": [{"key": row["key"], "title": row["paper"]["title"], "year": row["paper"]["year"],
+                        "citations": row["paper"]["cited_by_count"], "source": row["paper"]["count_source"],
+                        "topic": row["domain"], "homepage": row["homepage_match"], "public": row["public_link_signal"],
+                        "priority_score": row["score"]} for row in explored],
+    }) if explored else None
+    proposed = (result or {}).get("selected")
+    llm_reasons = {}
+    if isinstance(proposed, list) and len(proposed) == min(scope.representatives, len(explored)):
+        for row in proposed:
+            if (isinstance(row, dict) and isinstance(row.get("key"), str) and row["key"] in by_key
+                    and isinstance(row.get("reason"), str) and row["reason"].strip()):
+                llm_reasons[row["key"]] = row["reason"].strip()[:300]
+    if len(llm_reasons) == min(scope.representatives, len(explored)) and llm_reasons:
+        selected = [by_key[key] for key in llm_reasons]
+    else:
+        llm_reasons.clear()
+        selected = []
+        remaining = ranked.copy()
+        while remaining and len(selected) < scope.representatives:
+            areas = {row["domain"] for row in selected}
+            winner = max(remaining, key=lambda row: row["score"] + .22 * (row["domain"] not in areas
+                                                                          and row["domain"] != "其他"))
+            selected.append(winner)
+            remaining.remove(winner)
+    output = []
+    for row in selected:
+        paper = Paper.model_validate(row["paper"])
+        citations = f"{paper.count_source} 被引 {paper.cited_by_count} 次" if paper.cited_by_count is not None else "被引数未取得"
+        reason = f"{row['domain']}，{paper.year} 年，{citations}，调查优先级 {row['score']:.3f}。"
+        if row["public_link_signal"]:
+            reason += "已有公开全文入口线索。"
+        if row["survey_title"]:
+            reason += "题名标明综述，保留以覆盖研究方向。"
+        if row["key"] in llm_reasons:
+            reason += f"模型排序说明为「{llm_reasons[row['key']]}」。"
+        else:
+            reason += "按候选优先级与研究方向覆盖逐篇选取。"
+        output.append(Representative(paper=paper, reason=reason, attribution=row["attribution"]))
+    for row in ranked:
+        row["selected"] = row in selected
+        row["selection_reason"] = (next(item.reason for item in output if item.paper.key == row["key"])
+                                   if row["selected"] else "本轮名额由优先级和方向覆盖更合适的候选占用。")
+    return output, ranked
+
+
+def author_overlap(first: Paper, second: Paper) -> str:
+    for left in first.authors:
+        for right in second.authors:
+            if any(getattr(left, field) and getattr(left, field) == getattr(right, field)
+                   for field in ("openalex_id", "orcid", "semantic_id")):
+                return "标识符确认作者重合"
+    matches = {normalized(a.name) for a in first.authors} & {normalized(a.name) for a in second.authors}
+    return "存在同名作者，待核验" if matches else "未发现作者重合线索"
+
+
+def sample_citations(target: Paper, pool: list[tuple[Paper, list[str]]], scope: Scope) -> list[Citation]:
+    budget = scope.candidates_per_work
+    remaining = list(pool)
+    output = []
+
+    def take(rows, count: int, reason: str) -> None:
+        for paper, relations in rows[:count]:
+            output.append(Citation(target=target, paper=paper, relations=relations, sample_reason=reason,
+                                   author_overlap=author_overlap(target, paper)))
+            remaining.remove((paper, relations))
+
+    sorted_count = sorted(remaining, key=lambda row: (row[0].cited_by_count or -1, row[0].key), reverse=True)
+    take(sorted_count, min(len(remaining), max(1, budget * 4 // 10)), "高被引候选")
+    sorted_access = sorted(remaining, key=lambda row: (
+        bool(row[0].pdf_links or row[0].arxiv_id or row[0].doi.startswith(("10.18653/", "10.21437/"))),
+        domain(row[0]) == domain(target), row[0].cited_by_count or -1, row[0].key,
+    ), reverse=True)
+    take(sorted_access, min(len(remaining), budget * 3 // 10), "有公开全文线索或方向相关")
+    seed = scope.seed + int(hashlib.sha256(target.key.encode()).hexdigest()[:12], 16)
+    randomized = sorted(remaining, key=lambda row: row[0].key)
+    random.Random(seed).shuffle(randomized)
+    take(randomized, min(len(remaining), budget - len(output)), "固定种子抽样")
+    return output
+
+
+def discover(store: Store, scholarly: Scholarly, model: Model, scope: Scope) -> None:
+    if not store.get("representatives"):
+        profile, home_works = scholarly.homepage(scope)
+        identifier, comparisons = scholarly.resolve_scholar(scope, home_works)
+        profile.update({"scholar": scope.scholar, "scholar_zh": scope.scholar_zh,
+                        "institution": scope.institution, "openalex_id": identifier, "configured_orcid": scope.orcid,
+                        "author_candidates": comparisons, "homepage_works": len(home_works)})
+        store.put("scholar", profile)
+        store.put("homepage_publications", [paper.model_dump(mode="json") for paper in home_works])
+        if not identifier:
+            store.decision(Decision(
+                trigger="scholar_identity_uncertain", observation="主页及机构证据未能唯一绑定 OpenAlex 作者 ID。",
+                action="按主页论文和公开元数据交叉校对", tool="学者主页、Crossref",
+                result=f"主页识别到 {len(home_works)} 条作品记录。", decision="仅按可追溯主页条目归属论文。",
+            ))
+        works = scholarly.target_works(scope, home_works, identifier)
+        representatives, ranking = select_representatives(works, scope, model)
+        store.put("representative_ranking", ranking)
+        store.put("representatives", [item.model_dump(mode="json") for item in representatives])
+        store.event("selection", {"representatives": len(representatives), "scored_candidates": len(ranking)})
+
+    for item in store.get("representatives") or []:
+        representative = Representative.model_validate(item)
+        target = representative.paper
+        state_key = f"candidate:{target.key}"
+        if store.get(state_key):
+            continue
+        pool, counts = scholarly.citations(target, scope)
+        sample = sample_citations(target, pool, scope)
+        store.put(state_key, {
+            "source_counts": counts, "deduplicated_pool": len(pool),
+            "pool": [{"paper": paper.model_dump(mode="json"), "relations": sources} for paper, sources in pool],
+            "sample": [edge.model_dump(mode="json") for edge in sample],
+        })
+        if counts.get("OpenCitations"):
+            store.decision(Decision(
+                trigger="citation_index_coverage_gap",
+                observation=f"OpenAlex 与 Semantic Scholar 共返回 {counts.get('OpenAlex', 0) + counts.get('Semantic Scholar', 0)} 条未去重元数据记录。",
+                action="以目标 DOI 请求开放引文边并补齐引用论文元数据", tool="OpenCitations、Crossref",
+                result=f"归档 {counts['OpenCitations']} 条来源引文边，最终有 {len(pool)} 条去重候选。",
+                decision="冻结样本并保留引文边来源。" if sample else "暂无可抽样引用论文。",
+                evidence_ids=[edge.evidence_id for edge in sample],
+            ))
+        store.event("discovery", {"target": target.title, "pool": len(pool), "sample": len(sample), "sources": counts})
+
+
+def load_discovery(store: Store) -> tuple[list[Representative], dict[str, dict], list[Citation]]:
+    representatives = [Representative.model_validate(row) for row in store.get("representatives") or []]
+    cohorts, all_edges = {}, []
+    for entry in representatives:
+        key = entry.paper.key
+        cohort = store.get(f"candidate:{key}") or {}
+        cohorts[key] = cohort
+        all_edges.extend(Citation.model_validate(row) for row in cohort.get("sample", []))
+    return representatives, cohorts, all_edges

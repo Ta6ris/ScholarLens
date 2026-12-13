@@ -1,0 +1,93 @@
+{
+  "candidates": 45,
+  "scheduled": 20,
+  "attempted": 20,
+  "pdf_obtained": 20,
+  "body_located": 11,
+  "status": {
+    "VERIFIED": 2,
+    "NEEDS_REVIEW": 18,
+    "UNVERIFIABLE": 0
+  },
+  "verified_labels": {
+    "基线比较": 1,
+    "背景引用": 1
+  },
+  "substantive": 0,
+  "pdf_coverage_of_candidates": 0.4444444444444444,
+  "pdf_coverage_of_attempts": 1.0,
+  "identity_records": 352,
+  "verified_identity_records": 325,
+  "verified_public_role_records": 3,
+  "decisions": 38,
+  "distinct_pdf_hashes": 20,
+  "per_work": [
+    {
+      "title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+      "doi": "10.18653/v1/2025.acl-long.313",
+      "observed_before_sampling": 19,
+      "source_counts": {
+        "OpenAlex": 19,
+        "Semantic Scholar": 0
+      },
+      "candidates": 15,
+      "scheduled": 7,
+      "attempted": 7,
+      "pdf_obtained": 7,
+      "body_located": 5,
+      "status": {
+        "VERIFIED": 1,
+        "NEEDS_REVIEW": 6,
+        "UNVERIFIABLE": 0
+      },
+      "verified_labels": {
+        "基线比较": 1
+      },
+      "substantive": 0
+    },
+    {
+      "title": "Developing ChemDFM as a large language foundation model for chemistry",
+      "doi": "10.1016/j.xcrp.2025.102523",
+      "observed_before_sampling": 19,
+      "source_counts": {
+        "OpenAlex": 19,
+        "Semantic Scholar": 0
+      },
+      "candidates": 15,
+      "scheduled": 7,
+      "attempted": 7,
+      "pdf_obtained": 7,
+      "body_located": 2,
+      "status": {
+        "VERIFIED": 1,
+        "NEEDS_REVIEW": 6,
+        "UNVERIFIABLE": 0
+      },
+      "verified_labels": {
+        "背景引用": 1
+      },
+      "substantive": 0
+    },
+    {
+      "title": "The Hidden Information State model: A practical framework for POMDP-based spoken dialogue management",
+      "doi": "10.1016/j.csl.2009.04.001",
+      "observed_before_sampling": 19,
+      "source_counts": {
+        "OpenAlex": 19,
+        "Semantic Scholar": 0
+      },
+      "candidates": 15,
+      "scheduled": 6,
+      "attempted": 6,
+      "pdf_obtained": 6,
+      "body_located": 4,
+      "status": {
+        "VERIFIED": 0,
+        "NEEDS_REVIEW": 6,
+        "UNVERIFIABLE": 0
+      },
+      "verified_labels": {},
+      "substantive": 0
+    }
+  ]
+}

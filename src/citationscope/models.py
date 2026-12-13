@@ -1,0 +1,253 @@
+from __future__ import annotations
+
+import hashlib
+import re
+import unicodedata
+from datetime import date
+from enum import StrEnum
+from urllib.parse import unquote
+
+from pydantic import BaseModel, Field, HttpUrl, SecretStr, model_validator
+from pydantic_settings import BaseSettings, SettingsConfigDict
+
+
+class Status(StrEnum):
+    VERIFIED = "VERIFIED"
+    NEEDS_REVIEW = "NEEDS_REVIEW"
+    UNVERIFIABLE = "UNVERIFIABLE"
+
+
+class Kind(StrEnum):
+    ADOPTION = "方法采用"
+    EXTENSION = "方法扩展"
+    PRAISE = "明确正面评价"
+    RESOURCE = "数据集复用"
+    BASELINE = "基线比较"
+    NEGATIVE = "负面引用"
+    BACKGROUND = "背景引用"
+    UNKNOWN = "无法判断"
+
+
+class Settings(BaseSettings):
+    model_config = SettingsConfigDict(env_file=".env", env_file_encoding="utf-8", extra="ignore")
+    openai_api_key: SecretStr | None = None
+    openai_base_url: HttpUrl = HttpUrl("https://api.openai.com/v1")
+    openai_model: str = ""
+    openalex_api_key: SecretStr | None = None
+    semantic_scholar_api_key: SecretStr | None = None
+    scholarly_email: str = ""
+
+    @property
+    def llm_enabled(self) -> bool:
+        return bool(self.openai_api_key and self.openai_api_key.get_secret_value() and self.openai_model)
+
+
+class Scope(BaseModel):
+    scholar: str = Field(default="Kai Yu", min_length=1)
+    scholar_zh: str = "俞凯"
+    institution: str = "Shanghai Jiao Tong University"
+    institution_zh: str = "上海交通大学"
+    homepage: HttpUrl = HttpUrl("https://x-lance.sjtu.edu.cn/~kaiyu/")
+    orcid: str = ""
+    from_year: int = Field(default=2005, ge=1800, le=2100)
+    to_year: int = Field(default_factory=lambda: date.today().year, ge=1800, le=2100)
+    focus: str = ""
+    representatives: int = Field(default=3, ge=1, le=3)
+    candidates_per_work: int = Field(default=15, ge=1, le=15)
+    fulltext_limit: int = Field(default=20, ge=1, le=20)
+    http_budget: int = Field(default=380, ge=1, le=1000)
+    llm_budget: int = Field(default=45, ge=0, le=300)
+    metadata_pool: int = Field(default=35, ge=3, le=75)
+    author_followups: int = Field(default=18, ge=0, le=50)
+    seed: int = 42
+
+    @model_validator(mode="after")
+    def ordered_years(self) -> Scope:
+        if self.from_year > self.to_year:
+            raise ValueError("from_year must not exceed to_year")
+        return self
+
+
+class Author(BaseModel):
+    name: str
+    affiliations: list[str] = Field(default_factory=list)
+    orcid: str = ""
+    openalex_id: str = ""
+    semantic_id: str = ""
+
+
+class PDFLink(BaseModel):
+    url: str
+    source: str
+
+
+class Paper(BaseModel):
+    title: str
+    year: int | None = None
+    published: str = ""
+    doi: str = ""
+    openalex_id: str = ""
+    semantic_id: str = ""
+    arxiv_id: str = ""
+    authors: list[Author] = Field(default_factory=list)
+    cited_by_count: int | None = None
+    count_source: str = ""
+    venue: str = ""
+    landing: list[str] = Field(default_factory=list)
+    pdf_links: list[PDFLink] = Field(default_factory=list)
+    sources: list[str] = Field(default_factory=list)
+    topic: str = ""
+
+    @property
+    def key(self) -> str:
+        return self.doi or self.arxiv_id or normalized(self.title)
+
+
+class Representative(BaseModel):
+    paper: Paper
+    reason: str
+    attribution: str
+
+
+class Citation(BaseModel):
+    target: Paper
+    paper: Paper
+    relations: list[str]
+    sample_reason: str = ""
+    author_overlap: str = ""
+
+    @property
+    def evidence_id(self) -> str:
+        pair = f"{self.target.key}\n{self.paper.key}"
+        return "E-" + hashlib.sha256(pair.encode()).hexdigest()[:12]
+
+
+class Excerpt(BaseModel):
+    quote: str
+    context: str
+    page: int = Field(ge=1)
+    section: str
+    anchor: str
+    span_id: str = ""
+    block: int = 0
+    table_comparison: bool = False
+
+
+class Document(BaseModel):
+    source: str
+    url: str
+    sha256: str
+    file: str
+
+
+class Finding(BaseModel):
+    label: Kind
+    span_id: str
+    quote: str = Field(min_length=12, max_length=300)
+    reason: str = Field(min_length=1, max_length=500)
+    confidence: float = Field(ge=0, le=1)
+
+
+class Evidence(BaseModel):
+    evidence_id: str
+    target: Paper
+    citing: Paper
+    relations: list[str]
+    document: Document | None = None
+    excerpts: list[Excerpt] = Field(default_factory=list)
+    kind: Kind = Kind.UNKNOWN
+    status: Status
+    reason: str
+    confidence: float = Field(default=0, ge=0, le=1)
+    classifier: str = ""
+    labels: list[Kind] = Field(default_factory=list)
+    support: dict[Kind, list[str]] = Field(default_factory=dict)
+    findings: list[Finding] = Field(default_factory=list)
+    author_overlap: str = ""
+
+
+class Decision(BaseModel):
+    trigger: str
+    observation: str
+    action: str
+    tool: str
+    result: str
+    decision: str
+    evidence_ids: list[str] = Field(default_factory=list)
+
+
+class Identity(BaseModel):
+    evidence_id: str
+    author: str
+    publication_affiliations: list[str] = Field(default_factory=list)
+    independent_affiliations: list[str] = Field(default_factory=list)
+    public_roles: list[str] = Field(default_factory=list)
+    sources: list[str] = Field(default_factory=list)
+    status: Status
+    reason: str
+
+
+def normalized(value: str) -> str:
+    value = unicodedata.normalize("NFKD", value).casefold()
+    return " ".join(re.findall(r"[^\W_]+", value))
+
+
+def canonical_doi(value: str | None) -> str:
+    return re.sub(r"^(?:https?://(?:dx\.)?doi\.org/|doi:\s*)", "", unquote(value or "").strip(),
+                  flags=re.I).lower()
+
+
+def title_matches(left: str, right: str) -> bool:
+    a, b = normalized(left), normalized(right)
+    if a == b:
+        return bool(a)
+    short, long = sorted((a, b), key=len)
+    return len(short.split()) >= 6 and long.startswith(short + " ") and len(short) >= .80 * len(long)
+
+
+def same_paper(left: Paper, right: Paper) -> bool:
+    for value in ("doi", "arxiv_id", "openalex_id", "semantic_id"):
+        first, second = getattr(left, value), getattr(right, value)
+        if first and first == second:
+            return True
+    if not title_matches(left.title, right.title):
+        return False
+    if left.year and right.year and abs(left.year - right.year) > 3:
+        return False
+    first = {normalized(author.name).split()[-1] for author in left.authors if normalized(author.name)}
+    second = {normalized(author.name).split()[-1] for author in right.authors if normalized(author.name)}
+    return not first or not second or bool(first & second)
+
+
+def merge_papers(left: Paper, right: Paper) -> Paper:
+    authors = left.authors or right.authors
+    if left.authors and right.authors:
+        other = {normalized(author.name): author for author in right.authors}
+        authors = []
+        for author in left.authors:
+            match = other.get(normalized(author.name))
+            if match:
+                author = author.model_copy(update={
+                    "affiliations": list(dict.fromkeys(author.affiliations + match.affiliations)),
+                    "orcid": author.orcid or match.orcid,
+                    "openalex_id": author.openalex_id or match.openalex_id,
+                    "semantic_id": author.semantic_id or match.semantic_id,
+                })
+            authors.append(author)
+    values = {
+        field: getattr(left, field) or getattr(right, field)
+        for field in ("year", "published", "doi", "openalex_id", "semantic_id", "arxiv_id", "venue", "topic")
+    }
+    if values["doi"].startswith("10.48550/") and right.doi and not right.doi.startswith("10.48550/"):
+        values["doi"] = right.doi
+        values["year"] = right.year or left.year
+    count = left if left.cited_by_count is not None else right
+    return left.model_copy(update={
+        **values,
+        "authors": authors,
+        "cited_by_count": count.cited_by_count,
+        "count_source": count.count_source,
+        "landing": list(dict.fromkeys(left.landing + right.landing)),
+        "sources": list(dict.fromkeys(left.sources + right.sources)),
+        "pdf_links": list({link.url: link for link in reversed(left.pdf_links + right.pdf_links)}.values()),
+    })

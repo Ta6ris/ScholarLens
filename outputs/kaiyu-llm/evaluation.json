@@ -1,9 +1,0 @@
-{
-  "sample_size": 10,
-  "pending_human_review": 10,
-  "human_verified": 0,
-  "location": null,
-  "semantic_micro": null,
-  "semantic_gold_count": 0,
-  "status": "awaiting_human_annotations"
-}

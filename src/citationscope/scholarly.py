@@ -34,6 +34,9 @@ def first_public_year(paper: Paper) -> int:
 
 
 def open_alex_paper(item: dict) -> Paper:
+    index = item.get("abstract_inverted_index") or {}
+    abstract = " ".join(word for _, word in sorted((position, word) for word, positions in index.items()
+                                                   for position in positions))
     locations = [location for location in item.get("locations") or [] if location]
     authors = []
     for entry in item.get("authorships") or []:
@@ -56,7 +59,7 @@ def open_alex_paper(item: dict) -> Paper:
         citation_history={row["year"]: row["cited_by_count"] for row in item.get("counts_by_year") or []
                           if isinstance(row.get("year"), int) and isinstance(row.get("cited_by_count"), int)},
         citation_percentile=(item.get("citation_normalized_percentile") or {}).get("value"),
-        fwci=item.get("fwci"), work_type=item.get("type") or "",
+        fwci=item.get("fwci"), work_type=item.get("type") or "", abstract=abstract,
         topic=(item.get("primary_topic") or {}).get("display_name") or "",
         landing=landing[:12], sources=[item["id"]] if item.get("id") else [],
         pdf_links=[PDFLink(url=loc["pdf_url"], source="OpenAlex OA") for loc in locations

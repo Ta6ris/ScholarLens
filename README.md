@@ -57,6 +57,10 @@ citationscope --run-id kaiyu-adaptive-check --reuse-from kaiyu-release --cache-o
 
 ## 首轮产物与复现
 
+正向学术影响专项运行见 [kaiyu-core](outputs/kaiyu-core/report.html)。新增的 `representative_contributions.json`、`important_people.json`、`important_teams.json`、`candidate_priorities.json` 分别记录代表作贡献、重要学者、团队和选文优先级。`historical_model_audit.json` 复查历史 DeepSeek 输出，`model_validation.jsonl` 保存启用模型后每条输出的校验结论。
+
+俞凯档案线索位于 [kaiyu_public_sources.json](configs/kaiyu_public_sources.json)。清单只指定查询入口，核验依赖公开原文、署名及身份标识。新发现运行可在配置中的 `representative_overrides` 以论文 DOI 或候选标识指定人工保留项，值为保留理由。使用 `--same-sample` 的运行沿用原名单。
+
 首轮基线为 [kaiyu-release](outputs/kaiyu-release/)，同样本规则复算为 [kaiyu-refined](outputs/kaiyu-refined/)，自适应规则运行是 [kaiyu-adaptive-cached](outputs/kaiyu-adaptive-cached/)，同样本模型复算为 [kaiyu-llm](outputs/kaiyu-llm/)。诊断与变更见 [审计](AUDIT.md)。提交包中的 HTML、CSV 和 JSON 可离线阅读，从公开 PDF 链接回查原文需要网络。全文缓存保存在 `data/blobs/`，默认由 Git 忽略。
 
 | 文件 | 内容 |

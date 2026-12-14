@@ -152,7 +152,7 @@ def title_overlap(title: str, entry: str) -> float:
 def model_alias(target: Paper) -> str:
     prefix = target.title.split(":", 1)[0].split()
     for token in prefix[:5]:
-        if re.fullmatch(r"(?:[A-Z]{2,}[a-z]{2,}[A-Za-z0-9]*|[A-Z][A-Za-z0-9]+-[A-Z][A-Za-z0-9]+)", token):
+        if re.fullmatch(r"(?:[A-Z]{2,}[a-z]{2,}[A-Za-z0-9]*|[A-Z][a-z]{2,}[A-Z]{2,}[A-Za-z0-9]*|[A-Z][A-Za-z0-9]+-[A-Z][A-Za-z0-9]+)", token):
             return token
     return ""
 

@@ -4,7 +4,8 @@ import re
 
 from bs4 import BeautifulSoup
 
-from .models import Author, Decision, Evidence, Identity, Status, normalized
+from .models import Author, Citation, Decision, Evidence, Identity, Status, normalized
+from .research_profiles import person_key
 from .scholarly import OA, S2, Scholarly, affiliations_match, person_matches
 
 FELLOWS = "https://www.aclweb.org/portal/acl-fellows"
@@ -28,9 +29,10 @@ class Identities:
         self.directory: dict[str, dict] = {}
         self.fellows: dict[str, list[str]] | None = None
 
-    def load_graph_profiles(self, evidence: Evidence) -> None:
+    def load_graph_profiles(self, evidence: Evidence | Citation) -> None:
+        authors = evidence.citing.authors if isinstance(evidence, Evidence) else evidence.paper.authors
         identifiers = sorted({
-            author.openalex_id.rsplit("/", 1)[-1] for author in evidence.citing.authors
+            author.openalex_id.rsplit("/", 1)[-1] for author in authors
             if author.openalex_id and author.openalex_id.rsplit("/", 1)[-1] not in self.directory
         })
         if not identifiers:
@@ -76,7 +78,7 @@ class Identities:
     def verify(self, evidence: Evidence) -> list[Identity]:
         self.load_graph_profiles(evidence)
         output = []
-        for author in evidence.citing.authors:
+        for position, author in enumerate(evidence.citing.authors, 1):
             affiliations, roles, sources = [], [], []
             identifier = author.openalex_id.rsplit("/", 1)[-1]
             record = self.directory.get(identifier) or {}
@@ -106,6 +108,8 @@ class Identities:
                 evidence_id=evidence.evidence_id, author=author.name, publication_affiliations=author.affiliations,
                 independent_affiliations=affiliations, public_roles=list(dict.fromkeys(roles)),
                 sources=list(dict.fromkeys(sources)), status=status, reason=reason,
+                person_id=person_key(author), author_position=position,
+                identifiers={key: getattr(author, key) for key in ("openalex_id", "orcid", "semantic_id") if getattr(author, key)},
             ))
         return output
 

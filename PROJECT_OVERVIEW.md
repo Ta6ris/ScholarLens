@@ -1,52 +1,46 @@
-# CitationScope 项目概览
+# CitationScope 项目说明
 
-CitationScope（ScholarLens）是上海交通大学自然语言处理课程项目，用于调查后续研究如何引用一位学者的代表作。以俞凯教授为首轮对象，系统从学者主页和公开学术索引收集论文，筛选代表作，再逐篇核查后续论文里的引用语境。调研单位是一对「代表作—后续论文」，同一对论文可以对应多处原文和多个用途标签。
+CitationScope（ScholarLens）是上海交通大学自然语言处理课程项目。它想回答一个具体问题：**一位学者的代表作发表后，哪些后续研究引用了它们，引用时又具体说了什么？**
+
+目前以俞凯教授为调研对象。系统从学者主页和公开学术数据库收集论文，找出代表作及引用它们的后续论文，再进入 PDF 核查原文。最终报告可以回答「哪篇论文引用了哪项工作」「引用出现在第几页」以及「原文支持怎样的判断」。
 
 ## 项目结构
 
-| 位置 | 职责 |
+| 位置 | 主要职责 |
 | --- | --- |
-| `src/citationscope/cli.py`、`store.py` | 命令行入口与 SQLite 存储，管理运行编号、缓存和断点续跑 |
-| `scholarly.py`、`discovery.py`、`identity.py` | 学术数据接入、目标学者消歧、代表作选择、后续引用检索和引用作者身份核验 |
-| `fulltext.py`、`locator.py` | 公开 PDF 获取与版本校验、版面解析、参考文献匹配、正文和表格引用定位 |
-| `analysis.py`、`llm.py` | 分配核查名额、触发补查、调用规则或模型判断引用用途 |
-| `evidence_validator.py`、`reporting.py`、`explorer.py` | 回查证据、统计覆盖率并生成报告、引用关系网络和证据探索页 |
-| `configs/`、`prompts/` | 学者与调研预算配置、代表作筛选及引用用途分析提示词 |
-| `data/`、`outputs/` | 本地数据库和 PDF 缓存，以及按运行编号保存的报告、证据和日志 |
-| `tests/`、`evaluation/` | 自动测试、人工标注模板及评估说明 |
+| `src/citationscope/cli.py`、`store.py` | 命令行入口和 SQLite 存储。每次调研有独立的运行编号，可复用缓存或断点续跑。 |
+| `src/citationscope/scholarly.py`、`discovery.py`、`contributions.py` | 获取学者和论文资料，区分同名作者，给代表作候选打分，并保存入选理由和贡献来源。 |
+| `src/citationscope/identity.py`、`research_profiles.py` | 核验引用者的公开身份和荣誉，确认研究团队与后续论文的关联。 |
+| `src/citationscope/fulltext.py`、`locator.py` | 获取和解析公开 PDF，从参考文献追到正文引文或表格中的对照行。 |
+| `src/citationscope/analysis.py`、`llm.py`、`evidence_validator.py` | 安排核查顺序，判断引用用途，遇到歧义时补读，并核对短引、章节和页码。 |
+| `configs/`、`prompts/` | 保存调研对象、公开核验入口、预算和模型提示词。 |
+| `data/`、`outputs/` | 前者存放本地数据库和 PDF 缓存，后者存放各轮报告、证据表和决策日志。 |
+| `tests/`、`evaluation/` | 自动测试、人工标注样本和指标计算说明。 |
 
-## 调研流程与实现情况
+## 已实现的功能
 
-1. **确定学者和代表作。** 用机构、主页论文及可用的 ORCID 识别学者。选文考虑总被引、近期引用趋势、研究方向和开放全文入口，支持年度趋势及数据源提供的归一化指标。引用者的公开身份单独留档。
-2. **检索后续引用与获取全文。** 接入 OpenAlex、Semantic Scholar、Crossref 等来源，按 DOI、平台标识及规范化题名去重。俞凯配置选 3 篇代表作，每篇最多冻结 15 条候选，一轮最多尝试 20 篇去重全文。公开 PDF 入口失败时可尝试其他合法公开版本。
-3. **从参考文献追到原文。** 用 PyMuPDF 提取 PDF 文本，通过 DOI、arXiv ID 或题名结合作者年份绑定参考条目，再定位正文引文标记或表格中的对照行。处理同作者同年后缀、组引、多栏和部分跨页断行。每条证据保存原文、上下文、页码、章节和 PDF 哈希。
-4. **判断用途并处理歧义。** 支持无密钥规则模式和 OpenAI-compatible 模型模式，区分基准比较、背景引用、方法采用等九类用途。上下文不足时扩大阅读范围，引用锚点有歧义时追加匹配。自适应运行依据已有定位结果和样本分布调整核查顺序，并记录触发依据和动作。
-5. **校验并输出。** 重新读取归档 PDF，核对论文版本、原文和位置，并校验报告引文编号与统计。证据区分已核实、待复核、全文不可核查三种状态，可导出为 Markdown、HTML、CSV 和 JSON。引用网络支持按代表作和用途筛选，点击论文可查看证据。
+1. **选代表作。** 结合总被引、近年引文变化、研究方向和摘要中的贡献线索，给候选排序。系统保留各项评分及来源，并允许人工指定保留理由。
+2. **找后续论文和重要引用者。** 通过 OpenAlex 等公开数据库检索后续引用并去重。核查前先根据论文署名、机构和公开档案识别重要学者，通过官方项目页确认团队与论文的关系。身份核验和引用用途分别记录。
+3. **读 PDF、找原文。** 先确认参考文献条目对应哪篇代表作，再去正文或表格定位。系统保存短引、上下文、页码、章节和所读 PDF 的版本指纹。原文不足时会扩读相关段落或小节，公开全文获取失败时会尝试其他合法公开版本。
+4. **判断引用用途。** 当前重点关注明确正面评价、方法采用和方法扩展，也保留基准比较、背景引用等类别。无密钥时用规则核查，配置兼容接口后可调用模型。原文归属或用途有歧义时进入待复核清单。
+5. **输出结果并支持回查。** 每条关系都有证据编号，可从中文报告跳到对应原文记录。证据页可按代表作和引用用途筛选，决策日志记录系统为什么补查、扩读或调整核查顺序。
 
-### 一条证据如何形成
+## 目前的效果
 
-以 **E-8b892f75cdb6** 为例。系统在《Qwen3-Omni Technical Report》的参考文献中用 arXiv ID `2410.06885` 匹配到 F5-TTS，并在 PDF 第 13 页第 5.2.1 节的表 13 定位到 `F5-TTS (Chen et al., 2024c) 1.56 | 1.83`。原文支持的结论是该论文把 F5-TTS 纳入零样本语音生成的基准对照。证据表保留了引用锚点、数值原文和完整 PDF 哈希。[证据探索页](outputs/kaiyu-refined/explore.html#E-8b892f75cdb6)
+正式运行 `kaiyu-core` 保留了 **F5-TTS、ChemDFM 和 The Hidden Information State Model** 三篇代表作。共有 **45 条候选引用关系**，其中 **20 条进入全文核查**，与早期对照使用相同的 PDF 版本。
 
-## 实现效果
-
-三轮使用同样的代表作 **F5-TTS、ChemDFM 和 The Hidden Information State model**，沿用相同的 45 条候选关系和 20 篇归档 PDF。定位和核实均按「代表作—后续论文」关系计数。
-
-| 运行 | 定位正文或表格引用 | 核实分类 | 待复核 |
+| 同一批 20 条关系 | 定位到正文或表格 | 核实了引用用途 | 待复核 |
 | --- | ---: | ---: | ---: |
 | 初版 | 11 | 2 | 18 |
-| 新版规则模式 | 19 | 10 | 10 |
-| 新版 DeepSeek 模式 | 19 | 1 | 19 |
+| 上一轮规则版 | 19 | 10 | 10 |
+| 当前规则版 | **19** | **11** | **9** |
 
-新版规则模式核实了 **6 条基准比较和 4 条背景引用**。其余 10 条中，9 条已定位但用途待定，1 条尚未可靠匹配到参考条目。模型版共发出 41 次语义请求，其中 31 次返回可解析 JSON，10 次读取超时。模型对部分表格语境弃权，最终核实 1 条背景引用。
+- **引用证据。** 当前核实了 6 条基准比较、4 条背景引用和 1 条明确正面评价。定位率为 95%。这个比例衡量找到了多少条引用位置，分类准确率需用人工标注另行评估。[覆盖统计](outputs/kaiyu-core/coverage.json) · [同样本对照](outputs/kaiyu-core/baseline_comparison.json)
+- **重要引用者。** 在候选中核实了 Jianfeng Gao 的 IEEE Fellow 身份、Dan Jurafsky 的 MacArthur Fellow 身份，并确认 Qwen Team、FunAudioLLM / CosyVoice 与已有候选论文的关系。[学者档案](outputs/kaiyu-core/important_people.json) · [团队档案](outputs/kaiyu-core/important_teams.json)
+- **一个真实案例。** 系统在综述《Towards Scientific Intelligence: A Survey of LLM-based Scientific Agents》第 20 页找到作者用 “pioneers” 评价 ChemDFM 的段落。扩读后确认评价指向 ChemDFM 的化学领域专用语言模型贡献。证据编号为 `E-5ce06d5a5012`。[查看原文证据](outputs/kaiyu-core/explore.html#E-5ce06d5a5012) · [页面抽查记录](outputs/kaiyu-core/manual_audit.md)
 
-定位率由 **55% 提升到 95%**，反映同样本的核查覆盖变化。样本中尚未核实方法采用、扩展或明确正面评价。复杂表格、图片型 PDF 和多论文组引仍需人工判断。**16 项自动测试通过**，10 条冻结样本仍待人工签核，Precision、Recall 和 F1 暂未计算。[逐关系对比](outputs/kaiyu-refined/baseline_comparison.json) · [人工标注说明](evaluation/README.md)
+本轮尚未核实方法采用或方法扩展。最新正式结果来自规则模式，已有的 DeepSeek 实跑属于较早的版本。当前 **19 项自动测试通过**，正式运行的 **20 条关系通过证据一致性检查**。专项评估的 8 条标注记录仍待人工签核，分类准确率、召回率和 F1 暂未计算。[一致性检查](outputs/kaiyu-core/validation.json) · [人工评估](outputs/kaiyu-core/evaluation.json)
 
-## 查看与复现
+## 从哪里开始看
 
-可以先打开调研报告，再用证据 ID 对照原文、证据表和 Agent 决策。各轮结果按运行编号归档。[规则版报告](outputs/kaiyu-refined/report.html) · [模型版报告](outputs/kaiyu-llm/report.html) · [证据表](outputs/kaiyu-refined/evidence.csv) · [自适应决策日志](outputs/kaiyu-adaptive-cached/agent_decisions.jsonl)
-
-安装项目后，如本地已有首轮 SQLite 和 PDF 缓存，可用新运行编号复算同一批论文。配置模型后，同一命令会按配置发起语义请求。[安装与运行说明](README.md)
-
-```powershell
-citationscope --run-id kaiyu-check --reuse-from kaiyu-release --same-sample --cache-only run
-```
+先看 [最新中文报告](outputs/kaiyu-core/report.html)，再按证据编号打开 [证据探索页](outputs/kaiyu-core/explore.html) 或 [证据表](outputs/kaiyu-core/evidence.csv)。配置和复跑命令见 [README](README.md)，各轮实现变更及历史模型诊断见 [审计记录](AUDIT.md)。

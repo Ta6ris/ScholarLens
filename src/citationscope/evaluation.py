@@ -78,13 +78,58 @@ def evaluate(run: Path, annotations: Path) -> dict:
     }
 
 
+def evaluate_impact(run: Path, annotations: Path) -> dict:
+    evidence = {row["evidence_id"]: row for row in json.loads((run / "evidence.json").read_text(encoding="utf-8"))}
+    indexes = {}
+    for task, filename, field in (("person", "important_people.json", "person_id"),
+                                  ("team", "important_teams.json", "team_id")):
+        rows = json.loads((run / filename).read_text(encoding="utf-8"))
+        indexes[task] = {(row["evidence_id"], row[field]) for row in rows if row["status"] == "VERIFIED"}
+    positive = {"POSITIVE_EVALUATION", "METHOD_ADOPTION", "METHOD_EXTENSION"}
+    stats = {task: [0, 0, 0, 0] for task in ("impact", "person", "team", "quote")}
+    pending = 0
+    with annotations.open(encoding="utf-8-sig", newline="") as handle:
+        for row in csv.DictReader(handle):
+            if not row["reviewer"].strip() or not row["gold"].strip():
+                pending += 1
+                continue
+            task, key = row["task"], row["evidence_id"]
+            if task not in {"impact", "person", "team"} or row["gold"] not in {"yes", "no"}:
+                raise ValueError(f"Invalid impact annotation for {key}")
+            record = evidence.get(key) or {}
+            findings = [finding for finding in record.get("findings", []) if finding.get("citation_function") in positive]
+            actual = (bool(findings) if task == "impact" else (key, row["subject_id"]) in indexes[task])
+            expected = row["gold"] == "yes"
+            counts = stats[task]
+            counts[0] += actual and expected
+            counts[1] += actual and not expected
+            counts[2] += expected and not actual
+            counts[3] += not actual and not expected
+            if task == "impact" and expected and findings:
+                span_pages = {span["span_id"]: span["page"] for span in record.get("excerpts", [])}
+                quote = row["verbatim"].strip()
+                if not quote or not row["page"]:
+                    raise ValueError(f"Missing reviewed verbatim evidence for {key}")
+                matches = any(quote in finding["evidence_span"] and str(span_pages.get(finding["span_id"])) == row["page"]
+                              for finding in findings)
+                stats["quote"][0 if matches else 1] += 1
+    result = {"pending_human_review": pending}
+    for task, (tp, fp, fn, tn) in stats.items():
+        n = tp + fp + fn + tn
+        result[task] = {"reviewed": n, "accuracy": (tp + tn) / n if n else None,
+                        **metrics(tp, fp, fn)}
+    return result
+
+
 def main() -> None:
     parser = ArgumentParser(description="Evaluate a run against independently human-reviewed labels.")
     parser.add_argument("run", type=Path)
     parser.add_argument("annotations", type=Path)
     parser.add_argument("--output", type=Path)
+    parser.add_argument("--impact", action="store_true")
     args = parser.parse_args()
-    result = json.dumps(evaluate(args.run, args.annotations), ensure_ascii=False, indent=2)
+    evaluator = evaluate_impact if args.impact else evaluate
+    result = json.dumps(evaluator(args.run, args.annotations), ensure_ascii=False, indent=2)
     if args.output:
         args.output.write_text(result + "\n", encoding="utf-8")
     else:

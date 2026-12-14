@@ -93,8 +93,10 @@ def test_author_year_suffix_and_table_comparison():
 
 def test_model_requires_verbatim_quote(tmp_path):
     store = Store(tmp_path, "mock")
-    response = {"action": "accept", "findings": [{"citation_function": "METHOD_ADOPTION", "span_id": "S-1",
+    response = {"action": "review", "findings": [{"citation_function": "METHOD_ADOPTION", "span_id": "S-1",
                 "evidence_span": "We explicitly adopted the algorithm [1].", "reasoning": "明确采用。",
+                "target_contribution": "该算法", "citing_action": "采用算法",
+                "evidence_location": {"page": 1, "section": "Introduction"},
                 "confidence": .95, "ambiguity": False, "verification_status": "VERIFIED"}]}
     transport = httpx.MockTransport(lambda _request: httpx.Response(200, json={
         "choices": [{"message": {"content": json.dumps(response)}}],

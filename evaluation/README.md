@@ -1,5 +1,9 @@
 # 俞凯引用关系人工标注
 
+正向影响、个人身份与团队关联的补充样本见 [kaiyu_impact_annotations.csv](kaiyu_impact_annotations.csv)。个人以档案真实身份为单位，团队以官方项目页能否对应所署名论文为单位，引用用途以原文直接支撑为单位。只有独立标注者填写审核者及人工标签后的样本才进入指标计算。
+
+补充表的 `gold` 填 `yes` 或 `no`。正向证据填写人工确认的页码和逐字短引。运行 `python -m citationscope.evaluation outputs/kaiyu-core evaluation/kaiyu_impact_annotations.csv --impact` 计算结果。
+
 样本来自 `kaiyu-release` 的 20 条全文尝试，以证据编号冻结 10 条。覆盖三篇代表作、数字和作者年份引用、正文和表格、原先未定位关系以及组引。该样本用于诊断和检查标注一致性，比例不代表全部候选分布。
 
 1. 复制 `kaiyu_annotations.csv`，通过 `documents.jsonl` 查找证据编号对应的 PDF、来源和 SHA-256。独立打开同一版本，先匹配参考条目，再判断正文或表格的引用。

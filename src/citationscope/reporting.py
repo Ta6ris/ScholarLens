@@ -11,7 +11,7 @@ from urllib.parse import quote
 
 from markdown_it import MarkdownIt
 
-from .analysis import RECOGNITION, SUBSTANTIVE
+from .analysis import POSITIVE, RECOGNITION, SUBSTANTIVE
 from .discovery import load_discovery
 from .evidence_validator import validation
 from .explorer import render_explorer
@@ -78,6 +78,8 @@ def statistics(store: Store) -> dict:
                                for item in attempted),
             "recognition": sum(bool(set(item.labels) & RECOGNITION) and item.status == Status.VERIFIED
                                for item in attempted),
+            "positive_evidence": sum(bool(set(item.labels) & POSITIVE) and item.status == Status.VERIFIED
+                                     for item in attempted),
         }
 
     total = summarize(edges)
@@ -181,6 +183,7 @@ def report_text(store: Store, counts: dict, evidence: dict[str, Evidence], ident
     manifest = store.get("manifest")
     scope = Scope.model_validate(manifest["scope"])
     profile = store.get("scholar") or {}
+    important = store.get("research_profiles") or {}
     representatives, _, edges = load_discovery(store)
     runs = [event for event in store.events("phase_start") if event["phase"] in {"run", "analyze"}]
     latest = runs[-1] if runs else {}
@@ -200,7 +203,7 @@ def report_text(store: Store, counts: dict, evidence: dict[str, Evidence], ident
         f"入选 {len(representatives)} 篇代表作，冻结 {len(edges)} 条目标—后续论文关系。"
         f"本轮尝试 {counts['attempted']} 条关系，取得 {counts['pdf_obtained']} 条对应的匹配版全文，定位 "
         f"{counts['body_located']} 条正文或表格引用并核实 {counts['status']['VERIFIED']} 条分类。"
-        f"其中 {counts['substantive']} 条获得方法采用、扩展、资源复用、明确评价或性能验证的原文支持。",
+        f"其中 {counts['positive_evidence']} 条获得明确正面评价、方法采用或方法扩展的原文支持。",
         "",
         "## 代表作筛选",
         "",
@@ -225,6 +228,9 @@ def report_text(store: Store, counts: dict, evidence: dict[str, Evidence], ident
             f"表格 {group['table_located']} 条关系，二者可重叠。",
             "",
         ])
+        if rep.contribution:
+            lines.extend([f"**贡献依据（摘要摘录）** {md(rep.contribution)}。 "
+                          + link(rep.contribution_source, "摘要来源"), ""])
         summary = [f"总被引 {impact['total']} 次"] if impact["total"] is not None else []
         if impact["annualized"] is not None:
             summary.append(f"年均 {impact['annualized']} 次")
@@ -248,7 +254,8 @@ def report_text(store: Store, counts: dict, evidence: dict[str, Evidence], ident
             tagged = [item for item in per_work if item.status == Status.VERIFIED and label in item.labels]
             if tagged:
                 ids = "、".join(f"[{item.evidence_id}](#{item.evidence_id})" for item in tagged)
-                lines.append(f"- {label.value} {len(tagged)} 条。{ids}")
+                group_label = "" if label in POSITIVE else "其他用途 · "
+                lines.append(f"- {group_label}{label.value} {len(tagged)} 条。{ids}")
         if any(item.status == Status.VERIFIED for item in per_work):
             lines.append("")
         for genre in ("综述", "技术报告"):
@@ -258,16 +265,48 @@ def report_text(store: Store, counts: dict, evidence: dict[str, Evidence], ident
                 lines.extend([f"已定位 {len(mentions)} 条来自{genre}的引用。{ids}", ""])
         if not group["recognition"]:
             lines.extend(["已核查材料尚无满足本轮证据标准的扩展、独立性能验证或明确肯定。", ""])
-        cases = [item for item in per_work if item.status == Status.VERIFIED and
-                 set(item.labels) & (SUBSTANTIVE | {Kind.BASELINE, Kind.NEGATIVE})]
+        cases = [item for item in per_work if item.status == Status.VERIFIED and set(item.labels) & POSITIVE]
         for item in cases:
             finding = next(finding for finding in item.findings
-                           if finding.label in SUBSTANTIVE | {Kind.BASELINE, Kind.NEGATIVE})
+                           if finding.label in POSITIVE)
             anchor = next(span for span in item.excerpts if span.span_id == finding.span_id)
             lines.extend([f"- {md(item.citing.title)}。{md(finding.reason)} "
                           f"PDF 第 {anchor.page} 页，{md(anchor.table_caption or anchor.section)}。"
                           f" [{item.evidence_id}](#{item.evidence_id})", ""])
-    lines.extend(["## 引用作者身份核验", "",
+    lines.extend(["## 重要引用学者与团队", "",
+                  "以下身份来自候选署名与公开档案的交叉核验。署名关系与论文对目标方法的表述分别记录。"
+                  " [重要学者档案](important_people.json) · [团队档案](important_teams.json)", ""])
+    for person_id in dict.fromkeys(row["person_id"] for row in important.get("people", []) if row["status"] == Status.VERIFIED):
+        rows = [row for row in important["people"] if row["person_id"] == person_id and row["status"] == Status.VERIFIED]
+        person = rows[0]
+        titles = "、".join(dict.fromkeys(claim["title"] for claim in person["distinctions"]))
+        urls = "、".join(link(url, "身份来源") for url in dict.fromkeys(claim["source"] for claim in person["distinctions"]))
+        papers = "、".join(md(row["citing_paper"]) for row in rows)
+        lines.extend([f"- **{md(person['name'])}**，{md(titles)}。样本署名涉及 {papers}。{urls}", ""])
+    for team_id in dict.fromkeys(row["team_id"] for row in important.get("teams", [])):
+        rows = [row for row in important["teams"] if row["team_id"] == team_id]
+        team = rows[0]
+        sources = "、".join(link(row["source"], row["citing_paper"]) for row in rows)
+        lines.extend([f"- **{md(team['name'])}**（{md(team['institution'])}）。{md(team['research'])}。{sources}", ""])
+    lines.extend(["## 正向影响证据", ""])
+    for item in evidence.values():
+        positive = [finding for finding in item.findings if finding.label in POSITIVE]
+        if not positive or item.status != Status.VERIFIED:
+            continue
+        for finding in positive:
+            span = next(span for span in item.excerpts if span.span_id == finding.span_id)
+            lines.extend([f"### {md(finding.label)} · {md(item.citing.title)}", "",
+                          f"目标论文 {md(item.target.title)}。 [{item.evidence_id}](#{item.evidence_id})", "",
+                          f"> {md(finding.quote)}", "",
+                          f"PDF 第 {span.page} 页，{md(span.section)}。{md(finding.reason)} "
+                          + link(item.document.url, "公开 PDF") + f"。版本 SHA-256 `{item.document.sha256}`。", ""])
+            if finding.target_contribution or finding.citing_action:
+                lines.extend([f"相关贡献为 {md(finding.target_contribution or '见原文')}。"
+                              f"后续论文动作是 {md(finding.citing_action or '见原文')}。"
+                              f"{md(finding.limitations)}", ""])
+    if not counts["positive_evidence"]:
+        lines.extend(["本轮可核查原文尚未支持三类正向影响结论。", ""])
+    lines.extend(["## 其余核验与受限关系", "",
                   f"共登记 {counts['identity_records']} 条论文作者记录，核验 {counts['verified_identity_records']} 条身份，"
                   f"确认 {counts['verified_public_role_records']} 条公开头衔或任职记录。"
                   "论文署名、机构或头衔只支持作者参与及身份层面的事实。评价归于有出处的论文文字。"
@@ -278,7 +317,8 @@ def report_text(store: Store, counts: dict, evidence: dict[str, Evidence], ident
             lines.extend([f"- {md(identity.author)}，{md('、'.join(identity.public_roles))}。"
                           f" [{identity.evidence_id}](#{identity.evidence_id}) {urls}", ""])
     lines.extend(["## 证据、典型案例与限制", "",
-                  "下列记录按目标—后续论文关系编号。PDF 页码从 1 起，归档记录保留版本 URL、SHA-256 和正文锚点。", ""])
+                  "证据详情按目标—后续论文关系编号。报告中的未定位或待复核关系仍受可查材料和抽样范围约束。"
+                  "PDF 页码从 1 起。 [完整证据表](evidence.csv)", ""])
     for item in evidence.values():
         lines.extend([f'<a id="{item.evidence_id}"></a>', "", f"### {item.evidence_id} · {md(item.citing.title)}", "",
                       f"目标论文 {md(item.target.title)}。{item.status.value} · {md('、'.join(item.labels) or item.kind)}。"
@@ -429,6 +469,22 @@ def export(store: Store, output: Path) -> None:
     table(output / "review_queue.csv", ["evidence_id", "subject", "area", "status", "reason"], queue)
     (output / "revisions.jsonl").touch(exist_ok=True)
     events = store.events()
+    research = store.get("research_profiles") or {}
+    dump(output / "important_people.json", research.get("people", []))
+    dump(output / "important_teams.json", research.get("teams", []))
+    dump(output / "candidate_author_index.json", research.get("authors", []))
+    dump(output / "candidate_priorities.json", store.get("initial_candidate_priorities") or research.get("priorities", {}))
+    dump(output / "representative_contributions.json", store.get("contribution_sources") or {})
+    jsonlines(output / "model_validation.jsonl", (event for event in events if event["event"] == "model_validation"))
+    if manifest.get("reuse_from") == "kaiyu-release":
+        from .model_audit import audit_history
+        old_model = Store(store.directory, "kaiyu-llm")
+        try:
+            audit = audit_history(old_model)
+            if audit["requests"]:
+                dump(output / "historical_model_audit.json", audit)
+        finally:
+            old_model.close()
     jsonlines(output / "events.jsonl", events)
     jsonlines(output / "agent_decisions.jsonl", (row for row in events if row["event"] == "decision"))
     sources = [row for row in events if row["event"] == "http"]

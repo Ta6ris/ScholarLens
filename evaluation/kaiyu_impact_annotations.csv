@@ -1,0 +1,9 @@
+task,evidence_id,subject_id,gold,reviewer,source_url,page,verbatim,notes
+impact,E-5ce06d5a5012,,,,https://arxiv.org/pdf/2503.24047,20,,评价指向及作用范围
+impact,E-934af4fff9c7,,,,https://arxiv.org/pdf/2505.17589,9,,区分基线比较与方法组引
+impact,E-8b892f75cdb6,,,,https://arxiv.org/pdf/2509.17765,13,,基准对照行
+impact,E-1706e8959d63,,,,https://aclanthology.org/D16-1127.pdf,3,,核查引用语境
+person,E-1706e8959d63,P-36e4c9c3c049,,,https://www.macfound.org/fellows/class-of-2002/daniel-jurafsky,,,按署名匹配公开身份
+person,E-1706e8959d63,P-04794f849609,,,https://www.microsoft.com/en-us/research/people/jfgao/,,,核对机构档案
+team,E-8b892f75cdb6,T-QWEN,,,https://github.com/QwenLM/Qwen3-Omni,,,核对官方项目页与论文 ID
+team,E-934af4fff9c7,T-COSYVOICE,,,https://github.com/FunAudioLLM/CosyVoice,,,核对官方项目页与论文 ID

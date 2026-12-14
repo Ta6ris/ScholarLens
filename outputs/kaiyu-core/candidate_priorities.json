@@ -1,0 +1,332 @@
+{
+  "E-eeded59dee7e": {
+    "citing_paper": "Qwen2.5-Omni Technical Report",
+    "score": 4.2,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=True，技术线索=False，同领域=False。",
+    "verified_people": [],
+    "verified_teams": [
+      "T-QWEN"
+    ]
+  },
+  "E-8b892f75cdb6": {
+    "citing_paper": "Qwen3-Omni Technical Report",
+    "score": 4.2,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=True，技术线索=False，同领域=False。",
+    "verified_people": [],
+    "verified_teams": [
+      "T-QWEN"
+    ]
+  },
+  "E-c1bcedc95059": {
+    "citing_paper": "Qwen3.5-Omni Technical Report",
+    "score": 3.4,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=False，技术线索=False，同领域=False。",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-934af4fff9c7": {
+    "citing_paper": "CosyVoice 3: Towards In-the-wild Speech Generation via Scaling-up and Post-training",
+    "score": 4.55,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=True，技术线索=False，同领域=True。",
+    "verified_people": [],
+    "verified_teams": [
+      "T-COSYVOICE"
+    ]
+  },
+  "E-bdc9bf76c71a": {
+    "citing_paper": "Qwen3-TTS Technical Report",
+    "score": 3.75,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=False，技术线索=False，同领域=True。",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-a8a6ea29643e": {
+    "citing_paper": "MaskGCT: Zero-Shot Text-to-Speech with Masked Generative Codec Transformer",
+    "score": 3.75,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=False，技术线索=False，同领域=True。",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-d9a8818c016b": {
+    "citing_paper": "Spark-TTS: An Efficient LLM-Based Text-to-Speech Model with Single-Stream Decoupled Speech Tokens",
+    "score": 3.75,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=False，技术线索=False，同领域=True。",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-4378760c0683": {
+    "citing_paper": "Llasa: Scaling Train-Time and Inference-Time Compute for Llama-based Speech Synthesis",
+    "score": 3.75,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=False，技术线索=False，同领域=True。",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-1e358805c2bf": {
+    "citing_paper": "Ovi: Twin Backbone Cross-Modal Fusion for Audio-Video Generation",
+    "score": 3.75,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=False，技术线索=False，同领域=True。",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-33917956631c": {
+    "citing_paper": "DiTAR: Diffusion Transformer Autoregressive Modeling for Speech Generation",
+    "score": 3.75,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=False，技术线索=False，同领域=True。",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-40ca45cddaa4": {
+    "citing_paper": "Recent Advances in Discrete Speech Tokens: A Review",
+    "score": 3.75,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=False，技术线索=False，同领域=True。",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-fcc83008318b": {
+    "citing_paper": "IndexTTS2: A Breakthrough in Emotionally Expressive and Duration-Controlled Auto-Regressive Zero-Shot Text-to-Speech",
+    "score": 3.75,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=False，技术线索=False，同领域=True。",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-9b9532de4e96": {
+    "citing_paper": "VoxCPM2 Technical Report",
+    "score": 3.75,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=False，技术线索=False，同领域=True。",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-258ae00cde60": {
+    "citing_paper": "MegaTTS 3: Sparse Alignment Enhanced Latent Diffusion Transformer for Zero-Shot Speech Synthesis",
+    "score": 3.75,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=False，技术线索=False，同领域=True。",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-04a6c98722e0": {
+    "citing_paper": "OmniVoice: Towards Omnilingual Zero-Shot Text-to-Speech with Diffusion Language Models",
+    "score": 3.75,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=False，技术线索=False，同领域=True。",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-bedc5cd988ff": {
+    "citing_paper": "A Survey on the Memory Mechanism of Large Language Model-based Agents",
+    "score": 3.4,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=False，技术线索=False，同领域=False。",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-d76878c380df": {
+    "citing_paper": "When LLMs meet cybersecurity: a systematic literature review",
+    "score": 3.4,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=False，技术线索=False，同领域=False。",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-96e20e64be3d": {
+    "citing_paper": "Scientific Large Language Models: A Survey on Biological & Chemical Domains",
+    "score": 3.75,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=False，技术线索=False，同领域=True。",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-fb0ce13dc59b": {
+    "citing_paper": "From AI for Science to Agentic Science: A Survey on Autonomous Scientific Discovery",
+    "score": 3.75,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=False，技术线索=False，同领域=True。",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-5ce06d5a5012": {
+    "citing_paper": "Towards Scientific Intelligence: A Survey of LLM-based Scientific Agents",
+    "score": 3.75,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=False，技术线索=False，同领域=True。",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-97a6427f1acf": {
+    "citing_paper": "ChemVLM: Exploring the Power of Multimodal Large Language Models in Chemistry Area",
+    "score": 3.75,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=False，技术线索=False，同领域=True。",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-84e8ebe3b3bc": {
+    "citing_paper": "A Survey of Scientific Large Language Models: From Data Foundations to Agent Frontiers",
+    "score": 3.75,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=False，技术线索=False，同领域=True。",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-644f0f57df20": {
+    "citing_paper": "Toward self-driving laboratory 2.0 for chemistry and materials discovery",
+    "score": 3.75,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=False，技术线索=False，同领域=True。",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-edab3f3e6e5d": {
+    "citing_paper": "BatGPT-Chem: A Foundation Large Model for Chemical Engineering",
+    "score": 3.75,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=False，技术线索=False，同领域=True。",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-3ffa8cf365f3": {
+    "citing_paper": "Injecting Domain-Specific Knowledge into Large Language Models: A Comprehensive Survey",
+    "score": 3.4,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=False，技术线索=False，同领域=False。",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-be73f15ac7b5": {
+    "citing_paper": "Artificial Intelligence Index Report 2026",
+    "score": 3.4,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=False，技术线索=False，同领域=False。",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-c9d2400600b4": {
+    "citing_paper": "Graph Machine Learning in the Era of Large Language Models (LLMs)",
+    "score": 3.4,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=False，技术线索=False，同领域=False。",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-78ff33b94adf": {
+    "citing_paper": "A Survey of AI for Materials Science: Foundation Models, LLM Agents, Datasets, and Tools",
+    "score": 3.4,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=False，技术线索=False，同领域=False。",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-c7ca379fb42a": {
+    "citing_paper": "X-MAS: Towards Building Multi-Agent Systems with Heterogeneous LLMs",
+    "score": 3.4,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=False，技术线索=False，同领域=False。",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-2ac71c2a8250": {
+    "citing_paper": "A Survey of Agent Memory in the Second Half: Towards Self-Evolving and Long-Horizon Agents",
+    "score": 3.4,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=False，技术线索=False，同领域=False。",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-f2441fb79522": {
+    "citing_paper": "Recent Trends in Deep Learning Based Natural Language Processing [Review Article]",
+    "score": 3.4,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=False，技术线索=False，同领域=False。",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-c9d57f31eb69": {
+    "citing_paper": "A Diversity-Promoting Objective Function for Neural Conversation Models",
+    "score": 4.2,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=True，技术线索=False，同领域=False。",
+    "verified_people": [
+      "P-04794f849609"
+    ],
+    "verified_teams": []
+  },
+  "E-1706e8959d63": {
+    "citing_paper": "Deep Reinforcement Learning for Dialogue Generation",
+    "score": 4.55,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=True，技术线索=False，同领域=True。",
+    "verified_people": [
+      "P-04794f849609",
+      "P-36e4c9c3c049"
+    ],
+    "verified_teams": []
+  },
+  "E-16fd7e424407": {
+    "citing_paper": "A Persona-Based Neural Conversation Model",
+    "score": 3.4,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=False，技术线索=False，同领域=False。",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-18b891561139": {
+    "citing_paper": "POMDP-Based Statistical Spoken Dialog Systems: A Review",
+    "score": 1.75,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=False，身份或团队依据=False，技术线索=False，同领域=True。",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-abd03337c049": {
+    "citing_paper": "A Survey on Dialogue Systems: Recent Advances and New Frontiers",
+    "score": 3.75,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=False，技术线索=False，同领域=True。",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-88dc30da5dc8": {
+    "citing_paper": "A Neural Network Approach to Context-Sensitive Generation of Conversational Responses",
+    "score": 4.55,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=True，技术线索=False，同领域=True。",
+    "verified_people": [
+      "P-04794f849609"
+    ],
+    "verified_teams": []
+  },
+  "E-5cda0d781f5a": {
+    "citing_paper": "Neural Belief Tracker: Data-Driven Dialogue State Tracking",
+    "score": 3.75,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=False，技术线索=False，同领域=True。",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-d9660251853c": {
+    "citing_paper": "Survey on evaluation methods for dialogue systems",
+    "score": 3.75,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=False，技术线索=False，同领域=True。",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-1f6f1f12a9d7": {
+    "citing_paper": "Neural Approaches to Conversational AI",
+    "score": 4.55,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=True，技术线索=False，同领域=True。",
+    "verified_people": [
+      "P-04794f849609"
+    ],
+    "verified_teams": []
+  },
+  "E-da67c1b72d47": {
+    "citing_paper": "The Dialog State Tracking Challenge Series: A Review",
+    "score": 3.75,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=False，技术线索=False，同领域=True。",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-11a0da7de7ef": {
+    "citing_paper": "Recent advances in deep learning based dialogue systems: a systematic survey",
+    "score": 3.75,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=False，技术线索=False，同领域=True。",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-ce6e83b7552d": {
+    "citing_paper": "Word-Based Dialog State Tracking with Recurrent Neural Networks",
+    "score": 3.75,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=False，技术线索=False，同领域=True。",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-565ab30d5861": {
+    "citing_paper": "The Dialog State Tracking Challenge",
+    "score": 1.75,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=False，身份或团队依据=False，技术线索=False，同领域=True。",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-6be43c682c9a": {
+    "citing_paper": "Evaluating the state-of-the-art of End-to-End Natural Language Generation: The E2E NLG challenge",
+    "score": 3.4,
+    "signals": "已尝试 0 条，缺定位 0 条。公开入口=True，身份或团队依据=False，技术线索=False，同领域=False。",
+    "verified_people": [],
+    "verified_teams": []
+  }
+}

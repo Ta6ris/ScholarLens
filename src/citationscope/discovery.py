@@ -4,6 +4,7 @@ import hashlib
 import json
 import math
 import random
+import re
 
 from .llm import Model
 from .models import Citation, Decision, Paper, Representative, Scope, normalized, same_paper
@@ -42,16 +43,26 @@ def representative_shortlist(works: list[tuple[Paper, str]], scope: Scope) -> li
         survey = any(token in f" {normalized(paper.title)} "
                      for token in (" survey ", " a review ", " systematic review "))
         contribution_signal = (1.0 if home else .88) * (.72 if survey else 1.0)
-        fields = [(25, contribution_signal), (15, 1.0 if public else .3)]
+        components = {"homepage_and_work_type": (12, contribution_signal), "public_access": (10, 1.0 if public else .3)}
+        contribution_statement = re.search(
+            r"\b(?:we (?:propose|introduce|present|develop\w*|report)|this (?:paper|work) (?:introduces|proposes|presents))\b.{15,180}",
+            paper.abstract, re.I,
+        )
+        if paper.abstract:
+            components["explicit_abstract_contribution"] = (8, 1.0 if contribution_statement else .4)
         if count is not None:
-            fields.extend([(30, math.log1p(count) / top), (15, min(1.0, math.log1p(rate) / 4))])
+            components.update(total_citations=(25, math.log1p(count) / top),
+                              annualized_citations=(15, min(1.0, math.log1p(rate) / 4)))
         recent = [paper.citation_history[year] for year in range(scope.to_year - 3, scope.to_year)
                   if year in paper.citation_history and year >= (paper.year or 0)]
         if recent:
-            fields.append((10, min(1.0, math.log1p(sum(recent) / len(recent)) / 4)))
+            components["recent_activity"] = (10, min(1.0, math.log1p(sum(recent) / len(recent)) / 4))
+            if len(recent) >= 2:
+                growth = (recent[-1] - recent[0]) / max(1, recent[-1] + recent[0])
+                components["recent_growth"] = (10, (growth + 1) / 2)
         if paper.citation_percentile is not None:
-            fields.append((10, paper.citation_percentile))
-        score = sum(weight * value for weight, value in fields) / sum(weight for weight, _ in fields)
+            components["normalized_percentile"] = (10, paper.citation_percentile)
+        score = sum(weight * value for weight, value in components.values()) / sum(weight for weight, _ in components.values())
         if count is None:
             score *= .70
         if scope.focus and normalized(scope.focus) in normalized(f"{paper.title} {paper.topic} {area}"):
@@ -59,6 +70,12 @@ def representative_shortlist(works: list[tuple[Paper, str]], scope: Scope) -> li
         rows.append({"paper": paper.model_dump(mode="json"), "key": paper.key, "domain": area,
                      "score": round(score, 6), "annualized_count": rate, "homepage_match": home,
                      "recent_complete_years": recent, "mature": bool(paper.year and scope.to_year - paper.year >= 8),
+                     "components": {name: {"weight": weight, "value": round(value, 6)}
+                                    for name, (weight, value) in components.items()},
+                     "metric_source": paper.count_source, "metric_date": paper.metrics_retrieved_at,
+                     "contribution_input": paper.abstract[:1600],
+                     "contribution_signal_source": paper.openalex_id or next(iter(paper.sources), ""),
+                     "contribution_signal_quote": contribution_statement[0] if contribution_statement else "",
                      "public_link_signal": public, "survey_title": survey, "attribution": attribution})
     return sorted(rows, key=lambda row: (row["score"], row["paper"]["cited_by_count"] or 0, row["key"]), reverse=True)
 
@@ -72,7 +89,7 @@ def select_representatives(works: list[tuple[Paper, str]], scope: Scope, model: 
         "candidates": [{"key": row["key"], "title": row["paper"]["title"], "year": row["paper"]["year"],
                         "citations": row["paper"]["cited_by_count"], "source": row["paper"]["count_source"],
                         "topic": row["domain"], "homepage": row["homepage_match"], "public": row["public_link_signal"],
-                        "priority_score": row["score"]} for row in explored],
+                        "priority_score": row["score"], "abstract": row["contribution_input"]} for row in explored],
     }) if explored else None
     proposed = (result or {}).get("selected")
     llm_reasons = {}
@@ -96,6 +113,13 @@ def select_representatives(works: list[tuple[Paper, str]], scope: Scope, model: 
             ))
             selected.append(winner)
             remaining.remove(winner)
+    overrides = scope.representative_overrides
+    if overrides:
+        choices = {row["key"]: row for row in ranked}
+        if len(overrides) > scope.representatives or any(key not in choices or not reason.strip() for key, reason in overrides.items()):
+            raise ValueError("代表作人工调整须指定候选标识、理由及有效名额")
+        selected = ([choices[key] for key in overrides] + [row for row in selected + ranked if row["key"] not in overrides])
+        selected = list({row["key"]: row for row in selected}.values())[:scope.representatives]
     output = []
     for row in selected:
         paper = Paper.model_validate(row["paper"])
@@ -109,7 +133,13 @@ def select_representatives(works: list[tuple[Paper, str]], scope: Scope, model: 
             reason += f"模型排序说明为「{llm_reasons[row['key']]}」。"
         else:
             reason += "按候选优先级与研究方向覆盖逐篇选取。"
-        output.append(Representative(paper=paper, reason=reason, attribution=row["attribution"]))
+        if row["key"] in overrides:
+            reason += f"人工保留理由为「{overrides[row['key']]}」。"
+        output.append(Representative(paper=paper, reason=reason, attribution=row["attribution"],
+                                     contribution=paper.abstract[:1600],
+                                     contribution_source=paper.sources[0] if paper.abstract and paper.sources else "",
+                                     selection_basis={"rank": ranked.index(row) + 1, "components": row["components"],
+                                                      "manual_reason": overrides.get(row["key"], "")}))
     for row in ranked:
         row["selected"] = row in selected
         row["selection_reason"] = (next(item.reason for item in output if item.paper.key == row["key"])
@@ -241,14 +271,26 @@ def enrich_snapshot(store: Store, source: Store, scope: Scope) -> None:
             paper.citation_percentile = metrics.citation_percentile
             paper.fwci = metrics.fwci
             paper.work_type = metrics.work_type
+            paper.abstract = metrics.abstract or paper.abstract
             paper.metrics_retrieved_at = metric_sources[paper.openalex_id]["retrieved_at"]
     store.put("representatives", [item.model_dump(mode="json") for item in representatives])
     selected = {item.paper.key for item in representatives}
     if ranking:
-        store.put("ranking_recomputed", [
+        recomputed = [
             {**row, "selected_in_frozen_run": row["key"] in selected}
             for row in representative_shortlist(ranking, scope)
-        ])
+        ]
+        store.put("ranking_recomputed", recomputed)
+        by_key = {row["key"]: (n, row) for n, row in enumerate(recomputed, 1)}
+        for rep in representatives:
+            if rep.paper.key in by_key:
+                rank, row = by_key[rep.paper.key]
+                rep.reason = (f"复算排第 {rank}，覆盖{row['domain']}方向。"
+                              f"近期完整年引文序列 {row['recent_complete_years']}。"
+                              f"采用{row['metric_source']}归档指标。沿用原代表作以确保同样本比较。")
+                rep.selection_basis = {"rank": rank, "score": row["score"], "components": row["components"],
+                                       "snapshot": metric_sources.get(rep.paper.openalex_id), "frozen": True}
+        store.put("representatives", [item.model_dump(mode="json") for item in representatives])
     store.put("metric_snapshots", metric_sources)
     store.event("archive_reuse", {"source_run": source.run, "representatives": len(representatives),
                                   "metric_sources": metric_sources})

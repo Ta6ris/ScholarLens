@@ -51,7 +51,8 @@ class Settings(BaseSettings):
 
     @property
     def llm_enabled(self) -> bool:
-        return bool(self.openai_api_key and self.openai_api_key.get_secret_value() and self.openai_model)
+        key = self.openai_api_key.get_secret_value().strip() if self.openai_api_key else ""
+        return bool(key and key.isascii() and not any(ch.isspace() for ch in key) and self.openai_model)
 
 
 class Scope(BaseModel):
@@ -72,6 +73,8 @@ class Scope(BaseModel):
     metadata_pool: int = Field(default=35, ge=3, le=75)
     author_followups: int = Field(default=18, ge=0, le=50)
     seed: int = 42
+    representative_overrides: dict[str, str] = Field(default_factory=dict)
+    research_sources: str = ""
 
     @model_validator(mode="after")
     def ordered_years(self) -> Scope:
@@ -114,6 +117,7 @@ class Paper(BaseModel):
     fwci: float | None = None
     work_type: str = ""
     metrics_retrieved_at: str = ""
+    abstract: str = ""
 
     @property
     def key(self) -> str:
@@ -124,6 +128,9 @@ class Representative(BaseModel):
     paper: Paper
     reason: str
     attribution: str
+    contribution: str = ""
+    contribution_source: str = ""
+    selection_basis: dict = Field(default_factory=dict)
 
 
 class Citation(BaseModel):
@@ -171,6 +178,9 @@ class Finding(BaseModel):
     reason: str = Field(min_length=1, max_length=500)
     confidence: float = Field(ge=0, le=1)
     source: str = ""
+    target_contribution: str = ""
+    citing_action: str = ""
+    limitations: str = ""
 
 
 class ReferenceMatch(BaseModel):
@@ -222,6 +232,10 @@ class Identity(BaseModel):
     sources: list[str] = Field(default_factory=list)
     status: Status
     reason: str
+    person_id: str = ""
+    identifiers: dict[str, str] = Field(default_factory=dict)
+    author_position: int | None = None
+    distinctions: list[dict] = Field(default_factory=list)
 
 
 def normalized(value: str) -> str:
@@ -287,6 +301,7 @@ def merge_papers(left: Paper, right: Paper) -> Paper:
         "cited_by_count": count.cited_by_count,
         "count_source": count.count_source,
         "metrics_retrieved_at": count.metrics_retrieved_at,
+        "abstract": left.abstract or right.abstract,
         "citation_history": left.citation_history or right.citation_history,
         "citation_percentile": left.citation_percentile if left.citation_percentile is not None else right.citation_percentile,
         "fwci": left.fwci if left.fwci is not None else right.fwci,

@@ -43,6 +43,7 @@ class Model:
                 response.raise_for_status()
             reply = response.json()
             content = reply["choices"][0]["message"]["content"].strip()
+            self.store.event("llm_raw", {**record, "content": content[:16000]})
             if content.startswith("```"):
                 content = content.split("\n", 1)[-1].rsplit("```", 1)[0]
             output = json.loads(content)

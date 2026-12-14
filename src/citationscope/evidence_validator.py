@@ -4,9 +4,9 @@ import hashlib
 import re
 from collections import Counter
 
-from .analysis import SUBSTANTIVE
+from .analysis import POSITIVE, SUBSTANTIVE
 from .discovery import load_discovery
-from .fulltext import clean, matches_version, pdf_blocks
+from .fulltext import Block, clean, matches_version, pdf_blocks
 from .locator import locate_detail
 from .models import Evidence, Kind, Status, normalized
 from .store import Store
@@ -23,6 +23,7 @@ def paper_conflict(expected, recorded) -> bool:
 def validation(store: Store, evidence: dict[str, Evidence], report: str, counts: dict | None = None) -> dict:
     _, _, edges = load_discovery(store)
     candidates = {edge.evidence_id: edge for edge in edges}
+    legacy = store.get("research_profiles") is None
     errors: list[str] = []
     warnings: list[str] = []
     for item in evidence.values():
@@ -54,6 +55,8 @@ def validation(store: Store, evidence: dict[str, Evidence], report: str, counts:
             if (not span or finding.quote not in span.quote or finding.label == Kind.UNKNOWN
                     or finding.confidence < .75 or span.location == "table" and finding.label != Kind.BASELINE
                     or span.marker_grouped and finding.label in (SUBSTANTIVE | {Kind.NEGATIVE})
+                    or finding.source == "llm" and finding.label in POSITIVE
+                    and not (finding.target_contribution and finding.citing_action)
                     or item.stage and not any(anchor in finding.quote for anchor in span.anchor.split("; "))):
                 errors.append(f"{prefix}/{finding.span_id} 分类缺少可归属原文")
         if not item.document:
@@ -72,7 +75,12 @@ def validation(store: Store, evidence: dict[str, Evidence], report: str, counts:
             # Historical snapshots used a different block numbering scheme.
             continue
         try:
-            blocks, pages = pdf_blocks(data)
+            archived_blocks = store.get(f"document_text_v2:{item.document.sha256}") if legacy else None
+            if archived_blocks:
+                blocks = [Block(**row) for row in archived_blocks["blocks"]]
+                pages = archived_blocks["pages"]
+            else:
+                blocks, pages = pdf_blocks(data)
         except (RuntimeError, ValueError):
             errors.append(f"{prefix} 原始 PDF 无法重读")
             continue

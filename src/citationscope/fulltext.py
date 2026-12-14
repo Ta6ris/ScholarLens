@@ -20,7 +20,7 @@ HEADING = re.compile(
     r"evaluation|(?:datasets?|data)(?:\s+.{0,45})?|results?|discussion|conclusions?|limitations|appendix)\.?$",
     re.I,
 )
-SECTION = re.compile(r"^(?:\d+(?:\.\d+)*\.?|[IVX]+\.|[A-Z]\.)\s+[A-Z][^.!?]{2,105}$")
+SECTION = re.compile(r"^(?:\d+(?:\.\d+)*\.?|[IVX]+\.|[A-Z]\.)\s+(?:[A-Z]\d+\.\s+)?[A-Z][^.!?]{2,105}$")
 APPENDIX = re.compile(r"^(?:appendix\b(?:\s+[A-Z0-9])?(?:\s*[:.]|\s|$)|supplementary material\b)", re.I)
 LETTER_SECTION = re.compile(r"^[A-Z](?:\.\d+)*\s+[A-Z][A-Z0-9 &()\-/:]{6,105}$")
 
@@ -247,7 +247,7 @@ def try_links(paper: Paper, links, scholarly: Scholarly, tried: dict[str, str]) 
 
 
 def save_blocks(store: Store, digest: str, blocks: list[Block], pages: int) -> None:
-    store.put(f"document_text_v2:{digest}", {"sha256": digest, "pages": pages, "blocks": [asdict(block) for block in blocks]})
+    store.put(f"document_text_v3:{digest}", {"sha256": digest, "pages": pages, "blocks": [asdict(block) for block in blocks]})
 
 
 def read_document(document: Document, paper: Paper, store: Store) -> list[Block]:
@@ -257,7 +257,7 @@ def read_document(document: Document, paper: Paper, store: Store) -> list[Block]
     data = path.read_bytes()
     if hashlib.sha256(data).hexdigest() != document.sha256:
         return []
-    saved = store.get(f"document_text_v2:{document.sha256}")
+    saved = store.get(f"document_text_v3:{document.sha256}")
     try:
         if saved:
             blocks = [Block(**record) for record in saved["blocks"]]

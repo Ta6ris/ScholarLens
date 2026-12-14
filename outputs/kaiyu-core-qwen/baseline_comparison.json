@@ -1,0 +1,179 @@
+{
+  "baseline_run": "kaiyu-core",
+  "run": "kaiyu-core-qwen",
+  "same_relation_sample": true,
+  "common_relations": 20,
+  "identical_pdf_pairs": 20,
+  "pairs": [
+    {
+      "evidence_id": "E-16fd7e424407",
+      "same_pdf": true,
+      "before_located": true,
+      "after_located": true,
+      "before_status": "VERIFIED",
+      "after_status": "VERIFIED"
+    },
+    {
+      "evidence_id": "E-1706e8959d63",
+      "same_pdf": true,
+      "before_located": true,
+      "after_located": true,
+      "before_status": "VERIFIED",
+      "after_status": "VERIFIED"
+    },
+    {
+      "evidence_id": "E-5ce06d5a5012",
+      "same_pdf": true,
+      "before_located": true,
+      "after_located": true,
+      "before_status": "VERIFIED",
+      "after_status": "VERIFIED"
+    },
+    {
+      "evidence_id": "E-84e8ebe3b3bc",
+      "same_pdf": true,
+      "before_located": true,
+      "after_located": true,
+      "before_status": "NEEDS_REVIEW",
+      "after_status": "NEEDS_REVIEW"
+    },
+    {
+      "evidence_id": "E-88dc30da5dc8",
+      "same_pdf": true,
+      "before_located": true,
+      "after_located": true,
+      "before_status": "VERIFIED",
+      "after_status": "VERIFIED"
+    },
+    {
+      "evidence_id": "E-8b892f75cdb6",
+      "same_pdf": true,
+      "before_located": true,
+      "after_located": true,
+      "before_status": "VERIFIED",
+      "after_status": "VERIFIED"
+    },
+    {
+      "evidence_id": "E-934af4fff9c7",
+      "same_pdf": true,
+      "before_located": true,
+      "after_located": true,
+      "before_status": "VERIFIED",
+      "after_status": "VERIFIED"
+    },
+    {
+      "evidence_id": "E-96e20e64be3d",
+      "same_pdf": true,
+      "before_located": true,
+      "after_located": true,
+      "before_status": "NEEDS_REVIEW",
+      "after_status": "NEEDS_REVIEW"
+    },
+    {
+      "evidence_id": "E-97a6427f1acf",
+      "same_pdf": true,
+      "before_located": true,
+      "after_located": true,
+      "before_status": "NEEDS_REVIEW",
+      "after_status": "NEEDS_REVIEW"
+    },
+    {
+      "evidence_id": "E-a8a6ea29643e",
+      "same_pdf": true,
+      "before_located": true,
+      "after_located": true,
+      "before_status": "NEEDS_REVIEW",
+      "after_status": "NEEDS_REVIEW"
+    },
+    {
+      "evidence_id": "E-abd03337c049",
+      "same_pdf": true,
+      "before_located": true,
+      "after_located": true,
+      "before_status": "NEEDS_REVIEW",
+      "after_status": "NEEDS_REVIEW"
+    },
+    {
+      "evidence_id": "E-bdc9bf76c71a",
+      "same_pdf": true,
+      "before_located": true,
+      "after_located": true,
+      "before_status": "VERIFIED",
+      "after_status": "VERIFIED"
+    },
+    {
+      "evidence_id": "E-bedc5cd988ff",
+      "same_pdf": true,
+      "before_located": true,
+      "after_located": true,
+      "before_status": "VERIFIED",
+      "after_status": "VERIFIED"
+    },
+    {
+      "evidence_id": "E-c1bcedc95059",
+      "same_pdf": true,
+      "before_located": true,
+      "after_located": true,
+      "before_status": "VERIFIED",
+      "after_status": "VERIFIED"
+    },
+    {
+      "evidence_id": "E-c9d57f31eb69",
+      "same_pdf": true,
+      "before_located": true,
+      "after_located": true,
+      "before_status": "NEEDS_REVIEW",
+      "after_status": "NEEDS_REVIEW"
+    },
+    {
+      "evidence_id": "E-d76878c380df",
+      "same_pdf": true,
+      "before_located": false,
+      "after_located": false,
+      "before_status": "NEEDS_REVIEW",
+      "after_status": "NEEDS_REVIEW"
+    },
+    {
+      "evidence_id": "E-d9a8818c016b",
+      "same_pdf": true,
+      "before_located": true,
+      "after_located": true,
+      "before_status": "VERIFIED",
+      "after_status": "NEEDS_REVIEW"
+    },
+    {
+      "evidence_id": "E-eeded59dee7e",
+      "same_pdf": true,
+      "before_located": true,
+      "after_located": true,
+      "before_status": "VERIFIED",
+      "after_status": "VERIFIED"
+    },
+    {
+      "evidence_id": "E-f2441fb79522",
+      "same_pdf": true,
+      "before_located": true,
+      "after_located": true,
+      "before_status": "NEEDS_REVIEW",
+      "after_status": "NEEDS_REVIEW"
+    },
+    {
+      "evidence_id": "E-fb0ce13dc59b",
+      "same_pdf": true,
+      "before_located": true,
+      "after_located": true,
+      "before_status": "NEEDS_REVIEW",
+      "after_status": "VERIFIED"
+    }
+  ],
+  "matched_pdf_metrics": {
+    "located": {
+      "before": 19,
+      "after": 19
+    },
+    "verified": {
+      "before": 11,
+      "after": 11
+    }
+  }
+}

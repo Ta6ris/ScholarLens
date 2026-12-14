@@ -1,0 +1,3 @@
+{"event_id": 1559, "at": "2026-12-14T09:25:53+00:00", "event": "model_validation", "evidence_id": "E-934af4fff9c7", "call": 1, "action": null, "checks": [], "result": "missing_or_invalid_response"}
+{"event_id": 1564, "at": "2026-12-14T09:26:31+00:00", "event": "model_validation", "evidence_id": "E-fb0ce13dc59b", "call": 2, "action": null, "checks": [], "result": "missing_or_invalid_response"}
+{"event_id": 1574, "at": "2026-12-14T09:27:09+00:00", "event": "model_validation", "evidence_id": "E-5ce06d5a5012", "call": 3, "action": null, "checks": [], "result": "missing_or_invalid_response"}

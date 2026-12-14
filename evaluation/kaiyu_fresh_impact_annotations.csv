@@ -1,0 +1,10 @@
+task,evidence_id,subject_id,gold,reviewer,source_url,page,verbatim,notes
+impact,E-b3e1b5948879,,,,https://arxiv.org/pdf/1809.08267,43,,核对独立分句中的 StateNet 可扩展性评价
+impact,E-8cdb5ad5c15d,,,,https://arxiv.org/pdf/2401.14656,20,,核对评价所指是否仅为 SciEval 子集
+impact,E-7e119e38787c,,,,https://arxiv.org/pdf/2604.15804,9,,核对 MMAR 作为基准的用途及组引
+impact,E-b56105eff0ca,,,,https://arxiv.org/pdf/2505.09439,1,,区分报告本研究性能和肯定目标论文
+impact,E-d0142596e077,,,,https://arxiv.org/pdf/1911.06192,10,,区分回顾目标方法和实际继承
+impact,E-0191dccb8cf5,,,,https://aclanthology.org/P19-1546.pdf,1,,核对组引中的方法局限
+person,E-b3e1b5948879,P-04794f849609,,,https://www.microsoft.com/en-us/research/people/jfgao/,,,对照引用论文首页署名和机构档案
+person,E-b1b814230e87,P-e9c2d88465a5,,,https://www.microsoft.com/en-us/research/people/jfgao/,,,核对不一致 OpenAlex 标识是否为索引拆分或同名
+team,E-663a2c928ff9,T-XIAOMI-MIMO,,,https://github.com/XiaomiMiMo/MiMo-Audio,,,使用自适应运行核对项目页链接及技术报告首页

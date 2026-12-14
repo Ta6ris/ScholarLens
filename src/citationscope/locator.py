@@ -17,6 +17,7 @@ AUTHORS = re.compile(
 DATE = re.compile(r"(?<![\d./])((?:19|20)\d{2}[a-z]?)(?!\.\d)(?=[.\s,;)\]]|$)", re.I)
 DOI = re.compile(r"\b10\.\d{4,9}/[-._;()/:a-z0-9]+", re.I)
 NUMERIC = re.compile(r"\[\s*\d{1,4}(?:\s*[-–—,;]\s*\d{1,4})*\s*\]")
+AUTHOR_YEAR = re.compile(rf"\b{NAME}(?:\s+et\s+al\.?|\s+(?:and|&)\s+{NAME})?\s*(?:\(\s*|,\s+)(?:19|20)\d{{2}}[a-z]?\b")
 SENTENCES = re.compile(r"(?<!\bet al\.)(?<!\be\.g\.)(?<!\bi\.e\.)(?<=[.!?])\s+(?=[A-Z“\[(])")
 CAPTION = re.compile(r"^(?:Table|Tab\.)\s*([IVX]+|\d+[a-z]?)\s*(?:[:.]|$|\s)", re.I)
 METRICS = re.compile(r"\b\d+(?:\.\d+|%)\s*(?:\([\d.]+\)\s*)?(?:[|–-]\s*)?\d+(?:\.\d+|%)")
@@ -182,9 +183,20 @@ def markers(text: str, reference: ReferenceMatch, target: Paper, *, relaxed: boo
 
 
 def grouped(text: str) -> bool:
-    return (len(list(NUMERIC.finditer(text))) > 1
-            or any(re.search(r"[,;–—-]", match[0]) for match in NUMERIC.finditer(text))
+    numbers = list(NUMERIC.finditer(text))
+    return (len(numbers) > 1 or bool(numbers and AUTHOR_YEAR.search(text))
+            or any(re.search(r"[,;–—-]", match[0]) for match in numbers)
             or len(re.findall(r"\b(?:19|20)\d{2}[a-z]?\b", text)) > 1)
+
+
+def independent_clauses(sentence: str) -> list[str]:
+    boundaries = [0]
+    for separator in re.finditer(r";\s+|,\s+(?:and|while|whereas)\s+", sentence, re.I):
+        prefix = sentence[:separator.start()]
+        if prefix.count("(") == prefix.count(")") and prefix.count("[") == prefix.count("]"):
+            boundaries.extend((separator.start(), separator.end()))
+    boundaries.append(len(sentence))
+    return [sentence[start:end].strip() for start, end in zip(boundaries[::2], boundaries[1::2])]
 
 
 def table_caption(blocks: list[Block], index: int) -> str:
@@ -282,6 +294,11 @@ def locate_detail(blocks: list[Block], target: Paper, *, expanded=False, relaxed
             context = paragraph if expanded else " ".join(sentences[max(0, n - 1):n + 2])
             if len(sentence) <= 1800:
                 add(sentence, context[:6000], anchors, supporting, "body")
+            if expanded and grouped(sentence):
+                for clause in independent_clauses(sentence):
+                    direct = markers(clause, reference, target, relaxed=False)
+                    if direct and len(clause) <= 300 and not grouped(clause):
+                        add(clause, context[:6000], direct, supporting, "body")
     return Location(output, reference, "" if output else "anchor_not_found")
 
 

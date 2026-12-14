@@ -1,0 +1,174 @@
+{
+  "candidates": 45,
+  "scheduled": 20,
+  "attempted": 20,
+  "pdf_obtained": 19,
+  "body_located": 14,
+  "prose_located": 14,
+  "table_located": 0,
+  "stages": {
+    "fulltext_unavailable": 1,
+    "reference_unresolved": 3,
+    "reference_only": 2,
+    "located_unknown": 12,
+    "classified": 2
+  },
+  "status": {
+    "VERIFIED": 2,
+    "NEEDS_REVIEW": 17,
+    "UNVERIFIABLE": 1
+  },
+  "verified_labels": {
+    "背景引用": 2
+  },
+  "classification_sources": {
+    "rules": 2
+  },
+  "sample_citing_years": {
+    "2019": 5,
+    "2020": 7,
+    "2022": 2,
+    "2023": 2,
+    "2024": 6,
+    "2025": 15,
+    "2026": 8
+  },
+  "substantive": 0,
+  "recognition": 0,
+  "positive_evidence": 0,
+  "pdf_coverage_of_candidates": 0.4222222222222222,
+  "pdf_coverage_of_attempts": 0.95,
+  "candidate_fill_rate": 1.0,
+  "location_rate_of_pdfs": 0.7368421052631579,
+  "classification_rate_of_located": 0.14285714285714285,
+  "model_request_outcomes": {},
+  "identity_records": 189,
+  "verified_identity_records": 168,
+  "verified_public_role_records": 7,
+  "decisions": 28,
+  "distinct_pdf_hashes": 19,
+  "per_work": [
+    {
+      "title": "MMAR: A Challenging Benchmark for Deep Reasoning in Speech, Audio, Music, and Their Mix",
+      "doi": "10.52202/085713-2252",
+      "observed_before_sampling": 19,
+      "source_counts": {
+        "OpenAlex": 19,
+        "Semantic Scholar": 0
+      },
+      "candidates": 15,
+      "scheduled": 7,
+      "attempted": 7,
+      "pdf_obtained": 6,
+      "body_located": 5,
+      "prose_located": 5,
+      "table_located": 0,
+      "stages": {
+        "fulltext_unavailable": 1,
+        "reference_unresolved": 1,
+        "reference_only": 0,
+        "located_unknown": 4,
+        "classified": 1
+      },
+      "status": {
+        "VERIFIED": 1,
+        "NEEDS_REVIEW": 5,
+        "UNVERIFIABLE": 1
+      },
+      "verified_labels": {
+        "背景引用": 1
+      },
+      "classification_sources": {
+        "rules": 1
+      },
+      "sample_citing_years": {
+        "2025": 7,
+        "2026": 8
+      },
+      "substantive": 0,
+      "recognition": 0,
+      "positive_evidence": 0
+    },
+    {
+      "title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+      "doi": "10.1609/aaai.v38i17.29872",
+      "observed_before_sampling": 19,
+      "source_counts": {
+        "OpenAlex": 19,
+        "Semantic Scholar": 0
+      },
+      "candidates": 15,
+      "scheduled": 6,
+      "attempted": 6,
+      "pdf_obtained": 6,
+      "body_located": 4,
+      "prose_located": 4,
+      "table_located": 0,
+      "stages": {
+        "fulltext_unavailable": 0,
+        "reference_unresolved": 1,
+        "reference_only": 1,
+        "located_unknown": 4,
+        "classified": 0
+      },
+      "status": {
+        "VERIFIED": 0,
+        "NEEDS_REVIEW": 6,
+        "UNVERIFIABLE": 0
+      },
+      "verified_labels": {},
+      "classification_sources": {},
+      "sample_citing_years": {
+        "2023": 1,
+        "2024": 6,
+        "2025": 8
+      },
+      "substantive": 0,
+      "recognition": 0,
+      "positive_evidence": 0
+    },
+    {
+      "title": "Towards Universal Dialogue State Tracking",
+      "doi": "10.18653/v1/d18-1299",
+      "observed_before_sampling": 18,
+      "source_counts": {
+        "OpenAlex": 19,
+        "Semantic Scholar": 0
+      },
+      "candidates": 15,
+      "scheduled": 7,
+      "attempted": 7,
+      "pdf_obtained": 7,
+      "body_located": 5,
+      "prose_located": 5,
+      "table_located": 0,
+      "stages": {
+        "fulltext_unavailable": 0,
+        "reference_unresolved": 1,
+        "reference_only": 1,
+        "located_unknown": 4,
+        "classified": 1
+      },
+      "status": {
+        "VERIFIED": 1,
+        "NEEDS_REVIEW": 6,
+        "UNVERIFIABLE": 0
+      },
+      "verified_labels": {
+        "背景引用": 1
+      },
+      "classification_sources": {
+        "rules": 1
+      },
+      "sample_citing_years": {
+        "2019": 5,
+        "2020": 7,
+        "2022": 2,
+        "2023": 1
+      },
+      "substantive": 0,
+      "recognition": 0,
+      "positive_evidence": 0
+    }
+  ]
+}

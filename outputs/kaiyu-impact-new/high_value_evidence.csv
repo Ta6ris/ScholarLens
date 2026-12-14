@@ -1,0 +1,1 @@
+﻿case_id,evidence_id,target_paper_id,citing_paper_id,evidence_type,impact_types,important_person_ids,important_team_ids,identity_evidence_ids,supporting_finding_ids,span_id,evidence_span,context,page,section,pdf_sha256,source_url,citation_marker,attribution_scope,target_contribution,citing_action,attribution_reason,confidence,verification_status,limitations

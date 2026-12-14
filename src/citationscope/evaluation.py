@@ -80,6 +80,13 @@ def evaluate(run: Path, annotations: Path) -> dict:
 
 def evaluate_impact(run: Path, annotations: Path) -> dict:
     evidence = {row["evidence_id"]: row for row in json.loads((run / "evidence.json").read_text(encoding="utf-8"))}
+    cases = run / "high_value_evidence.json"
+    supporting = None
+    if cases.is_file():
+        supporting = {(row["evidence_id"], finding_id)
+                      for row in json.loads(cases.read_text(encoding="utf-8"))
+                      if row["evidence_type"] == "SUBSTANTIVE_POSITIVE_IMPACT"
+                      for finding_id in row["supporting_finding_ids"]}
     indexes = {}
     for task, filename, field in (("person", "important_people.json", "person_id"),
                                   ("team", "important_teams.json", "team_id")):
@@ -97,7 +104,9 @@ def evaluate_impact(run: Path, annotations: Path) -> dict:
             if task not in {"impact", "person", "team"} or row["gold"] not in {"yes", "no"}:
                 raise ValueError(f"Invalid impact annotation for {key}")
             record = evidence.get(key) or {}
-            findings = [finding for finding in record.get("findings", []) if finding.get("citation_function") in positive]
+            findings = [finding for finding in record.get("findings", [])
+                        if finding.get("citation_function") in positive and (supporting is None
+                            or (key, finding.get("finding_id")) in supporting)]
             actual = (bool(findings) if task == "impact" else (key, row["subject_id"]) in indexes[task])
             expected = row["gold"] == "yes"
             counts = stats[task]

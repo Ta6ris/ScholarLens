@@ -1,0 +1,26 @@
+{
+  "scholar": "Kai Yu",
+  "scholar_zh": "俞凯",
+  "institution": "Shanghai Jiao Tong University",
+  "institution_zh": "上海交通大学",
+  "homepage": "https://x-lance.sjtu.edu.cn/~kaiyu/",
+  "from_year": 2005,
+  "representatives": 3,
+  "candidates_per_work": 15,
+  "fulltext_limit": 20,
+  "metadata_pool": 35,
+  "http_budget": 380,
+  "llm_budget": 18,
+  "author_followups": 18,
+  "seed": 42,
+  "representative_exclusions": [
+    "10.18653/v1/2025.acl-long.313",
+    "2410.06885",
+    "https://openalex.org/W4412945617",
+    "10.1016/j.xcrp.2025.102523",
+    "2401.14818",
+    "https://openalex.org/W4409485028",
+    "10.1016/j.csl.2009.04.001",
+    "https://openalex.org/W2115101920"
+  ]
+}

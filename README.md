@@ -57,6 +57,16 @@ citationscope --run-id kaiyu-adaptive-check --reuse-from kaiyu-release --cache-o
 
 ## 首轮产物与复现
 
+新选代表作的高价值影响调研见 [新样本报告](outputs/kaiyu-impact-verified/report.html) 和 [自适应补查](outputs/kaiyu-impact-adaptive/report.html)。A 类案例同时具有重要引用者身份和正文正向证据，B 类案例有明确评价、方法采用或方法扩展的正文证据。`high_value_evidence.json` 和 CSV 保存两个通道的原文依据及支持记录。覆盖表按独立引用论文统计交叉关系。
+
+下面的配置从俞凯的公开论文重新排序，并通过 `representative_exclusions` 排除 F5-TTS、ChemDFM 和 The Hidden Information State Model 及其已知版本。可按相同方式填写其他作品的 DOI、arXiv ID、学术索引 ID 或论文键。
+
+```powershell
+citationscope --config configs/kaiyu_fresh_impact.json --run-id kaiyu-fresh-local run
+```
+
+本轮实验记录见 [高价值证据调研审计](HIGH_VALUE_IMPACT_AUDIT.md)。
+
 正向学术影响专项运行见 [kaiyu-core](outputs/kaiyu-core/report.html)。新增的 `representative_contributions.json`、`important_people.json`、`important_teams.json`、`candidate_priorities.json` 分别记录代表作贡献、重要学者、团队和选文优先级。`historical_model_audit.json` 复查历史 DeepSeek 输出，`model_validation.jsonl` 保存启用模型后每条输出的校验结论。
 
 俞凯档案线索位于 [kaiyu_public_sources.json](configs/kaiyu_public_sources.json)。清单只指定查询入口，核验依赖公开原文、署名及身份标识。新发现运行可在配置中的 `representative_overrides` 以论文 DOI 或候选标识指定人工保留项，值为保留理由。使用 `--same-sample` 的运行沿用原名单。

@@ -7,6 +7,7 @@ from collections import Counter
 
 from bs4 import BeautifulSoup
 
+from .fulltext import matches_version, pdf_blocks
 from .models import Citation, Decision, Status, normalized
 from .store import timestamp
 
@@ -26,6 +27,10 @@ def text_with(soup: BeautifulSoup, token: str) -> str:
             excerpt = " ".join(chunks[max(0, index - 1):index + 3])
             match = re.search(re.escape(chunk), excerpt)
             return excerpt[max(0, match.start() - 120):match.end() + 220][:900]
+    text = " ".join(chunks)
+    phrase = re.search(r"\b" + r"\W+".join(map(re.escape, token.split())) + r"\b", text, re.I)
+    if phrase:
+        return text[max(0, phrase.start() - 120):phrase.end() + 220]
     return ""
 
 
@@ -115,16 +120,37 @@ class ResearchProfiles:
                 paper_id = edge.paper.arxiv_id
                 embedded = soup.find("a", href=re.compile(re.escape(paper_id)))
                 quote = text_with(soup, hint["project"])
-                if not quote or (not embedded and paper_id not in text):
+                if not quote:
                     continue
+                publication_snapshot = ""
+                basis = "官方团队项目页明确链接对应论文标识"
+                if not embedded and paper_id not in text:
+                    filename = hint.get("official_pdf", "").rsplit("/", 1)[-1]
+                    linked = filename and soup.find("a", href=re.compile(r"/" + re.escape(filename) + r"$"))
+                    if not linked:
+                        continue
+                    report = self.web.get(hint["official_pdf"], "团队官方技术报告", pdf=True)
+                    if not report:
+                        continue
+                    try:
+                        blocks, _ = pdf_blocks(report.data)
+                    except (RuntimeError, ValueError):
+                        continue
+                    if not matches_version(blocks, edge.paper):
+                        continue
+                    publication_snapshot = report.file
+                    basis = "官方团队项目页发布的技术报告与引用论文题名或标识匹配"
                 teams.append({"team_id": hint["key"], "name": hint["name"], "institution": hint["institution"],
                               "research": hint["research"], "outputs": [edge.paper.title],
+                              "identifiers": {"arxiv_id": paper_id}, "publication_year": edge.paper.year,
+                              "time_basis": "对应论文发表年份及项目页采集时间",
                               "source": response.url, "raw": quote, "snapshot": response.file,
+                              "publication_snapshot": publication_snapshot,
                               "retrieved_at": self.web.last_fetched_at or timestamp(), "status": Status.VERIFIED,
                               "evidence_id": edge.evidence_id, "citing_paper": edge.paper.title,
-                              "basis": "官方团队项目页明确链接对应论文版本"})
+                              "basis": basis})
                 self.store.decision(Decision(
-                    trigger="team_publication_match", observation=f"团队入口明确链接 arXiv:{paper_id}。",
+                    trigger="team_publication_match", observation=basis + "。",
                     action="保存组织、研究方向和成果链接", tool="团队官方项目页",
                     result=hint["name"], decision="将团队关联纳入候选优先级",
                     evidence_ids=[edge.evidence_id],
@@ -147,6 +173,33 @@ class ResearchProfiles:
                 for url in (author.openalex_id, author.orcid, f"https://www.semanticscholar.org/author/{author.semantic_id}" if author.semantic_id else ""):
                     if url and url not in record["public_profiles"]:
                         record["public_profiles"].append(url)
+        by_name = {}
+        for record in authors.values():
+            if record["identifiers"]:
+                by_name.setdefault(normalized(record["name"]), set()).add(record["person_id"])
+        existing = {(row["person_id"], row["evidence_id"]) for row in people}
+        for edge in edges:
+            for position, author in enumerate(edge.paper.authors, 1):
+                key = person_key(author)
+                record = authors[key]
+                if not record["identifiers"] or (key, edge.evidence_id) in existing:
+                    continue
+                _, sources, needs_review = identity.official_roles(author, record["affiliations"])
+                if not sources:
+                    continue
+                claim = identity.fellow_claim(author, record["affiliations"])
+                verified = bool(claim and not needs_review and len(by_name[normalized(author.name)]) == 1)
+                people.append({**record, "distinctions": [claim] if claim else [],
+                               "status": Status.VERIFIED if verified else Status.NEEDS_REVIEW,
+                               "evidence_id": edge.evidence_id, "citing_paper": edge.paper.title,
+                               "author_position": position, "attempted_sources": sources})
+                self.store.decision(Decision(
+                    trigger="official_roster_candidate", observation=f"署名 {author.name} 命中 ACL Fellow 名录。",
+                    action="核对稳定标识、同名索引候选和机构", tool="ACL 官方名录与 OpenAlex",
+                    result="公开机构、署名和名录匹配。" if verified else "仍需独立消歧。",
+                    decision="提高候选优先级" if verified else "排入身份复核",
+                    evidence_ids=[edge.evidence_id],
+                ))
         named = {row["person_id"] for row in people}
         occurrences = Counter(row["person_id"] for row in authors.values() for _ in row["papers"])
         candidates = sorted((row for row in authors.values() if row["person_id"] not in named
@@ -156,6 +209,7 @@ class ResearchProfiles:
             identifier = record["identifiers"]["orcid"].rsplit("/", 1)[-1]
             if not re.fullmatch(r"\d{4}-\d{4}-\d{4}-[\dX]{4}", identifier):
                 continue
+            identity.remaining -= 1
             url = f"https://pub.orcid.org/v3.0/{identifier}/distinctions"
             response = self.web.get(url, "ORCID 荣誉线索", headers={"Accept": "application/json"})
             evidence_ids = [paper["evidence_id"] for paper in record["papers"]]

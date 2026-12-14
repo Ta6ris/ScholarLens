@@ -20,7 +20,7 @@ def paper_conflict(expected, recorded) -> bool:
             or [normalized(author.name) for author in expected.authors] != [normalized(author.name) for author in recorded.authors])
 
 
-def validation(store: Store, evidence: dict[str, Evidence], report: str, counts: dict | None = None) -> dict:
+def validation(store: Store, evidence: dict[str, Evidence], report: str, counts: dict | None = None, *, cases=None) -> dict:
     _, _, edges = load_discovery(store)
     candidates = {edge.evidence_id: edge for edge in edges}
     legacy = store.get("research_profiles") is None
@@ -119,5 +119,35 @@ def validation(store: Store, evidence: dict[str, Evidence], report: str, counts:
             expected_ids = {value.evidence_id for value in evidence.values() if value.status == Status.VERIFIED and kind in value.labels}
             if ids != expected_ids:
                 errors.append(f"报告的{kind.value}结论与核验编号不一致")
+    if cases is not None:
+        from .high_value import case_counts, collect_high_value, linked_profiles
+
+        profiles = linked_profiles(store.get("research_profiles") or {})
+        expected_cases = collect_high_value(evidence, profiles)
+        if cases != expected_cases or len({case.case_id for case in cases}) != len(cases):
+            errors.append("高价值证据与关系、正文判定或身份索引不一致")
+        if counts is not None and counts.get("high_value") != case_counts(expected_cases, evidence):
+            errors.append("高价值证据的独立论文计数不一致")
+        for case in expected_cases:
+            if f'id="{case.case_id}"' not in report or case.evidence_id not in linked:
+                errors.append(f"{case.case_id} 报告证据定位链接缺失")
+        referenced = {key for case in expected_cases for key in case.identity_evidence_ids}
+        checked = set()
+        for row in profiles:
+            if row["identity_evidence_id"] not in referenced:
+                continue
+            claims = row.get("distinctions") or [row]
+            snapshots = [claim.get("snapshot", "") for claim in claims]
+            if row.get("publication_snapshot"):
+                snapshots.append(row["publication_snapshot"])
+            for snapshot in snapshots:
+                if snapshot in checked:
+                    continue
+                checked.add(snapshot)
+                path = (store.directory / snapshot).resolve()
+                if (not path.is_relative_to(store.directory.resolve()) or not path.is_file()
+                        or hashlib.sha256(path.read_bytes()).hexdigest() != path.name):
+                    errors.append(f"{row['identity_evidence_id']} 公开身份来源存档缺失或校验失败")
     return {"valid": not errors, "checked_evidence": len(evidence), "linked_evidence": len(linked),
+            **({"checked_high_value_cases": len(cases)} if cases is not None else {}),
             "errors": errors, "warnings": warnings}

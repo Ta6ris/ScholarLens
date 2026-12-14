@@ -74,6 +74,7 @@ class Scope(BaseModel):
     author_followups: int = Field(default=18, ge=0, le=50)
     seed: int = 42
     representative_overrides: dict[str, str] = Field(default_factory=dict)
+    representative_exclusions: list[str] = Field(default_factory=list)
     research_sources: str = ""
 
     @model_validator(mode="after")
@@ -182,6 +183,11 @@ class Finding(BaseModel):
     citing_action: str = ""
     limitations: str = ""
 
+    @property
+    def finding_id(self) -> str:
+        digest = hashlib.sha256(f"{self.span_id}\n{self.label.function}\n{self.quote}".encode()).hexdigest()[:12]
+        return f"F-{digest}"
+
 
 class ReferenceMatch(BaseModel):
     reference_id: str
@@ -211,6 +217,39 @@ class Evidence(BaseModel):
     reference: ReferenceMatch | None = None
     stage: str = ""
     author_overlap: str = ""
+
+
+class EvidenceType(StrEnum):
+    DISTINGUISHED = "DISTINGUISHED_CITER_POSITIVE"
+    SUBSTANTIVE = "SUBSTANTIVE_POSITIVE_IMPACT"
+
+
+class HighValueEvidence(BaseModel):
+    case_id: str
+    evidence_id: str
+    target_paper_id: str
+    citing_paper_id: str
+    evidence_type: EvidenceType
+    impact_types: list[str]
+    important_person_ids: list[str] = Field(default_factory=list)
+    important_team_ids: list[str] = Field(default_factory=list)
+    identity_evidence_ids: list[str] = Field(default_factory=list)
+    supporting_finding_ids: list[str]
+    span_id: str
+    evidence_span: str
+    context: str
+    page: int
+    section: str
+    pdf_sha256: str
+    source_url: str
+    citation_marker: str
+    attribution_scope: str
+    target_contribution: str
+    citing_action: str
+    attribution_reason: str
+    confidence: float
+    verification_status: Status
+    limitations: list[str]
 
 
 class Decision(BaseModel):

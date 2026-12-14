@@ -1,0 +1,49 @@
+﻿evidence_id,subject,area,status,reason
+E-0191dccb8cf5,SUMBT: Slot-Utterance Matching for Universal and Scalable Belief Tracking,citation,NEEDS_REVIEW,引用用途未达到可归属及可复查的判定阈值。
+E-03b24dd40993,Chameleon: Plug-and-Play Compositional Reasoning with Large Language Models,citation,NEEDS_REVIEW,引用用途未达到可归属及可复查的判定阈值。
+E-19734d30458b,Cognitive Foundations for Reasoning and Their Manifestation in LLMs,citation,NEEDS_REVIEW,未可靠匹配目标参考文献。
+E-303c4c6784c0,A Survey on Speech Large Language Models for Understanding,citation,NEEDS_REVIEW,引用用途未达到可归属及可复查的判定阈值。
+E-3cda63af26d5,OlympiadBench: A Challenging Benchmark for Promoting AGI with Olympiad-Level Bilingual Multimodal Scientific Problems,citation,NEEDS_REVIEW,引用用途未达到可归属及可复查的判定阈值。
+E-696863fe1ba8,Specializing Unsupervised Pretraining Models for Word-Level Semantic Similarity,citation,NEEDS_REVIEW,引用用途未达到可归属及可复查的判定阈值。
+E-7e119e38787c,Qwen3.5-Omni Technical Report,citation,NEEDS_REVIEW,存在歧义，或模型短引未满足原文和归属校验。
+E-92a89274c312,Music Flamingo: Scaling Music Understanding in Audio Language Models,citation,NEEDS_REVIEW,引用用途未达到可归属及可复查的判定阈值。
+E-b28aab24f4ff,MOSS-Audio Technical Report,citation,NEEDS_REVIEW,引用用途未达到可归属及可复查的判定阈值。
+E-bb83cf3311fb,"UALM: Unified Audio Language Model for Understanding, Generation and Reasoning",citation,UNVERIFIABLE,公开 PDF 获取或版本校验失败。
+E-da222129eb9d,s1: Simple test-time scaling,citation,NEEDS_REVIEW,已匹配参考文献，暂未定位对应正文章节或表格。
+E-e17a04eae70c,MultiWOZ 2.2 : A Dialogue Dataset with Additional Annotation Corrections and State Tracking Baselines,citation,NEEDS_REVIEW,引用用途未达到可归属及可复查的判定阈值。
+E-ed3ad2fa4b17,Developing ChemDFM as a large language foundation model for chemistry,citation,NEEDS_REVIEW,未可靠匹配目标参考文献。
+E-f8e62525017c,Neural Approaches to Conversational Information Retrieval,citation,NEEDS_REVIEW,已匹配参考文献，暂未定位对应正文章节或表格。
+E-faab69d9d80e,Conversational question answering: a survey,citation,NEEDS_REVIEW,未可靠匹配目标参考文献。
+E-fc1c591050c3,SciBench: Evaluating College-Level Scientific Problem-Solving Abilities of Large Language Models,citation,NEEDS_REVIEW,引用用途未达到可归属及可复查的判定阈值。
+E-8cdb5ad5c15d,S-1bac7c963f32,citation_span,NEEDS_REVIEW,该片段目前无归属明确的分类。
+E-8cdb5ad5c15d,S-4e9f5f5c17e9,citation_span,NEEDS_REVIEW,该片段目前无归属明确的分类。
+E-8cdb5ad5c15d,S-017d25dff7dc,citation_span,NEEDS_REVIEW,该片段目前无归属明确的分类。
+E-8cdb5ad5c15d,S-30774ab5c95c,citation_span,NEEDS_REVIEW,该片段目前无归属明确的分类。
+E-8cdb5ad5c15d,S-71b045e92390,citation_span,NEEDS_REVIEW,该片段目前无归属明确的分类。
+E-b3e1b5948879,S-8e19aae61419,citation_span,NEEDS_REVIEW,该片段目前无归属明确的分类。
+E-b56105eff0ca,S-59563fc91528,citation_span,NEEDS_REVIEW,该片段目前无归属明确的分类。
+E-b56105eff0ca,S-65a014f41864,citation_span,NEEDS_REVIEW,该片段目前无归属明确的分类。
+E-03b24dd40993,Pan Lu,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-303c4c6784c0,Xu Li,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-3cda63af26d5,Jie Liu,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-7e119e38787c,Qwen Team,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-8cdb5ad5c15d,Tianwen Lv,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-8cdb5ad5c15d,Yiwen Zhang,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-8cdb5ad5c15d,Xiaotong Li,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-92a89274c312,"Ping, Wei",identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-b28aab24f4ff,Hanfu Chen,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-b28aab24f4ff,Jie Zhu,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-b28aab24f4ff,Yang Wang,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-b28aab24f4ff,Yi Jiang,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-b28aab24f4ff,Zhengyuan Lin,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-b28aab24f4ff,Donghua Yu,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-b28aab24f4ff,Kang Yu,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-b28aab24f4ff,Mingshu Chen,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-b28aab24f4ff,Songlin Wang,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-b28aab24f4ff,Yitian Gong,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-bb83cf3311fb,"Ping, Wei",identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-ed3ad2fa4b17,Guodong Shen,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-fc1c591050c3,"Lu, Pan",identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-b1b814230e87,Jianfeng Gao,important_identity,NEEDS_REVIEW,重要身份线索仍需公开来源或署名消歧。
+E-a0068b170f45,Anna Korhonen,important_identity,NEEDS_REVIEW,重要身份线索仍需公开来源或署名消歧。
+E-696863fe1ba8,Anna Korhonen,important_identity,NEEDS_REVIEW,重要身份线索仍需公开来源或署名消歧。

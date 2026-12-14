@@ -82,7 +82,11 @@ def representative_shortlist(works: list[tuple[Paper, str]], scope: Scope) -> li
 
 def select_representatives(works: list[tuple[Paper, str]], scope: Scope, model: Model) -> tuple[list[Representative], list[dict]]:
     ranked = representative_shortlist(works, scope)
-    explored = ranked[:max(12, scope.representatives)]
+    exclusions = set(scope.representative_exclusions)
+    eligible = [row for row in ranked if not exclusions.intersection(
+        row["paper"].get(field, "") for field in ("doi", "arxiv_id", "openalex_id", "semantic_id")
+    ) and row["key"] not in exclusions]
+    explored = eligible[:max(12, scope.representatives)]
     by_key = {row["key"]: row for row in explored}
     result = model.ask("representative_selection", {
         "count": min(scope.representatives, len(explored)), "focus": scope.focus,
@@ -103,7 +107,7 @@ def select_representatives(works: list[tuple[Paper, str]], scope: Scope, model: 
     else:
         llm_reasons.clear()
         selected = []
-        remaining = ranked.copy()
+        remaining = eligible.copy()
         while remaining and len(selected) < scope.representatives:
             areas = {row["domain"] for row in selected}
             lacks_mature = not any(row["mature"] for row in selected)
@@ -115,10 +119,10 @@ def select_representatives(works: list[tuple[Paper, str]], scope: Scope, model: 
             remaining.remove(winner)
     overrides = scope.representative_overrides
     if overrides:
-        choices = {row["key"]: row for row in ranked}
+        choices = {row["key"]: row for row in eligible}
         if len(overrides) > scope.representatives or any(key not in choices or not reason.strip() for key, reason in overrides.items()):
             raise ValueError("代表作人工调整须指定候选标识、理由及有效名额")
-        selected = ([choices[key] for key in overrides] + [row for row in selected + ranked if row["key"] not in overrides])
+        selected = ([choices[key] for key in overrides] + [row for row in selected + eligible if row["key"] not in overrides])
         selected = list({row["key"]: row for row in selected}.values())[:scope.representatives]
     output = []
     for row in selected:
@@ -142,8 +146,12 @@ def select_representatives(works: list[tuple[Paper, str]], scope: Scope, model: 
                                                       "manual_reason": overrides.get(row["key"], "")}))
     for row in ranked:
         row["selected"] = row in selected
-        row["selection_reason"] = (next(item.reason for item in output if item.paper.key == row["key"])
-                                   if row["selected"] else "本轮名额由优先级和方向覆盖更合适的候选占用。")
+        if row["selected"]:
+            row["selection_reason"] = next(item.reason for item in output if item.paper.key == row["key"])
+        elif row not in eligible:
+            row["selection_reason"] = "按配置排除已调查作品及其已知版本。"
+        else:
+            row["selection_reason"] = "本轮名额由优先级和方向覆盖更合适的候选占用。"
     return output, ranked
 
 

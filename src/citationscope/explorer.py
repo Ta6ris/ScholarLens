@@ -3,7 +3,7 @@ from __future__ import annotations
 from html import escape
 from urllib.parse import urldefrag, urlsplit
 
-from .models import Citation, Evidence, Kind, Representative
+from .models import Citation, Evidence, EvidenceType, HighValueEvidence, Kind, Representative
 
 
 STYLE = """
@@ -45,12 +45,14 @@ filters.hidden = false;
 function applyFilters() {
   const selectedWork = filters.elements.work.value;
   const purpose = filters.elements.purpose.value;
+  const impact = filters.elements.impact.value;
   const query = filters.elements.search.value.trim().toLowerCase();
   const visible = new Set();
   for (const card of cards) {
     card.hidden = Boolean(
       (selectedWork && card.dataset.work !== selectedWork) ||
       (purpose && !card.dataset.purposes.split(' ').includes(purpose)) ||
+      (impact && !card.dataset.impact.split(' ').includes(impact)) ||
       (query && !card.querySelector('summary').textContent.toLowerCase().includes(query))
     );
     if (!card.hidden) visible.add(card.id);
@@ -91,8 +93,11 @@ def pdf_link(url: str, page: int) -> str:
 
 
 def render_explorer(representatives: list[Representative], edges: list[Citation],
-                    evidence: dict[str, Evidence], run_id: str) -> str:
+                    evidence: dict[str, Evidence], run_id: str, cases: list[HighValueEvidence] | None = None) -> str:
     works, branches, cards = [], [], []
+    by_relation = {}
+    for case in cases or []:
+        by_relation.setdefault(case.evidence_id, {})[case.evidence_type] = case.case_id
     for index, representative in enumerate(representatives):
         title = escape(representative.paper.title)
         works.append(f'<option value="{index}">{title}</option>')
@@ -106,6 +111,11 @@ def render_explorer(representatives: list[Representative], edges: list[Citation]
                           f'<span class="state">{escape(labels)}</span></li>')
             purposes = " ".join(label.function for label in item.labels) if item and item.labels else Kind.UNKNOWN.function
             info = []
+            impact = by_relation.get(key, {})
+            for kind, label in ((EvidenceType.DISTINGUISHED, "A 类身份与原文证据"),
+                                (EvidenceType.SUBSTANTIVE, "B 类正向原文证据")):
+                if kind in impact:
+                    info.append(f'<p><a href="report.html#{impact[kind]}">{label}</a></p>')
             if item:
                 info.append(f"<p>{escape(item.status.value)} · {escape(item.reason)}"
                             f" 分类来源 {escape(item.classifier or '尚未分类')}。</p>")
@@ -129,7 +139,8 @@ def render_explorer(representatives: list[Representative], edges: list[Citation]
                 info.append(f'<p><a href="report.html#{key}">查看调研报告中的记录</a></p>')
             else:
                 info.append("<p>该关系进入冻结候选，尚未尝试全文核查。</p>")
-            cards.append(f'<details class="evidence" id="{key}" data-work="{index}" data-purposes="{purposes}">'
+            cards.append(f'<details class="evidence" id="{key}" data-work="{index}" data-purposes="{purposes}" '
+                         f'data-impact="{" ".join(impact)}">'
                          f"<summary>{heading} <span class='state'>{key} · {escape(labels)}</span></summary>"
                          + "".join(info) + "</details>")
         if leaves:
@@ -145,6 +156,9 @@ def render_explorer(representatives: list[Representative], edges: list[Citation]
         '<form class="filters" id="filters" hidden>'
         '<label>代表作<select name="work"><option value="">全部代表作</option>' + "".join(works) + '</select></label>'
         '<label>引用用途<select name="purpose"><option value="">全部用途</option>' + kinds + '</select></label>'
+        '<label>高价值证据<select name="impact"><option value="">全部关系</option>'
+        '<option value="DISTINGUISHED_CITER_POSITIVE">A 类 · 重要引用者</option>'
+        '<option value="SUBSTANTIVE_POSITIVE_IMPACT">B 类 · 实质性正向影响</option></select></label>'
         '<label>搜索论文或证据编号<input name="search" type="search"></label></form>'
         '<p id="result-count" role="status"></p><h2>引用关系网络</h2>'
         '<ul class="network" aria-label="代表作和后续引用关系">' + "".join(branches) + '</ul>'

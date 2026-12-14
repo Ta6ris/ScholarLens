@@ -11,11 +11,12 @@ from urllib.parse import quote
 
 from markdown_it import MarkdownIt
 
-from .analysis import POSITIVE, RECOGNITION, SUBSTANTIVE
+from .analysis import RECOGNITION, SUBSTANTIVE
 from .discovery import load_discovery
 from .evidence_validator import validation
 from .explorer import render_explorer
-from .models import Evidence, Kind, Scope, Status
+from .high_value import POSITIVE, case_counts, collect_high_value, linked_profiles
+from .models import Evidence, EvidenceType, HighValueEvidence, Kind, Scope, Status
 from .scholarly import Scholarly
 from .store import Store
 
@@ -48,9 +49,12 @@ def table(path: Path, fields: list[str], rows) -> None:
             writer.writerow(cells)
 
 
-def statistics(store: Store) -> dict:
+def statistics(store: Store, cases: list[HighValueEvidence] | None = None) -> dict:
     representatives, cohorts, edges = load_discovery(store)
     evidence, identities = store.read_evidence()
+    profiles = linked_profiles(store.get("research_profiles") or {})
+    if cases is None:
+        cases = collect_high_value(evidence, profiles)
     plan = set(store.get("analysis_plan") or [])
 
     def summarize(group) -> dict:
@@ -80,12 +84,22 @@ def statistics(store: Store) -> dict:
                                for item in attempted),
             "positive_evidence": sum(bool(set(item.labels) & POSITIVE) and item.status == Status.VERIFIED
                                      for item in attempted),
+            "resolved_nonpositive": sum(item.status == Status.VERIFIED and bool(item.labels)
+                                        and not (set(item.labels) & POSITIVE)
+                                        and {span.span_id for span in item.excerpts} <= {finding.span_id for finding in item.findings}
+                                        for item in attempted),
         }
 
     total = summarize(edges)
     model_events = [row for row in store.events("llm") if row.get("prompt") == "citation_analysis"]
     return {
         **total,
+        "high_value": case_counts(cases, evidence),
+        "important_people_verified": len({row["person_id"] for row in profiles
+                                          if "person_id" in row and row["status"] == Status.VERIFIED}),
+        "important_teams_verified": len({row["team_id"] for row in profiles
+                                         if "team_id" in row and row["status"] == Status.VERIFIED}),
+        "important_identity_pending": sum(row["status"] == Status.NEEDS_REVIEW for row in profiles),
         "pdf_coverage_of_candidates": total["pdf_obtained"] / len(edges) if edges else None,
         "pdf_coverage_of_attempts": total["pdf_obtained"] / total["attempted"] if total["attempted"] else None,
         "candidate_fill_rate": len(edges) / (len(representatives) * Scope.model_validate(store.get("manifest")["scope"]).candidates_per_work)
@@ -178,12 +192,74 @@ def link(url: str, caption: str) -> str:
     return f"[{md(caption)}]({quote(url, safe=':/?&=%#;,+@!-._~')})" if url.startswith(("http://", "https://")) else md(caption)
 
 
+def render_impact_case(case: HighValueEvidence, item: Evidence) -> list[str]:
+    publication = "，".join(md(value) for value in (item.citing.venue, item.citing.year) if value) or "发表信息待补"
+    return [
+        f'<a id="{case.case_id}"></a>', "",
+        f"**{md(item.citing.title)}**（{publication}）。目标为《{md(item.target.title)}》。"
+        f" [{case.evidence_id}](#{case.evidence_id})", "",
+        f"目标贡献为 {md(case.target_contribution)}", "",
+        f"引用论文的行动是 {md(case.citing_action)}", "",
+        md(case.attribution_reason), "",
+        f"> {md(case.evidence_span)}", "",
+        f"所在上下文为 {md(case.context[:700])}", "",
+        f"{case.verification_status.value} · PDF 第 {case.page} 页 · {md(case.section)} · "
+        f"锚点 `{md(case.citation_marker)}` · {link(case.source_url.split('#')[0] + f'#page={case.page}', '公开 PDF')}。"
+        f" 归档哈希 `{case.pdf_sha256}`。", "",
+        *(["核验限制为 " + " ".join(md(value) for value in case.limitations), ""] if case.limitations else []),
+    ]
+
+
+def impact_sections(cases: list[HighValueEvidence], evidence: dict[str, Evidence], profiles: list[dict]) -> list[str]:
+    a_cases = [case for case in cases if case.evidence_type == EvidenceType.DISTINGUISHED]
+    b_cases = [case for case in cases if case.evidence_type == EvidenceType.SUBSTANTIVE]
+    by_identity = {row["identity_evidence_id"]: row for row in profiles}
+    labels = {kind.function: kind.value for kind in POSITIVE}
+    lines = ["## A 类 · 领域知名学者或重要团队的正向引用", ""]
+    if not a_cases:
+        lines.extend(["本轮已核查的正文与公开身份资料中，尚未找到同时满足两项条件的案例。", ""])
+    for case in a_cases:
+        purposes = "、".join(labels[kind] for kind in case.impact_types)
+        lines.extend([f"### {purposes} · {case.evidence_id}", ""])
+        for identifier in case.identity_evidence_ids:
+            profile = by_identity[identifier]
+            if profile.get("person_id"):
+                affiliation = md("、".join(profile["affiliations"]))
+                lines.extend([f"**{md(profile['name'])}**（{affiliation}）参与署名，位于第 {profile['author_position']} 位。"
+                              f"身份记录 `{identifier}`。", ""])
+                for claim in profile["distinctions"]:
+                    date = claim.get("year") or claim.get("retrieved_at", "")[:10] or "来源未明示"
+                    lines.extend([f"- {md(claim['title'])}（{md(date)}）。{md(claim['raw'])} "
+                                  + link(claim["source"], "公开档案"), ""])
+            else:
+                lines.extend([f"**{md(profile['name'])}**（{md(profile['institution'])}）发布该论文。"
+                              f"身份记录 `{identifier}`，对应年份 {profile.get('publication_year') or '见原文'}。", "",
+                              md(profile["raw"]) + " " + link(profile["source"], "官方项目页"), ""])
+        lines.extend(render_impact_case(case, evidence[case.evidence_id]))
+    lines.extend(["## B 类 · 后续研究的实质性正向影响", ""])
+    a_ids = {case.case_id[2:] for case in a_cases}
+    shown = set()
+    for kind in (Kind.PRAISE, Kind.ADOPTION, Kind.EXTENSION):
+        lines.extend([f"### {kind.value}", ""])
+        selected = [case for case in b_cases if kind.function in case.impact_types]
+        if not selected:
+            lines.extend(["本轮已核查材料中尚未验证这类证据。", ""])
+        for case in selected:
+            if case.case_id in shown:
+                lines.extend([f"[{md(evidence[case.evidence_id].citing.title)}](#{case.case_id}) 的同一处原文也支持这项用途。", ""])
+                continue
+            shown.add(case.case_id)
+            if case.case_id[2:] in a_ids:
+                lines.extend([f"[同时见 A 类身份依据](#A-{case.case_id[2:]})。", ""])
+            lines.extend(render_impact_case(case, evidence[case.evidence_id]))
+    return lines
+
+
 def report_text(store: Store, counts: dict, evidence: dict[str, Evidence], identities,
-                metrics: list[dict] | None = None) -> str:
+                metrics: list[dict], cases: list[HighValueEvidence], profiles: list[dict]) -> str:
     manifest = store.get("manifest")
     scope = Scope.model_validate(manifest["scope"])
     profile = store.get("scholar") or {}
-    important = store.get("research_profiles") or {}
     representatives, _, edges = load_discovery(store)
     runs = [event for event in store.events("phase_start") if event["phase"] in {"run", "analyze"}]
     latest = runs[-1] if runs else {}
@@ -203,9 +279,10 @@ def report_text(store: Store, counts: dict, evidence: dict[str, Evidence], ident
         f"入选 {len(representatives)} 篇代表作，冻结 {len(edges)} 条目标—后续论文关系。"
         f"本轮尝试 {counts['attempted']} 条关系，取得 {counts['pdf_obtained']} 条对应的匹配版全文，定位 "
         f"{counts['body_located']} 条正文或表格引用并核实 {counts['status']['VERIFIED']} 条分类。"
-        f"其中 {counts['positive_evidence']} 条获得明确正面评价、方法采用或方法扩展的原文支持。",
+        f"A 类覆盖 {counts['high_value']['a_papers']} 篇，B 类覆盖 {counts['high_value']['b_papers']} 篇，"
+        f"交叉 {counts['high_value']['overlap_papers']} 篇，合计 {counts['high_value']['distinct_papers']} 篇独立引用论文。",
         "",
-        "## 代表作筛选",
+        "## 代表作概览",
         "",
         "候选排序结合被引、近期引文趋势、主页归属、论文类型和开放入口，并考虑研究方向覆盖与成熟论文的入选机会。"
         "排序服务于调查取样。完整取舍见 [代表作候选排序](representative_ranking.json)。",
@@ -216,10 +293,11 @@ def report_text(store: Store, counts: dict, evidence: dict[str, Evidence], ident
                       + ("全文样本沿用原运行，可直接比对。" if manifest.get("same_sample") else
                          "全文样本依据实时证据覆盖和年份、方向及论文类型重新排序。")
                       + " [复算候选排序](ranking_recomputed.json)", ""])
+    if scope.representative_exclusions:
+        lines.extend(["本轮配置排除了已调查作品及其已知版本。被排除的候选仍保留在排序记录中。", ""])
     if profile.get("research_interests"):
         lines.extend(["主页列出的研究方向包括 " + "、".join(
             md(value.split(",")[0][:155]) for value in profile["research_interests"][:5]) + "。", ""])
-    metrics = metrics or impact_metrics(store)
     for rep, group, impact in zip(representatives, counts["per_work"], metrics):
         lines.extend([
             f"### {md(rep.paper.title)}", "", md(rep.reason), "", md(rep.attribution), "",
@@ -265,52 +343,20 @@ def report_text(store: Store, counts: dict, evidence: dict[str, Evidence], ident
                 lines.extend([f"已定位 {len(mentions)} 条来自{genre}的引用。{ids}", ""])
         if not group["recognition"]:
             lines.extend(["已核查材料尚无满足本轮证据标准的扩展、独立性能验证或明确肯定。", ""])
-        cases = [item for item in per_work if item.status == Status.VERIFIED and set(item.labels) & POSITIVE]
-        for item in cases:
-            finding = next(finding for finding in item.findings
-                           if finding.label in POSITIVE)
-            anchor = next(span for span in item.excerpts if span.span_id == finding.span_id)
-            lines.extend([f"- {md(item.citing.title)}。{md(finding.reason)} "
-                          f"PDF 第 {anchor.page} 页，{md(anchor.table_caption or anchor.section)}。"
-                          f" [{item.evidence_id}](#{item.evidence_id})", ""])
-    lines.extend(["## 重要引用学者与团队", "",
-                  "以下身份来自候选署名与公开档案的交叉核验。署名关系与论文对目标方法的表述分别记录。"
-                  " [重要学者档案](important_people.json) · [团队档案](important_teams.json)", ""])
-    for person_id in dict.fromkeys(row["person_id"] for row in important.get("people", []) if row["status"] == Status.VERIFIED):
-        rows = [row for row in important["people"] if row["person_id"] == person_id and row["status"] == Status.VERIFIED]
-        person = rows[0]
-        titles = "、".join(dict.fromkeys(claim["title"] for claim in person["distinctions"]))
-        urls = "、".join(link(url, "身份来源") for url in dict.fromkeys(claim["source"] for claim in person["distinctions"]))
-        papers = "、".join(md(row["citing_paper"]) for row in rows)
-        lines.extend([f"- **{md(person['name'])}**，{md(titles)}。样本署名涉及 {papers}。{urls}", ""])
-    for team_id in dict.fromkeys(row["team_id"] for row in important.get("teams", [])):
-        rows = [row for row in important["teams"] if row["team_id"] == team_id]
-        team = rows[0]
-        sources = "、".join(link(row["source"], row["citing_paper"]) for row in rows)
-        lines.extend([f"- **{md(team['name'])}**（{md(team['institution'])}）。{md(team['research'])}。{sources}", ""])
-    lines.extend(["## 正向影响证据", ""])
-    for item in evidence.values():
-        positive = [finding for finding in item.findings if finding.label in POSITIVE]
-        if not positive or item.status != Status.VERIFIED:
-            continue
-        for finding in positive:
-            span = next(span for span in item.excerpts if span.span_id == finding.span_id)
-            lines.extend([f"### {md(finding.label)} · {md(item.citing.title)}", "",
-                          f"目标论文 {md(item.target.title)}。 [{item.evidence_id}](#{item.evidence_id})", "",
-                          f"> {md(finding.quote)}", "",
-                          f"PDF 第 {span.page} 页，{md(span.section)}。{md(finding.reason)} "
-                          + link(item.document.url, "公开 PDF") + f"。版本 SHA-256 `{item.document.sha256}`。", ""])
-            if finding.target_contribution or finding.citing_action:
-                lines.extend([f"相关贡献为 {md(finding.target_contribution or '见原文')}。"
-                              f"后续论文动作是 {md(finding.citing_action or '见原文')}。"
-                              f"{md(finding.limitations)}", ""])
-    if not counts["positive_evidence"]:
-        lines.extend(["本轮可核查原文尚未支持三类正向影响结论。", ""])
-    lines.extend(["## 其余核验与受限关系", "",
+    lines.extend(impact_sections(cases, evidence, profiles))
+    lines.extend(["## 过滤与未知情况", "",
+                  "已核验的非正向分类（同一关系可有多项）包括 " + "、".join(
+                      f"{kind.value} {counts['verified_labels'].get(kind.value, 0)} 条"
+                      for kind in (Kind.BACKGROUND, Kind.NEGATIVE, Kind.BASELINE, Kind.RESOURCE, Kind.VALIDATION)) + "。", "",
+                  f"有 {counts['resolved_nonpositive']} 条关系的已定位片段均归入非正向类别。"
+                  "其他已分类关系仍可能包含用途未定的片段，按原文片段分别记录。", "",
+                  f"已取得全文但用途或归属尚需复核 {counts['status']['NEEDS_REVIEW']} 条，"
+                  f"未取得可查全文 {counts['status']['UNVERIFIABLE']} 条。"
+                  f"重要身份线索待核实 {counts['important_identity_pending']} 条。 [待复核清单](review_queue.csv)", "",
                   f"共登记 {counts['identity_records']} 条论文作者记录，核验 {counts['verified_identity_records']} 条身份，"
                   f"确认 {counts['verified_public_role_records']} 条公开头衔或任职记录。"
-                  "论文署名、机构或头衔只支持作者参与及身份层面的事实。评价归于有出处的论文文字。"
-                  " 同名、任职时间和头衔需回查 [作者核验表](identity_evidence.csv)。", ""])
+                  f"候选中核验的重要学者 {counts['important_people_verified']} 人、团队 {counts['important_teams_verified']} 个。"
+                  " [人物档案](important_people.json) · [团队档案](important_teams.json) · [作者核验表](identity_evidence.csv)", ""])
     for identity in identities:
         if identity.status == Status.VERIFIED and identity.public_roles:
             urls = "、".join(link(source, "来源") for source in identity.sources)
@@ -343,7 +389,7 @@ def report_text(store: Store, counts: dict, evidence: dict[str, Evidence], ident
               ("分类完成率（已定位）", counts["classification_rate_of_located"])]
     ratio_text = "，".join(f"{name} {value:.1%}" for name, value in ratios if value is not None)
     lines.extend([
-        "### 覆盖与误判来源", "",
+        "## 调研覆盖与样本限制", "",
         f"- {ratio_text}。台账按目标—后续论文关系统计，候选名额填充率基于本轮样本配额。",
         f"- 匹配参考条目后未找到引用 {counts['stages']['reference_only']} 条，"
         f"定位成功但用途未定 {counts['stages']['located_unknown']} 条，"
@@ -396,6 +442,9 @@ def export(store: Store, output: Path) -> None:
     output.mkdir(parents=True, exist_ok=True)
     reps, cohorts, edges = load_discovery(store)
     evidence, identities = store.read_evidence()
+    research = store.get("research_profiles") or {}
+    profiles = linked_profiles(research)
+    cases = collect_high_value(evidence, profiles)
     manifest = store.get("manifest")
     dump(output / "manifest.json", manifest)
     dump(output / "scholar.json", store.get("scholar") or {})
@@ -419,7 +468,7 @@ def export(store: Store, output: Path) -> None:
         row["verification_status"] = item.status
         row["ambiguity"] = item.status == Status.NEEDS_REVIEW
         for record, finding in zip(row["findings"], item.findings):
-            record.update(citation_function=finding.label.function, evidence_span=finding.quote,
+            record.update(finding_id=finding.finding_id, citation_function=finding.label.function, evidence_span=finding.quote,
                           reasoning=finding.reason, ambiguity=False, verification_status=item.status)
         evidence_rows.append(row)
     dump(output / "evidence.json", evidence_rows)
@@ -466,12 +515,17 @@ def export(store: Store, output: Path) -> None:
                  for span in item.excerpts if span.span_id not in {finding.span_id for finding in item.findings})
     queue.extend({"evidence_id": item.evidence_id, "subject": item.author, "area": "identity",
                   "status": item.status, "reason": item.reason} for item in identities if item.status != Status.VERIFIED)
+    queue.extend({"evidence_id": row["evidence_id"], "subject": row["name"], "area": "important_identity",
+                  "status": row["status"], "reason": "重要身份线索仍需公开来源或署名消歧。"}
+                 for row in profiles if row["status"] != Status.VERIFIED)
     table(output / "review_queue.csv", ["evidence_id", "subject", "area", "status", "reason"], queue)
     (output / "revisions.jsonl").touch(exist_ok=True)
     events = store.events()
-    research = store.get("research_profiles") or {}
-    dump(output / "important_people.json", research.get("people", []))
-    dump(output / "important_teams.json", research.get("teams", []))
+    dump(output / "important_people.json", [row for row in profiles if "person_id" in row])
+    dump(output / "important_teams.json", [row for row in profiles if "team_id" in row])
+    case_rows = [case.model_dump(mode="json") for case in cases]
+    dump(output / "high_value_evidence.json", case_rows)
+    table(output / "high_value_evidence.csv", list(HighValueEvidence.model_fields), case_rows)
     dump(output / "candidate_author_index.json", research.get("authors", []))
     dump(output / "candidate_priorities.json", store.get("initial_candidate_priorities") or research.get("priorities", {}))
     dump(output / "representative_contributions.json", store.get("contribution_sources") or {})
@@ -511,14 +565,14 @@ def export(store: Store, output: Path) -> None:
                         "retrieved_at": row.get("fetched_at", row["at"])}
             archive.write(json.dumps({**metadata, "text": payload.decode("utf-8", errors="replace")},
                                      ensure_ascii=False) + "\n")
-    counts = statistics(store)
+    counts = statistics(store, cases)
     dump(output / "coverage.json", counts)
     metrics = impact_metrics(store)
     dump(output / "impact_metrics.json", metrics)
     comparison = baseline_comparison(store, evidence)
     if comparison is not None:
         dump(output / "baseline_comparison.json", comparison)
-    markdown = report_text(store, counts, evidence, identities, metrics)
+    markdown = report_text(store, counts, evidence, identities, metrics, cases, profiles)
     if comparison and comparison["identical_pdf_pairs"]:
         matched = comparison["matched_pdf_metrics"]
         markdown += (f"\n在 {comparison['identical_pdf_pairs']} 条 PDF 哈希相同的关系中，"
@@ -527,13 +581,13 @@ def export(store: Store, output: Path) -> None:
                      " [逐关系对照](baseline_comparison.json)\n")
     if (output / "manual_audit.md").is_file():
         markdown += "\n另附 [页面抽查记录](manual_audit.md) 与 [建议修订记录](revisions.jsonl)。\n"
-    checks = validation(store, evidence, markdown, counts)
+    checks = validation(store, evidence, markdown, counts, cases=cases)
     dump(output / "validation.json", checks)
     if not checks["valid"]:
         raise RuntimeError(f"Evidence validation failed. See {output / 'validation.json'}.")
     (output / "report.md").write_text(markdown, encoding="utf-8")
     (output / "report.html").write_text(render(markdown), encoding="utf-8")
-    (output / "explore.html").write_text(render_explorer(reps, edges, evidence, store.run), encoding="utf-8")
+    (output / "explore.html").write_text(render_explorer(reps, edges, evidence, store.run, cases), encoding="utf-8")
 
 
 def preflight(store: Store, scholarly: Scholarly, scope: Scope, output: Path) -> None:

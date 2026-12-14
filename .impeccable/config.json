@@ -1,0 +1,20 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "marketing-buzzword",
+        "value": "*",
+        "files": [
+          "outputs/kaiyu-impact-adaptive/explore.html",
+          "outputs/kaiyu-impact-code-baseline/explore.html",
+          "outputs/kaiyu-impact-new/explore.html",
+          "outputs/kaiyu-impact-verified/explore.html"
+        ],
+        "createdAt": "2026-12-14T11:23:06.622Z",
+        "reason": "Codex confirmed both matches in each generated page are repeated displays of the source paper title Audio Flamingo Next: Next-Generation Open Audio-Language Models for Speech, Sound, and Music."
+      }
+    ]
+  }
+}

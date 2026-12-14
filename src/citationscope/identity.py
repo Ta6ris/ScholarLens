@@ -28,6 +28,7 @@ class Identities:
         self.store = scholarly.web.store
         self.directory: dict[str, dict] = {}
         self.fellows: dict[str, list[str]] | None = None
+        self.fellows_source: dict = {}
 
     def load_graph_profiles(self, evidence: Evidence | Citation) -> None:
         authors = evidence.citing.authors if isinstance(evidence, Evidence) else evidence.paper.authors
@@ -56,6 +57,8 @@ class Identities:
             self.fellows = {}
             reply = self.scholarly.web.get(FELLOWS, "ACL 官方 Fellow 名录")
             if reply:
+                self.fellows_source = {"source": reply.url, "snapshot": reply.file,
+                                       "retrieved_at": self.scholarly.web.last_fetched_at}
                 soup = BeautifulSoup(reply.data, "html.parser")
                 for row in soup.select("main li, article li, .field-items li, table tr, .field-items p"):
                     text = " ".join(row.stripped_strings)
@@ -67,13 +70,20 @@ class Identities:
         candidates = self.fellows.get(normalized(author.name), [])
         if not candidates:
             return [], [], False
-        for entry in candidates:
+        if self.fellow_claim(author, affiliations):
+            return ["ACL Fellow"], [FELLOWS], False
+        return [], [FELLOWS], True
+
+    def fellow_claim(self, author: Author, affiliations: list[str]) -> dict | None:
+        for entry in (self.fellows or {}).get(normalized(author.name), []):
             if re.search(r"\bfellows?\b", entry, re.I) and any(
                 len(normalized(aff).split()) >= 2 and f" {normalized(aff)} " in f" {normalized(entry)} "
                 for aff in affiliations
             ):
-                return ["ACL Fellow"], [FELLOWS], False
-        return [], [FELLOWS], True
+                date = re.search(r"\b(?:19|20)\d{2}\b", entry)
+                return {**self.fellows_source, "title": "ACL Fellow", "raw": entry,
+                        "year": date[0] if date else "", "time_basis": "名录年份或采集时间"}
+        return None
 
     def verify(self, evidence: Evidence) -> list[Identity]:
         self.load_graph_profiles(evidence)

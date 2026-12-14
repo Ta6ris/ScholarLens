@@ -1,0 +1,27 @@
+[
+  {
+    "team_id": "T-XIAOMI-MIMO",
+    "name": "MiMo Audio Team",
+    "institution": "Xiaomi",
+    "research": "音频语言模型",
+    "outputs": [
+      "MiMo-Audio: Audio Language Models are Few-Shot Learners"
+    ],
+    "identifiers": {
+      "arxiv_id": "2512.23808"
+    },
+    "publication_year": 2025,
+    "time_basis": "对应论文发表年份及项目页采集时间",
+    "source": "https://github.com/XiaomiMiMo/MiMo-Audio",
+    "raw": "html GitHub - XiaomiMiMo/MiMo-Audio: MiMo-Audio: Audio Language Models are Few-Shot Learners · GitHub Skip to content Navigation Menu",
+    "snapshot": "blobs/e1/e128cd388fc439b330e3fb71936ebceb3842b6dcb25c93030a2e3e57e769c705",
+    "publication_snapshot": "blobs/ff/fffe6ae7e7663b422b54b6b9286f46708fb09a0da5d1be889a80d97f396b8c5e",
+    "retrieved_at": "2026-12-14T11:12:38+00:00",
+    "status": "VERIFIED",
+    "evidence_id": "E-663a2c928ff9",
+    "citing_paper": "MiMo-Audio: Audio Language Models are Few-Shot Learners",
+    "basis": "官方团队项目页发布的技术报告与引用论文题名或标识匹配",
+    "recurring_coauthors": [],
+    "identity_evidence_id": "I-39a59c19ecbd"
+  }
+]

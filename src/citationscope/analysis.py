@@ -10,10 +10,11 @@ from pydantic import BaseModel, Field, ValidationError
 from .discovery import domain, load_discovery
 from .contributions import enrich_contributions
 from .fulltext import clean, fallback_links, known_links, read_document, try_links
+from .high_value import POSITIVE
 from .identity import Identities
 from .locator import locate_detail, model_alias
 from .llm import Model
-from .models import Citation, Decision, Evidence, Excerpt, Finding, Kind, Scope, Status, same_paper
+from .models import Citation, Decision, Evidence, Excerpt, Finding, Kind, Scope, Status, normalized, same_paper
 from .scholarly import Scholarly
 from .store import Store
 from .research_profiles import ResearchProfiles
@@ -21,9 +22,10 @@ from .research_profiles import ResearchProfiles
 SUBSTANTIVE = {Kind.ADOPTION, Kind.EXTENSION, Kind.PRAISE, Kind.RESOURCE, Kind.VALIDATION}
 RECOGNITION = {Kind.PRAISE, Kind.VALIDATION, Kind.EXTENSION}
 NEEDS_DIRECT_ATTRIBUTION = SUBSTANTIVE | {Kind.NEGATIVE}
-POSITIVE = {Kind.ADOPTION, Kind.EXTENSION, Kind.PRAISE}
-TECHNICAL = re.compile(r"\b(?:adopt|adapt|extend|build (?:on|upon)|employ|initializ|implement|leverage|incorporat|modif|follow|inspir|outperform|effective|improv|pioneer)", re.I)
+TECHNICAL = re.compile(r"\b(?:adopt|adapt|extend|build (?:on|upon)|employ|initializ|implement|leverage|incorporat|modif|follow|inspir|outperform|effective|improv|pioneer|(?:we|our \w+) (?:use|used|reuse)|based on|more scalable|one of the few)", re.I)
 METHOD = re.compile(r"\b(?:method|implementation|experiment|approach|architecture|evaluation|discussion|training|model)\b", re.I)
+METHOD_OBJECT = re.compile(r"\b(?:method|approach|model|algorithm|architecture|framework|tracker|encoder|decoder|mechanism)\b", re.I)
+CHANGE = re.compile(r"\b(?:(?:by|with|to)\s+(?:add\w*|introduc\w*|replac\w*|modif\w*|incorporat\w*|support\w*|enabl\w*|handl\w*|generali[sz]\w*|adapt\w*|extend\w*)|to (?:new|additional|multiple) (?:domains?|languages?|tasks?|modalities))\b", re.I)
 
 
 class State(StrEnum):
@@ -36,17 +38,17 @@ class State(StrEnum):
 
 
 PATTERNS = [
-    (Kind.EXTENSION, r"\bwe\s+(?:further\s+)?(?:extend|modify|adapt|build (?:upon|on))\b", "后续作者明确描述对该方法的扩展或改写。"),
+    (Kind.EXTENSION, r"\bwe\s+(?:further\s+)?(?:extend(?:ed)?|modif(?:y|ied)|adapt(?:ed)?|buil[dt] (?:upon|on))\b", "后续作者明确描述对该方法的扩展或改写。"),
     (Kind.RESOURCE, r"\b(?:we|our experiments?)\b.{0,35}\b(?:use|used|evaluate|evaluated|train|trained|test|tested|conduct|conducted)\b.{0,85}\b(?:dataset|corpus|benchmark|data sets?)\b", "后续作者明确描述使用数据集或评测数据。"),
     (Kind.BASELINE, r"\b(?:compare\s+(?:our\s+\w+\s+)?(?:to|with|against)|(?:we\s+)?(?:use|used|include)\b.{0,70}\bas (?:a|the) baseline|baseline\s+(?:from|of|by))\b", "引用句明确将该作放在对照实验语境。"),
-    (Kind.ADOPTION, r"\bwe\s+(?:also\s+)?(?:use|used|adopt|adopted|implement|implemented|follow|followed)\b.{0,70}\b(?:method|approach|model|algorithm|architecture|framework)\b", "后续作者明确表述采用该方法、模型或框架。"),
+    (Kind.ADOPTION, r"\bwe\s+(?:(?:also|directly|explicitly)\s+)?(?:use|used|adopt|adopted|implement|implemented|follow|followed|employ|employed|incorporate|incorporated)\b", "后续作者明确表述采用该方法、模型或框架。"),
     (Kind.PRAISE, r"\b(?:the (?:highly )?effective|the particularly (?:effective|robust)|the elegant)\s+(?:method|model|approach|algorithm|framework)\b", "引用句以明确肯定的形容词评价目标方法或模型。"),
     (Kind.NEGATIVE, r"\b(?:the (?:known |main )?(?:limitations?|drawbacks?) of|fails? to generalize beyond)\b", "引用句指出目标论文的方法局限。"),
     (Kind.VALIDATION, r"\bwe\s+(?:independently\s+)?(?:replicated|reproduced|confirmed|validated)\b.{0,65}\b(?:results?|performance|findings?)\b", "后续作者明确报告复现或验证目标方法的结果。"),
 ]
 
 
-def rule_findings(spans: list[Excerpt], edge: Citation) -> list[Finding]:
+def rule_findings(spans: list[Excerpt], edge: Citation, contribution: str = "") -> list[Finding]:
     findings = []
     alias = model_alias(edge.target)
     for span in spans:
@@ -86,6 +88,17 @@ def rule_findings(spans: list[Excerpt], edge: Citation) -> list[Finding]:
                                     citing_action="评价目标工作的开创性", limitations="综述对研究贡献的文字评价。",
                                     confidence=.85, source="rules"))
             continue
+        named_comparison = re.fullmatch(
+            r"the [\w -]{3,70} (?:of|by) .{5,90} that (?:is|was) more (?:scalable|accurate|robust) (?:with|for|on) .{5,120}",
+            sentence, re.I,
+        )
+        if named_comparison and contribution and not grouped and not uncertain and span.location == "body":
+            findings.append(Finding(label=Kind.PRAISE, span_id=span.span_id, quote=sentence,
+                                    reason="独立分句点名目标方法，并评价其在具体条件下的优势。",
+                                    target_contribution=contribution[:600], citing_action=sentence,
+                                    limitations="引用论文给出文字评价，算例仅支持所述属性。",
+                                    confidence=.84, source="rules"))
+            continue
         if not grouped and not uncertain:
             for label, regex, reason in PATTERNS:
                 matched = re.search(regex, lower)
@@ -99,11 +112,21 @@ def rule_findings(spans: list[Excerpt], edge: Citation) -> list[Finding]:
                     close = any(0 < matched.start() - position < 55 for position in positions if position >= 0)
                     close = close and bool(re.search(r"\.\s+(?:in our experiments,?\s+)?we\b", lower)
                                            and re.search(r"\b(?:this|that|the same)\s+(?:dataset|corpus|method|approach|model)\b", lower))
-                if label == Kind.EXTENSION and not re.search(r"\b(?:model|approach|method|framework|architecture)\b", lower):
-                    close = False
+                if label in {Kind.ADOPTION, Kind.EXTENSION}:
+                    end = max((pos for pos in positions if pos >= 0), default=-1)
+                    direct = sentence[matched.end():end] if end > matched.end() else sentence
+                    if not METHOD_OBJECT.search(direct) and not (alias and alias.lower() in direct.lower()):
+                        continue
+                    if re.search(r"\bbaselines?\b|\b(?:comparison|compared|compare)\b|\b(?:datasets?|corpus|benchmark)\b", lower):
+                        continue
+                    close = close or 0 <= end - matched.end() <= 75
+                    if label == Kind.EXTENSION and not CHANGE.search(sentence):
+                        continue
                 if close and len(sentence) <= 300 and span.location == "body":
                     findings.append(Finding(label=label, span_id=span.span_id, quote=sentence,
-                                            reason=reason, confidence=.81, source="rules"))
+                                            reason=reason, confidence=.81, source="rules",
+                                            target_contribution=(contribution[:600] if label in POSITIVE else ""),
+                                            citing_action=sentence if label in POSITIVE else ""))
                     break
         if not any(finding.span_id == span.span_id for finding in findings):
             descriptive = re.search(r"\b(?:previous (?:work|uses)|contemporaneous .{0,40}work|recent work|existing works|prior studies|concurrent works|efforts include)\b", lower)
@@ -130,28 +153,33 @@ class ModelFinding(BaseModel):
     evidence_location: dict = Field(default_factory=dict)
 
 
-def context_sections(blocks, spans: list[Excerpt], edge: Citation) -> list[dict]:
+def context_sections(blocks, spans: list[Excerpt], edge: Citation, *, broader=False) -> list[dict]:
     sections = {span.section for span in spans}
+    span_blocks = {number for span in spans for number in span.blocks}
     alias = model_alias(edge.target)
     choices = []
     for block in blocks:
-        if block.reference or not METHOD.search(block.section):
+        in_section = block.section in sections
+        if block.reference or block.number in span_blocks or not (in_section or METHOD.search(block.section)):
             continue
         paragraph = clean(block.text)
         if len(paragraph) < 65:
             continue
         named = bool(alias and re.search(rf"(?<![\w-]){re.escape(alias)}(?![\w-])", paragraph, re.I))
-        score = 4 * named + 2 * (block.section in sections) + bool(TECHNICAL.search(paragraph))
+        nearby = any(abs(block.number - number) <= 4 for number in span_blocks)
+        if not broader and not (in_section and nearby):
+            continue
+        score = 4 * named + 2 * in_section + 2 * nearby + bool(TECHNICAL.search(paragraph))
         if score >= 2:
             choices.append((score, block))
     return [{"page": block.page, "section": block.section, "text": clean(block.text)[:1500]}
-            for _, block in sorted(choices, key=lambda item: (-item[0], item[1].number))[:5]]
+            for _, block in sorted(choices, key=lambda item: (-item[0], item[1].number))[:(5 if broader else 3)]]
 
 
 def interpret(spans: list[Excerpt], model: Model, edge: Citation, expanded: bool,
               *, contribution: str = "", related: list[dict] | None = None) -> tuple[list[Finding], str, str]:
     if not model.settings.llm_enabled:
-        return rule_findings(spans, edge), "rules", ""
+        return rule_findings(spans, edge, contribution), "rules", ""
     by_function = {kind.function: kind for kind in Kind}
     accepted = []
     gaps = []
@@ -174,6 +202,8 @@ def interpret(spans: list[Excerpt], model: Model, edge: Citation, expanded: bool
             model.store.event("model_validation", {"evidence_id": edge.evidence_id, "call": model.calls,
                                                    "action": action, "checks": [], "result": "missing_or_invalid_response"})
             continue
+        if action in {"expand", "review"}:
+            gaps.append("模型请求扩读或复核部分语义。")
         for entry in proposal["findings"][:32]:
             try:
                 item = ModelFinding.model_validate(entry)
@@ -268,30 +298,39 @@ def inspect(edge: Citation, scholarly: Scholarly, model: Model, previous: Eviden
                 status = Status.NEEDS_REVIEW
             state = State.CLASSIFY if spans else State.STOP
         elif state == State.CLASSIFY:
-            findings = rule_findings(spans, edge)
+            findings = rule_findings(spans, edge, contribution)
             known_spans = {item.span_id for item in findings
                            if item.label not in POSITIVE and (item.label != Kind.BACKGROUND or
                               not any(span.span_id == item.span_id and TECHNICAL.search(span.quote) for span in spans))}
             unresolved = [span for span in spans if span.span_id not in known_spans and span.location == "body"]
             classifier = "rules"
-            if model.settings.llm_enabled:
-                # Preserve independently supported filtering results, while requiring
-                # body evidence and structured validation for positive model claims.
-                findings = [item for item in findings if item.label not in POSITIVE]
             state = State.EXPAND if unresolved else State.STOP
         elif state == State.EXPAND:
             extended = locate_detail(blocks, edge.target, expanded=True, relaxed=True).excerpts
             known = {finding.span_id for finding in findings if finding.label not in POSITIVE | {Kind.BACKGROUND}}
+            expanded_rules = rule_findings(extended, edge, contribution)
+            known.update(finding.span_id for finding in expanded_rules if finding.label not in POSITIVE | {Kind.BACKGROUND})
             focused = [span for span in extended if span.span_id not in known and span.location == "body"
                        and TECHNICAL.search(span.context)
-                       and (METHOD.search(span.section) or TECHNICAL.search(span.quote))
-                       and (not span.marker_grouped or TECHNICAL.search(span.quote))]
-            checked, explanation = [], ""
+                       and (METHOD.search(span.section) or TECHNICAL.search(span.quote))]
+            focused.sort(key=lambda span: (span.marker_grouped, not bool(TECHNICAL.search(span.quote)), span.page))
+            checked, explanation = expanded_rules, ""
             if focused and model.settings.llm_enabled:
-                checked, _, explanation = interpret(focused, model, edge, True, contribution=contribution,
-                                                    related=context_sections(blocks, focused, edge))
-            elif not model.settings.llm_enabled:
-                checked = rule_findings(extended, edge)
+                first = focused[:8]
+                modeled, _, explanation = interpret(first, model, edge, True, contribution=contribution,
+                                                      related=context_sections(blocks, first, edge))
+                checked += modeled
+                covered = {finding.span_id for finding in findings + checked if finding.label in POSITIVE}
+                unresolved = [span for span in focused if span.span_id not in covered and not span.marker_grouped][:8]
+                deeper = context_sections(blocks, unresolved, edge, broader=True) if unresolved else []
+                if deeper and (explanation or not modeled) and not model.blocked and model.calls < model.budget:
+                    extra, _, detail = interpret(unresolved, model, edge, True, contribution=contribution, related=deeper)
+                    checked += extra
+                    explanation = detail or explanation
+                    decision("technical_section_followup", "段落研判后仍有技术引用待确认。",
+                             "对照相关方法、实验或讨论小节", "PDF 与模型",
+                             f"补读 {len(deeper)} 段，确认 {len(extra)} 项判定。",
+                             "合并可归属的原文证据。" if extra else "保留原有判定及待复核线索。")
             previous_labels = {(finding.span_id, finding.label) for finding in findings}
             new_labels = {(finding.span_id, finding.label) for finding in checked}
             conflicting = {span_id for span_id, label in previous_labels for newer_id, newer_label in new_labels
@@ -340,13 +379,22 @@ def priority(edge: Citation, inspected: list[Evidence], archived: bool, profile:
     new_type = not any(item.citing.work_type == edge.paper.work_type for item in previous)
     profile = profile or {}
     identity_signal = bool(profile.get("verified_people") or profile.get("verified_teams"))
-    technique = bool(TECHNICAL.search(f"{edge.paper.title} {edge.paper.abstract[:1200]}"))
+    description = f"{edge.paper.title} {edge.paper.abstract[:1500]}"
+    technique = bool(TECHNICAL.search(description))
+    title_words = normalized(edge.target.title).split()
+    alias = normalized(model_alias(edge.target))
+    title_phrases = {" ".join(title_words[index:index + 3]) for index in range(len(title_words) - 2)}
+    description_words = f" {normalized(description)} "
+    contribution_link = bool(alias and f" {alias} " in description_words) or any(
+        f" {phrase} " in description_words for phrase in title_phrases
+    )
     related = domain(edge.target) != "其他" and domain(edge.target) == domain(edge.paper)
     score = (2 * has_pdf + .7 * new_period + .4 * new_domain + .3 * new_type
              + .8 * absent / max(1, len(previous)) - .6 * len(previous)
-             + .8 * identity_signal + .8 * technique + .35 * related)
+             + 1.35 * identity_signal + 1.10 * technique + .35 * related + .9 * contribution_link)
     return score, (f"已尝试 {len(previous)} 条，缺定位 {absent} 条。"
-                   f"公开入口={has_pdf}，身份或团队依据={identity_signal}，技术线索={technique}，同领域={related}。")
+                   f"公开入口={has_pdf}，身份或团队依据={identity_signal}，技术线索={technique}，"
+                   f"目标名称或题名短语={contribution_link}，同领域={related}。")
 
 
 def analyze(store: Store, scholarly: Scholarly, model: Model, scope: Scope,

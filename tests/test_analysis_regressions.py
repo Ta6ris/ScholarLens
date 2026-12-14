@@ -69,6 +69,20 @@ def test_grouped_and_negated_citations_do_not_imply_adoption():
     assert rule_findings([sample("We independently replicated the result in [2] on a new split.", "[2]")], EDGE)[0].label == Kind.VALIDATION
 
 
+def test_expansion_isolates_named_comparison_without_splitting_group_markers():
+    sentence = ("Alternatives include a binary representation [2], and the dialogue tracker of Yu et al. "
+                "(2020) that is more scalable with the number of slots.")
+    blocks = [Block(1, 1, "Methods", sentence + " We use the method in [1; 2] for training.", False, (0, 0, 1, 1)),
+              Block(2, 2, "References", f"[1] Kai Yu. {TARGET.title}. 2020.\n[2] Alex Smith. Another paper. 2019.",
+                    True, (0, 0, 1, 1))]
+    initial = locate_detail(blocks, TARGET)
+    assert all(span.marker_grouped for span in initial.excerpts)
+    expanded = locate_detail(blocks, TARGET, expanded=True, relaxed=True)
+    findings = rule_findings(expanded.excerpts, EDGE, "A dialogue tracker with shared parameters.")
+    assert len(findings) == 1 and findings[0].label == Kind.PRAISE
+    assert "number of slots" in findings[0].quote and "[2]" not in findings[0].quote
+
+
 def test_priority_responds_to_actual_location():
     evidence = Evidence(evidence_id=EDGE.evidence_id, target=TARGET, citing=CITING, relations=EDGE.relations,
                         status=Status.NEEDS_REVIEW, reason="synthetic")

@@ -66,7 +66,12 @@ def enrich_contributions(scholarly, representatives: list[Representative]) -> No
         sentences = re.split(r"(?<=[.!?])\s+(?=[A-Z])", quote)
         informative = [row for row in sentences if re.search(
             r"\b(?:we (?:propose|introduce|present|develop\w*|report)|here(?:in)?[, ]|this (?:paper|work)|our (?:method|model|approach))\b", row, re.I)]
-        summary = " ".join((informative or sentences)[:2])[:1200]
+        if informative:
+            first = sentences.index(informative[0])
+            selected = sentences[first:first + 2]
+        else:
+            selected = sentences[:2]
+        summary = " ".join(selected)[:1200]
         item.contribution, item.contribution_source = summary, source if summary else ""
         details[paper.key] = {"summary": summary, "source": item.contribution_source, "basis": basis if summary else "",
                               "retrieved_at": paper.metrics_retrieved_at or timestamp(),

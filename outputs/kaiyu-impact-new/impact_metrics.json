@@ -1,0 +1,64 @@
+[
+  {
+    "title": "MMAR: A Challenging Benchmark for Deep Reasoning in Speech, Audio, Music, and Their Mix",
+    "doi": "10.52202/085713-2252",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W4417287138",
+    "retrieved_at": "2026-12-13T08:15:27+00:00",
+    "retrieval_scope": "相应索引覆盖。年度序列为来源返回年份。当年数值为采集时的累计值。",
+    "snapshot": null,
+    "total": 249,
+    "annualized": 124.5,
+    "annualized_calendar_years": 2,
+    "annual_counts": {
+      "2025": 30,
+      "2026": 219
+    },
+    "fwci": 34.5513,
+    "normalized_percentile": 0.99700899
+  },
+  {
+    "title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+    "doi": "10.1609/aaai.v38i17.29872",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W4393161039",
+    "retrieved_at": "2026-12-13T08:15:27+00:00",
+    "retrieval_scope": "相应索引覆盖。年度序列为来源返回年份。当年数值为采集时的累计值。",
+    "snapshot": null,
+    "total": 212,
+    "annualized": 70.67,
+    "annualized_calendar_years": 3,
+    "annual_counts": {
+      "2023": 5,
+      "2024": 31,
+      "2025": 84,
+      "2026": 92
+    },
+    "fwci": 13.0735,
+    "normalized_percentile": 0.9893575
+  },
+  {
+    "title": "Towards Universal Dialogue State Tracking",
+    "doi": "10.18653/v1/d18-1299",
+    "source": "OpenAlex",
+    "source_url": "https://openalex.org/W2963641152",
+    "retrieved_at": "2026-12-13T08:15:27+00:00",
+    "retrieval_scope": "相应索引覆盖。年度序列为来源返回年份。当年数值为采集时的累计值。",
+    "snapshot": null,
+    "total": 170,
+    "annualized": 18.89,
+    "annualized_calendar_years": 9,
+    "annual_counts": {
+      "2019": 29,
+      "2020": 35,
+      "2021": 26,
+      "2022": 27,
+      "2023": 26,
+      "2024": 11,
+      "2025": 12,
+      "2026": 4
+    },
+    "fwci": 6.4372,
+    "normalized_percentile": 0.97142347
+  }
+]

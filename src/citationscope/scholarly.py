@@ -24,6 +24,15 @@ def arxiv_id(url: str) -> str:
     return re.sub(r"(?:v\d+)?(?:\.pdf)?$", "", match[1]) if match else ""
 
 
+def first_public_year(paper: Paper) -> int:
+    dates = [paper.year] if paper.year else []
+    match = re.search(r"(?:^|/)(\d{2})(?:0[1-9]|1[0-2])(?:\.|(?=\d{3}$))", paper.arxiv_id)
+    if match:
+        year = int(match[1])
+        dates.append((1900 if year >= 91 else 2000) + year)
+    return min(dates, default=0)
+
+
 def open_alex_paper(item: dict) -> Paper:
     locations = [location for location in item.get("locations") or [] if location]
     authors = []
@@ -44,6 +53,10 @@ def open_alex_paper(item: dict) -> Paper:
         openalex_id=item.get("id") or "", authors=authors,
         arxiv_id=next((found for url in landing if (found := arxiv_id(url))), ""),
         cited_by_count=item.get("cited_by_count"), count_source="OpenAlex", venue=primary.get("display_name") or "",
+        citation_history={row["year"]: row["cited_by_count"] for row in item.get("counts_by_year") or []
+                          if isinstance(row.get("year"), int) and isinstance(row.get("cited_by_count"), int)},
+        citation_percentile=(item.get("citation_normalized_percentile") or {}).get("value"),
+        fwci=item.get("fwci"), work_type=item.get("type") or "",
         topic=(item.get("primary_topic") or {}).get("display_name") or "",
         landing=landing[:12], sources=[item["id"]] if item.get("id") else [],
         pdf_links=[PDFLink(url=loc["pdf_url"], source="OpenAlex OA") for loc in locations
@@ -228,7 +241,8 @@ class Scholarly:
                              per_page=min(maximum - len(collection), 50))
             if not result or not result.get("results"):
                 break
-            collection.extend(open_alex_paper(work) for work in result["results"])
+            collection.extend(open_alex_paper(work).model_copy(update={"metrics_retrieved_at": self.web.last_fetched_at})
+                              for work in result["results"])
             next_cursor = (result.get("meta") or {}).get("next_cursor")
             if next_cursor == cursor:
                 break
@@ -260,6 +274,7 @@ class Scholarly:
             match = next((item for item in candidates if same_paper(item, paper)
                           and any(person_matches(author.name, scope.scholar) for author in item.authors)), None)
             if match:
+                match.metrics_retrieved_at = self.web.last_fetched_at
                 results.append((merge_papers(match, paper), "主页列出该作，Crossref 的标题、年份及作者名单交叉确认。"))
             elif any(person_matches(author.name, scope.scholar) for author in paper.authors):
                 results.append((paper, "学者主页条目列出目标学者，外部 DOI 元数据未匹配。"))
@@ -270,10 +285,11 @@ class Scholarly:
     def eligible_citing(paper: Paper, target: Paper, scope: Scope) -> bool:
         if not paper.title or not paper.year or same_paper(paper, target):
             return False
-        if not max(scope.from_year, target.year or 0) <= paper.year <= scope.to_year:
+        # A verified preprint can precede its formal publication by a year.
+        if not max(scope.from_year, first_public_year(target)) <= paper.year <= scope.to_year:
             return False
         return not (paper.published and target.published and paper.published < target.published
-                    and not paper.arxiv_id and not target.arxiv_id and paper.year < (target.year or 0))
+                    and not paper.arxiv_id and not target.arxiv_id)
 
     def citations(self, target: Paper, scope: Scope) -> tuple[list[tuple[Paper, list[str]]], dict]:
         cap = scope.candidates_per_work
@@ -297,7 +313,7 @@ class Scholarly:
         if identifier:
             work_id = identifier.rsplit("/", 1)[-1]
             rows = self.oa_pages(
-                f"cites:{work_id},from_publication_date:{max(scope.from_year, target.year or 0)}-01-01,"
+                f"cites:{work_id},from_publication_date:{max(scope.from_year, first_public_year(target))}-01-01,"
                 f"to_publication_date:{scope.to_year}-12-31", maximum=cap + 4, sort="cited_by_count:desc",
             )
             source_counts["OpenAlex"] = len(rows)

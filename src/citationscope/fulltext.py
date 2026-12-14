@@ -2,14 +2,16 @@ from __future__ import annotations
 
 import hashlib
 import re
+import unicodedata
 from dataclasses import asdict, dataclass
 from urllib.parse import urljoin, urlsplit
 
 import pymupdf
 from bs4 import BeautifulSoup
 
-from .models import Document, Excerpt, PDFLink, Paper, normalized, same_paper
+from .models import Document, PDFLink, Paper, normalized, same_paper
 from .scholarly import Scholarly, arxiv_id, open_alex_paper
+from .store import Store
 
 REFERENCE = re.compile(r"^\s*(?:\d+(?:\.\d+)*\.?\s+)?(?:references|bibliography|参考文献)\s*\.?\s*$", re.I)
 HEADING = re.compile(
@@ -18,10 +20,9 @@ HEADING = re.compile(
     r"evaluation|(?:datasets?|data)(?:\s+.{0,45})?|results?|discussion|conclusions?|limitations|appendix)\.?$",
     re.I,
 )
-NUM_ENTRY = re.compile(r"(?m)^\s*(?:\[\s*(\d{1,4})\s*\]|(\d{1,4})\.\s+)(?=\s*\S)")
-NUM_CITATION = re.compile(r"\[\s*\d{1,4}(?:\s*[-–—,;]\s*\d{1,4})*\s*\]")
-SENTENCE_END = re.compile(r"(?<!\bet al\.)(?<!\be\.g\.)(?<!\bi\.e\.)(?<=[.!?])\s+(?=[A-Z“\[(])")
-TABLE = re.compile(r"^(?:Table|Tab\.)\s+\d+[a-z]?\s*[:.]", re.I)
+SECTION = re.compile(r"^(?:\d+(?:\.\d+)*\.?|[IVX]+\.|[A-Z]\.)\s+[A-Z][^.!?]{2,105}$")
+APPENDIX = re.compile(r"^(?:appendix\b(?:\s+[A-Z0-9])?(?:\s*[:.]|\s|$)|supplementary material\b)", re.I)
+LETTER_SECTION = re.compile(r"^[A-Z](?:\.\d+)*\s+[A-Z][A-Z0-9 &()\-/:]{6,105}$")
 
 
 @dataclass
@@ -32,54 +33,113 @@ class Block:
     text: str
     reference: bool
     box: tuple[float, float, float, float]
+    column: int = 0
 
 
 def clean(text: str) -> str:
-    text = re.sub(r"(?<=\w)[\u00ad-][ \t]*\r?\n[ \t]*(?=[a-z])", "", text)
+    text = unicodedata.normalize("NFKC", text)
+    text = re.sub(r"(?<=[a-z])[\u00ad-][ \t]*\r?\n[ \t]*(?=[a-z])", "", text)
+    text = re.sub(r"(?<=\w)-[ \t]*\r?\n[ \t]*(?=\w)", "-", text)
     return " ".join(text.replace("\u00ad", "").split())
+
+
+def page_order(records: list[tuple], width: float) -> list[tuple[tuple, int]]:
+    mid = width / 2
+
+    def column(record: tuple) -> int:
+        x0, _, x1, _ = record[:4]
+        if x1 - x0 < width * .20:
+            return 0
+        if x1 <= mid + width * .035:
+            return 1
+        if x0 >= mid - width * .035:
+            return 2
+        return 0
+
+    tagged = [(record, column(record)) for record in records]
+    counts = [sum(side == value for _, side in tagged) for value in (1, 2)]
+    if min(counts) < 2:
+        return [(record, 0) for record in records]
+    # Full-width captions and figures delimit bands. Preserve the reading order
+    # within each column rather than alternating rows from opposite columns.
+    bands = []
+    pending = []
+    for record, side in sorted(tagged, key=lambda pair: pair[0][1]):
+        full = side == 0 and record[2] - record[0] > width * .55
+        if full:
+            bands.extend(sorted(pending, key=lambda pair: (pair[1], pair[0][1])))
+            pending = []
+            bands.append((record, side))
+        else:
+            if side == 0:
+                side = 1 if record[0] < mid else 2
+            pending.append((record, side))
+    bands.extend(sorted(pending, key=lambda pair: (pair[1], pair[0][1])))
+    return bands
 
 
 def pdf_blocks(data: bytes) -> tuple[list[Block], int]:
     blocks = []
+    raw = []
     section, reference = "章节未辨识", False
     with pymupdf.open(stream=data, filetype="pdf") as document:
         if document.is_encrypted:
             return [], 0
         pages = len(document)
         for page in document:
-            for record in page.get_text("blocks"):
-                if record[6] != 0:
+            records = [record for record in page.get_text("blocks") if record[6] == 0]
+            for record, column in page_order(records, page.rect.width):
+                lines = [line.strip() for line in record[4].strip().splitlines() if line.strip()]
+                if not lines or len(lines) == 1 and lines[0].isdigit():
                     continue
-                # Intra-column ordering comes from the document content stream.
-                lines = record[4].strip().splitlines()
-                if (not reference and len(lines) == 2 and re.fullmatch(r"\d+(?:\.\d+)*\.?", lines[0].strip())
-                        and re.fullmatch(r"[A-Z][^.!?]{2,105}", lines[1].strip())):
-                    section = clean(" ".join(lines))
+                if len(lines) == 2 and re.fullmatch(r"(?:\d+(?:\.\d+)*\.?|[A-Z](?:\.\d+)*)", lines[0]):
+                    lines = [" ".join(lines)]
+                raw.append((page.number + 1, tuple(record[:4]), column, lines))
+
+    for index, (page, box, column, lines) in enumerate(raw):
+        current = []
+        for number, value in enumerate(lines):
+            is_reference = bool(REFERENCE.fullmatch(value))
+            if is_reference:
+                following = lines[number + 1:] + [line for *_, row in raw[index + 1:index + 8] for line in row]
+                # A contents entry can be exactly "References" with a separate page number.
+                # An actual bibliography starts with reference-like text nearby.
+                probe = []
+                for candidate in following[:14]:
+                    if (REFERENCE.fullmatch(candidate) or HEADING.fullmatch(candidate)
+                            or SECTION.fullmatch(candidate) or LETTER_SECTION.fullmatch(candidate)):
+                        break
+                    probe.append(candidate)
+                is_reference = bool(re.search(r"\[\d{1,4}\]\s+[A-Z]|(?:19|20)\d{2}[a-z]?\s*[.,)]|10\.\d{4,9}/",
+                                              " ".join(probe)))
+                if not is_reference:
                     continue
-                current = []
-                for line in lines:
-                    value = line.strip()
-                    is_section = bool(HEADING.fullmatch(value) or re.match(r"^\d+(?:\.\d+)+\s+[A-Z].{2,65}$", value))
-                    if is_section and reference and not value.lower().startswith("appendix"):
-                        is_section = False
-                    if REFERENCE.fullmatch(value) or is_section:
-                        if current:
-                            blocks.append(Block(page.number + 1, len(blocks), section, "\n".join(current),
-                                                reference, tuple(record[:4])))
-                            current = []
-                        section, reference = value, bool(REFERENCE.fullmatch(value))
-                    elif value:
-                        current.append(line)
+            appendix = bool(len(value.split()) <= 14 and (APPENDIX.match(value) or LETTER_SECTION.fullmatch(value)))
+            heading = bool(HEADING.fullmatch(value) or SECTION.fullmatch(value))
+            if heading and len(lines) > 1 and not re.match(r"^(?:[IVX]+\.|\d+(?:\.\d+)*\.? )", value):
+                heading = False
+            if is_reference or appendix or (heading and not reference):
                 if current:
-                    blocks.append(Block(page.number + 1, len(blocks), section, "\n".join(current),
-                                        reference, tuple(record[:4])))
+                    blocks.append(Block(page, len(blocks), section, "\n".join(current), reference, box, column))
+                    current = []
+                section, reference = value, is_reference
+            else:
+                current.append(value)
+        if current:
+            blocks.append(Block(page, len(blocks), section, "\n".join(current), reference, box, column))
     return blocks, pages
 
 
 def title_in(text: str, title: str) -> bool:
     body = normalized(clean(text))
     term = normalized(title)
-    return bool(term and f" {term} " in f" {body} ")
+    if term and f" {term} " in f" {body} ":
+        return True
+    # A line-break hyphen can disappear from a compound title in extracted text.
+    if term and "-" in title:
+        compact = normalized(re.sub(r"(?<=\w)[-–](?=\w)", "", title))
+        return f" {compact} " in f" {body} "
+    return False
 
 
 def matches_version(blocks: list[Block], paper: Paper) -> bool:
@@ -181,134 +241,29 @@ def try_links(paper: Paper, links, scholarly: Scholarly, tried: dict[str, str]) 
             tried[link.url] = "empty_or_version_mismatch"
             continue
         tried[link.url] = "matched_pdf"
-        text = {"sha256": reply.sha256, "pages": pages, "blocks": [asdict(block) for block in blocks]}
-        scholarly.web.store.put(f"document_text:{reply.sha256}", text)
+        save_blocks(scholarly.web.store, reply.sha256, blocks, pages)
         return Document(source=link.source, url=reply.url, sha256=reply.sha256, file=reply.file), blocks
     return None, []
 
 
-def references(blocks: list[Block], target: Paper) -> tuple[set[int], bool, set[str]]:
-    bibliography = "\n".join(block.text for block in blocks if block.reference)
-    if not bibliography:
-        return set(), False, set()
-
-    def exact(text: str) -> bool:
-        flat = clean(text).lower()
-        return bool(
-            title_in(text, target.title) or (target.doi and target.doi in flat)
-            or (target.arxiv_id and re.search(rf"(?<![\d.]){re.escape(target.arxiv_id)}(?:v\d+)?(?!\d)", flat))
-        )
-
-    entries = list(NUM_ENTRY.finditer(bibliography))
-    numbers = set()
-    for index, marker in enumerate(entries):
-        end = entries[index + 1].start() if index + 1 < len(entries) else len(bibliography)
-        text = bibliography[marker.end():end]
-        if exact(text):
-            numbers.add(int(marker[1] or marker[2]))
-    found = bool(numbers or exact(bibliography))
-    if not target.authors or not target.year:
-        return numbers, found, set()
-    surname = normalized(target.authors[0].name).split()[-1]
-    # Derive name-year keys, including letter suffixes, from the exact bibliography
-    # entry. The published year can belong to a different work of the same surname.
-    lines = bibliography.splitlines()
-    name_token = r"[A-ZÀ-Þ][\wÀ-ž’'-]*\.?"
-    header = re.compile(rf"^\s*(?:\[\d+\]\s*)?({name_token}(?:\s+{name_token}){{1,4}})(?=,|\.\s|\s+and\s)")
-    headers = [(index, match[1].strip("."))
-               for index, line in enumerate(lines) if (match := header.match(line))]
-    matches: dict[str, list[bool]] = {}
-    for position, (index, first) in enumerate(headers):
-        if normalized(first).split()[-1] != surname:
-            continue
-        stop = headers[position + 1][0] if position + 1 < len(headers) else len(lines)
-        nearby = "\n".join(lines[index:min(stop, index + 12)])
-        dated = re.search(r"(?<![\d.])((?:19|20)\d{2}[a-z]?)\s*[.,)]", nearby)
-        if dated:
-            matches.setdefault(dated[1], []).append(exact(nearby))
-    years = {year for year, result in matches.items() if result == [True]}
-    return numbers, found, years
+def save_blocks(store: Store, digest: str, blocks: list[Block], pages: int) -> None:
+    store.put(f"document_text_v2:{digest}", {"sha256": digest, "pages": pages, "blocks": [asdict(block) for block in blocks]})
 
 
-def expands_number(anchor: str, numbers: set[int]) -> bool:
-    for part in re.split("[,;]", anchor[1:-1]):
-        edges = [int(value) for value in re.findall(r"\d+", part)]
-        if len(edges) == 1 and edges[0] in numbers:
-            return True
-        if len(edges) == 2 and any(edges[0] <= number <= edges[1] for number in numbers):
-            return True
-    return False
-
-
-def locate(blocks: list[Block], target: Paper, *, expanded=False) -> tuple[list[Excerpt], bool]:
-    numbers, has_reference, years = references(blocks, target)
-    output = []
-    author_year = None
-    if has_reference and years and target.authors:
-        surname = normalized(target.authors[0].name).split()[-1]
-        alternatives = "|".join(re.escape(year) for year in sorted(years, reverse=True))
-        author_year = re.compile(
-            rf"\b{re.escape(surname)}(?:\s+et\s+al\.?|\s+(?:and|&)\s+[\wÀ-ž'-]+)?"
-            rf"(?:\s*,\s*|\s*\(\s*|\s+)(?:{alternatives})\b\)?", re.I,
-        )
-
-    def markers_for(text: str) -> list[str]:
-        markers = [match[0] for match in NUM_CITATION.finditer(text) if expands_number(match[0], numbers)]
-        if not markers and author_year:
-            markers = [match[0] for match in author_year.finditer(text)]
-        if not markers and has_reference and title_in(text, target.title):
-            markers = ["目标论文标题"]
-        return markers
-
-    for index, block in enumerate(blocks):
-        if block.reference:
-            continue
-        text = clean(block.text)
-        captions = [clean(item.text) for item in blocks[max(0, index - 10):index]
-                    if item.page == block.page and TABLE.match(clean(item.text))]
-        if captions and text.count("|") >= 4:
-            rows = [clean(line) for line in block.text.splitlines()]
-            for number, row in enumerate(rows):
-                anchors = markers_for(row)
-                if not anchors:
-                    continue
-                if "|" not in row and number + 1 < len(rows) and re.match(r"^[\d.-]+\s*\|", rows[number + 1]):
-                    row += " " + rows[number + 1]
-                if not re.search(r"\d(?:\.\d+)?\s*\|\s*\d", row) or len(row) > 300:
-                    continue
-                span = hashlib.sha256(f"{block.page}:{block.number}:table:{row}".encode()).hexdigest()[:12]
-                output.append(Excerpt(quote=row, context=captions[-1] + "\n" + text[:1350], anchor="; ".join(anchors),
-                                      page=block.page, section=captions[-1][:150], span_id=f"S-{span}",
-                                      block=block.number, table_comparison=True))
-            if any(span.block == block.number and span.table_comparison for span in output):
-                continue
-        sentences = SENTENCE_END.split(text)
-        for sentence_index, sentence in enumerate(sentences):
-            markers = markers_for(sentence)
-            if not markers:
-                continue
-            if expanded and sentence_index + 1 < len(sentences):
-                following = sentences[sentence_index + 1]
-                if (len(sentence) + len(following) < 298
-                        and re.match(r"(?:In (?:our|these) experiments,?\s+)?(?:We|we)\s+", following)
-                        and re.search(r"\b(?:this|that|the same)\s+(?:dataset|corpus|method|approach|model)\b", following, re.I)):
-                    position = text.find(sentence)
-                    if position >= 0:
-                        sentence = text[position:position + len(sentence) + 1 + len(following)]
-            if len(sentence) > 900:
-                location = text.find(markers[0])
-                if location >= 0:
-                    sentence = text[max(0, location - 390):location + 410]
-            if expanded:
-                neighbors = [item for item in blocks[max(0, index - 1):index + 2]
-                             if not item.reference and item.page == block.page and item.section == block.section]
-                context = clean("\n".join(item.text for item in neighbors))
-                position = context.find(sentence)
-                context = context[max(0, position - 650):max(0, position) + len(sentence) + 650]
-            else:
-                position = text.find(sentence)
-                context = text[max(0, position - 220):max(0, position) + len(sentence) + 220]
-            span = hashlib.sha256(f"{block.page}:{block.number}:{sentence_index}:{sentence}".encode()).hexdigest()[:12]
-            output.append(Excerpt(quote=sentence, context=context, anchor="; ".join(markers),
-                                  page=block.page, section=block.section, span_id=f"S-{span}", block=block.number))
-    return output[:24], has_reference
+def read_document(document: Document, paper: Paper, store: Store) -> list[Block]:
+    path = store.directory / document.file
+    if not path.is_file():
+        return []
+    data = path.read_bytes()
+    if hashlib.sha256(data).hexdigest() != document.sha256:
+        return []
+    saved = store.get(f"document_text_v2:{document.sha256}")
+    try:
+        if saved:
+            blocks = [Block(**record) for record in saved["blocks"]]
+        else:
+            blocks, pages = pdf_blocks(data)
+            save_blocks(store, document.sha256, blocks, pages)
+    except (RuntimeError, ValueError):
+        return []
+    return blocks if matches_version(blocks, paper) else []

@@ -1,4 +1,5 @@
 .env
+/API.md
 .venv/
 __pycache__/
 *.egg-info/

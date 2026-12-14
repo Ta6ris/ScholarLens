@@ -31,7 +31,7 @@ class Download:
 
 
 class Web:
-    def __init__(self, store: Store, budget: int, email: str = "", transport=None) -> None:
+    def __init__(self, store: Store, budget: int, email: str = "", transport=None, *, cache_only=False) -> None:
         self.store, self.budget = store, budget
         self.client = httpx.Client(
             follow_redirects=True, timeout=httpx.Timeout(18, connect=5), transport=transport,
@@ -41,6 +41,8 @@ class Web:
         self.recent: dict[str, float] = {}
         self.cooldowns: dict[str, float] = {}
         self.last_error = ""
+        self.cache_only = cache_only
+        self.last_fetched_at = ""
 
     @staticmethod
     def supported(url: str) -> bool:
@@ -49,6 +51,7 @@ class Web:
 
     def get(self, url: str, source: str, *, params=None, headers=None, pdf=False) -> Download | None:
         self.last_error = ""
+        self.last_fetched_at = ""
         if not self.supported(url):
             self.last_error = "unsupported_url"
             return None
@@ -62,11 +65,16 @@ class Web:
             path = self.store.directory / cached["body"]
             if path.is_file():
                 data = path.read_bytes()
+                self.last_fetched_at = cached["fetched_at"]
                 self.store.event("http", {"source": source, "url": shown, "result": "cache_hit",
                                            "final_url": cached["final_url"], "file": cached["body"],
                                            "fetched_at": cached["fetched_at"]})
                 return Download(data, cached["final_url"], cached["body"], path.name)
 
+        if self.cache_only:
+            self.last_error = "not_in_cache"
+            self.store.event("http", {"source": source, "url": shown, "result": self.last_error})
+            return None
         host = request.url.host
         if self.cooldowns.get(host, 0) > time.monotonic():
             self.last_error = "source_cooldown"
@@ -125,6 +133,7 @@ class Web:
             else:
                 digest, file = self.store.blob(data)
                 fetched = timestamp()
+                self.last_fetched_at = fetched
                 with self.store.db:
                     self.store.db.execute("INSERT OR REPLACE INTO cache VALUES (?, ?, ?, ?)",
                                           (key, file.as_posix(), final, fetched))

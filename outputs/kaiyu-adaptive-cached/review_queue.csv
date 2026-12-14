@@ -1,0 +1,49 @@
+﻿evidence_id,subject,area,status,reason
+E-5ce06d5a5012,Towards Scientific Intelligence: A Survey of LLM-based Scientific Agents,citation,NEEDS_REVIEW,引用用途未达到可归属及可复查的判定阈值。
+E-84e8ebe3b3bc,A Survey of Scientific Large Language Models: From Data Foundations to Agent Frontiers,citation,NEEDS_REVIEW,引用用途未达到可归属及可复查的判定阈值。
+E-96e20e64be3d,Scientific Large Language Models: A Survey on Biological & Chemical Domains,citation,NEEDS_REVIEW,引用用途未达到可归属及可复查的判定阈值。
+E-97a6427f1acf,ChemVLM: Exploring the Power of Multimodal Large Language Models in Chemistry Area,citation,NEEDS_REVIEW,引用用途未达到可归属及可复查的判定阈值。
+E-a8a6ea29643e,MaskGCT: Zero-Shot Text-to-Speech with Masked Generative Codec Transformer,citation,NEEDS_REVIEW,引用用途未达到可归属及可复查的判定阈值。
+E-abd03337c049,A Survey on Dialogue Systems: Recent Advances and New Frontiers,citation,NEEDS_REVIEW,引用用途未达到可归属及可复查的判定阈值。
+E-c9d57f31eb69,A Diversity-Promoting Objective Function for Neural Conversation Models,citation,NEEDS_REVIEW,引用用途未达到可归属及可复查的判定阈值。
+E-d76878c380df,When LLMs meet cybersecurity: a systematic literature review,citation,NEEDS_REVIEW,未可靠匹配目标参考文献。
+E-f2441fb79522,Recent Trends in Deep Learning Based Natural Language Processing [Review Article],citation,NEEDS_REVIEW,引用用途未达到可归属及可复查的判定阈值。
+E-fb0ce13dc59b,From AI for Science to Agentic Science: A Survey on Autonomous Scientific Discovery,citation,NEEDS_REVIEW,引用用途未达到可归属及可复查的判定阈值。
+E-934af4fff9c7,S-fdf9fb16a90f,citation_span,NEEDS_REVIEW,该片段目前无归属明确的分类。
+E-934af4fff9c7,S-b03fc8cc79e8,citation_span,NEEDS_REVIEW,该片段目前无归属明确的分类。
+E-934af4fff9c7,S-0d3eda9db00f,citation_span,NEEDS_REVIEW,该片段目前无归属明确的分类。
+E-934af4fff9c7,S-04d82bfa13ef,citation_span,NEEDS_REVIEW,该片段目前无归属明确的分类。
+E-934af4fff9c7,S-4740d311e170,citation_span,NEEDS_REVIEW,该片段目前无归属明确的分类。
+E-934af4fff9c7,S-ef082b6ca8a7,citation_span,NEEDS_REVIEW,该片段目前无归属明确的分类。
+E-bdc9bf76c71a,S-5b0a2f956f5d,citation_span,NEEDS_REVIEW,该片段目前无归属明确的分类。
+E-bedc5cd988ff,S-dfdd32347136,citation_span,NEEDS_REVIEW,该片段目前无归属明确的分类。
+E-bedc5cd988ff,S-331c462d0190,citation_span,NEEDS_REVIEW,该片段目前无归属明确的分类。
+E-d9a8818c016b,S-19c11d4e6168,citation_span,NEEDS_REVIEW,该片段目前无归属明确的分类。
+E-d9a8818c016b,S-4aad1dcd1fa4,citation_span,NEEDS_REVIEW,该片段目前无归属明确的分类。
+E-1706e8959d63,Will Monroe,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-84e8ebe3b3bc,"Chen, Ying",identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-8b892f75cdb6,Hangrui Hu,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-8b892f75cdb6,Yunfei Chu,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-8b892f75cdb6,Xian Shi,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-8b892f75cdb6,Ting He,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-8b892f75cdb6,Xinfa Zhu,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-8b892f75cdb6,Yuanjun Lv,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-8b892f75cdb6,Dake Guo,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-8b892f75cdb6,Zishan Guo,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-8b892f75cdb6,Xipin Wei,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-96e20e64be3d,Yiwen Zhang,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-96e20e64be3d,Xiaotong Li,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-97a6427f1acf,Qian Tan,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-97a6427f1acf,Cai Zhou,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-97a6427f1acf,Wei Liu,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-a8a6ea29643e,"Zhang, Xueyao",identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-a8a6ea29643e,Shunsi Zhang,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-bdc9bf76c71a,Ziyue Jiang,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-bdc9bf76c71a,Pei Zhang,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-bedc5cd988ff,Chen Ma,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-c1bcedc95059,Qwen Team,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-d9a8818c016b,Yunlin Chen,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-eeded59dee7e,Jinzheng He,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-eeded59dee7e,Hangrui Hu,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-eeded59dee7e,Bin Zhang,identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。
+E-fb0ce13dc59b,"Zhang, Qiang",identity,NEEDS_REVIEW,只有论文署名，独立公开来源未提供足够的消歧或机构信息。

@@ -1,12 +1,13 @@
 from __future__ import annotations
 
 import hashlib
+import json
 import math
 import random
 
 from .llm import Model
 from .models import Citation, Decision, Paper, Representative, Scope, normalized, same_paper
-from .scholarly import Scholarly
+from .scholarly import Scholarly, open_alex_paper
 from .store import Store
 
 TOPICS = {
@@ -43,7 +44,13 @@ def representative_shortlist(works: list[tuple[Paper, str]], scope: Scope) -> li
         contribution_signal = (1.0 if home else .88) * (.72 if survey else 1.0)
         fields = [(25, contribution_signal), (15, 1.0 if public else .3)]
         if count is not None:
-            fields.extend([(35, math.log1p(count) / top), (25, min(1.0, math.log1p(rate) / 4))])
+            fields.extend([(30, math.log1p(count) / top), (15, min(1.0, math.log1p(rate) / 4))])
+        recent = [paper.citation_history[year] for year in range(scope.to_year - 3, scope.to_year)
+                  if year in paper.citation_history and year >= (paper.year or 0)]
+        if recent:
+            fields.append((10, min(1.0, math.log1p(sum(recent) / len(recent)) / 4)))
+        if paper.citation_percentile is not None:
+            fields.append((10, paper.citation_percentile))
         score = sum(weight * value for weight, value in fields) / sum(weight for weight, _ in fields)
         if count is None:
             score *= .70
@@ -51,6 +58,7 @@ def representative_shortlist(works: list[tuple[Paper, str]], scope: Scope) -> li
             score += .15
         rows.append({"paper": paper.model_dump(mode="json"), "key": paper.key, "domain": area,
                      "score": round(score, 6), "annualized_count": rate, "homepage_match": home,
+                     "recent_complete_years": recent, "mature": bool(paper.year and scope.to_year - paper.year >= 8),
                      "public_link_signal": public, "survey_title": survey, "attribution": attribution})
     return sorted(rows, key=lambda row: (row["score"], row["paper"]["cited_by_count"] or 0, row["key"]), reverse=True)
 
@@ -81,8 +89,11 @@ def select_representatives(works: list[tuple[Paper, str]], scope: Scope, model: 
         remaining = ranked.copy()
         while remaining and len(selected) < scope.representatives:
             areas = {row["domain"] for row in selected}
-            winner = max(remaining, key=lambda row: row["score"] + .22 * (row["domain"] not in areas
-                                                                          and row["domain"] != "其他"))
+            lacks_mature = not any(row["mature"] for row in selected)
+            winner = max(remaining, key=lambda row: (
+                row["score"] + .22 * (row["domain"] not in areas and row["domain"] != "其他")
+                + .10 * (lacks_mature and row["mature"])
+            ))
             selected.append(winner)
             remaining.remove(winner)
     output = []
@@ -196,3 +207,48 @@ def load_discovery(store: Store) -> tuple[list[Representative], dict[str, dict],
         cohorts[key] = cohort
         all_edges.extend(Citation.model_validate(row) for row in cohort.get("sample", []))
     return representatives, cohorts, all_edges
+
+
+def enrich_snapshot(store: Store, source: Store, scope: Scope) -> None:
+    if store.get("metric_snapshots") is not None:
+        return
+    representatives, _, _ = load_discovery(store)
+    old = store.get("representative_ranking") or []
+    ranking = [(Paper.model_validate(row["paper"]), row["attribution"]) for row in old]
+    by_id = {item.openalex_id for item, _ in ranking if item.openalex_id}
+    by_id.update(rep.paper.openalex_id for rep in representatives if rep.paper.openalex_id)
+    metric_sources = {}
+    papers = {}
+    for event in source.events("http"):
+        if event.get("source") != "OpenAlex" or "/works" not in event.get("url", "") or not event.get("file"):
+            continue
+        path = source.directory / event["file"]
+        if not path.is_file():
+            continue
+        response = json.loads(path.read_bytes())
+        for row in response.get("results", [response]):
+            identifier = row.get("id")
+            if identifier not in by_id or identifier in papers or "cited_by_count" not in row:
+                continue
+            papers[identifier] = open_alex_paper(row)
+            metric_sources[identifier] = {"source": "OpenAlex", "retrieved_at": event.get("fetched_at", event["at"]),
+                                          "query": event.get("final_url", event["url"]), "file": event["file"],
+                                          "source_run": source.run}
+    for paper in [item.paper for item in representatives] + [item for item, _ in ranking]:
+        metrics = papers.get(paper.openalex_id)
+        if metrics:
+            paper.citation_history = metrics.citation_history
+            paper.citation_percentile = metrics.citation_percentile
+            paper.fwci = metrics.fwci
+            paper.work_type = metrics.work_type
+            paper.metrics_retrieved_at = metric_sources[paper.openalex_id]["retrieved_at"]
+    store.put("representatives", [item.model_dump(mode="json") for item in representatives])
+    selected = {item.paper.key for item in representatives}
+    if ranking:
+        store.put("ranking_recomputed", [
+            {**row, "selected_in_frozen_run": row["key"] in selected}
+            for row in representative_shortlist(ranking, scope)
+        ])
+    store.put("metric_snapshots", metric_sources)
+    store.event("archive_reuse", {"source_run": source.run, "representatives": len(representatives),
+                                  "metric_sources": metric_sources})

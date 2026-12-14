@@ -26,6 +26,17 @@ class Kind(StrEnum):
     NEGATIVE = "负面引用"
     BACKGROUND = "背景引用"
     UNKNOWN = "无法判断"
+    VALIDATION = "性能验证"
+
+    @property
+    def function(self) -> str:
+        return {
+            Kind.ADOPTION: "METHOD_ADOPTION", Kind.EXTENSION: "METHOD_EXTENSION",
+            Kind.VALIDATION: "PERFORMANCE_VALIDATION", Kind.BASELINE: "BENCHMARK_COMPARISON",
+            Kind.RESOURCE: "DATASET_REUSE", Kind.PRAISE: "POSITIVE_EVALUATION",
+            Kind.NEGATIVE: "NEGATIVE_CITATION", Kind.BACKGROUND: "BACKGROUND_MENTION",
+            Kind.UNKNOWN: "UNKNOWN",
+        }[self]
 
 
 class Settings(BaseSettings):
@@ -33,6 +44,7 @@ class Settings(BaseSettings):
     openai_api_key: SecretStr | None = None
     openai_base_url: HttpUrl = HttpUrl("https://api.openai.com/v1")
     openai_model: str = ""
+    openai_requests_per_minute: int = Field(default=0, ge=0, le=600)
     openalex_api_key: SecretStr | None = None
     semantic_scholar_api_key: SecretStr | None = None
     scholarly_email: str = ""
@@ -97,6 +109,11 @@ class Paper(BaseModel):
     pdf_links: list[PDFLink] = Field(default_factory=list)
     sources: list[str] = Field(default_factory=list)
     topic: str = ""
+    citation_history: dict[int, int] = Field(default_factory=dict)
+    citation_percentile: float | None = None
+    fwci: float | None = None
+    work_type: str = ""
+    metrics_retrieved_at: str = ""
 
     @property
     def key(self) -> str:
@@ -131,6 +148,13 @@ class Excerpt(BaseModel):
     span_id: str = ""
     block: int = 0
     table_comparison: bool = False
+    location: str = "body"
+    end_page: int | None = None
+    blocks: list[int] = Field(default_factory=list)
+    marker_grouped: bool = False
+    reference_id: str = ""
+    table_caption: str = ""
+    probe_source: str = ""
 
 
 class Document(BaseModel):
@@ -146,6 +170,17 @@ class Finding(BaseModel):
     quote: str = Field(min_length=12, max_length=300)
     reason: str = Field(min_length=1, max_length=500)
     confidence: float = Field(ge=0, le=1)
+    source: str = ""
+
+
+class ReferenceMatch(BaseModel):
+    reference_id: str
+    method: str
+    text: str
+    page: int
+    number: int | None = None
+    author_key: str = ""
+    year_key: str = ""
 
 
 class Evidence(BaseModel):
@@ -163,6 +198,8 @@ class Evidence(BaseModel):
     labels: list[Kind] = Field(default_factory=list)
     support: dict[Kind, list[str]] = Field(default_factory=dict)
     findings: list[Finding] = Field(default_factory=list)
+    reference: ReferenceMatch | None = None
+    stage: str = ""
     author_overlap: str = ""
 
 
@@ -210,6 +247,8 @@ def same_paper(left: Paper, right: Paper) -> bool:
         first, second = getattr(left, value), getattr(right, value)
         if first and first == second:
             return True
+    if left.doi and right.doi and not any(doi.startswith("10.48550/") for doi in (left.doi, right.doi)):
+        return False
     if not title_matches(left.title, right.title):
         return False
     if left.year and right.year and abs(left.year - right.year) > 3:
@@ -247,6 +286,11 @@ def merge_papers(left: Paper, right: Paper) -> Paper:
         "authors": authors,
         "cited_by_count": count.cited_by_count,
         "count_source": count.count_source,
+        "metrics_retrieved_at": count.metrics_retrieved_at,
+        "citation_history": left.citation_history or right.citation_history,
+        "citation_percentile": left.citation_percentile if left.citation_percentile is not None else right.citation_percentile,
+        "fwci": left.fwci if left.fwci is not None else right.fwci,
+        "work_type": left.work_type or right.work_type,
         "landing": list(dict.fromkeys(left.landing + right.landing)),
         "sources": list(dict.fromkeys(left.sources + right.sources)),
         "pdf_links": list({link.url: link for link in reversed(left.pdf_links + right.pdf_links)}.values()),

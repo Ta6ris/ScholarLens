@@ -2,7 +2,6 @@ from __future__ import annotations
 
 import csv
 import gzip
-import hashlib
 import json
 import re
 from collections import Counter
@@ -12,12 +11,15 @@ from urllib.parse import quote
 
 from markdown_it import MarkdownIt
 
-from .analysis import SUBSTANTIVE
+from .analysis import RECOGNITION, SUBSTANTIVE
 from .discovery import load_discovery
-from .fulltext import clean
+from .evidence_validator import validation
+from .explorer import render_explorer
 from .models import Evidence, Kind, Scope, Status
 from .scholarly import Scholarly
 from .store import Store
+
+STAGES = ("fulltext_unavailable", "reference_unresolved", "reference_only", "located_unknown", "classified")
 
 
 def dump(path: Path, value) -> None:
@@ -55,23 +57,40 @@ def statistics(store: Store) -> dict:
         attempted = [evidence[edge.evidence_id] for edge in group if edge.evidence_id in evidence]
         states = Counter(item.status.value for item in attempted)
         labels = Counter(label.value for item in attempted if item.status == Status.VERIFIED for label in item.labels)
+        stages = Counter(item.stage for item in attempted if item.stage)
         return {
             "candidates": len(group),
             "scheduled": sum(edge.evidence_id in plan for edge in group),
             "attempted": len(attempted),
             "pdf_obtained": sum(bool(item.document) for item in attempted),
             "body_located": sum(bool(item.excerpts) for item in attempted),
+            "prose_located": sum(any(span.location == "body" and not span.table_comparison for span in item.excerpts)
+                                 for item in attempted),
+            "table_located": sum(any(span.location == "table" or span.table_comparison for span in item.excerpts)
+                                  for item in attempted),
+            "stages": {stage: stages[stage] for stage in STAGES},
             "status": {status.value: states.get(status.value, 0) for status in Status},
             "verified_labels": dict(labels),
+            "classification_sources": dict(Counter(item.classifier or "unspecified" for item in attempted
+                                                   if item.status == Status.VERIFIED)),
+            "sample_citing_years": dict(sorted(Counter(edge.paper.year for edge in group if edge.paper.year).items())),
             "substantive": sum(bool(set(item.labels) & SUBSTANTIVE) and item.status == Status.VERIFIED
+                               for item in attempted),
+            "recognition": sum(bool(set(item.labels) & RECOGNITION) and item.status == Status.VERIFIED
                                for item in attempted),
         }
 
     total = summarize(edges)
+    model_events = [row for row in store.events("llm") if row.get("prompt") == "citation_analysis"]
     return {
         **total,
         "pdf_coverage_of_candidates": total["pdf_obtained"] / len(edges) if edges else None,
         "pdf_coverage_of_attempts": total["pdf_obtained"] / total["attempted"] if total["attempted"] else None,
+        "candidate_fill_rate": len(edges) / (len(representatives) * Scope.model_validate(store.get("manifest")["scope"]).candidates_per_work)
+        if representatives else None,
+        "location_rate_of_pdfs": total["body_located"] / total["pdf_obtained"] if total["pdf_obtained"] else None,
+        "classification_rate_of_located": total["status"]["VERIFIED"] / total["body_located"] if total["body_located"] else None,
+        "model_request_outcomes": dict(Counter(row["result"] for row in model_events)),
         "identity_records": len(identities),
         "verified_identity_records": sum(item.status == Status.VERIFIED for item in identities),
         "verified_public_role_records": sum(item.status == Status.VERIFIED and bool(item.public_roles) for item in identities),
@@ -87,40 +106,65 @@ def statistics(store: Store) -> dict:
     }
 
 
-def validation(store: Store, evidence: dict[str, Evidence], report: str) -> dict:
-    _, _, edges = load_discovery(store)
-    errors, warnings = [], []
-    keys = {edge.evidence_id for edge in edges}
-    for item in evidence.values():
-        if item.evidence_id not in keys:
-            errors.append(f"{item.evidence_id} 未对应候选引文关系")
-        if item.status == Status.VERIFIED and not (item.document and item.labels and item.findings):
-            errors.append(f"{item.evidence_id} 已核验条目缺少全文或分类证据")
-        if item.status != Status.VERIFIED and (item.labels or item.kind != Kind.UNKNOWN):
-            errors.append(f"{item.evidence_id} 未核验条目存在确定分类")
-        by_span = {span.span_id: span for span in item.excerpts}
-        for finding in item.findings:
-            anchor = by_span.get(finding.span_id)
-            if (not anchor or finding.quote not in anchor.quote or
-                    finding.span_id not in item.support.get(finding.label, [])):
-                errors.append(f"{item.evidence_id}/{finding.span_id} 分类短引无法回查")
-        if item.document:
-            path = store.directory / item.document.file
-            if not path.is_file():
-                warnings.append(f"{item.evidence_id} 本地 PDF 缓存缺失")
-            elif hashlib.sha256(path.read_bytes()).hexdigest() != item.document.sha256:
-                errors.append(f"{item.evidence_id} PDF 哈希不匹配")
-            structured = store.get(f"document_text:{item.document.sha256}") or {}
-            blocks = {block["number"]: block for block in structured.get("blocks", [])}
-            for span in item.excerpts:
-                source = blocks.get(span.block)
-                if not source or source["page"] != span.page or span.quote not in clean(source["text"]):
-                    errors.append(f"{item.evidence_id}/{span.span_id} 页码或原文无法在解析文本回查")
-    linked = set(re.findall(r"\]\(#(E-[0-9a-f]{12})\)", report))
-    if linked - set(evidence):
-        errors.append("报告引用了未知证据编号")
-    return {"valid": not errors, "checked_evidence": len(evidence), "linked_evidence": len(linked),
-            "errors": errors, "warnings": warnings}
+def impact_metrics(store: Store) -> list[dict]:
+    scope = Scope.model_validate(store.get("manifest")["scope"])
+    representatives, _, _ = load_discovery(store)
+    snapshots = store.get("metric_snapshots") or {}
+    rows = []
+    for item in representatives:
+        paper = item.paper
+        snapshot = snapshots.get(paper.openalex_id) if paper.count_source == "OpenAlex" else None
+        age = scope.to_year - paper.year + 1 if paper.year and scope.to_year >= paper.year else None
+        rows.append({
+            "title": paper.title, "doi": paper.doi, "source": paper.count_source,
+            "source_url": paper.openalex_id if paper.count_source == "OpenAlex" else next(iter(paper.sources), ""),
+            "retrieved_at": (snapshot or {}).get("retrieved_at") or paper.metrics_retrieved_at or None,
+            "retrieval_scope": "相应索引覆盖。年度序列为来源返回年份。当年数值为采集时的累计值。",
+            "snapshot": snapshot, "total": paper.cited_by_count,
+            "annualized": round(paper.cited_by_count / age, 2) if paper.cited_by_count is not None and age else None,
+            "annualized_calendar_years": age, "annual_counts": dict(sorted(paper.citation_history.items())),
+            "fwci": paper.fwci, "normalized_percentile": paper.citation_percentile,
+        })
+    return rows
+
+
+def baseline_comparison(store: Store, evidence: dict[str, Evidence]) -> dict | None:
+    manifest = store.get("manifest")
+    if not manifest.get("reuse_from"):
+        return None
+    source = Store(store.directory, manifest["reuse_from"])
+    try:
+        baseline, _ = source.read_evidence()
+        common = sorted(set(baseline) & set(evidence))
+        pairs = []
+        for key in common:
+            before, after = baseline[key], evidence[key]
+            pairs.append({
+                "evidence_id": key, "same_pdf": bool(before.document and after.document and
+                                                    before.document.sha256 == after.document.sha256),
+                "before_located": bool(before.excerpts), "after_located": bool(after.excerpts),
+                "before_status": before.status, "after_status": after.status,
+            })
+        matched = [row for row in pairs if row["same_pdf"]]
+        return {
+            "baseline_run": source.run, "run": store.run, "same_relation_sample": set(baseline) == set(evidence),
+            "common_relations": len(common), "identical_pdf_pairs": len(matched), "pairs": pairs,
+            "matched_pdf_metrics": {name: {
+                "before": sum(row["before_located"] if name == "located" else row["before_status"] == Status.VERIFIED for row in matched),
+                "after": sum(row["after_located"] if name == "located" else row["after_status"] == Status.VERIFIED for row in matched),
+            } for name in ("located", "verified")},
+        }
+    finally:
+        source.close()
+
+
+def citing_genre(item: Evidence) -> str:
+    title = item.citing.title.casefold()
+    if re.search(r"\b(survey|literature review|review article|systematic review)\b", title) or item.citing.work_type == "review":
+        return "综述"
+    if "technical report" in title or item.citing.work_type == "report":
+        return "技术报告"
+    return ""
 
 
 def md(value) -> str:
@@ -132,7 +176,8 @@ def link(url: str, caption: str) -> str:
     return f"[{md(caption)}]({quote(url, safe=':/?&=%#;,+@!-._~')})" if url.startswith(("http://", "https://")) else md(caption)
 
 
-def report_text(store: Store, counts: dict, evidence: dict[str, Evidence], identities) -> str:
+def report_text(store: Store, counts: dict, evidence: dict[str, Evidence], identities,
+                metrics: list[dict] | None = None) -> str:
     manifest = store.get("manifest")
     scope = Scope.model_validate(manifest["scope"])
     profile = store.get("scholar") or {}
@@ -154,25 +199,50 @@ def report_text(store: Store, counts: dict, evidence: dict[str, Evidence], ident
         "",
         f"入选 {len(representatives)} 篇代表作，冻结 {len(edges)} 条目标—后续论文关系。"
         f"本轮尝试 {counts['attempted']} 条关系，取得 {counts['pdf_obtained']} 条对应的匹配版全文，定位 "
-        f"{counts['body_located']} 条正文引用并核实 {counts['status']['VERIFIED']} 条分类。"
-        f"其中 {counts['substantive']} 条获得方法采用、方法扩展、明确正面评价或数据集复用的原文支持。",
+        f"{counts['body_located']} 条正文或表格引用并核实 {counts['status']['VERIFIED']} 条分类。"
+        f"其中 {counts['substantive']} 条获得方法采用、扩展、资源复用、明确评价或性能验证的原文支持。",
         "",
         "## 代表作筛选",
         "",
-        "候选依据数据库被引数及年均被引、主页收录、论文类型和开放全文入口排序，并考虑方向覆盖。"
-        "被引数按数据源保留，排序用于分配调研范围。完整取舍见 [代表作候选排序](representative_ranking.json)。",
+        "候选排序结合被引、近期引文趋势、主页归属、论文类型和开放入口，并考虑研究方向覆盖与成熟论文的入选机会。"
+        "排序服务于调查取样。完整取舍见 [代表作候选排序](representative_ranking.json)。",
         "",
     ]
+    if manifest.get("reuse_from"):
+        lines.extend([f"本轮沿用运行 `{manifest['reuse_from']}` 冻结的代表作及候选。"
+                      + ("全文样本沿用原运行，可直接比对。" if manifest.get("same_sample") else
+                         "全文样本依据实时证据覆盖和年份、方向及论文类型重新排序。")
+                      + " [复算候选排序](ranking_recomputed.json)", ""])
     if profile.get("research_interests"):
         lines.extend(["主页列出的研究方向包括 " + "、".join(
             md(value.split(",")[0][:155]) for value in profile["research_interests"][:5]) + "。", ""])
-    for rep, group in zip(representatives, counts["per_work"]):
+    metrics = metrics or impact_metrics(store)
+    for rep, group, impact in zip(representatives, counts["per_work"], metrics):
         lines.extend([
             f"### {md(rep.paper.title)}", "", md(rep.reason), "", md(rep.attribution), "",
             f"共获得 {group['observed_before_sampling']} 条去重候选，抽取 {group['candidates']} 条，尝试 "
-            f"{group['attempted']} 条并取得 {group['pdf_obtained']} 条全文。定位 {group['body_located']} 条正文引用。",
+            f"{group['attempted']} 条并取得 {group['pdf_obtained']} 条全文。定位到正文 {group['prose_located']} 条关系，"
+            f"表格 {group['table_located']} 条关系，二者可重叠。",
             "",
         ])
+        summary = [f"总被引 {impact['total']} 次"] if impact["total"] is not None else []
+        if impact["annualized"] is not None:
+            summary.append(f"年均 {impact['annualized']} 次")
+        if impact["fwci"] is not None:
+            summary.append(f"领域加权引用影响力 {impact['fwci']:.2f}")
+        if impact["normalized_percentile"] is not None:
+            summary.append(f"归一化被引百分位 {impact['normalized_percentile']:.1%}")
+        if summary:
+            lines.extend(["**可量化影响** · " + "，".join(summary) + "。采集时间 "
+                          + (impact["retrieved_at"] or "未从快照检出") + "。 "
+                          + link(impact["source_url"], impact["source"] or "数据源"), ""])
+        if impact["annual_counts"]:
+            annual = "、".join(f"{year} 年 {total}" for year, total in impact["annual_counts"].items())
+            lines.extend([f"来源年度被引次数为 {annual}。运行年份为采集时累计值。", ""])
+        if group["sample_citing_years"]:
+            years = "、".join(f"{year} 年 {count}" for year, count in group["sample_citing_years"].items())
+            lines.extend([f"本次候选的发表年份分布为 {years}。", ""])
+        lines.extend(["**学术传播与同行认可**", ""])
         per_work = [item for item in evidence.values() if item.target.key == rep.paper.key]
         for label in Kind:
             tagged = [item for item in per_work if item.status == Status.VERIFIED and label in item.labels]
@@ -181,14 +251,21 @@ def report_text(store: Store, counts: dict, evidence: dict[str, Evidence], ident
                 lines.append(f"- {label.value} {len(tagged)} 条。{ids}")
         if any(item.status == Status.VERIFIED for item in per_work):
             lines.append("")
-        if not group["substantive"]:
-            lines.extend(["已取得的材料尚无满足本轮证据标准的实质性正向引用。", ""])
-        cases = [item for item in per_work if item.status == Status.VERIFIED and set(item.labels) & SUBSTANTIVE]
+        for genre in ("综述", "技术报告"):
+            mentions = [item for item in per_work if item.excerpts and citing_genre(item) == genre]
+            if mentions:
+                ids = "、".join(f"[{item.evidence_id}](#{item.evidence_id})" for item in mentions)
+                lines.extend([f"已定位 {len(mentions)} 条来自{genre}的引用。{ids}", ""])
+        if not group["recognition"]:
+            lines.extend(["已核查材料尚无满足本轮证据标准的扩展、独立性能验证或明确肯定。", ""])
+        cases = [item for item in per_work if item.status == Status.VERIFIED and
+                 set(item.labels) & (SUBSTANTIVE | {Kind.BASELINE, Kind.NEGATIVE})]
         for item in cases:
-            finding = next(finding for finding in item.findings if finding.label in SUBSTANTIVE)
+            finding = next(finding for finding in item.findings
+                           if finding.label in SUBSTANTIVE | {Kind.BASELINE, Kind.NEGATIVE})
             anchor = next(span for span in item.excerpts if span.span_id == finding.span_id)
             lines.extend([f"- {md(item.citing.title)}。{md(finding.reason)} "
-                          f"PDF 第 {anchor.page} 页，{md(anchor.section)}。"
+                          f"PDF 第 {anchor.page} 页，{md(anchor.table_caption or anchor.section)}。"
                           f" [{item.evidence_id}](#{item.evidence_id})", ""])
     lines.extend(["## 引用作者身份核验", "",
                   f"共登记 {counts['identity_records']} 条论文作者记录，核验 {counts['verified_identity_records']} 条身份，"
@@ -204,21 +281,33 @@ def report_text(store: Store, counts: dict, evidence: dict[str, Evidence], ident
                   "下列记录按目标—后续论文关系编号。PDF 页码从 1 起，归档记录保留版本 URL、SHA-256 和正文锚点。", ""])
     for item in evidence.values():
         lines.extend([f'<a id="{item.evidence_id}"></a>', "", f"### {item.evidence_id} · {md(item.citing.title)}", "",
-                      f"目标论文 {md(item.target.title)}。{item.status.value} · {md('、'.join(item.labels) or item.kind)}。",
+                      f"目标论文 {md(item.target.title)}。{item.status.value} · {md('、'.join(item.labels) or item.kind)}。"
+                      f" 分类来源 {md(item.classifier or '待判定')}。",
                       md(item.reason), ""])
+        if item.reference:
+            lines.extend([f"参考条目第 {item.reference.page} 页，匹配方式为 `{item.reference.method}`。", ""])
         if item.document:
             for finding in item.findings:
                 span = next((entry for entry in item.excerpts if entry.span_id == finding.span_id), None)
                 if span:
                     lines.append(f"> {md(finding.quote)}")
-                    lines.extend(["", f"{md(finding.label)}，PDF 第 {span.page} 页，{md(span.section)}，"
+                    lines.extend(["", f"{md(finding.label)}，PDF 第 {span.page} 页，{md(span.table_caption or span.section)}，"
                                   f"片段 `{span.span_id}`。 {link(item.document.url, '公开 PDF')}", ""])
             if not item.findings and item.excerpts:
                 span = item.excerpts[0]
                 lines.extend([f"> {md(span.quote[:300])}", "",
                               f"待核查片段位于 PDF 第 {span.page} 页，{md(span.section)}。 {link(item.document.url, '公开 PDF')}", ""])
+    ratios = [("候选名额填充率", counts["candidate_fill_rate"]),
+              ("全文获取率（尝试关系）", counts["pdf_coverage_of_attempts"]),
+              ("定位率（已取得全文）", counts["location_rate_of_pdfs"]),
+              ("分类完成率（已定位）", counts["classification_rate_of_located"])]
+    ratio_text = "，".join(f"{name} {value:.1%}" for name, value in ratios if value is not None)
     lines.extend([
         "### 覆盖与误判来源", "",
+        f"- {ratio_text}。台账按目标—后续论文关系统计，候选名额填充率基于本轮样本配额。",
+        f"- 匹配参考条目后未找到引用 {counts['stages']['reference_only']} 条，"
+        f"定位成功但用途未定 {counts['stages']['located_unknown']} 条，"
+        f"参考条目尚未确认 {counts['stages']['reference_unresolved']} 条。",
         f"- 正文未获取 {counts['status']['UNVERIFIABLE']} 条，需人工复核 {counts['status']['NEEDS_REVIEW']} 条，"
         f"抽样后尚未尝试 {counts['candidates'] - counts['attempted']} 条。 [覆盖统计](coverage.json)",
         f"- 每篇候选最多 {scope.candidates_per_work} 条，以被引数、开放入口或方向相关性和固定随机种子 {scope.seed} 抽样。"
@@ -226,13 +315,19 @@ def report_text(store: Store, counts: dict, evidence: dict[str, Evidence], ident
         "- PDF 多栏、断行、同一作者同年发表、组引及缩略题名都可能造成漏定位或错误归属。"
         "缺页或未定位记录保留未知状态。规则判定偏向识别明确句式，可能漏掉跨句、委婉评价与同段多个作用。 [人工复核清单](review_queue.csv)",
         "- 同一后续论文的多处正文证据按关系聚合，各标签可重叠。署名重合或同名未消解的条目应谨慎用于同行认可结论。",
-        ("- 本轮启用了模型，个别调用失败时使用可回查规则。提供的短引须匹配对应 PDF 片段。"
+        ("- 本轮启用了模型。无效、缺失或低置信模型输出保留待复核。短引须匹配对应 PDF 片段。"
          if latest.get("llm_enabled") else "- 本轮无可用的大模型配置，引用语义采用保守规则，含糊语义保持待人工复核。"),
         "- Unpaywall " + ("已按配置启用。" if latest.get("unpaywall_enabled") else "需要联系邮箱，本轮未启用。"),
+        "- 年均被引以发表年至运行年间的自然年数为分母。跨领域或跨年代比较需结合索引范围与归一化口径。 [指标明细](impact_metrics.json)",
         "",
-        "完整来源、补查和停止过程可回查。 [请求索引](raw_sources.jsonl) · [Agent 决策](agent_decisions.jsonl) · [一致性校验](validation.json)",
+        "完整来源、补查和停止过程可回查。 [引用关系与证据探索](explore.html) · [请求索引](raw_sources.jsonl) · [Agent 决策](agent_decisions.jsonl) · [一致性校验](validation.json)",
         "",
     ])
+    if counts["model_request_outcomes"]:
+        outcomes = counts["model_request_outcomes"]
+        lines.extend([f"模型 {md(latest.get('model') or '见运行日志')} 共发出 {sum(outcomes.values())} 次语义请求，"
+                      f"返回可解析 JSON {outcomes.get('parsed', 0)} 次。"
+                      "其余请求结果见 [完整运行日志](events.jsonl)。", ""])
     return "\n".join(lines)
 
 
@@ -267,6 +362,9 @@ def export(store: Store, output: Path) -> None:
     dump(output / "homepage_publications.json", store.get("homepage_publications") or [])
     ranking = store.get("representative_ranking") or []
     dump(output / "representative_ranking.json", ranking)
+    ranking_recomputed = store.get("ranking_recomputed")
+    if ranking_recomputed is not None:
+        dump(output / "ranking_recomputed.json", ranking_recomputed)
     dump(output / "representatives.json", [item.model_dump(mode="json") for item in reps])
     table(output / "representatives.csv", ["title", "year", "doi", "cited_by_count", "count_source", "venue",
                                           "reason", "attribution", "sources"],
@@ -274,7 +372,16 @@ def export(store: Store, output: Path) -> None:
     jsonlines(output / "candidates.jsonl", (dict(evidence_id=edge.evidence_id, **edge.model_dump(mode="json"))
                                           for edge in edges))
     dump(output / "citation_search.json", cohorts)
-    evidence_rows = [item.model_dump(mode="json") for item in evidence.values()]
+    evidence_rows = []
+    for item in evidence.values():
+        row = item.model_dump(mode="json")
+        row["citation_function"] = item.kind.function
+        row["verification_status"] = item.status
+        row["ambiguity"] = item.status == Status.NEEDS_REVIEW
+        for record, finding in zip(row["findings"], item.findings):
+            record.update(citation_function=finding.label.function, evidence_span=finding.quote,
+                          reasoning=finding.reason, ambiguity=False, verification_status=item.status)
+        evidence_rows.append(row)
     dump(output / "evidence.json", evidence_rows)
     jsonlines(output / "evidence.jsonl", evidence_rows)
     rows = []
@@ -288,6 +395,10 @@ def export(store: Store, output: Path) -> None:
                      "quote": finding.quote if finding else primary.quote if primary else "",
                      "context": primary.context if primary else "", "page": primary.page if primary else "",
                      "section": primary.section if primary else "", "anchor": primary.anchor if primary else "",
+                     "location": primary.location if primary else "", "end_page": primary.end_page if primary else "",
+                     "table_caption": primary.table_caption if primary else "",
+                     "reference": item.reference.model_dump(mode="json") if item.reference else None,
+                     "stage": item.stage, "citation_function": item.kind.function,
                      "pdf_source": item.document.source if item.document else "",
                      "pdf_url": item.document.url if item.document else "",
                      "pdf_sha256": item.document.sha256 if item.document else "",
@@ -295,7 +406,8 @@ def export(store: Store, output: Path) -> None:
                      "confidence": item.confidence, "classifier": item.classifier, "author_overlap": item.author_overlap})
     evidence_fields = ["evidence_id", "target", "target_doi", "citing", "doi", "year", "authors", "relations",
                        "quote", "context", "page", "section", "anchor", "pdf_source", "pdf_url", "pdf_sha256",
-                       "kind", "labels", "reason", "status", "confidence", "classifier", "author_overlap"]
+                       "kind", "labels", "reason", "status", "confidence", "classifier", "author_overlap",
+                       "location", "end_page", "table_caption", "reference", "stage", "citation_function"]
     table(output / "evidence.csv", evidence_fields, rows)
     authors = [item.model_dump(mode="json") for item in identities]
     table(output / "identity_evidence.csv", ["evidence_id", "author", "publication_affiliations",
@@ -308,6 +420,10 @@ def export(store: Store, output: Path) -> None:
     queue = [{"evidence_id": item.evidence_id, "subject": item.citing.title, "area": "citation",
               "status": item.status, "reason": item.reason}
              for item in evidence.values() if item.status != Status.VERIFIED]
+    queue.extend({"evidence_id": item.evidence_id, "subject": span.span_id, "area": "citation_span",
+                  "status": Status.NEEDS_REVIEW, "reason": "该片段目前无归属明确的分类。"}
+                 for item in evidence.values() if item.status == Status.VERIFIED
+                 for span in item.excerpts if span.span_id not in {finding.span_id for finding in item.findings})
     queue.extend({"evidence_id": item.evidence_id, "subject": item.author, "area": "identity",
                   "status": item.status, "reason": item.reason} for item in identities if item.status != Status.VERIFIED)
     table(output / "review_queue.csv", ["evidence_id", "subject", "area", "status", "reason"], queue)
@@ -316,6 +432,14 @@ def export(store: Store, output: Path) -> None:
     jsonlines(output / "events.jsonl", events)
     jsonlines(output / "agent_decisions.jsonl", (row for row in events if row["event"] == "decision"))
     sources = [row for row in events if row["event"] == "http"]
+    if manifest.get("reuse_from"):
+        source = Store(store.directory, manifest["reuse_from"])
+        try:
+            sources.extend({**row, "source_run": source.run} for row in source.events("http"))
+        finally:
+            source.close()
+    sources.extend({**row, "source": "已归档 PDF", "result": "reused"}
+                   for row in events if row["event"] == "document_reused")
     jsonlines(output / "raw_sources.jsonl", sources)
     archived = set()
     with gzip.open(output / "raw_metadata.jsonl.gz", "wt", encoding="utf-8") as archive:
@@ -333,15 +457,27 @@ def export(store: Store, output: Path) -> None:
                                      ensure_ascii=False) + "\n")
     counts = statistics(store)
     dump(output / "coverage.json", counts)
-    markdown = report_text(store, counts, evidence, identities)
+    metrics = impact_metrics(store)
+    dump(output / "impact_metrics.json", metrics)
+    comparison = baseline_comparison(store, evidence)
+    if comparison is not None:
+        dump(output / "baseline_comparison.json", comparison)
+    markdown = report_text(store, counts, evidence, identities, metrics)
+    if comparison and comparison["identical_pdf_pairs"]:
+        matched = comparison["matched_pdf_metrics"]
+        markdown += (f"\n在 {comparison['identical_pdf_pairs']} 条 PDF 哈希相同的关系中，"
+                     f"引用定位由 {matched['located']['before']} 条变为 {matched['located']['after']} 条，"
+                     f"核实分类由 {matched['verified']['before']} 条变为 {matched['verified']['after']} 条。"
+                     " [逐关系对照](baseline_comparison.json)\n")
     if (output / "manual_audit.md").is_file():
         markdown += "\n另附 [页面抽查记录](manual_audit.md) 与 [建议修订记录](revisions.jsonl)。\n"
-    checks = validation(store, evidence, markdown)
+    checks = validation(store, evidence, markdown, counts)
     dump(output / "validation.json", checks)
-    (output / "report.md").write_text(markdown, encoding="utf-8")
-    (output / "report.html").write_text(render(markdown), encoding="utf-8")
     if not checks["valid"]:
         raise RuntimeError(f"Evidence validation failed. See {output / 'validation.json'}.")
+    (output / "report.md").write_text(markdown, encoding="utf-8")
+    (output / "report.html").write_text(render(markdown), encoding="utf-8")
+    (output / "explore.html").write_text(render_explorer(reps, edges, evidence, store.run), encoding="utf-8")
 
 
 def preflight(store: Store, scholarly: Scholarly, scope: Scope, output: Path) -> None:

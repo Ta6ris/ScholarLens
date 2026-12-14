@@ -10,7 +10,9 @@ from typer.testing import CliRunner
 from citationscope.analysis import analyze, interpret
 from citationscope.cli import app
 from citationscope.discovery import discover, load_discovery, sample_citations
-from citationscope.fulltext import locate, pdf_blocks
+from citationscope.evidence_validator import validation
+from citationscope.fulltext import pdf_blocks
+from citationscope.locator import locate
 from citationscope.http import Web, public_url
 from citationscope.llm import Model
 from citationscope.models import Author, Citation, Excerpt, Kind, Paper, Scope, Settings, Status, same_paper
@@ -91,8 +93,9 @@ def test_author_year_suffix_and_table_comparison():
 
 def test_model_requires_verbatim_quote(tmp_path):
     store = Store(tmp_path, "mock")
-    response = {"action": "accept", "findings": [{"label": "方法采用", "span_id": "S-1",
-                "quote": "We explicitly adopted the algorithm.", "reason": "明确采用。", "confidence": .95}]}
+    response = {"action": "accept", "findings": [{"citation_function": "METHOD_ADOPTION", "span_id": "S-1",
+                "evidence_span": "We explicitly adopted the algorithm [1].", "reasoning": "明确采用。",
+                "confidence": .95, "ambiguity": False, "verification_status": "VERIFIED"}]}
     transport = httpx.MockTransport(lambda _request: httpx.Response(200, json={
         "choices": [{"message": {"content": json.dumps(response)}}],
     }))
@@ -103,7 +106,7 @@ def test_model_requires_verbatim_quote(tmp_path):
                    anchor="[1]", span_id="S-1")
     findings, source, _ = interpret([span], classifier, edge, False)
     assert (findings, source) == ([], "llm")
-    assert interpret([span.model_copy(update={"quote": response["findings"][0]["quote"]})], classifier, edge, False)[0]
+    assert interpret([span.model_copy(update={"quote": response["findings"][0]["evidence_span"]})], classifier, edge, False)[0]
     store.close()
 
 
@@ -174,6 +177,13 @@ def test_mock_end_to_end_with_fallback_and_resume(tmp_path, monkeypatch):
     assert json.loads((output / "validation.json").read_text(encoding="utf-8"))["valid"]
     assert statistics(store)["substantive"] == 1
     assert re.search(rf'id="{record.evidence_id}"', (output / "report.html").read_text(encoding="utf-8"))
+    assert f'href="#{record.evidence_id}"' in (output / "explore.html").read_text(encoding="utf-8")
+    damaged = record.model_copy(update={"excerpts": [record.excerpts[0].model_copy(update={"page": 800})]})
+    invalid = validation(store, {record.evidence_id: damaged}, (output / "report.md").read_text(encoding="utf-8"),
+                         {**statistics(store), "body_located": 123})
+    assert not invalid["valid"]
+    assert any("页码" in item for item in invalid["errors"])
+    assert any("统计" in item for item in invalid["errors"])
     assert "unit@example.test" not in (output / "raw_sources.jsonl").read_text(encoding="utf-8")
     web.client.close()
     store.close()
@@ -194,4 +204,17 @@ def test_pdf_download_budget_rejects_large_documents(tmp_path):
     assert web.last_error == "body_size_limit"
     assert len(store.events("http")) == 1
     web.client.close()
+    store.close()
+
+
+def test_configured_model_failure_keeps_semantics_unverified(tmp_path):
+    store = Store(tmp_path, "mock-invalid-key")
+    model = Model(Settings(openai_api_key="fake", openai_model="synthetic"), store, 3,
+                  httpx.MockTransport(lambda _request: httpx.Response(401)))
+    edge = Citation(target=Paper(title=TARGET), paper=Paper(title=CITING), relations=["synthetic"])
+    quote = "We explicitly adopted the algorithm [1]."
+    span = Excerpt(quote=quote, context=quote, page=1, section="Methods", anchor="[1]", span_id="S-1")
+    assert interpret([span], model, edge, False)[0:2] == ([], "llm")
+    assert interpret([span], model, edge, True)[0:2] == ([], "llm")
+    assert model.calls == 1
     store.close()

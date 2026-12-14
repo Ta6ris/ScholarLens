@@ -48,6 +48,15 @@ class Store:
             self.db.execute("INSERT OR REPLACE INTO state VALUES (?, ?, ?)",
                             (self.run, key, json.dumps(payload, ensure_ascii=False)))
 
+    def discovery_snapshot(self, source: Store) -> None:
+        with self.db:
+            self.db.execute("""
+                INSERT OR IGNORE INTO state (run, key, payload)
+                SELECT ?, key, payload FROM state WHERE run=? AND
+                (key IN ('scholar','homepage_publications','representative_ranking','representatives')
+                 OR key LIKE 'candidate:%')
+            """, (self.run, source.run))
+
     def blob(self, content: bytes) -> tuple[str, Path]:
         digest = hashlib.sha256(content).hexdigest()
         relative = Path("blobs") / digest[:2] / digest

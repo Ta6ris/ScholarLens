@@ -1,0 +1,183 @@
+{
+  "candidates": 45,
+  "scheduled": 20,
+  "attempted": 20,
+  "pdf_obtained": 20,
+  "body_located": 19,
+  "prose_located": 15,
+  "table_located": 5,
+  "stages": {
+    "fulltext_unavailable": 0,
+    "reference_unresolved": 1,
+    "reference_only": 0,
+    "located_unknown": 9,
+    "classified": 10
+  },
+  "status": {
+    "VERIFIED": 10,
+    "NEEDS_REVIEW": 10,
+    "UNVERIFIABLE": 0
+  },
+  "verified_labels": {
+    "基线比较": 6,
+    "背景引用": 4
+  },
+  "classification_sources": {
+    "rules": 10
+  },
+  "sample_citing_years": {
+    "2013": 2,
+    "2014": 1,
+    "2015": 1,
+    "2016": 4,
+    "2017": 2,
+    "2018": 1,
+    "2019": 2,
+    "2020": 1,
+    "2022": 1,
+    "2025": 21,
+    "2026": 9
+  },
+  "substantive": 0,
+  "recognition": 0,
+  "pdf_coverage_of_candidates": 0.4444444444444444,
+  "pdf_coverage_of_attempts": 1.0,
+  "candidate_fill_rate": 1.0,
+  "location_rate_of_pdfs": 0.95,
+  "classification_rate_of_located": 0.5263157894736842,
+  "model_request_outcomes": {},
+  "identity_records": 352,
+  "verified_identity_records": 325,
+  "verified_public_role_records": 3,
+  "decisions": 14,
+  "distinct_pdf_hashes": 20,
+  "per_work": [
+    {
+      "title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+      "doi": "10.18653/v1/2025.acl-long.313",
+      "observed_before_sampling": 19,
+      "source_counts": {
+        "OpenAlex": 19,
+        "Semantic Scholar": 0
+      },
+      "candidates": 15,
+      "scheduled": 7,
+      "attempted": 7,
+      "pdf_obtained": 7,
+      "body_located": 7,
+      "prose_located": 3,
+      "table_located": 5,
+      "stages": {
+        "fulltext_unavailable": 0,
+        "reference_unresolved": 0,
+        "reference_only": 0,
+        "located_unknown": 1,
+        "classified": 6
+      },
+      "status": {
+        "VERIFIED": 6,
+        "NEEDS_REVIEW": 1,
+        "UNVERIFIABLE": 0
+      },
+      "verified_labels": {
+        "基线比较": 6
+      },
+      "classification_sources": {
+        "rules": 6
+      },
+      "sample_citing_years": {
+        "2025": 10,
+        "2026": 5
+      },
+      "substantive": 0,
+      "recognition": 0
+    },
+    {
+      "title": "Developing ChemDFM as a large language foundation model for chemistry",
+      "doi": "10.1016/j.xcrp.2025.102523",
+      "observed_before_sampling": 19,
+      "source_counts": {
+        "OpenAlex": 19,
+        "Semantic Scholar": 0
+      },
+      "candidates": 15,
+      "scheduled": 7,
+      "attempted": 7,
+      "pdf_obtained": 7,
+      "body_located": 6,
+      "prose_located": 6,
+      "table_located": 0,
+      "stages": {
+        "fulltext_unavailable": 0,
+        "reference_unresolved": 1,
+        "reference_only": 0,
+        "located_unknown": 5,
+        "classified": 1
+      },
+      "status": {
+        "VERIFIED": 1,
+        "NEEDS_REVIEW": 6,
+        "UNVERIFIABLE": 0
+      },
+      "verified_labels": {
+        "背景引用": 1
+      },
+      "classification_sources": {
+        "rules": 1
+      },
+      "sample_citing_years": {
+        "2025": 11,
+        "2026": 4
+      },
+      "substantive": 0,
+      "recognition": 0
+    },
+    {
+      "title": "The Hidden Information State model: A practical framework for POMDP-based spoken dialogue management",
+      "doi": "10.1016/j.csl.2009.04.001",
+      "observed_before_sampling": 19,
+      "source_counts": {
+        "OpenAlex": 19,
+        "Semantic Scholar": 0
+      },
+      "candidates": 15,
+      "scheduled": 6,
+      "attempted": 6,
+      "pdf_obtained": 6,
+      "body_located": 6,
+      "prose_located": 6,
+      "table_located": 0,
+      "stages": {
+        "fulltext_unavailable": 0,
+        "reference_unresolved": 0,
+        "reference_only": 0,
+        "located_unknown": 3,
+        "classified": 3
+      },
+      "status": {
+        "VERIFIED": 3,
+        "NEEDS_REVIEW": 3,
+        "UNVERIFIABLE": 0
+      },
+      "verified_labels": {
+        "背景引用": 3
+      },
+      "classification_sources": {
+        "rules": 3
+      },
+      "sample_citing_years": {
+        "2013": 2,
+        "2014": 1,
+        "2015": 1,
+        "2016": 4,
+        "2017": 2,
+        "2018": 1,
+        "2019": 2,
+        "2020": 1,
+        "2022": 1
+      },
+      "substantive": 0,
+      "recognition": 0
+    }
+  ]
+}

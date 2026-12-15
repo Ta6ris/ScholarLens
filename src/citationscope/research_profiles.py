@@ -52,9 +52,8 @@ class ResearchProfiles:
         if saved is not None:
             return saved
         people, teams, priorities = [], [], {}
-        for edge in edges:
-            if not self.source:
-                identity.load_graph_profiles(edge)
+        if not self.source:
+            identity.load_authors([author for edge in edges for author in edge.paper.authors])
         for hint in hints.get("people", []):
             urls = hint.get("sources") or []
             matching = [(edge, position, author) for edge in edges
@@ -85,6 +84,9 @@ class ResearchProfiles:
                 graph = identity.directory.get(author.openalex_id.rsplit("/", 1)[-1], {})
                 if not graph and self.source and author.openalex_id:
                     graph = self.source.get(f"identity_graph:{author.openalex_id.rsplit('/', 1)[-1]}") or {}
+                from .scholarly import person_matches
+                if graph and not person_matches(graph.get("display_name",""),author.name):
+                    graph = {}
                 affiliations = list(dict.fromkeys(author.affiliations + institutions(graph)))
                 affiliation_match = overlapping(affiliations, hint.get("affiliations", []))
                 status = (Status.VERIFIED if affiliation_match and claims
@@ -92,7 +94,9 @@ class ResearchProfiles:
                 # A second same-name index identity needs independent corroboration.
                 competing = {row.openalex_id for _, _, row in matching if row.openalex_id}
                 expected = hint.get("openalex_id")
-                if (expected and author.openalex_id != expected) or (not expected and len(competing) > 1):
+                conflict = (author.orcid and graph.get("orcid") and
+                            author.orcid.rstrip("/").split("/")[-1] != graph["orcid"].rstrip("/").split("/")[-1])
+                if conflict or (expected and author.openalex_id != expected) or (not expected and len(competing) > 1):
                     status = Status.NEEDS_REVIEW
                 entry = {"person_id": person_key(author), "name": author.name,
                          "identifiers": {key: getattr(author, key) for key in ("orcid", "openalex_id", "semantic_id") if getattr(author, key)},

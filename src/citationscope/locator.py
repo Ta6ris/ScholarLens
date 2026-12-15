@@ -152,6 +152,8 @@ def title_overlap(title: str, entry: str) -> float:
 
 def model_alias(target: Paper) -> str:
     prefix = target.title.split(":", 1)[0].split()
+    if ":" in target.title and len(prefix)==1 and re.fullmatch(r"[A-Z][a-z]{2,}[A-Z][a-z]+[A-Za-z0-9]*", prefix[0]):
+        return prefix[0]
     for token in prefix[:5]:
         if re.fullmatch(r"(?:[A-Z]{2,}[a-z]{2,}[A-Za-z0-9]*|[A-Z][a-z]{2,}[A-Z]{2,}[A-Za-z0-9]*|[A-Z][A-Za-z0-9]+-[A-Z][A-Za-z0-9]+)", token):
             return token
@@ -166,9 +168,37 @@ def number_in(marker: str, target: int) -> bool:
     return False
 
 
+def numeric_setting(text: str, marker: str) -> bool:
+    # Time ranges and architecture vectors are not bibliography indices.
+    numbers = re.findall(r"\d+", marker)
+    return bool(NUMERIC.fullmatch(marker) and (
+        (len(numbers) >= 3 and len(set(numbers)) < len(numbers))
+        or re.search(re.escape(marker) + r"\s*(?:min(?:utes?)?|seconds?|ms|hours?|Hz|kHz|layers?|°C)\b", text, re.I)))
+
+
+def named_usage(text: str, target: Paper) -> str:
+    """Isolate a direct named action when a separate dataset citation follows."""
+    alias = model_alias(target)
+    if not alias:
+        return ""
+    # Another object can carry its own citation in a separate predicate.
+    action = re.match(
+        rf"^(?:We|Our (?:model|system)) (?:employ|use|utilize|adopt|leverage|extend|build on)s? "
+        rf"{re.escape(alias)}\s*(?:\[\d+\]|\([^();]{{1,60}}(?:19|20)\d{{2}}[a-z]?\))"
+        rf"(?: to [^()[\];]{{3,120}}?)?(?=,? (?:and|while) (?:we )?(?:evaluat|test|train|use|compare))",text)
+    if action and not grouped(action[0]):
+        return action[0]
+    direct = re.match(
+        rf"^We (?:employ|use|utilize|adopt|leverage) {re.escape(alias)} "
+        rf"\([^();]{{1,60}}(?:19|20)\d{{2}}[a-z]?\) to [^()[\];]{{8,160}}?"
+        rf"(?= \([A-Z][^()]*?(?:19|20)\d{{2}}[a-z]?\))", text)
+    return direct[0] if direct and not grouped(direct[0]) else ""
+
+
 def markers(text: str, reference: ReferenceMatch, target: Paper, *, relaxed: bool) -> list[str]:
     found = [match[0] for match in NUMERIC.finditer(text)
-             if reference.number is not None and number_in(match[0], reference.number)]
+             if reference.number is not None and number_in(match[0], reference.number)
+             and not numeric_setting(text, match[0])]
     if reference.author_key and reference.year_key:
         pattern = (rf"\b{re.escape(reference.author_key)}(?:\s+et\s+al\.?|\s+(?:and|&)\s+{NAME})?"
                    rf"(?:\s*,\s*|\s*\(\s*|\s+){reference.year_key}\b\)?")
@@ -295,7 +325,7 @@ def locate_detail(blocks: list[Block], target: Paper, *, expanded=False, relaxed
             if len(sentence) <= 1800:
                 add(sentence, context[:6000], anchors, supporting, "body")
             if expanded and grouped(sentence):
-                for clause in independent_clauses(sentence):
+                for clause in [*independent_clauses(sentence), named_usage(sentence, target)]:
                     direct = markers(clause, reference, target, relaxed=False)
                     if direct and len(clause) <= 300 and not grouped(clause):
                         add(clause, context[:6000], direct, supporting, "body")

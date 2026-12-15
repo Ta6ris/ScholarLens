@@ -58,7 +58,7 @@ def collect_high_value(evidence: dict[str, Evidence], profiles: list[dict]) -> l
             finding_ids = sorted({finding.finding_id for finding in findings})
             basis_id = f"{item.evidence_id}-{finding_ids[0]}"
             case = HighValueEvidence(
-                case_id=f"B-{basis_id}", evidence_id=item.evidence_id,
+                author_overlap=item.author_overlap, case_id=f"B-{basis_id}", evidence_id=item.evidence_id,
                 target_paper_id=item.target.key, citing_paper_id=item.citing.key,
                 evidence_type=EvidenceType.SUBSTANTIVE,
                 impact_types=sorted({finding.label.function for finding in findings}),
@@ -70,10 +70,10 @@ def collect_high_value(evidence: dict[str, Evidence], profiles: list[dict]) -> l
                 citing_action=" / ".join(dict.fromkeys(finding.citing_action for finding in findings)),
                 attribution_reason=" ".join(dict.fromkeys(finding.reason for finding in findings)),
                 confidence=min(finding.confidence for finding in findings), verification_status=Status.VERIFIED,
-                limitations=list(dict.fromkeys(finding.limitations for finding in findings if finding.limitations)),
+                limitations=list(dict.fromkeys(finding.limitations for finding in findings if finding.limitations)) + ([item.author_overlap] if item.author_overlap and item.author_overlap!="未发现作者重合线索" else []),
             )
             cases.append(case)
-            if identities:
+            if identities and item.author_overlap in {"", "未发现作者重合线索"}:
                 cases.append(case.model_copy(update={
                     "case_id": f"A-{basis_id}",
                     "evidence_type": EvidenceType.DISTINGUISHED,

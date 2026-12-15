@@ -238,19 +238,19 @@ class Scholarly:
         return (confirmed[0]["id"] if confirmed else ""), matches
 
     def oa_pages(self, filter_value: str, *, maximum: int, sort: str) -> list[Paper]:
-        collection, cursor = [], "*"
-        while cursor and len(collection) < maximum:
-            result = self.oa("/works", filter=filter_value, sort=sort, cursor=cursor,
-                             per_page=min(maximum - len(collection), 50))
+        collection, page = [], 1
+        while len(collection) < maximum:
+            pagination = {"page": page} if maximum > 50 else {"cursor": "*"}
+            result = self.oa("/works", filter=filter_value, sort=sort, **pagination,
+                             per_page=min(maximum, 50))
             if not result or not result.get("results"):
                 break
             collection.extend(open_alex_paper(work).model_copy(update={"metrics_retrieved_at": self.web.last_fetched_at})
                               for work in result["results"])
-            next_cursor = (result.get("meta") or {}).get("next_cursor")
-            if next_cursor == cursor:
+            if len(result["results"]) < min(maximum, 50):
                 break
-            cursor = next_cursor
-        return [paper for paper in collection if paper.title]
+            page += 1
+        return [paper for paper in collection[:maximum] if paper.title]
 
     def target_works(self, scope: Scope, home_papers: list[Paper], identifier: str) -> list[tuple[Paper, str]]:
         results: list[tuple[Paper, str]] = []

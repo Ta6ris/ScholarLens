@@ -9,7 +9,7 @@
 ```powershell
 py -3.13 -m venv .venv
 .venv/Scripts/Activate.ps1
-python -m pip install -e ".[test]"
+python -m pip install -e ".[test,web]"
 Copy-Item .env.example .env
 python -m pytest -q
 ```
@@ -19,6 +19,26 @@ python -m pytest -q
 在 `.env` 中填写 `OPENAI_API_KEY`、`OPENAI_BASE_URL` 和 `OPENAI_MODEL` 可启用 OpenAI-compatible Chat Completions。OpenAlex 和 Semantic Scholar 的 API Key 可选。`SCHOLARLY_EMAIL` 用于 Unpaywall 及 Crossref 的联系邮箱参数。配置项的样例见 [.env.example](.env.example)。
 
 使用上海交大模型网关时，按 `API.md` 填写环境变量，并设置 `OPENAI_REQUESTS_PER_MINUTE=10`。模型网络请求与学术站点请求独立。`--cache-only` 将学术数据和全文限定为本地缓存，模型仍按配置调用。`API.md` 和 `.env` 已设置为本地忽略文件。
+
+## 本地工作台与完整实验
+
+在项目根目录启动 `python -m citationscope.console`，打开 [ScholarLens](http://127.0.0.1:8765/)。已有输出可直接浏览。完整 PDF 预览依赖本机 data 目录中的对应缓存，只带 outputs 时仍可查阅短引和原始链接。网站只监听本机，支持启动、暂停、继续由网站创建的任务。暂停会中止当前进程，恢复从已保存的关系继续，尚未归档的网络请求可能重发。命令行任务仅展示进度。
+
+`configs/quick.json`、`standard.json`、`deep.json` 分别控制试查、候选、全文和请求预算。配置示例为 `OPENAI_MODEL=qwen4-max`、`DISABLE_THINKING=true` 和 `OPENAI_REQUESTS_PER_MINUTE=20`，密钥和兼容接口地址只在本机配置。限速和预算按进程计算，依次执行以下命令可避免多进程叠加。模型会接收公开论文元数据和原文片段，完整实验会产生 API 费用。
+
+```powershell
+python -m citationscope.cli --config configs/deep.json --run-id kaiyu-study run
+python -m citationscope.recovery kaiyu-study --retry
+python -m citationscope.suite kaiyu-study
+python -m citationscope.console
+```
+
+- 重复相同的 run 命令可续跑。新学者请更换运行编号，并在配置中指定自己的身份来源。内置公开身份线索和部分资源入口针对俞凯。
+- 深度配置从学术综合分、总被引、成熟作品与主页匹配三个排序中交替取 20 篇，每篇最多试查 8 条。试查使用语义判断，技术词为后备线索。正式调查选 5 篇，每篇最多 50 条，预先冻结核查顺序，最多核查 250 篇不同全文。评测隔离所有试查论文，正式调查保留试查线索并重新核验。历史输出保留当时配置和调度结果。
+- 补证只针对当前引用与目标论文。核对 DOI、arXiv 编号、年份和引用动作，逐批扩读上下文。gap_plans.jsonl 记录补证动作，evidence_gaps.json 区分未取得全文、未匹配参考文献、未定位正文和用途不明。重要引用者与目标作者有重合或同名待确认时，只保留方法和评价证据。
+- 用新的运行编号执行新调查，避免沿用历史检查点。recovery 保留样本，补查缺失全文并复核可疑定位。省略 --retry 时仅使用已有文献缓存，模型仍可联网。
+- suite 运行选文留出对照、归档语义消融、固定已定位样本的 B0–B4 配对复核与故障测试。配对复核使用同一模型逐步加入上下文、贡献、版本补证和隐藏首轮标签的复核，输出合格率不代表正确率。--summarize 仅汇总已有结果，本地提供 tests/test_harness.py 时另执行故障测试。
+- 开源与产业页区分平台计数、模型卡声明和公开服务。缺失数据不作零分处理，项目标签、托管服务不能证明实际用户数或部署规模。平台关联与下游证据分别在 ecosystem.json 和 adoption.json。
 
 ## 运行
 

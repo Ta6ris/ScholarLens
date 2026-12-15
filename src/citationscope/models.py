@@ -48,6 +48,9 @@ class Settings(BaseSettings):
     openalex_api_key: SecretStr | None = None
     semantic_scholar_api_key: SecretStr | None = None
     scholarly_email: str = ""
+    model_timeout: int = Field(default=120, ge=5, le=300)
+    model_retries: int = Field(default=2, ge=0, le=5)
+    disable_thinking: bool = False
 
     @property
     def llm_enabled(self) -> bool:
@@ -65,12 +68,14 @@ class Scope(BaseModel):
     from_year: int = Field(default=2005, ge=1800, le=2100)
     to_year: int = Field(default_factory=lambda: date.today().year, ge=1800, le=2100)
     focus: str = ""
-    representatives: int = Field(default=3, ge=1, le=3)
-    candidates_per_work: int = Field(default=15, ge=1, le=15)
-    fulltext_limit: int = Field(default=20, ge=1, le=20)
-    http_budget: int = Field(default=380, ge=1, le=1000)
-    llm_budget: int = Field(default=45, ge=0, le=300)
-    metadata_pool: int = Field(default=35, ge=3, le=75)
+    representatives: int = Field(default=3, ge=1, le=10)
+    candidates_per_work: int = Field(default=15, ge=1, le=100)
+    fulltext_limit: int = Field(default=20, ge=1, le=250)
+    pilot_works: int = Field(default=0, ge=0, le=20)
+    pilot_size: int = Field(default=4, ge=1, le=8)
+    http_budget: int = Field(default=380, ge=1, le=5000)
+    llm_budget: int = Field(default=45, ge=0, le=5000)
+    metadata_pool: int = Field(default=35, ge=3, le=250)
     author_followups: int = Field(default=18, ge=0, le=50)
     seed: int = 42
     representative_overrides: dict[str, str] = Field(default_factory=dict)
@@ -225,6 +230,7 @@ class EvidenceType(StrEnum):
 
 
 class HighValueEvidence(BaseModel):
+    author_overlap: str = ""
     case_id: str
     evidence_id: str
     target_paper_id: str

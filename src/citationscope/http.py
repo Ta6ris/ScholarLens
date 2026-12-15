@@ -43,6 +43,7 @@ class Web:
         self.last_error = ""
         self.cache_only = cache_only
         self.last_fetched_at = ""
+        self.transfer_timeout = TRANSFER_TIMEOUT
 
     @staticmethod
     def supported(url: str) -> bool:
@@ -71,6 +72,13 @@ class Web:
                                            "fetched_at": cached["fetched_at"]})
                 return Download(data, cached["final_url"], cached["body"], path.name)
 
+        if pdf and not self.cache_only:
+            # Do not restart a transfer that just timed out in a prefetch worker.
+            failure = self.store.get("transfer_failure:" + key)
+            if failure and time.time() - failure["at"] < 1800:
+                self.last_error = failure["error"]
+                self.store.event("http", {"source": source, "url": shown, "result": "failed_link_cooldown"})
+                return None
         if self.cache_only:
             self.last_error = "not_in_cache"
             self.store.event("http", {"source": source, "url": shown, "result": self.last_error})
@@ -102,7 +110,7 @@ class Web:
                     if length.isdigit() and int(length) > limit:
                         raise ValueError("body_size_limit")
                     for chunk in response.iter_bytes(64 * 1024):
-                        if time.monotonic() - started > TRANSFER_TIMEOUT:
+                        if time.monotonic() - started > self.transfer_timeout:
                             raise ValueError("body_transfer_timeout")
                         body.extend(chunk)
                         if len(body) > limit:
@@ -128,6 +136,9 @@ class Web:
             except (httpx.HTTPError, ValueError) as error:
                 self.last_error = str(error) if isinstance(error, ValueError) else type(error).__name__
                 self.store.event("http", {**record, "result": self.last_error})
+                if pdf and self.last_error in {"body_transfer_timeout", "body_size_limit", "ReadTimeout"}:
+                    self.store.put("transfer_failure:" + key, {"at": time.time(), "error": self.last_error})
+                    break
                 if isinstance(error, ValueError):
                     break
             else:

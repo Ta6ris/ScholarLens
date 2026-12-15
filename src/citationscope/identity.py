@@ -32,6 +32,9 @@ class Identities:
 
     def load_graph_profiles(self, evidence: Evidence | Citation) -> None:
         authors = evidence.citing.authors if isinstance(evidence, Evidence) else evidence.paper.authors
+        self.load_authors(authors)
+
+    def load_authors(self, authors):
         identifiers = sorted({
             author.openalex_id.rsplit("/", 1)[-1] for author in authors
             if author.openalex_id and author.openalex_id.rsplit("/", 1)[-1] not in self.directory

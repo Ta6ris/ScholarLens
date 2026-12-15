@@ -80,7 +80,7 @@ def representative_shortlist(works: list[tuple[Paper, str]], scope: Scope) -> li
     return sorted(rows, key=lambda row: (row["score"], row["paper"]["cited_by_count"] or 0, row["key"]), reverse=True)
 
 
-def select_representatives(works: list[tuple[Paper, str]], scope: Scope, model: Model) -> tuple[list[Representative], list[dict]]:
+def select_representatives(works: list[tuple[Paper, str]], scope: Scope, model: Model, scholarly=None) -> tuple[list[Representative], list[dict]]:
     ranked = representative_shortlist(works, scope)
     exclusions = set(scope.representative_exclusions)
     eligible = [row for row in ranked if not exclusions.intersection(
@@ -94,7 +94,7 @@ def select_representatives(works: list[tuple[Paper, str]], scope: Scope, model: 
                         "citations": row["paper"]["cited_by_count"], "source": row["paper"]["count_source"],
                         "topic": row["domain"], "homepage": row["homepage_match"], "public": row["public_link_signal"],
                         "priority_score": row["score"], "abstract": row["contribution_input"]} for row in explored],
-    }) if explored else None
+    }) if explored and not scope.pilot_works else None
     proposed = (result or {}).get("selected")
     llm_reasons = {}
     if isinstance(proposed, list) and len(proposed) == min(scope.representatives, len(explored)):
@@ -102,7 +102,10 @@ def select_representatives(works: list[tuple[Paper, str]], scope: Scope, model: 
             if (isinstance(row, dict) and isinstance(row.get("key"), str) and row["key"] in by_key
                     and isinstance(row.get("reason"), str) and row["reason"].strip()):
                 llm_reasons[row["key"]] = row["reason"].strip()[:300]
-    if len(llm_reasons) == min(scope.representatives, len(explored)) and llm_reasons:
+    if scope.pilot_works and scholarly:
+        from .pilot import trial
+        selected = trial(eligible, scope, scholarly, model)
+    elif len(llm_reasons) == min(scope.representatives, len(explored)) and llm_reasons:
         selected = [by_key[key] for key in llm_reasons]
     else:
         llm_reasons.clear()
@@ -133,7 +136,9 @@ def select_representatives(works: list[tuple[Paper, str]], scope: Scope, model: 
             reason += "已有公开全文入口线索。"
         if row["survey_title"]:
             reason += "题名标明综述，保留以覆盖研究方向。"
-        if row["key"] in llm_reasons:
+        if "investigation" in row:
+            reason += f"试调查综合分 {row['investigation']:.3f}，关联资源 {len(row['resources'])} 项，评测隔离 {row['held_out']} 条试查关系。"
+        elif row["key"] in llm_reasons:
             reason += f"模型排序说明为「{llm_reasons[row['key']]}」。"
         else:
             reason += "按候选优先级与研究方向覆盖逐篇选取。"
@@ -165,7 +170,7 @@ def author_overlap(first: Paper, second: Paper) -> str:
     return "存在同名作者，待核验" if matches else "未发现作者重合线索"
 
 
-def sample_citations(target: Paper, pool: list[tuple[Paper, list[str]]], scope: Scope) -> list[Citation]:
+def sample_citations(target: Paper, pool: list[tuple[Paper, list[str]]], scope: Scope, *, leads=None) -> list[Citation]:
     budget = scope.candidates_per_work
     remaining = list(pool)
     output = []
@@ -176,6 +181,18 @@ def sample_citations(target: Paper, pool: list[tuple[Paper, list[str]]], scope: 
                                    author_overlap=author_overlap(target, paper)))
             remaining.remove((paper, relations))
 
+    if scope.pilot_works:
+        from .locator import model_alias
+        alias = model_alias(target) or target.title.split(":")[0]
+        def signal(row):
+            paper = row[0]
+            return (paper.key in (leads or set()), alias.casefold() in (paper.title+" "+paper.abstract).casefold(),
+                    author_overlap(target,paper)!="标识符确认作者重合", bool(paper.arxiv_id or paper.pdf_links),
+                    paper.cited_by_count or 0)
+        ordered = sorted(remaining,key=signal,reverse=True)
+        for row in ordered[:budget]:
+            take([row],1,"试查行为线索" if row[0].key in (leads or set()) else "名称、作者与全文线索")
+        return output
     sorted_count = sorted(remaining, key=lambda row: (row[0].cited_by_count or -1, row[0].key), reverse=True)
     take(sorted_count, min(len(remaining), max(1, budget * 4 // 10)), "高被引候选")
     sorted_access = sorted(remaining, key=lambda row: (
@@ -206,7 +223,7 @@ def discover(store: Store, scholarly: Scholarly, model: Model, scope: Scope) -> 
                 result=f"主页识别到 {len(home_works)} 条作品记录。", decision="仅按可追溯主页条目归属论文。",
             ))
         works = scholarly.target_works(scope, home_works, identifier)
-        representatives, ranking = select_representatives(works, scope, model)
+        representatives, ranking = select_representatives(works, scope, model, scholarly)
         store.put("representative_ranking", ranking)
         store.put("representatives", [item.model_dump(mode="json") for item in representatives])
         store.event("selection", {"representatives": len(representatives), "scored_candidates": len(ranking)})

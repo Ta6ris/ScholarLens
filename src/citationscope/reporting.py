@@ -439,6 +439,13 @@ a{color:#175374}code{overflow-wrap:anywhere}li{margin:.35rem 0}
 
 
 def export(store: Store, output: Path) -> None:
+    # Pin reads to a single WAL snapshot while another process is saving evidence.
+    with store.db:
+        store.db.execute("BEGIN")
+        _export_snapshot(store, output)
+
+
+def _export_snapshot(store: Store, output: Path) -> None:
     output.mkdir(parents=True, exist_ok=True)
     reps, cohorts, edges = load_discovery(store)
     evidence, identities = store.read_evidence()
@@ -451,6 +458,12 @@ def export(store: Store, output: Path) -> None:
     dump(output / "homepage_publications.json", store.get("homepage_publications") or [])
     ranking = store.get("representative_ranking") or []
     dump(output / "representative_ranking.json", ranking)
+    if any("probes" in row for row in ranking):
+        dump(output / "ecosystem.json", [dict(target=row["paper"]["title"], selected=row["selected"], **asset)
+                                         for row in ranking for asset in row.get("resources", [])])
+        dump(output / "pilot.json", [{key: row.get(key) for key in (
+            "axes", "key", "score", "investigation", "multidimensional", "signals", "probes", "selected", "held_out"
+        )} for row in ranking if "probes" in row])
     ranking_recomputed = store.get("ranking_recomputed")
     if ranking_recomputed is not None:
         dump(output / "ranking_recomputed.json", ranking_recomputed)
@@ -529,6 +542,7 @@ def export(store: Store, output: Path) -> None:
     dump(output / "candidate_author_index.json", research.get("authors", []))
     dump(output / "candidate_priorities.json", store.get("initial_candidate_priorities") or research.get("priorities", {}))
     dump(output / "representative_contributions.json", store.get("contribution_sources") or {})
+    jsonlines(output / "attribution_checks.jsonl", (event for event in events if event["event"] == "attribution_check"))
     jsonlines(output / "model_validation.jsonl", (event for event in events if event["event"] == "model_validation"))
     if manifest.get("reuse_from") == "kaiyu-release":
         from .model_audit import audit_history
@@ -567,6 +581,13 @@ def export(store: Store, output: Path) -> None:
                                      ensure_ascii=False) + "\n")
     counts = statistics(store, cases)
     dump(output / "coverage.json", counts)
+    dump(output / "evidence_gaps.json", [
+        dict(evidence_id=e.evidence_id, stage=e.stage, reason=e.reason, overlap=e.author_overlap,
+             missing={"fulltext_unavailable":"公开全文", "reference_unresolved":"参考条目匹配",
+                      "reference_only":"正文锚点", "located_unknown":"用途归属"}.get(e.stage,""),
+             unclassified=[s.span_id for s in e.excerpts if not any(f.span_id==s.span_id for f in e.findings)])
+        for e in evidence.values()])
+    jsonlines(output / "gap_plans.jsonl", (e for e in events if e["event"] in {"gap_plan","gap_tool"}))
     metrics = impact_metrics(store)
     dump(output / "impact_metrics.json", metrics)
     comparison = baseline_comparison(store, evidence)

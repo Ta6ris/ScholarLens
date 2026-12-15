@@ -1,0 +1,15 @@
+{
+  "scholar": "Kai Yu",
+  "scholar_zh": "俞凯",
+  "institution": "Shanghai Jiao Tong University",
+  "homepage": "https://x-lance.sjtu.edu.cn/~kaiyu/",
+  "representatives": 4,
+  "candidates_per_work": 30,
+  "fulltext_limit": 40,
+  "pilot_works": 8,
+  "pilot_size": 3,
+  "http_budget": 1300,
+  "llm_budget": 110,
+  "metadata_pool": 100,
+  "seed": 42
+}

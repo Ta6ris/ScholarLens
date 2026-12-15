@@ -1,6 +1,8 @@
 from __future__ import annotations
 
+from .gaps import packet
 import json
+import os
 import re
 from enum import StrEnum
 from pathlib import Path
@@ -160,13 +162,15 @@ def context_sections(blocks, spans: list[Excerpt], edge: Citation, *, broader=Fa
     choices = []
     for block in blocks:
         in_section = block.section in sections
-        if block.reference or block.number in span_blocks or not (in_section or METHOD.search(block.section)):
+        if block.reference or block.number in span_blocks or not (broader or in_section or METHOD.search(block.section)):
             continue
         paragraph = clean(block.text)
         if len(paragraph) < 65:
             continue
         named = bool(alias and re.search(rf"(?<![\w-]){re.escape(alias)}(?![\w-])", paragraph, re.I))
         nearby = any(abs(block.number - number) <= 4 for number in span_blocks)
+        if broader and not (in_section or named or METHOD.search(block.section)):
+            continue
         if not broader and not (in_section and nearby):
             continue
         score = 4 * named + 2 * in_section + 2 * nearby + bool(TECHNICAL.search(paragraph))
@@ -177,7 +181,7 @@ def context_sections(blocks, spans: list[Excerpt], edge: Citation, *, broader=Fa
 
 
 def interpret(spans: list[Excerpt], model: Model, edge: Citation, expanded: bool,
-              *, contribution: str = "", related: list[dict] | None = None) -> tuple[list[Finding], str, str]:
+              *, contribution: str = "", related: list[dict] | None = None, feedback: str = "", evidence=None) -> tuple[list[Finding], str, str]:
     if not model.settings.llm_enabled:
         return rule_findings(spans, edge, contribution), "rules", ""
     by_function = {kind.function: kind for kind in Kind}
@@ -190,7 +194,7 @@ def interpret(spans: list[Excerpt], model: Model, edge: Citation, expanded: bool
             "target": edge.target.model_dump(mode="json", include={"title", "year", "doi", "arxiv_id"}),
             "citing": edge.paper.model_dump(mode="json", include={"title", "year", "doi"}),
             "target_contribution": contribution[:2200], "expanded": expanded,
-            "related_sections": related or [],
+            **({"investigation": evidence} if evidence else {}), "related_sections": related or [], "verification_feedback": feedback,
             "excerpts": [span.model_dump(mode="json", exclude={"block", "blocks"}) for span in batch],
         })
         checks = []
@@ -231,7 +235,7 @@ def interpret(spans: list[Excerpt], model: Model, edge: Citation, expanded: bool
             checks.append({"span_id": item.span_id, "kind": item.citation_function,
                            "result": "rejected" if failures else "accepted", "reasons": failures})
             if failures:
-                gaps.append("存在歧义，或模型短引未满足原文和归属校验。")
+                gaps.append(f"{item.span_id} 校验未通过：{', '.join(failures)}。")
                 continue
             accepted.append(Finding(label=kind, span_id=item.span_id, quote=item.evidence_span,
                                     reason=item.reasoning, confidence=item.confidence, source="llm",
@@ -261,6 +265,7 @@ def inspect(edge: Citation, scholarly: Scholarly, model: Model, previous: Eviden
                                 result=result, decision=outcome, evidence_ids=[edge.evidence_id]))
 
     while state != State.STOP:
+        store.event("task_state", {"evidence_id": edge.evidence_id, "state": state.value})
         if state == State.FETCH:
             if previous and previous.document:
                 blocks = read_document(previous.document, edge.paper, store)
@@ -310,21 +315,51 @@ def inspect(edge: Citation, scholarly: Scholarly, model: Model, previous: Eviden
             known = {finding.span_id for finding in findings if finding.label not in POSITIVE | {Kind.BACKGROUND}}
             expanded_rules = rule_findings(extended, edge, contribution)
             known.update(finding.span_id for finding in expanded_rules if finding.label not in POSITIVE | {Kind.BACKGROUND})
-            focused = [span for span in extended if span.span_id not in known and span.location == "body"
-                       and TECHNICAL.search(span.context)
-                       and (METHOD.search(span.section) or TECHNICAL.search(span.quote))]
-            focused.sort(key=lambda span: (span.marker_grouped, not bool(TECHNICAL.search(span.quote)), span.page))
+            focused = [span for span in (extended or spans)
+                       if span.span_id not in known and span.location == "body"]
+            focused.sort(key=lambda span: (span.marker_grouped, not bool(TECHNICAL.search(span.quote)),
+                                           not bool(METHOD.search(span.section)), span.page))
             checked, explanation = expanded_rules, ""
             if focused and model.settings.llm_enabled:
-                first = focused[:8]
-                modeled, _, explanation = interpret(first, model, edge, True, contribution=contribution,
-                                                      related=context_sections(blocks, first, edge))
+                first = focused
+                evidence = packet(edge, reference, first)
+                store.event("gap_plan", {"evidence_id":edge.evidence_id, **evidence})
+                decision("gap_plan", "正文已定位", "、".join(evidence["actions"]), "参考条目与正文",
+                         evidence["binding"].get("identifier") or "无唯一标识", "逐片段核对归属")
+                modeled, gaps = [], []
+                for start in range(0,len(first),8):
+                    batch = first[start:start+8]
+                    # Short excerpts and mixed citations require a document-wide search.
+                    broad = any(s.marker_grouped or len(s.quote)<100 for s in batch)
+                    context = context_sections(blocks,batch,edge,broader=broad)
+                    store.event("gap_tool", {"evidence_id":edge.evidence_id,
+                                "tool":"full_document" if broad else "nearby_paragraphs",
+                                "pages":[x["page"] for x in context]})
+                    hits, _, gap = interpret(batch, model, edge, True, contribution=contribution,
+                                             related=context, evidence=packet(edge,reference,batch))
+                    modeled.extend(hits)
+                    if gap:
+                        gaps.append(gap)
+                explanation = " ".join(gaps)
                 checked += modeled
-                covered = {finding.span_id for finding in findings + checked if finding.label in POSITIVE}
-                unresolved = [span for span in focused if span.span_id not in covered and not span.marker_grouped][:8]
-                deeper = context_sections(blocks, unresolved, edge, broader=True) if unresolved else []
-                if deeper and (explanation or not modeled) and not model.blocked and model.calls < model.budget:
-                    extra, _, detail = interpret(unresolved, model, edge, True, contribution=contribution, related=deeper)
+                covered = {finding.span_id for finding in modeled}
+                unresolved = [span for span in focused if span.span_id not in covered]
+                deeper = []
+                if unresolved and not model.blocked and model.calls < model.budget:
+                    extra, details = [], []
+                    for start in range(0,len(unresolved),8):
+                        batch = unresolved[start:start+8]
+                        feedback = explanation[:600] or "仍未归属，复查上下文。"
+                        context = context_sections(blocks,batch,edge,broader=True)
+                        deeper.extend(context)
+                        store.event("gap_tool", {"evidence_id":edge.evidence_id,"tool":"feedback_review",
+                                                "pages":[x["page"] for x in context],"feedback":feedback})
+                        hits, _, gap = interpret(batch, model, edge, True, contribution=contribution, related=context,
+                                                 feedback=feedback, evidence=packet(edge,reference,batch,feedback))
+                        extra.extend(hits)
+                        if gap:
+                            details.append(gap)
+                    detail = " ".join(details)
                     checked += extra
                     explanation = detail or explanation
                     decision("technical_section_followup", "段落研判后仍有技术引用待确认。",
@@ -369,14 +404,8 @@ def inspect(edge: Citation, scholarly: Scholarly, model: Model, previous: Eviden
     )
 
 
-def priority(edge: Citation, inspected: list[Evidence], archived: bool, profile: dict | None = None) -> tuple[float, str]:
-    previous = [item for item in inspected if item.target.key == edge.target.key]
-    absent = sum(not item.excerpts for item in previous)
+def priority(edge, archived=False, profile=None):
     has_pdf = archived or bool(known_links(edge.paper))
-    age_bucket = (edge.paper.year or 0) // 4
-    new_period = not any((item.citing.year or 0) // 4 == age_bucket for item in previous)
-    new_domain = not any(domain(item.citing) == domain(edge.paper) for item in previous)
-    new_type = not any(item.citing.work_type == edge.paper.work_type for item in previous)
     profile = profile or {}
     identity_signal = bool(profile.get("verified_people") or profile.get("verified_teams"))
     description = f"{edge.paper.title} {edge.paper.abstract[:1500]}"
@@ -389,12 +418,43 @@ def priority(edge: Citation, inspected: list[Evidence], archived: bool, profile:
         f" {phrase} " in description_words for phrase in title_phrases
     )
     related = domain(edge.target) != "其他" and domain(edge.target) == domain(edge.paper)
-    score = (2 * has_pdf + .7 * new_period + .4 * new_domain + .3 * new_type
-             + .8 * absent / max(1, len(previous)) - .6 * len(previous)
-             + 1.35 * identity_signal + 1.10 * technique + .35 * related + .9 * contribution_link)
-    return score, (f"已尝试 {len(previous)} 条，缺定位 {absent} 条。"
-                   f"公开入口={has_pdf}，身份或团队依据={identity_signal}，技术线索={technique}，"
-                   f"目标名称或题名短语={contribution_link}，同领域={related}。")
+    score = (2 * has_pdf + 2 * identity_signal + technique + .35 * related
+             + 2 * contribution_link + 2 * (edge.sample_reason == "试查行为线索")
+             - 1.5 * (edge.author_overlap == "标识符确认作者重合"))
+    return score, f"入口={has_pdf}，身份={identity_signal}，技术={technique}，名称={contribution_link}"
+
+
+def freeze(edges, initial, limit, prior):
+    plan = list(prior)
+    papers = []
+    for edge in edges:
+        if edge.evidence_id in plan and not any(same_paper(edge.paper,p) for p in papers):
+            papers.append(edge.paper)
+    for edge in sorted(edges, key=lambda e: (-initial[e.evidence_id]["score"],e.evidence_id)):
+        if edge.evidence_id in plan:
+            continue
+        if not any(same_paper(edge.paper,p) for p in papers):
+            if len(papers)>=limit:
+                continue
+            papers.append(edge.paper)
+        plan.append(edge.evidence_id)
+    return plan
+
+
+def inspect_worker(directory, run, edge, contribution):
+    # Processes keep PyMuPDF and SQLite handles local. The caller commits in frozen order.
+    from .http import Web
+    from .models import Settings
+    db = Store(directory, run)
+    settings = Settings()
+    web = Web(db, 18, settings.scholarly_email)
+    model = Model(settings, db, 10)
+    try:
+        item = inspect(edge, Scholarly(web,settings),model,None,contribution)
+        return item, web.calls, model.calls
+    finally:
+        web.client.close()
+        db.close()
 
 
 def analyze(store: Store, scholarly: Scholarly, model: Model, scope: Scope,
@@ -416,48 +476,40 @@ def analyze(store: Store, scholarly: Scholarly, model: Model, scope: Scope,
     initial = {}
     for edge in edges:
         signals = priorities.get(edge.evidence_id, {})
-        score, reason = priority(edge, [], edge.evidence_id in archived, signals)
+        score, reason = priority(edge, bool(archived.get(edge.evidence_id) and archived[edge.evidence_id].document), signals)
         initial[edge.evidence_id] = {"citing_paper": edge.paper.title, "score": round(score, 3),
                                      "signals": reason, **signals}
     store.put("initial_candidate_priorities", initial)
     plan = store.get("analysis_plan") or []
+    if not fixed and not store.get("frozen_order"):
+        plan = freeze(edges, initial, scope.fulltext_limit, plan)
+        store.put("analysis_plan", plan)
+        store.put("frozen_order", True)
+        store.event("fixed_plan", {"relations":len(plan)})
+    workers = int(os.getenv("SCHOLAR_WORKERS","1")) if not source and not scholarly.web.cache_only and os.getenv("SCHOLAR_BATCH") else 1
+    if workers == 1 and scope.pilot_works and not source and not store.get("prefetched"):
+        from .prefetch import prefetch
+        prefetch(scholarly.web, [index[k].paper for k in plan if k in index])
+        store.put("prefetched", True)
     remaining = {key: edge for key, edge in index.items() if key not in completed}
     attempted = []
     for key in plan:
         if key in index and not any(same_paper(index[key].paper, paper) for paper in attempted):
             attempted.append(index[key].paper)
 
-    while remaining:
-        pending = [key for key in plan if key in remaining]
-        if not pending:
-            if fixed:
-                break
-            eligible = [edge for edge in remaining.values() if len(attempted) < scope.fulltext_limit
-                        or any(same_paper(edge.paper, paper) for paper in attempted)]
-            if not eligible:
-                break
-            inspected = list(completed.values())
-            available = {key for key, item in archived.items() if item.document}
-            # A local-only run should spend its sample on reachable papers
-            # before trying candidates with only a remote link.
-            local = [row for row in eligible if row.evidence_id in available] if scholarly.web.cache_only else []
-            edge = max(local or eligible,
-                       key=lambda row: (priority(row, inspected, row.evidence_id in available,
-                                                 priorities.get(row.evidence_id))[0], row.evidence_id))
-            key = edge.evidence_id
-            if completed:
-                score, observation = priority(edge, inspected, key in available, priorities.get(key))
-                store.decision(Decision(
-                    trigger="coverage_reprioritized", observation=observation, action="按实际定位缺口和分层选择下一篇",
-                    tool="样本优先级策略", result=f"候选池仍有 {len(eligible)} 条符合预算，当前优先级 {score:.2f}。",
-                    decision=f"核查《{edge.paper.title}》。", evidence_ids=[key],
-                ))
-            plan.append(key)
-            store.put("analysis_plan", plan)
-            if not any(same_paper(edge.paper, paper) for paper in attempted):
-                attempted.append(edge.paper)
-        else:
-            key = pending[0]
+    futures = {}
+    if workers>1:
+        from concurrent.futures import ProcessPoolExecutor
+        executor = ProcessPoolExecutor(workers)
+        contributions = {r.paper.key:r.contribution for r in representatives}
+        for key in plan:
+            if key in remaining:
+                edge = remaining[key]
+                futures[key] = executor.submit(inspect_worker,store.directory,store.run,edge,contributions.get(edge.target.key,""))
+        executor.shutdown(wait=False)
+    for key in plan:
+        if key not in remaining:
+            continue
         previous = archived.get(key)
         edge = remaining[key]
         if not previous or not previous.document:
@@ -468,15 +520,27 @@ def analyze(store: Store, scholarly: Scholarly, model: Model, scope: Scope,
             return
         representative = next((rep for rep in representatives if rep.paper.key == edge.target.key), None)
         contribution = representative.contribution if representative else ""
-        evidence = inspect(edge, scholarly, model, previous, contribution)
+        store.put("active_task", {"id": key, "title": edge.paper.title})
+        if key in futures:
+            evidence, calls, requests = futures.pop(key).result()
+            scholarly.web.calls += calls
+            model.calls += requests
+            if not evidence.document and previous and previous.document:
+                evidence = inspect(edge, scholarly, model, previous, contribution)
+        else:
+            evidence = inspect(edge, scholarly, model, previous, contribution)
         authors = old_people.get(key) if key in archived and archived[key].citing.authors == edge.paper.authors else None
         if authors is None:
             authors = identity.verify(evidence)
         store.save_evidence(evidence, authors)
+        store.put("active_task", None)
         completed[key] = evidence
         remaining.pop(key)
         store.event("analysis", {"evidence_id": key, "status": evidence.status, "labels": evidence.labels,
                                  "stage": evidence.stage, "citing": edge.paper.title})
+    if model.settings.llm_enabled:
+        from .audit import audit
+        audit(store, model)
     store.event("analysis_stop", {"reason": "frozen_comparison_complete" if fixed else
                                  "fulltext_limit" if remaining else "candidate_pool_exhausted",
                                  "unattempted_relations": len(remaining), "distinct_attempted": len(attempted)})

@@ -275,7 +275,14 @@ def inspect(edge: Citation, scholarly: Scholarly, model: Model, previous: Eviden
                                                     "url": document.url, "file": document.file})
             if not document:
                 document, blocks = try_links(edge.paper, known_links(edge.paper), scholarly, tried)
-            state = State.LOCATE if document else State.ALTERNATE
+            if getattr(model.settings, "research_level", 0) and model.settings.llm_enabled:
+                from .research import investigate
+                document, spans, reference, findings, reason = investigate(
+                    edge, scholarly, model, document, blocks, tried, contribution)
+                classifier = "llm"
+                state = State.STOP
+            else:
+                state = State.LOCATE if document else State.ALTERNATE
         elif state == State.ALTERNATE:
             first = len(tried)
             document, blocks = try_links(edge.paper, fallback_links(edge.paper, scholarly), scholarly, tried)
@@ -471,7 +478,7 @@ def analyze(store: Store, scholarly: Scholarly, model: Model, scope: Scope,
     hints_path = Path(scope.research_sources or "configs/kaiyu_public_sources.json")
     hints = (json.loads(hints_path.read_text(encoding="utf-8"))
              if (scope.research_sources or scope.scholar == "Kai Yu") and hints_path.is_file() else {})
-    profiles = ResearchProfiles(scholarly, source).scan(edges, identity, hints)
+    profiles = ResearchProfiles(scholarly, source).scan(edges, identity, hints, model=model)
     priorities = profiles["priorities"]
     initial = {}
     for edge in edges:
@@ -487,6 +494,8 @@ def analyze(store: Store, scholarly: Scholarly, model: Model, scope: Scope,
         store.put("frozen_order", True)
         store.event("fixed_plan", {"relations":len(plan)})
     workers = int(os.getenv("SCHOLAR_WORKERS","1")) if not source and not scholarly.web.cache_only and os.getenv("SCHOLAR_BATCH") else 1
+    if model.settings.research_level:
+        workers = 1  # share one model and one request budget across investigations
     if workers == 1 and scope.pilot_works and not source and not store.get("prefetched"):
         from .prefetch import prefetch
         prefetch(scholarly.web, [index[k].paper for k in plan if k in index])
@@ -510,6 +519,9 @@ def analyze(store: Store, scholarly: Scholarly, model: Model, scope: Scope,
     for key in plan:
         if key not in remaining:
             continue
+        if model.settings.research_level and (model.blocked or model.calls>=model.budget):
+            store.event("budget_stop",{"evidence_id":key,"reason":"model_blocked_or_exhausted"})
+            return
         previous = archived.get(key)
         edge = remaining[key]
         if not previous or not previous.document:
@@ -529,6 +541,11 @@ def analyze(store: Store, scholarly: Scholarly, model: Model, scope: Scope,
                 evidence = inspect(edge, scholarly, model, previous, contribution)
         else:
             evidence = inspect(edge, scholarly, model, previous, contribution)
+        if model.settings.research_level:
+            trace = store.get("research:"+key) or {}
+            if trace.get("stop")=="TOOL_FAILURE" or (trace.get("stop")=="LIMIT_REACHED" and model.calls>=model.budget):
+                store.event("research_interrupted",{"evidence_id":key,"reason":trace.get("reason")})
+                return  # replay cached steps on resume; never mark interrupted work complete
         authors = old_people.get(key) if key in archived and archived[key].citing.authors == edge.paper.authors else None
         if authors is None:
             authors = identity.verify(evidence)
@@ -538,7 +555,7 @@ def analyze(store: Store, scholarly: Scholarly, model: Model, scope: Scope,
         remaining.pop(key)
         store.event("analysis", {"evidence_id": key, "status": evidence.status, "labels": evidence.labels,
                                  "stage": evidence.stage, "citing": edge.paper.title})
-    if model.settings.llm_enabled:
+    if model.settings.llm_enabled and not model.settings.research_level:
         from .audit import audit
         audit(store, model)
     store.event("analysis_stop", {"reason": "frozen_comparison_complete" if fixed else

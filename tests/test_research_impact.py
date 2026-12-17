@@ -66,7 +66,7 @@ def test_identity_claim_team_link_and_homonym(tmp_path):
     assert result["people"][0]["distinctions"][0]["raw"].find("ACM Fellow") >= 0
     assert result["teams"][0]["evidence_id"] == edge.evidence_id
     scores = result["priorities"][edge.evidence_id]
-    assert priority(edge, [], False, scores)[0] > priority(edge, [], False)[0]
+    assert priority(edge, False, scores)[0] > priority(edge, False)[0]
     assert [event["trigger"] for event in store.events("decision")].count("team_publication_match") == 1
     web.client.close()
     store.close()
@@ -114,6 +114,11 @@ def test_high_value_requires_matching_authorship_and_deduplicates_paper():
                                                     EvidenceType.SUBSTANTIVE]
     assert case_counts(cases, rows) == {"a_papers": 1, "b_papers": 1, "overlap_papers": 1, "distinct_papers": 1,
                                       "a_relations": 1, "b_relations": 2}
+    for overlap in ("标识符确认作者重合","存在同名作者，待核验"):
+        flagged = evidence.model_copy(update={"author_overlap":overlap})
+        checked = collect_high_value({flagged.evidence_id:flagged},linked_profiles({"people":[identity]}))
+        assert len(checked)==1 and checked[0].author_overlap==overlap
+        assert checked[0].evidence_type == EvidenceType.SUBSTANTIVE
     wrong = linked_profiles({"people": [{**identity, "person_id": "P-homonym"}]})
     assert all(case.evidence_type == EvidenceType.SUBSTANTIVE for case in collect_high_value(rows, wrong))
     grouped = evidence.model_copy(update={"excerpts": [span.model_copy(update={"marker_grouped": True})]})

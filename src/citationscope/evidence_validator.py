@@ -88,6 +88,9 @@ def validation(store: Store, evidence: dict[str, Evidence], report: str, counts:
             errors.append(f"{prefix} PDF 标题或标识符不支持文献身份")
         strict = locate_detail(blocks, item.target, expanded=False)
         broader = locate_detail(blocks, item.target, expanded=True, relaxed=True)
+        if item.reference and item.reference.method.split(":")[0] in {"reparse", "compare"}:
+            from .binding import recover
+            broader = recover(blocks, item.target, item.reference.method.split(":")[0])
         if item.reference and item.reference not in [strict.reference, broader.reference]:
             errors.append(f"{prefix} 归档 PDF 无法复现匹配的参考条目")
         reproducible = {span.span_id: span for span in strict.excerpts + broader.excerpts}

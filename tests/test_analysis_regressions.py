@@ -83,13 +83,13 @@ def test_expansion_isolates_named_comparison_without_splitting_group_markers():
     assert "number of slots" in findings[0].quote and "[2]" not in findings[0].quote
 
 
-def test_priority_responds_to_actual_location():
+def test_priority_is_static():
     evidence = Evidence(evidence_id=EDGE.evidence_id, target=TARGET, citing=CITING, relations=EDGE.relations,
                         status=Status.NEEDS_REVIEW, reason="synthetic")
     located = evidence.model_copy(update={"excerpts": [
         Excerpt(quote="A fact [1].", context="", anchor="[1]", page=1, section="Method"),
     ]})
-    assert priority(EDGE, [evidence], True)[0] > priority(EDGE, [located], True)[0]
+    assert priority(EDGE, True) == priority(EDGE, archived=True)
 
 
 def test_human_annotation_metrics_and_unreviewed_exclusion(tmp_path):

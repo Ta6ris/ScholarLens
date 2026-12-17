@@ -147,7 +147,9 @@ def trial(rows, scope, scholarly, model=None, *, prepare_only=False):
             "source_counts": saved["counts"], "deduplicated_pool": len(pool), "holdout": [e.model_dump(mode="json") for e in test],
             "pool": [{"paper": p.model_dump(mode="json"), "relations": links} for p, links in pool],
             "sample": [edge.model_dump(mode="json") for edge in sample]})
-    chosen = portfolio(choices, scope.representatives)
+    from . import inquiry
+    chosen = inquiry.portfolio(model, choices, scope.representatives, scope.focus) if inquiry.enabled(model) else []
+    chosen = chosen or portfolio(choices, scope.representatives)
     store.decision(Decision(trigger="pilot_complete", observation=f"试查 {len(choices)} 篇作品、{len(held_out)} 条关系。",
                             action="仅评测隔离试查论文，比较学术、生态、技术与身份线索", tool="portfolio",
                             result=" / ".join(x["paper"]["title"] for x in chosen),

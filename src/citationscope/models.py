@@ -50,6 +50,8 @@ class Settings(BaseSettings):
     scholarly_email: str = ""
     model_timeout: int = Field(default=120, ge=5, le=300)
     model_retries: int = Field(default=2, ge=0, le=5)
+    research_level: int = Field(default=0, ge=0, le=5)
+    research_steps: int = Field(default=9, ge=2, le=24)
     disable_thinking: bool = False
 
     @property

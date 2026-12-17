@@ -553,6 +553,10 @@ def _export_snapshot(store: Store, output: Path) -> None:
                 dump(output / "historical_model_audit.json", audit)
         finally:
             old_model.close()
+    if store.get("research_config"):
+        dump(output / "research_config.json", store.get("research_config"))
+        dump(output / "author_inquiries.json", store.get("author_inquiries") or {})
+        jsonlines(output / "inquiries.jsonl", (e for e in events if e["event"] in {"inquiry","identity_inquiry"}))
     jsonlines(output / "events.jsonl", events)
     jsonlines(output / "agent_decisions.jsonl", (row for row in events if row["event"] == "decision"))
     sources = [row for row in events if row["event"] == "http"]
@@ -587,6 +591,14 @@ def _export_snapshot(store: Store, output: Path) -> None:
                       "reference_only":"正文锚点", "located_unknown":"用途归属"}.get(e.stage,""),
              unclassified=[s.span_id for s in e.excerpts if not any(f.span_id==s.span_id for f in e.findings)])
         for e in evidence.values()])
+    records = [e for e in events if e["event"] == "research_result"]
+    if records:
+        jsonlines(output / "research_traces.jsonl", records)
+        current = {e["evidence_id"]: e for e in records if e["evidence_id"] in evidence}
+        jsonlines(output / "impact_claims.jsonl", (
+            {**claim, **{k: row[k] for k in ("evidence_id","independence","pdf","source")}}
+            for row in current.values() for claim in row["claims"]
+            if any(f.finding_id==claim["finding_id"] for f in evidence[row["evidence_id"]].findings)))
     jsonlines(output / "gap_plans.jsonl", (e for e in events if e["event"] in {"gap_plan","gap_tool"}))
     metrics = impact_metrics(store)
     dump(output / "impact_metrics.json", metrics)
@@ -594,6 +606,13 @@ def _export_snapshot(store: Store, output: Path) -> None:
     if comparison is not None:
         dump(output / "baseline_comparison.json", comparison)
     markdown = report_text(store, counts, evidence, identities, metrics, cases, profiles)
+    if records:
+        resources = sum(any(c["kind"]=="DATASET_REUSE" for c in r["claims"]) for r in current.values())
+        trained = sum(any(c["role"]=="retraining" for c in r["claims"]) for r in current.values())
+        markdown += (f"\n## 自主调查补充记录\n\n在 {len(current)} 条调查关系中，"
+                     f"{resources} 条含资源复用，{trained} 条含基线重训。两者可重叠，"
+                     "不自动计入严格正向论文数。详见 [逐项主张](impact_claims.jsonl) 与 [调查轨迹](research_traces.jsonl)。"
+                     "自主模式的置信字段为流程等级（初核 0.8，独立复核 0.9），未经概率校准。\n")
     if comparison and comparison["identical_pdf_pairs"]:
         matched = comparison["matched_pdf_metrics"]
         markdown += (f"\n在 {comparison['identical_pdf_pairs']} 条 PDF 哈希相同的关系中，"

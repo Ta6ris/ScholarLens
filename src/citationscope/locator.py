@@ -245,8 +245,8 @@ def table_caption(blocks: list[Block], index: int) -> str:
     return min(options)[2] if options else ""
 
 
-def locate_detail(blocks: list[Block], target: Paper, *, expanded=False, relaxed=False) -> Location:
-    reference, reason = match_entry(entries(blocks), target, relaxed)
+def locate_detail(blocks: list[Block], target: Paper, *, expanded=False, relaxed=False, binding=None) -> Location:
+    reference, reason = (binding, "") if binding else match_entry(entries(blocks), target, relaxed)
     if not reference:
         return Location([], None, reason)
     output: list[Excerpt] = []

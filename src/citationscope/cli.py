@@ -49,6 +49,15 @@ def execute(ctx: typer.Context, phase: str) -> None:
     store = Store(data_dir, run_id)
     web, source = None, None
     try:
+        config = {"level":settings.research_level, "model":settings.openai_model, "steps":settings.research_steps}
+        if settings.research_level and phase in {"run","discover","analyze"}:
+            if not settings.llm_enabled:
+                raise typer.BadParameter("自主调查需要配置模型")
+            if store.get("manifest") and store.get("research_config") != config:
+                raise typer.BadParameter("请使用新的运行编号，避免不同研究配置混用")
+            store.put("research_config",config)
+        elif phase in {"run","discover","analyze"} and store.get("research_config"):
+            raise typer.BadParameter("请使用原自主调查配置或新的运行编号")
         prior = store.get("manifest")
         if prior:
             if scope and scope != Scope.model_validate(prior["scope"]):

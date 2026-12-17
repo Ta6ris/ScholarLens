@@ -142,6 +142,8 @@ def select_representatives(works: list[tuple[Paper, str]], scope: Scope, model: 
             reason += f"模型排序说明为「{llm_reasons[row['key']]}」。"
         else:
             reason += "按候选优先级与研究方向覆盖逐篇选取。"
+        if row.get("agent_reason"):
+            reason += "自主选文依据：" + row["agent_reason"]
         if row["key"] in overrides:
             reason += f"人工保留理由为「{overrides[row['key']]}」。"
         output.append(Representative(paper=paper, reason=reason, attribution=row["attribution"],
@@ -211,6 +213,9 @@ def discover(store: Store, scholarly: Scholarly, model: Model, scope: Scope) -> 
     if not store.get("representatives"):
         profile, home_works = scholarly.homepage(scope)
         identifier, comparisons = scholarly.resolve_scholar(scope, home_works)
+        from . import inquiry
+        if not identifier and comparisons and home_works and inquiry.enabled(model):
+            identifier = inquiry.resolve(model,scholarly,scope,home_works,comparisons)
         profile.update({"scholar": scope.scholar, "scholar_zh": scope.scholar_zh,
                         "institution": scope.institution, "openalex_id": identifier, "configured_orcid": scope.orcid,
                         "author_candidates": comparisons, "homepage_works": len(home_works)})
@@ -232,7 +237,11 @@ def discover(store: Store, scholarly: Scholarly, model: Model, scope: Scope) -> 
         representative = Representative.model_validate(item)
         target = representative.paper
         state_key = f"candidate:{target.key}"
-        if store.get(state_key):
+        from . import inquiry
+        existing = store.get(state_key)
+        if existing:
+            if inquiry.enabled(model) and "research_queries" not in existing:
+                store.put(state_key,inquiry.expand(model,scholarly,scope,target,existing))
             continue
         pool, counts = scholarly.citations(target, scope)
         sample = sample_citations(target, pool, scope)
@@ -241,6 +250,8 @@ def discover(store: Store, scholarly: Scholarly, model: Model, scope: Scope) -> 
             "pool": [{"paper": paper.model_dump(mode="json"), "relations": sources} for paper, sources in pool],
             "sample": [edge.model_dump(mode="json") for edge in sample],
         })
+        if inquiry.enabled(model):
+            store.put(state_key,inquiry.expand(model,scholarly,scope,target,store.get(state_key)))
         if counts.get("OpenCitations"):
             store.decision(Decision(
                 trigger="citation_index_coverage_gap",

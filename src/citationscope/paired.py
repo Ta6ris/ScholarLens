@@ -26,6 +26,7 @@ def run(name, ids=None,records=None):
     model = Model(settings, store, 10000)
     if os.getenv("SCHOLAR_RESUME_ONLY"):
         model.resume_successes()
+        settings.model_timeout = 300
     details = []
     workers = int(os.getenv("SCHOLAR_WORKERS","1")) if os.getenv("SCHOLAR_BATCH") else 1
     if records is None:

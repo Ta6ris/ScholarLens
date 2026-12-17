@@ -45,7 +45,7 @@ class ResearchProfiles:
             return None
         return self.web.get(url, "公开学术身份")
 
-    def scan(self, edges: list[Citation], identity, hints: dict) -> dict:
+    def scan(self, edges: list[Citation], identity, hints: dict, model=None) -> dict:
         from .identity import institutions, overlapping
 
         saved = self.store.get("research_profiles")
@@ -177,6 +177,16 @@ class ResearchProfiles:
                 for url in (author.openalex_id, author.orcid, f"https://www.semanticscholar.org/author/{author.semantic_id}" if author.semantic_id else ""):
                     if url and url not in record["public_profiles"]:
                         record["public_profiles"].append(url)
+        from .inquiry import enabled, people_leads
+        leads = {}
+        if enabled(model):
+            for record in authors.values():
+                graph = identity.directory.get(record["identifiers"].get("openalex_id","").rsplit("/",1)[-1]) or {}
+                from .scholarly import person_matches
+                if graph.get("orcid") and person_matches(graph.get("display_name",""),record["name"]):
+                    record["identifiers"].setdefault("orcid",graph["orcid"])
+            leads = people_leads(model,authors,identity.remaining)
+            self.store.put("author_inquiries",leads)
         by_name = {}
         for record in authors.values():
             if record["identifiers"]:
@@ -188,6 +198,9 @@ class ResearchProfiles:
                 record = authors[key]
                 if not record["identifiers"] or (key, edge.evidence_id) in existing:
                     continue
+                if key in leads:
+                    self.store.event("identity_inquiry",dict(person_id=key,evidence_id=edge.evidence_id,
+                                    question=str(leads[key].get("question",""))[:300],tool=leads[key]["tool"]))
                 _, sources, needs_review = identity.official_roles(author, record["affiliations"])
                 if not sources:
                     continue
@@ -209,7 +222,11 @@ class ResearchProfiles:
         candidates = sorted((row for row in authors.values() if row["person_id"] not in named
                              and occurrences[row["person_id"]] >= 2 and row["identifiers"].get("orcid")),
                             key=lambda row: (-occurrences[row["person_id"]], row["person_id"]))
-        for record in candidates[:min(3, identity.remaining)]:
+        if leads:
+            proposed = [authors[k] for k,request in leads.items() if request["tool"]=="orcid"
+                        and authors[k]["identifiers"].get("orcid") and k not in named]
+            candidates = proposed + [r for r in candidates if r not in proposed][:3]
+        for record in candidates[:min(len(leads)+3, identity.remaining)]:
             identifier = record["identifiers"]["orcid"].rsplit("/", 1)[-1]
             if not re.fullmatch(r"\d{4}-\d{4}-\d{4}-[\dX]{4}", identifier):
                 continue

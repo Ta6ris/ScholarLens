@@ -83,7 +83,36 @@ class Model:
                 self.store.event("llm_raw", {**record, "content": content})
                 if content.startswith("```"):
                     content = content.split("\n", 1)[-1].rsplit("```", 1)[0]
-                output = json.loads(content)
+                try:
+                    output = json.loads(content)
+                except json.JSONDecodeError:
+                    # Some gateways prepend text. Only accept a complete final JSON object.
+                    if name in {"research","research_review","inquiry"}:
+                        # A duplicated identical object is idempotent. Never choose between different actions.
+                        content = content.removesuffix("</block>").rstrip()
+                        first, end = json.JSONDecoder().raw_decode(content)
+                        rest = content[end:].strip()
+                        while rest:
+                            if rest.startswith("//") and "\n" not in rest and "{" not in rest:
+                                break
+                            other, end = json.JSONDecoder().raw_decode(rest)
+                            if first != other:
+                                raise ValueError("conflicting actions")
+                            rest = rest[end:].strip()
+                        content = json.dumps(first, ensure_ascii=False)
+                    elif not self.settings.openai_model.startswith("kimi-"):
+                        raise
+                    tail = content.removesuffix("```").strip()
+                    for i, char in enumerate(tail):
+                        if char != "{":
+                            continue
+                        try:
+                            output = json.loads(tail[i:])
+                            break
+                        except json.JSONDecodeError:
+                            continue
+                    else:
+                        raise
                 if not isinstance(output, dict):
                     raise ValueError("object required")
                 if name == "citation_analysis" and (output.get("action") not in {"accept", "review", "expand"}

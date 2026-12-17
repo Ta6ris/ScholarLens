@@ -76,13 +76,20 @@ def run(name):
         groups.insert(0,dict(name="实验完成情况",note=pending["status"],columns=["阶段","待补关系","处理方式"],
                  rows=[["正式补查",len(pending["main"]),"保留已取得的原文"],["五组配对",len(pending["paired"]),"只汇总五组完整的关系"]]))
     totals = []
+    by_model = []
     for label, prefix in [("试查、正式及补查",""), ("语义消融","ablation-"), ("选文对照","holdout-"), ("配对复核","paired-")]:
         db = Store(Path("data"), prefix + name)
         events = db.events("llm")
+        for model in sorted({e["model"] for e in events}):
+            calls=[e for e in events if e["model"]==model]
+            by_model.append([label,model,len(calls),sum(e["result"]=="parsed" for e in calls),
+                             sum(e.get("usage",{}).get("total_tokens",0) for e in calls)])
         totals.append([label,len(events),sum(e["result"]=="parsed" for e in events),
                        sum(e.get("usage",{}).get("total_tokens",0) for e in events),
                        round(sum(e.get("seconds",0) for e in events),1)])
         db.close()
+    groups.insert(1,dict(name="按模型核对请求",columns=["阶段","模型","请求","解析成功","总 token"],rows=by_model,
+                         note="按请求日志分列，含失败重试。缓存复用不重复统计。不同模型处理的样本不同，不能用于比较模型优劣。"))
     groups.append(dict(name="模型消耗",columns=["任务","请求","解析成功","总 token","累计请求秒"],rows=totals,
                        note="按运行编号累计实际请求，缓存命中不重复计费。时长不含下载和限流等待。"))
     (folder / "experiments.json").write_text(json.dumps({"groups":groups}, ensure_ascii=False, indent=2),encoding="utf8")

@@ -1,0 +1,381 @@
+[
+  {
+    "author_overlap": "未发现作者重合线索",
+    "case_id": "B-E-1607cb20e490-F-fcd6216cf82d",
+    "evidence_id": "E-1607cb20e490",
+    "target_paper_id": "10.18653/v1/2025.acl-long.313",
+    "citing_paper_id": "10.48550/arxiv.2504.02407",
+    "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+    "impact_types": [
+      "METHOD_ADOPTION"
+    ],
+    "important_person_ids": [],
+    "important_team_ids": [],
+    "identity_evidence_ids": [],
+    "supporting_finding_ids": [
+      "F-fcd6216cf82d"
+    ],
+    "span_id": "S-fe75624f4a83",
+    "evidence_span": "Our model is designed mainly following F5-TTS [7], which is a novel flow-matching based TTS model with zero-shot ability.",
+    "context": "Our model is designed mainly following F5-TTS [7], which is a novel flow-matching based TTS model with zero-shot ability. The model is trained on the text-guided speech-infilling task. According",
+    "page": 2,
+    "section": "2.1 Preliminaries",
+    "pdf_sha256": "7870e2b1406a8ead1908e4dee84f67de75a9801dc6e04838917d253cf6dbe1f2",
+    "source_url": "https://arxiv.org/pdf/2504.02407",
+    "citation_marker": "[7]",
+    "attribution_scope": "PAPER_AUTHORSHIP",
+    "target_contribution": "基于流匹配与 DiT 的全非自回归零样本 TTS 架构（filler token 填充、文本引导语音填充去噪，无需时长模型/音素对齐）",
+    "citing_action": "F5R-TTS 的主体模型设计沿用 F5-TTS 的流匹配 NAR 架构与 text-guided speech-infilling 训练任务",
+    "attribution_reason": "主语为引用作者的模型（Our model），动作是“mainly following”F5-TTS 的设计，即直接采用目标的流匹配非自回归 TTS 架构与文本引导语音填充训练任务；[7] 唯一指向 F5-TTS，非联合引文。",
+    "confidence": 0.9,
+    "verification_status": "VERIFIED",
+    "limitations": [
+      "该句仅说明整体沿用，未在此处列出具体改动细节"
+    ]
+  },
+  {
+    "author_overlap": "未发现作者重合线索",
+    "case_id": "B-E-1607cb20e490-F-31e07ffe7b37",
+    "evidence_id": "E-1607cb20e490",
+    "target_paper_id": "10.18653/v1/2025.acl-long.313",
+    "citing_paper_id": "10.48550/arxiv.2504.02407",
+    "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+    "impact_types": [
+      "METHOD_EXTENSION"
+    ],
+    "important_person_ids": [],
+    "important_team_ids": [],
+    "identity_evidence_ids": [],
+    "supporting_finding_ids": [
+      "F-31e07ffe7b37"
+    ],
+    "span_id": "S-febab8691bad",
+    "evidence_span": "First, we reformulate the deterministic outputs of a flowmatching based model into probabilistic sequences, where F5-TTS [7] is adopted as the backbone for our modifications.",
+    "context": "In this paper, we introduce F5R-TTS which is a novel TTS system adapting GRPO to flow-matching models through two key innovations. First, we reformulate the deterministic outputs of a flowmatching based model into probabilistic sequences, where F5-TTS [7] is adopted as the backbone for our modifications. This reformulation enables seamless integration of RL algorithms in the subsequent phase. Second, a GRPO-driven enhancement stage is designed with WER and SIM as the reward metrics, both of which are highly correlated with human perception. Experimental results demonstrate the system’s effectiveness, showing significant improvements in both speech intelligibility (a 29.5% relative reduction in WER) and speaker consistency (a 4.6% relative increase in SIM score) compared to conventional NAR TTS baselines.",
+    "page": 2,
+    "section": "1 Introduction",
+    "pdf_sha256": "7870e2b1406a8ead1908e4dee84f67de75a9801dc6e04838917d253cf6dbe1f2",
+    "source_url": "https://arxiv.org/pdf/2504.02407",
+    "citation_marker": "[7]",
+    "attribution_scope": "PAPER_AUTHORSHIP",
+    "target_contribution": "F5-TTS 的流匹配骨干网络及其确定性输出形式",
+    "citing_action": "保留 F5-TTS 骨干，将每步流的确定性输出改写为概率（高斯）分布，并新增以 WER/SIM 为奖励的 GRPO 强化学习阶段",
+    "attribution_reason": "继承部分明示为 F5-TTS 骨干（[7] 单独标注），扩展部分为把确定性流匹配输出重构为概率序列以便接入 RL/GRPO；主语为引用作者（we…our modifications），技术改动明确且唯一归属目标。",
+    "confidence": 0.88,
+    "verification_status": "VERIFIED",
+    "limitations": [
+      "本段未给出输出层的具体数学形式，细节见 2.1 与图 2"
+    ]
+  },
+  {
+    "author_overlap": "未发现作者重合线索",
+    "case_id": "B-E-1607cb20e490-F-3b7331d8ef26",
+    "evidence_id": "E-1607cb20e490",
+    "target_paper_id": "10.18653/v1/2025.acl-long.313",
+    "citing_paper_id": "10.48550/arxiv.2504.02407",
+    "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+    "impact_types": [
+      "METHOD_EXTENSION"
+    ],
+    "important_person_ids": [],
+    "important_team_ids": [],
+    "identity_evidence_ids": [],
+    "supporting_finding_ids": [
+      "F-3b7331d8ef26"
+    ],
+    "span_id": "S-8410340c6a70",
+    "evidence_span": "Our model architecture was built mainly following the configuration described in the F5-TTS paper, with modifications applied only to the last output layer.",
+    "context": "Our model architecture was built mainly following the configuration described in the F5-TTS paper, with modifications applied only to the last output layer. During the pretraining phase, the model was trained for 1 million updates on 8 A100 40GB GPUs with a batch size of 160,000 frames. In the GRPO training phase, the model was trained for 1,100 updates on 8 A100 40GB GPUs with a batch size of 6,400 frames. For the GRPO training, we utilized SenseVoice [22] as the automatic speech recognition (ASR) system to compute the RewardW and WeSpeaker [23] as the speaker encoder for RewardS calculation.",
+    "page": 5,
+    "section": "3.1 Dataset and Experiment Setup",
+    "pdf_sha256": "7870e2b1406a8ead1908e4dee84f67de75a9801dc6e04838917d253cf6dbe1f2",
+    "source_url": "https://arxiv.org/pdf/2504.02407",
+    "citation_marker": "F5-TTS",
+    "attribution_scope": "PAPER_AUTHORSHIP",
+    "target_contribution": "F5-TTS 的模型配置与网络结构（含最终线性输出层）",
+    "citing_action": "按 F5-TTS 配置搭建模型，仅替换最后输出层为概率分布预测层，其余结构与预训练设置保持不变",
+    "attribution_reason": "实现层面明确指出继承 F5-TTS 的配置，仅在最后输出层做修改（对应图 2 中改为预测每个流步的概率分布），构成对目标方法的具体技术改造，归属唯一。",
+    "confidence": 0.85,
+    "verification_status": "VERIFIED",
+    "limitations": [
+      "未逐项列出所沿用的超参数；改动范围由作者自述限定为输出层"
+    ]
+  },
+  {
+    "author_overlap": "未发现作者重合线索",
+    "case_id": "B-E-1607cb20e490-F-1e9dac2bc3bd",
+    "evidence_id": "E-1607cb20e490",
+    "target_paper_id": "10.18653/v1/2025.acl-long.313",
+    "citing_paper_id": "10.48550/arxiv.2504.02407",
+    "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+    "impact_types": [
+      "METHOD_EXTENSION"
+    ],
+    "important_person_ids": [],
+    "important_team_ids": [],
+    "identity_evidence_ids": [],
+    "supporting_finding_ids": [
+      "F-1e9dac2bc3bd"
+    ],
+    "span_id": "S-b4f12610e1b7",
+    "evidence_span": "During pretraining, we train a probabilistically reformulated flow-matching based model which is derived from F5-TTS with an open-source dataset.",
+    "context": "We present F5R-TTS, a novel text-to-speech (TTS) system that integrates Group Relative Policy Optimization (GRPO) into a flow-matching based architecture. By reformulating the deterministic outputs of flow-matching TTS into probabilistic Gaussian distributions, our approach enables seamless integration of reinforcement learning algorithms. During pretraining, we train a probabilistically reformulated flow-matching based model which is derived from F5-TTS with an open-source dataset. In the subsequent reinforcement learning (RL) phase, we employ a GRPO-driven enhancement stage that leverages dual reward metrics: word error rate (WER) computed via automatic speech recognition and speaker similarity (SIM) assessed by verification models. Experimental results on zero-shot voice cloning demonstrate that F5R-TTS achieves significant improvements in both speech intelligibility (a 29.5% relative reduction in WER) and speaker similarity (a 4.6% relative increase in SIM score) compared to conventional flow-matching based TTS systems. Audio samples are available at https://frontierlabs.github.io/F5R.",
+    "page": 1,
+    "section": "Abstract",
+    "pdf_sha256": "7870e2b1406a8ead1908e4dee84f67de75a9801dc6e04838917d253cf6dbe1f2",
+    "source_url": "https://arxiv.org/pdf/2504.02407",
+    "citation_marker": "F5-TTS",
+    "attribution_scope": "PAPER_AUTHORSHIP",
+    "target_contribution": "F5-TTS的基于流匹配与DiT的全非自回归零样本TTS架构（填充符对齐、无需时长模型/文本编码器）",
+    "citing_action": "以F5-TTS为派生基础，将其确定性流匹配输出重构为概率化（高斯）序列，用于预训练并在后续阶段接入GRPO强化学习",
+    "attribution_reason": "施事为引用作者（we train），明确说明其流匹配模型“derived from F5-TTS”，并被概率化重构；继承的是目标的流匹配非自回归TTS骨干，改变的是把确定性输出改写为概率高斯分布以接入GRPO。该句单独指名F5-TTS，归属唯一。",
+    "confidence": 0.88,
+    "verification_status": "VERIFIED",
+    "limitations": [
+      "摘要只给出“derived from”与概率化重构的总体描述，具体改动细节需由方法与实验章节佐证；未在此句中给出量化增益归属。"
+    ]
+  },
+  {
+    "author_overlap": "未发现作者重合线索",
+    "case_id": "B-E-27685dbb4a16-F-65cc3411e093",
+    "evidence_id": "E-27685dbb4a16",
+    "target_paper_id": "10.1609/aaai.v38i17.29872",
+    "citing_paper_id": "10.1007/s10639-024-13295-6",
+    "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+    "impact_types": [
+      "POSITIVE_EVALUATION"
+    ],
+    "important_person_ids": [],
+    "important_team_ids": [],
+    "identity_evidence_ids": [],
+    "supporting_finding_ids": [
+      "F-65cc3411e093"
+    ],
+    "span_id": "S-4803ed7d4120",
+    "evidence_span": "SciEval serves as an essential benchmarking tool aimed at measuring artificial intelligence (AI) developments.",
+    "context": "SciEval serves as an essential benchmarking tool aimed at measuring artificial intelligence (AI) developments. The benchmark consists of a variety of tasks derived from academic science evaluations, providing a detailed assessment of LLMs’ capabilities in handling scientific questions and challenges. This benchmark offers educators a valuable means to evaluate how well LLMs can support science teaching and learning. Insights from SciEval enable teachers to thoughtfully integrate AI into their curriculum, using AI strengths (or weaknesses) to enhance students’ grasp of scientific concepts. At the same time, it helps educators understand the limitations of AI, ensuring they can guide students in areas where human insight remains indispensable.",
+    "page": 9,
+    "section": "11470 Education and Information Technologies (2025) 30:11463–11482",
+    "pdf_sha256": "05c2bba43005cbda614ee2394b07187ebe77c9734756b0c0c9f336ec8e175e7e",
+    "source_url": "https://link.springer.com/content/pdf/10.1007/s10639-024-13295-6.pdf",
+    "citation_marker": "SciEval",
+    "attribution_scope": "PAPER_AUTHORSHIP",
+    "target_contribution": "SciEval作为系统性科学研究能力评估基准的定位与价值",
+    "citing_action": "在文献综述中将SciEval定性为'essential benchmarking tool'，肯定其对教育场景的适用性",
+    "attribution_reason": "引文作者用'essential'一词对SciEval作出明确的正面价值判断，称其为衡量AI发展的重要基准工具。该评价针对SciEval本身，非群组泛化表述，锚点唯一。",
+    "confidence": 0.88,
+    "verification_status": "VERIFIED",
+    "limitations": [
+      "评价出现在综述段落而非实验结论中，属于定性认可而非定量验证"
+    ]
+  },
+  {
+    "author_overlap": "未发现作者重合线索",
+    "case_id": "B-E-4902daa8d548-F-5abd0c406a4e",
+    "evidence_id": "E-4902daa8d548",
+    "target_paper_id": "10.18653/v1/2025.acl-long.313",
+    "citing_paper_id": "10.48550/arxiv.2501.13944",
+    "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+    "impact_types": [
+      "METHOD_ADOPTION"
+    ],
+    "important_person_ids": [],
+    "important_team_ids": [],
+    "identity_evidence_ids": [],
+    "supporting_finding_ids": [
+      "F-5abd0c406a4e"
+    ],
+    "span_id": "S-212553c8e7a5",
+    "evidence_span": "The TTS systems leverage Diffusion Transformer with ConvNeXt V2 (Chen et al., 2024b) for better text-speech alignment during in-context learning, without the extra modules like grapheme/phoneme alignment, duration predictor, text encoder, or any aid of codec for semantic information infusion.",
+    "context": "Text-to-Speech (TTS): To enable better accessibility, the Platform integrates Arabic and English text-to-speech systems. The TTS systems leverage Diffusion Transformer with ConvNeXt V2 (Chen et al., 2024b) for better text-speech alignment during in-context learning, without the extra modules like grapheme/phoneme alignment, duration predictor, text encoder, or any aid of codec for semantic information infusion. For details, see Section 9.",
+    "page": 8,
+    "section": "3. Fanar Platform Services",
+    "pdf_sha256": "7d98e30d4c8f288e9563f9660dedc07c5d319d06ab3d8cccc62f857f68cd3a20",
+    "source_url": "https://arxiv.org/pdf/2501.13944",
+    "citation_marker": "Chen et al., 2024b)",
+    "attribution_scope": "PAPER_AUTHORSHIP",
+    "target_contribution": "基于流匹配与Diffusion Transformer（含ConvNeXt V2文本处理）的全非自回归TTS，免除时长模型、文本编码器与音素对齐等复杂模块",
+    "citing_action": "Fanar平台的阿拉伯语/英语TTS系统直接沿用该DiT+ConvNeXt V2无额外模块架构进行上下文学习式语音合成",
+    "attribution_reason": "该句主语为Fanar平台的TTS系统，单独引用Chen et al., 2024b（即F5-TTS），并复述其标志性贡献：DiT结合ConvNeXt V2改善文本-语音对齐、无需音素对齐/时长预测器/文本编码器等额外模块。这是对自身系统所用方法的直接采用陈述，归属唯一。",
+    "confidence": 0.9,
+    "verification_status": "VERIFIED",
+    "limitations": [
+      "未说明是否使用F5-TTS原始权重或从头训练；仅体现架构层面的采用。"
+    ]
+  },
+  {
+    "author_overlap": "未发现作者重合线索",
+    "case_id": "B-E-8cdb5ad5c15d-F-156a6c19429f",
+    "evidence_id": "E-8cdb5ad5c15d",
+    "target_paper_id": "10.1609/aaai.v38i17.29872",
+    "citing_paper_id": "10.1145/3715318",
+    "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+    "impact_types": [
+      "POSITIVE_EVALUATION"
+    ],
+    "important_person_ids": [],
+    "important_team_ids": [],
+    "identity_evidence_ids": [],
+    "supporting_finding_ids": [
+      "F-156a6c19429f"
+    ],
+    "span_id": "S-401570e54aee",
+    "evidence_span": "A subset in the SciEval dataset [309] is one of the few benchmarks that can reflect such capabilities of LLMs.",
+    "context": "Bloom’s taxonomy and the research ability in SciEval. A subset in the SciEval dataset [309] is one of the few benchmarks that can reflect such capabilities of LLMs.",
+    "page": 20,
+    "section": "3.3 Evaluation",
+    "pdf_sha256": "86de1dd9b2db2fd87f2a29b56f2b3d59724acb14a3626540a1754bb6f846ea2d",
+    "source_url": "https://arxiv.org/pdf/2401.14656",
+    "citation_marker": "[309]",
+    "attribution_scope": "PAPER_AUTHORSHIP",
+    "target_contribution": "SciEval中面向研究能力(research ability)的高阶评测子集",
+    "citing_action": "在讨论研究能力评测时明确称赞SciEval子集是少数能体现LLM该能力的基准，作为对其覆盖稀缺能力的正面认可",
+    "attribution_reason": "作者对带[309]锚点的SciEval子集作出目标专属肯定判断——“少数能反映此类（研究）能力的基准之一”，直接指向目标的research ability维度贡献；非分组共享表述，正面评价可唯一归属于SciEval。",
+    "confidence": 0.85,
+    "verification_status": "VERIFIED",
+    "limitations": [
+      "属定性赞誉，未伴随实际实验验证或数据集使用"
+    ]
+  },
+  {
+    "author_overlap": "未发现作者重合线索",
+    "case_id": "B-E-ae46bbaf0f42-F-d54a3b5cb04c",
+    "evidence_id": "E-ae46bbaf0f42",
+    "target_paper_id": "10.18653/v1/2025.acl-long.313",
+    "citing_paper_id": "10.1109/taslpro.2026.3671970",
+    "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+    "impact_types": [
+      "METHOD_ADOPTION"
+    ],
+    "important_person_ids": [],
+    "important_team_ids": [],
+    "identity_evidence_ids": [],
+    "supporting_finding_ids": [
+      "F-d54a3b5cb04c"
+    ],
+    "span_id": "S-ad94f18dbfa3",
+    "evidence_span": "For editing tasks, following F5-TTS [34], we calculate the target duration based on the linear relationship between the lengths of edited and raw text.",
+    "context": "For editing tasks, following F5-TTS [34], we calculate the target duration based on the linear relationship between the lengths of edited and raw text. For the style-converted SVC, we constrain the target duration to match the source waveform duration. As demonstrated in Table V, Vevo2 achieved over 97% duration consistency across all three tasks, exhibiting good duration controllability despite its autoregressive nature.",
+    "page": 10,
+    "section": "D. Controllability over Duration",
+    "pdf_sha256": "82cce8089795a18363c591d4139516a2daa01738432691f7e8cfca443e8e7588",
+    "source_url": "https://arxiv.org/pdf/2508.16332",
+    "citation_marker": "[34]",
+    "attribution_scope": "PAPER_AUTHORSHIP",
+    "target_contribution": "F5-TTS在语音编辑中依据编辑文本与原文本长度的线性关系确定目标音频时长的时长估计策略（无需显式时长模型）。",
+    "citing_action": "Vevo2作者在编辑类任务中沿用该线性长度比例计算目标时长，并将其纳入自身自回归框架的时长可控性评测（未声明对该规则本身作技术改动）。",
+    "attribution_reason": "锚点[34]单独出现且非成组引用，句子主语为引用方作者（we），明确“following F5-TTS”后采用其按编辑前后文本长度线性比例推算目标时长的时长控制规则，属于对目标具体技术组件的直接沿用，归属唯一。",
+    "confidence": 0.86,
+    "verification_status": "VERIFIED",
+    "limitations": [
+      "仅采纳时长推算这一子步骤，不等于采用F5-TTS的流匹配DiT整体架构；文中未说明是否作出修改，故不判为方法扩展。"
+    ]
+  },
+  {
+    "author_overlap": "未发现作者重合线索",
+    "case_id": "B-E-b3e1b5948879-F-104239db9f19",
+    "evidence_id": "E-b3e1b5948879",
+    "target_paper_id": "10.18653/v1/d18-1299",
+    "citing_paper_id": "10.1561/1500000074",
+    "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+    "impact_types": [
+      "POSITIVE_EVALUATION"
+    ],
+    "important_person_ids": [],
+    "important_team_ids": [],
+    "identity_evidence_ids": [],
+    "supporting_finding_ids": [
+      "F-104239db9f19"
+    ],
+    "span_id": "S-e67b9704a764",
+    "evidence_span": "the StateNet tracker of Ren et al. (2018b) that is more scalable with the domain size (number of slots and number of slot values).",
+    "context": "Many alternatives have also been used in the literature, such as a compact, binary representation recently proposed by Kotti et al. (2018), and the StateNet tracker of Ren et al. (2018b) that is more scalable with the domain size (number of slots and number of slot values).",
+    "page": 43,
+    "section": "4.3.2 Dialogue State Tracking",
+    "pdf_sha256": "315dfbb56839d898a958d239f73acde9c7aba38ae3bac915240b2c99c5cccc7d",
+    "source_url": "https://arxiv.org/pdf/1809.08267",
+    "citation_marker": "Ren et al. (2018b)",
+    "attribution_scope": "PAPER_AUTHORSHIP",
+    "target_contribution": "To tackle these challenges, we propose StateNet, a universal dialogue state tracker. It is independent of the number of values, shares parameters across all slots, and uses pre-trained word vectors instead of explicit semantic dictionaries.",
+    "citing_action": "the StateNet tracker of Ren et al. (2018b) that is more scalable with the domain size (number of slots and number of slot values).",
+    "attribution_reason": "独立分句点名目标方法，并评价其在具体条件下的优势。",
+    "confidence": 0.84,
+    "verification_status": "VERIFIED",
+    "limitations": [
+      "引用论文给出文字评价，算例仅支持所述属性。"
+    ]
+  },
+  {
+    "author_overlap": "未发现作者重合线索",
+    "case_id": "A-E-b3e1b5948879-F-104239db9f19",
+    "evidence_id": "E-b3e1b5948879",
+    "target_paper_id": "10.18653/v1/d18-1299",
+    "citing_paper_id": "10.1561/1500000074",
+    "evidence_type": "DISTINGUISHED_CITER_POSITIVE",
+    "impact_types": [
+      "POSITIVE_EVALUATION"
+    ],
+    "important_person_ids": [
+      "P-04794f849609"
+    ],
+    "important_team_ids": [],
+    "identity_evidence_ids": [
+      "I-7291e5f198c7"
+    ],
+    "supporting_finding_ids": [
+      "F-104239db9f19"
+    ],
+    "span_id": "S-e67b9704a764",
+    "evidence_span": "the StateNet tracker of Ren et al. (2018b) that is more scalable with the domain size (number of slots and number of slot values).",
+    "context": "Many alternatives have also been used in the literature, such as a compact, binary representation recently proposed by Kotti et al. (2018), and the StateNet tracker of Ren et al. (2018b) that is more scalable with the domain size (number of slots and number of slot values).",
+    "page": 43,
+    "section": "4.3.2 Dialogue State Tracking",
+    "pdf_sha256": "315dfbb56839d898a958d239f73acde9c7aba38ae3bac915240b2c99c5cccc7d",
+    "source_url": "https://arxiv.org/pdf/1809.08267",
+    "citation_marker": "Ren et al. (2018b)",
+    "attribution_scope": "PAPER_AUTHORSHIP",
+    "target_contribution": "To tackle these challenges, we propose StateNet, a universal dialogue state tracker. It is independent of the number of values, shares parameters across all slots, and uses pre-trained word vectors instead of explicit semantic dictionaries.",
+    "citing_action": "the StateNet tracker of Ren et al. (2018b) that is more scalable with the domain size (number of slots and number of slot values).",
+    "attribution_reason": "独立分句点名目标方法，并评价其在具体条件下的优势。",
+    "confidence": 0.84,
+    "verification_status": "VERIFIED",
+    "limitations": [
+      "引用论文给出文字评价，算例仅支持所述属性。",
+      "评价与行动归于论文作者集体，署名只用于确认参与。"
+    ]
+  },
+  {
+    "author_overlap": "未发现作者重合线索",
+    "case_id": "B-E-e181c5877f17-F-b5dfa684867e",
+    "evidence_id": "E-e181c5877f17",
+    "target_paper_id": "10.18653/v1/2025.acl-long.313",
+    "citing_paper_id": "10.1609/aaai.v40i31.39827",
+    "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+    "impact_types": [
+      "METHOD_ADOPTION"
+    ],
+    "important_person_ids": [],
+    "important_team_ids": [],
+    "identity_evidence_ids": [],
+    "supporting_finding_ids": [
+      "F-b5dfa684867e"
+    ],
+    "span_id": "S-168fadf0b487",
+    "evidence_span": "We utilize F5-TTS (Chen et al. 2024) to synthesize speech from CNN/DailyMail summarization",
+    "context": "preserving key information along the temporal line, emphasizing both high-level semantic extraction and lowlevel grounding ability. We utilize F5-TTS (Chen et al. 2024) to synthesize speech from CNN/DailyMail summarization (Nallapati et al. 2016). Beyond synthetic data, We further collect Librispeech (Panayotov et al. 2015) segments for the task.",
+    "page": 5,
+    "section": "Abstract",
+    "pdf_sha256": "8a18fb0e9533649182286c57c07211b7453046c9a6a1f3b8a678f53172e85802",
+    "source_url": "https://ojs.aaai.org/index.php/AAAI/article/download/39827/43788",
+    "citation_marker": "Chen et al. 2024)",
+    "attribution_scope": "PAPER_AUTHORSHIP",
+    "target_contribution": "F5-TTS：基于 flow matching + Diffusion Transformer 的非自回归文本到语音合成系统（无需时长模型/音素对齐）",
+    "citing_action": "引用作者使用 F5-TTS 将 CNN/DailyMail 摘要文本合成为语音，用于构建 Timeline Speech Summarization 任务的训练数据",
+    "attribution_reason": "目标贡献为基于流匹配与 DiT 的全非自回归 TTS 系统 F5-TTS；锚点 'Chen et al. 2024)' 直接修饰主语为引用作者的 'We utilize F5-TTS ... to synthesize speech'，即调用该 TTS 模型生成训练语音，属方法采用而非背景介绍或对比。",
+    "confidence": 0.93,
+    "verification_status": "VERIFIED",
+    "limitations": [
+      "仅体现把 F5-TTS 作为现成合成工具使用，未涉及对其内部结构的改动、复现评测或性能比较；CNN/DailyMail 与 Librispeech 的引用分别归属其他文献，不转移至本目标。"
+    ]
+  }
+]

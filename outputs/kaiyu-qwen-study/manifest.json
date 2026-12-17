@@ -1,0 +1,32 @@
+{
+  "run_id": "kaiyu-qwen-study",
+  "scope": {
+    "scholar": "Kai Yu",
+    "scholar_zh": "俞凯",
+    "institution": "Shanghai Jiao Tong University",
+    "institution_zh": "上海交通大学",
+    "homepage": "https://x-lance.sjtu.edu.cn/~kaiyu/",
+    "orcid": "",
+    "from_year": 2005,
+    "to_year": 2026,
+    "focus": "",
+    "representatives": 5,
+    "candidates_per_work": 50,
+    "fulltext_limit": 250,
+    "pilot_works": 20,
+    "pilot_size": 8,
+    "http_budget": 5000,
+    "llm_budget": 2500,
+    "metadata_pool": 150,
+    "author_followups": 50,
+    "seed": 42,
+    "representative_overrides": {},
+    "representative_exclusions": [],
+    "research_sources": ""
+  },
+  "started_at": "2026-12-15T15:00:42+00:00",
+  "engine_version": "0.2.0",
+  "reuse_from": null,
+  "same_sample": false,
+  "cache_only": false
+}

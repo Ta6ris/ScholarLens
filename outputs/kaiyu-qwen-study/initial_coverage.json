@@ -1,0 +1,323 @@
+{
+  "candidates": 206,
+  "scheduled": 206,
+  "attempted": 206,
+  "pdf_obtained": 143,
+  "body_located": 110,
+  "prose_located": 105,
+  "table_located": 12,
+  "stages": {
+    "fulltext_unavailable": 63,
+    "reference_unresolved": 22,
+    "reference_only": 11,
+    "located_unknown": 32,
+    "classified": 78
+  },
+  "status": {
+    "VERIFIED": 78,
+    "NEEDS_REVIEW": 65,
+    "UNVERIFIABLE": 63
+  },
+  "verified_labels": {
+    "明确正面评价": 3,
+    "背景引用": 57,
+    "基线比较": 26,
+    "数据集复用": 3,
+    "方法采用": 4,
+    "方法扩展": 1
+  },
+  "classification_sources": {
+    "rules": 11,
+    "llm": 51,
+    "mixed": 16
+  },
+  "sample_citing_years": {
+    "2010": 1,
+    "2011": 1,
+    "2013": 6,
+    "2014": 2,
+    "2015": 2,
+    "2016": 7,
+    "2017": 4,
+    "2018": 9,
+    "2019": 9,
+    "2020": 13,
+    "2022": 4,
+    "2023": 4,
+    "2024": 40,
+    "2025": 82,
+    "2026": 22
+  },
+  "substantive": 9,
+  "recognition": 4,
+  "positive_evidence": 7,
+  "resolved_nonpositive": 40,
+  "high_value": {
+    "a_papers": 1,
+    "b_papers": 7,
+    "overlap_papers": 1,
+    "distinct_papers": 7,
+    "a_relations": 1,
+    "b_relations": 7
+  },
+  "important_people_verified": 2,
+  "important_teams_verified": 2,
+  "important_identity_pending": 14,
+  "pdf_coverage_of_candidates": 0.6941747572815534,
+  "pdf_coverage_of_attempts": 0.6941747572815534,
+  "candidate_fill_rate": 0.824,
+  "location_rate_of_pdfs": 0.7692307692307693,
+  "classification_rate_of_located": 0.7090909090909091,
+  "model_request_outcomes": {
+    "parsed": 237
+  },
+  "identity_records": 2151,
+  "verified_identity_records": 1909,
+  "verified_public_role_records": 11,
+  "decisions": 460,
+  "distinct_pdf_hashes": 140,
+  "per_work": [
+    {
+      "title": "Towards Universal Dialogue State Tracking",
+      "doi": "10.18653/v1/d18-1299",
+      "observed_before_sampling": 15,
+      "source_counts": {
+        "kaiyu-qwen-full": 0,
+        "kaiyu-impact-verified": 15
+      },
+      "candidates": 15,
+      "scheduled": 15,
+      "attempted": 15,
+      "pdf_obtained": 13,
+      "body_located": 9,
+      "prose_located": 9,
+      "table_located": 0,
+      "stages": {
+        "fulltext_unavailable": 2,
+        "reference_unresolved": 4,
+        "reference_only": 0,
+        "located_unknown": 3,
+        "classified": 6
+      },
+      "status": {
+        "VERIFIED": 6,
+        "NEEDS_REVIEW": 7,
+        "UNVERIFIABLE": 2
+      },
+      "verified_labels": {
+        "明确正面评价": 1,
+        "背景引用": 5
+      },
+      "classification_sources": {
+        "rules": 3,
+        "llm": 3
+      },
+      "sample_citing_years": {
+        "2019": 5,
+        "2020": 7,
+        "2022": 2,
+        "2023": 1
+      },
+      "substantive": 1,
+      "recognition": 1,
+      "positive_evidence": 1,
+      "resolved_nonpositive": 5
+    },
+    {
+      "title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+      "doi": "10.1609/aaai.v38i17.29872",
+      "observed_before_sampling": 53,
+      "source_counts": {
+        "kaiyu-deep-1215": 44,
+        "kaiyu-qwen-full": 11,
+        "kaiyu-impact-verified": 15
+      },
+      "candidates": 50,
+      "scheduled": 50,
+      "attempted": 50,
+      "pdf_obtained": 32,
+      "body_located": 20,
+      "prose_located": 19,
+      "table_located": 1,
+      "stages": {
+        "fulltext_unavailable": 18,
+        "reference_unresolved": 8,
+        "reference_only": 4,
+        "located_unknown": 10,
+        "classified": 10
+      },
+      "status": {
+        "VERIFIED": 10,
+        "NEEDS_REVIEW": 22,
+        "UNVERIFIABLE": 18
+      },
+      "verified_labels": {
+        "基线比较": 2,
+        "数据集复用": 2,
+        "背景引用": 8,
+        "明确正面评价": 2
+      },
+      "classification_sources": {
+        "mixed": 1,
+        "llm": 9
+      },
+      "sample_citing_years": {
+        "2023": 2,
+        "2024": 14,
+        "2025": 29,
+        "2026": 5
+      },
+      "substantive": 3,
+      "recognition": 2,
+      "positive_evidence": 2,
+      "resolved_nonpositive": 3
+    },
+    {
+      "title": "The Hidden Information State model: A practical framework for POMDP-based spoken dialogue management",
+      "doi": "10.1016/j.csl.2009.04.001",
+      "observed_before_sampling": 44,
+      "source_counts": {
+        "kaiyu-deep-1215": 43,
+        "kaiyu-qwen-full": 1
+      },
+      "candidates": 44,
+      "scheduled": 44,
+      "attempted": 44,
+      "pdf_obtained": 28,
+      "body_located": 22,
+      "prose_located": 22,
+      "table_located": 0,
+      "stages": {
+        "fulltext_unavailable": 16,
+        "reference_unresolved": 4,
+        "reference_only": 2,
+        "located_unknown": 5,
+        "classified": 17
+      },
+      "status": {
+        "VERIFIED": 17,
+        "NEEDS_REVIEW": 11,
+        "UNVERIFIABLE": 16
+      },
+      "verified_labels": {
+        "背景引用": 17
+      },
+      "classification_sources": {
+        "rules": 4,
+        "llm": 13
+      },
+      "sample_citing_years": {
+        "2010": 1,
+        "2011": 1,
+        "2013": 6,
+        "2014": 2,
+        "2015": 2,
+        "2016": 7,
+        "2017": 4,
+        "2018": 9,
+        "2019": 4,
+        "2020": 6,
+        "2022": 2
+      },
+      "substantive": 0,
+      "recognition": 0,
+      "positive_evidence": 0,
+      "resolved_nonpositive": 14
+    },
+    {
+      "title": "META-GUI: Towards Multi-modal Conversational Agents on Mobile GUI",
+      "doi": "10.18653/v1/2022.emnlp-main.449",
+      "observed_before_sampling": 54,
+      "source_counts": {
+        "kaiyu-qwen-full": 54
+      },
+      "candidates": 50,
+      "scheduled": 50,
+      "attempted": 50,
+      "pdf_obtained": 29,
+      "body_located": 20,
+      "prose_located": 20,
+      "table_located": 3,
+      "stages": {
+        "fulltext_unavailable": 21,
+        "reference_unresolved": 5,
+        "reference_only": 4,
+        "located_unknown": 5,
+        "classified": 15
+      },
+      "status": {
+        "VERIFIED": 15,
+        "NEEDS_REVIEW": 14,
+        "UNVERIFIABLE": 21
+      },
+      "verified_labels": {
+        "基线比较": 4,
+        "背景引用": 12
+      },
+      "classification_sources": {
+        "mixed": 2,
+        "llm": 12,
+        "rules": 1
+      },
+      "sample_citing_years": {
+        "2023": 1,
+        "2024": 22,
+        "2025": 23,
+        "2026": 4
+      },
+      "substantive": 0,
+      "recognition": 0,
+      "positive_evidence": 0,
+      "resolved_nonpositive": 6
+    },
+    {
+      "title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+      "doi": "10.18653/v1/2025.acl-long.313",
+      "observed_before_sampling": 47,
+      "source_counts": {
+        "kaiyu-deep-1215": 44,
+        "kaiyu-qwen-full": 3
+      },
+      "candidates": 47,
+      "scheduled": 47,
+      "attempted": 47,
+      "pdf_obtained": 41,
+      "body_located": 39,
+      "prose_located": 35,
+      "table_located": 8,
+      "stages": {
+        "fulltext_unavailable": 6,
+        "reference_unresolved": 1,
+        "reference_only": 1,
+        "located_unknown": 9,
+        "classified": 30
+      },
+      "status": {
+        "VERIFIED": 30,
+        "NEEDS_REVIEW": 11,
+        "UNVERIFIABLE": 6
+      },
+      "verified_labels": {
+        "基线比较": 20,
+        "方法采用": 4,
+        "方法扩展": 1,
+        "背景引用": 15,
+        "数据集复用": 1
+      },
+      "classification_sources": {
+        "mixed": 13,
+        "rules": 3,
+        "llm": 14
+      },
+      "sample_citing_years": {
+        "2024": 4,
+        "2025": 30,
+        "2026": 13
+      },
+      "substantive": 5,
+      "recognition": 1,
+      "positive_evidence": 4,
+      "resolved_nonpositive": 12
+    }
+  ]
+}

@@ -1,0 +1,789 @@
+[
+  {
+    "person_id": "P-04794f849609",
+    "name": "Jianfeng Gao",
+    "identifiers": {
+      "orcid": "https://orcid.org/0000-0002-5702-6143",
+      "openalex_id": "https://openalex.org/A5114910293"
+    },
+    "affiliations": [
+      "Microsoft (United States)"
+    ],
+    "distinctions": [
+      {
+        "title": "IEEE Fellow",
+        "source": "https://www.microsoft.com/en-us/research/people/jfgao/",
+        "raw": "Going deep on deep learning with Dr. Jianfeng Gao Episode 104 | January 29, 2020 - Dr. Jianfeng Gao is a veteran computer scientist, an IEEE Fellow and the current head of the Deep Learning Group at Microsoft Research. He and his team are exploring novel approaches to advancing the state-of-the-art on deep learning in areas like NLP, computer vision, multi-modal intelligence and conversational AI. On the podcast, Dr. Gao gives us an overview of the deep learning landscape and talks about his latest work on Multi-task Deep Neural Networks, Unified Language Modeling and vision-language pre-training. He also unpacks the science behind task-oriented dialog systems as well as social chatbots like Microsoft Xiaoice, and gives us some great book recommendations along the way! Research areas Algorithms",
+        "year": "2020",
+        "retrieved_at": "2026-12-15T13:08:15+00:00",
+        "snapshot": "blobs/90/9061679dafe4dd185e355cc05e60666e0f0fcc6a77b0587ccbd32dfc84a17e65",
+        "time_basis": "来源文字中的年份或来源未明示"
+      },
+      {
+        "title": "Distinguished Scientist",
+        "source": "https://www.microsoft.com/en-us/research/people/jfgao/",
+        "raw": "ility for improving AI quality, lowering cost, and accelerating time‑to‑market through deep cross‑company partnerships. Earlier in his career, Jianfeng was a Distinguished Scientist and Vice President at Microsoft Research (MSR). As a co‑founder and long-time leader of Deep Learning Group at MSR , he helped launch Microsoft’s first large-scale AI systems for Bing search and Ads and led the development of foundational models that now underpin products across Microsoft. In the post-GPT ",
+        "year": "",
+        "retrieved_at": "2026-12-15T13:08:15+00:00",
+        "snapshot": "blobs/90/9061679dafe4dd185e355cc05e60666e0f0fcc6a77b0587ccbd32dfc84a17e65",
+        "time_basis": "来源文字中的年份或来源未明示"
+      }
+    ],
+    "status": "VERIFIED",
+    "evidence_id": "E-b3e1b5948879",
+    "citing_paper": "Neural Approaches to Conversational AI",
+    "author_position": 1,
+    "attempted_sources": [
+      "https://www.microsoft.com/en-us/research/people/jfgao/"
+    ],
+    "identity_evidence_id": "I-7291e5f198c7"
+  },
+  {
+    "person_id": "P-04794f849609",
+    "name": "Jianfeng Gao",
+    "identifiers": {
+      "orcid": "https://orcid.org/0000-0002-5702-6143",
+      "openalex_id": "https://openalex.org/A5114910293"
+    },
+    "affiliations": [
+      "Microsoft (United States)"
+    ],
+    "distinctions": [
+      {
+        "title": "IEEE Fellow",
+        "source": "https://www.microsoft.com/en-us/research/people/jfgao/",
+        "raw": "Going deep on deep learning with Dr. Jianfeng Gao Episode 104 | January 29, 2020 - Dr. Jianfeng Gao is a veteran computer scientist, an IEEE Fellow and the current head of the Deep Learning Group at Microsoft Research. He and his team are exploring novel approaches to advancing the state-of-the-art on deep learning in areas like NLP, computer vision, multi-modal intelligence and conversational AI. On the podcast, Dr. Gao gives us an overview of the deep learning landscape and talks about his latest work on Multi-task Deep Neural Networks, Unified Language Modeling and vision-language pre-training. He also unpacks the science behind task-oriented dialog systems as well as social chatbots like Microsoft Xiaoice, and gives us some great book recommendations along the way! Research areas Algorithms",
+        "year": "2020",
+        "retrieved_at": "2026-12-15T13:08:15+00:00",
+        "snapshot": "blobs/90/9061679dafe4dd185e355cc05e60666e0f0fcc6a77b0587ccbd32dfc84a17e65",
+        "time_basis": "来源文字中的年份或来源未明示"
+      },
+      {
+        "title": "Distinguished Scientist",
+        "source": "https://www.microsoft.com/en-us/research/people/jfgao/",
+        "raw": "ility for improving AI quality, lowering cost, and accelerating time‑to‑market through deep cross‑company partnerships. Earlier in his career, Jianfeng was a Distinguished Scientist and Vice President at Microsoft Research (MSR). As a co‑founder and long-time leader of Deep Learning Group at MSR , he helped launch Microsoft’s first large-scale AI systems for Bing search and Ads and led the development of foundational models that now underpin products across Microsoft. In the post-GPT ",
+        "year": "",
+        "retrieved_at": "2026-12-15T13:08:15+00:00",
+        "snapshot": "blobs/90/9061679dafe4dd185e355cc05e60666e0f0fcc6a77b0587ccbd32dfc84a17e65",
+        "time_basis": "来源文字中的年份或来源未明示"
+      }
+    ],
+    "status": "VERIFIED",
+    "evidence_id": "E-f8e62525017c",
+    "citing_paper": "Neural Approaches to Conversational Information Retrieval",
+    "author_position": 1,
+    "attempted_sources": [
+      "https://www.microsoft.com/en-us/research/people/jfgao/"
+    ],
+    "identity_evidence_id": "I-aa42b25dc319"
+  },
+  {
+    "person_id": "P-e9c2d88465a5",
+    "name": "Jianfeng Gao",
+    "identifiers": {
+      "orcid": "https://orcid.org/0000-0002-6371-505X",
+      "openalex_id": "https://openalex.org/A5047233371"
+    },
+    "affiliations": [
+      "Microsoft (United States)",
+      "China National Institute of Standardization",
+      "Microsoft Research (United Kingdom)",
+      "State Administration for Market Regulation"
+    ],
+    "distinctions": [
+      {
+        "title": "IEEE Fellow",
+        "source": "https://www.microsoft.com/en-us/research/people/jfgao/",
+        "raw": "Going deep on deep learning with Dr. Jianfeng Gao Episode 104 | January 29, 2020 - Dr. Jianfeng Gao is a veteran computer scientist, an IEEE Fellow and the current head of the Deep Learning Group at Microsoft Research. He and his team are exploring novel approaches to advancing the state-of-the-art on deep learning in areas like NLP, computer vision, multi-modal intelligence and conversational AI. On the podcast, Dr. Gao gives us an overview of the deep learning landscape and talks about his latest work on Multi-task Deep Neural Networks, Unified Language Modeling and vision-language pre-training. He also unpacks the science behind task-oriented dialog systems as well as social chatbots like Microsoft Xiaoice, and gives us some great book recommendations along the way! Research areas Algorithms",
+        "year": "2020",
+        "retrieved_at": "2026-12-15T13:08:15+00:00",
+        "snapshot": "blobs/90/9061679dafe4dd185e355cc05e60666e0f0fcc6a77b0587ccbd32dfc84a17e65",
+        "time_basis": "来源文字中的年份或来源未明示"
+      },
+      {
+        "title": "Distinguished Scientist",
+        "source": "https://www.microsoft.com/en-us/research/people/jfgao/",
+        "raw": "ility for improving AI quality, lowering cost, and accelerating time‑to‑market through deep cross‑company partnerships. Earlier in his career, Jianfeng was a Distinguished Scientist and Vice President at Microsoft Research (MSR). As a co‑founder and long-time leader of Deep Learning Group at MSR , he helped launch Microsoft’s first large-scale AI systems for Bing search and Ads and led the development of foundational models that now underpin products across Microsoft. In the post-GPT ",
+        "year": "",
+        "retrieved_at": "2026-12-15T13:08:15+00:00",
+        "snapshot": "blobs/90/9061679dafe4dd185e355cc05e60666e0f0fcc6a77b0587ccbd32dfc84a17e65",
+        "time_basis": "来源文字中的年份或来源未明示"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "evidence_id": "E-b1b814230e87",
+    "citing_paper": "MathVista: Evaluating Mathematical Reasoning of Foundation Models in Visual Contexts",
+    "author_position": 10,
+    "attempted_sources": [
+      "https://www.microsoft.com/en-us/research/people/jfgao/"
+    ],
+    "identity_evidence_id": "I-38e672752ab0"
+  },
+  {
+    "person_id": "P-04794f849609",
+    "name": "Jianfeng Gao",
+    "identifiers": {
+      "orcid": "https://orcid.org/0000-0002-5702-6143",
+      "openalex_id": "https://openalex.org/A5114910293"
+    },
+    "affiliations": [
+      "Microsoft (United States)"
+    ],
+    "distinctions": [
+      {
+        "title": "IEEE Fellow",
+        "source": "https://www.microsoft.com/en-us/research/people/jfgao/",
+        "raw": "Going deep on deep learning with Dr. Jianfeng Gao Episode 104 | January 29, 2020 - Dr. Jianfeng Gao is a veteran computer scientist, an IEEE Fellow and the current head of the Deep Learning Group at Microsoft Research. He and his team are exploring novel approaches to advancing the state-of-the-art on deep learning in areas like NLP, computer vision, multi-modal intelligence and conversational AI. On the podcast, Dr. Gao gives us an overview of the deep learning landscape and talks about his latest work on Multi-task Deep Neural Networks, Unified Language Modeling and vision-language pre-training. He also unpacks the science behind task-oriented dialog systems as well as social chatbots like Microsoft Xiaoice, and gives us some great book recommendations along the way! Research areas Algorithms",
+        "year": "2020",
+        "retrieved_at": "2026-12-15T13:08:15+00:00",
+        "snapshot": "blobs/90/9061679dafe4dd185e355cc05e60666e0f0fcc6a77b0587ccbd32dfc84a17e65",
+        "time_basis": "来源文字中的年份或来源未明示"
+      },
+      {
+        "title": "Distinguished Scientist",
+        "source": "https://www.microsoft.com/en-us/research/people/jfgao/",
+        "raw": "ility for improving AI quality, lowering cost, and accelerating time‑to‑market through deep cross‑company partnerships. Earlier in his career, Jianfeng was a Distinguished Scientist and Vice President at Microsoft Research (MSR). As a co‑founder and long-time leader of Deep Learning Group at MSR , he helped launch Microsoft’s first large-scale AI systems for Bing search and Ads and led the development of foundational models that now underpin products across Microsoft. In the post-GPT ",
+        "year": "",
+        "retrieved_at": "2026-12-15T13:08:15+00:00",
+        "snapshot": "blobs/90/9061679dafe4dd185e355cc05e60666e0f0fcc6a77b0587ccbd32dfc84a17e65",
+        "time_basis": "来源文字中的年份或来源未明示"
+      }
+    ],
+    "status": "VERIFIED",
+    "evidence_id": "E-03b24dd40993",
+    "citing_paper": "Chameleon: Plug-and-Play Compositional Reasoning with Large Language Models",
+    "author_position": 8,
+    "attempted_sources": [
+      "https://www.microsoft.com/en-us/research/people/jfgao/"
+    ],
+    "identity_evidence_id": "I-c027b803a5a4"
+  },
+  {
+    "person_id": "P-4e8158bd29f9",
+    "name": "Jianfeng Gao",
+    "identifiers": {
+      "orcid": "https://orcid.org/0000-0002-0553-025X",
+      "openalex_id": "https://openalex.org/A5018459086"
+    },
+    "affiliations": [
+      "Microsoft (United States)",
+      "Chinese Academy of Sciences",
+      "Institute of Geochemistry",
+      "University of Chinese Academy of Sciences"
+    ],
+    "distinctions": [
+      {
+        "title": "IEEE Fellow",
+        "source": "https://www.microsoft.com/en-us/research/people/jfgao/",
+        "raw": "Going deep on deep learning with Dr. Jianfeng Gao Episode 104 | January 29, 2020 - Dr. Jianfeng Gao is a veteran computer scientist, an IEEE Fellow and the current head of the Deep Learning Group at Microsoft Research. He and his team are exploring novel approaches to advancing the state-of-the-art on deep learning in areas like NLP, computer vision, multi-modal intelligence and conversational AI. On the podcast, Dr. Gao gives us an overview of the deep learning landscape and talks about his latest work on Multi-task Deep Neural Networks, Unified Language Modeling and vision-language pre-training. He also unpacks the science behind task-oriented dialog systems as well as social chatbots like Microsoft Xiaoice, and gives us some great book recommendations along the way! Research areas Algorithms",
+        "year": "2020",
+        "retrieved_at": "2026-12-15T13:08:15+00:00",
+        "snapshot": "blobs/90/9061679dafe4dd185e355cc05e60666e0f0fcc6a77b0587ccbd32dfc84a17e65",
+        "time_basis": "来源文字中的年份或来源未明示"
+      },
+      {
+        "title": "Distinguished Scientist",
+        "source": "https://www.microsoft.com/en-us/research/people/jfgao/",
+        "raw": "ility for improving AI quality, lowering cost, and accelerating time‑to‑market through deep cross‑company partnerships. Earlier in his career, Jianfeng was a Distinguished Scientist and Vice President at Microsoft Research (MSR). As a co‑founder and long-time leader of Deep Learning Group at MSR , he helped launch Microsoft’s first large-scale AI systems for Bing search and Ads and led the development of foundational models that now underpin products across Microsoft. In the post-GPT ",
+        "year": "",
+        "retrieved_at": "2026-12-15T13:08:15+00:00",
+        "snapshot": "blobs/90/9061679dafe4dd185e355cc05e60666e0f0fcc6a77b0587ccbd32dfc84a17e65",
+        "time_basis": "来源文字中的年份或来源未明示"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "evidence_id": "E-a85bb62a8530",
+    "citing_paper": "On the Trustworthiness of Generative Foundation Models: Guideline, Assessment, and Perspective",
+    "author_position": 62,
+    "attempted_sources": [
+      "https://www.microsoft.com/en-us/research/people/jfgao/"
+    ],
+    "identity_evidence_id": "I-5af5d96d17b2"
+  },
+  {
+    "person_id": "P-04794f849609",
+    "name": "Jianfeng Gao",
+    "identifiers": {
+      "orcid": "https://orcid.org/0000-0002-5702-6143",
+      "openalex_id": "https://openalex.org/A5114910293"
+    },
+    "affiliations": [
+      "Microsoft (United States)"
+    ],
+    "distinctions": [
+      {
+        "title": "IEEE Fellow",
+        "source": "https://www.microsoft.com/en-us/research/people/jfgao/",
+        "raw": "Going deep on deep learning with Dr. Jianfeng Gao Episode 104 | January 29, 2020 - Dr. Jianfeng Gao is a veteran computer scientist, an IEEE Fellow and the current head of the Deep Learning Group at Microsoft Research. He and his team are exploring novel approaches to advancing the state-of-the-art on deep learning in areas like NLP, computer vision, multi-modal intelligence and conversational AI. On the podcast, Dr. Gao gives us an overview of the deep learning landscape and talks about his latest work on Multi-task Deep Neural Networks, Unified Language Modeling and vision-language pre-training. He also unpacks the science behind task-oriented dialog systems as well as social chatbots like Microsoft Xiaoice, and gives us some great book recommendations along the way! Research areas Algorithms",
+        "year": "2020",
+        "retrieved_at": "2026-12-15T13:08:15+00:00",
+        "snapshot": "blobs/90/9061679dafe4dd185e355cc05e60666e0f0fcc6a77b0587ccbd32dfc84a17e65",
+        "time_basis": "来源文字中的年份或来源未明示"
+      },
+      {
+        "title": "Distinguished Scientist",
+        "source": "https://www.microsoft.com/en-us/research/people/jfgao/",
+        "raw": "ility for improving AI quality, lowering cost, and accelerating time‑to‑market through deep cross‑company partnerships. Earlier in his career, Jianfeng was a Distinguished Scientist and Vice President at Microsoft Research (MSR). As a co‑founder and long-time leader of Deep Learning Group at MSR , he helped launch Microsoft’s first large-scale AI systems for Bing search and Ads and led the development of foundational models that now underpin products across Microsoft. In the post-GPT ",
+        "year": "",
+        "retrieved_at": "2026-12-15T13:08:15+00:00",
+        "snapshot": "blobs/90/9061679dafe4dd185e355cc05e60666e0f0fcc6a77b0587ccbd32dfc84a17e65",
+        "time_basis": "来源文字中的年份或来源未明示"
+      }
+    ],
+    "status": "VERIFIED",
+    "evidence_id": "E-c9d57f31eb69",
+    "citing_paper": "A Diversity-Promoting Objective Function for Neural Conversation Models",
+    "author_position": 4,
+    "attempted_sources": [
+      "https://www.microsoft.com/en-us/research/people/jfgao/"
+    ],
+    "identity_evidence_id": "I-3a6b828c89c6"
+  },
+  {
+    "person_id": "P-04794f849609",
+    "name": "Jianfeng Gao",
+    "identifiers": {
+      "orcid": "https://orcid.org/0000-0002-5702-6143",
+      "openalex_id": "https://openalex.org/A5114910293"
+    },
+    "affiliations": [
+      "Microsoft (United States)"
+    ],
+    "distinctions": [
+      {
+        "title": "IEEE Fellow",
+        "source": "https://www.microsoft.com/en-us/research/people/jfgao/",
+        "raw": "Going deep on deep learning with Dr. Jianfeng Gao Episode 104 | January 29, 2020 - Dr. Jianfeng Gao is a veteran computer scientist, an IEEE Fellow and the current head of the Deep Learning Group at Microsoft Research. He and his team are exploring novel approaches to advancing the state-of-the-art on deep learning in areas like NLP, computer vision, multi-modal intelligence and conversational AI. On the podcast, Dr. Gao gives us an overview of the deep learning landscape and talks about his latest work on Multi-task Deep Neural Networks, Unified Language Modeling and vision-language pre-training. He also unpacks the science behind task-oriented dialog systems as well as social chatbots like Microsoft Xiaoice, and gives us some great book recommendations along the way! Research areas Algorithms",
+        "year": "2020",
+        "retrieved_at": "2026-12-15T13:08:15+00:00",
+        "snapshot": "blobs/90/9061679dafe4dd185e355cc05e60666e0f0fcc6a77b0587ccbd32dfc84a17e65",
+        "time_basis": "来源文字中的年份或来源未明示"
+      },
+      {
+        "title": "Distinguished Scientist",
+        "source": "https://www.microsoft.com/en-us/research/people/jfgao/",
+        "raw": "ility for improving AI quality, lowering cost, and accelerating time‑to‑market through deep cross‑company partnerships. Earlier in his career, Jianfeng was a Distinguished Scientist and Vice President at Microsoft Research (MSR). As a co‑founder and long-time leader of Deep Learning Group at MSR , he helped launch Microsoft’s first large-scale AI systems for Bing search and Ads and led the development of foundational models that now underpin products across Microsoft. In the post-GPT ",
+        "year": "",
+        "retrieved_at": "2026-12-15T13:08:15+00:00",
+        "snapshot": "blobs/90/9061679dafe4dd185e355cc05e60666e0f0fcc6a77b0587ccbd32dfc84a17e65",
+        "time_basis": "来源文字中的年份或来源未明示"
+      }
+    ],
+    "status": "VERIFIED",
+    "evidence_id": "E-1706e8959d63",
+    "citing_paper": "Deep Reinforcement Learning for Dialogue Generation",
+    "author_position": 6,
+    "attempted_sources": [
+      "https://www.microsoft.com/en-us/research/people/jfgao/"
+    ],
+    "identity_evidence_id": "I-addb3b998bb9"
+  },
+  {
+    "person_id": "P-e9c2d88465a5",
+    "name": "Jianfeng Gao",
+    "identifiers": {
+      "orcid": "https://orcid.org/0000-0002-6371-505X",
+      "openalex_id": "https://openalex.org/A5047233371"
+    },
+    "affiliations": [
+      "Microsoft (United States)",
+      "China National Institute of Standardization",
+      "Microsoft Research (United Kingdom)",
+      "State Administration for Market Regulation"
+    ],
+    "distinctions": [
+      {
+        "title": "IEEE Fellow",
+        "source": "https://www.microsoft.com/en-us/research/people/jfgao/",
+        "raw": "Going deep on deep learning with Dr. Jianfeng Gao Episode 104 | January 29, 2020 - Dr. Jianfeng Gao is a veteran computer scientist, an IEEE Fellow and the current head of the Deep Learning Group at Microsoft Research. He and his team are exploring novel approaches to advancing the state-of-the-art on deep learning in areas like NLP, computer vision, multi-modal intelligence and conversational AI. On the podcast, Dr. Gao gives us an overview of the deep learning landscape and talks about his latest work on Multi-task Deep Neural Networks, Unified Language Modeling and vision-language pre-training. He also unpacks the science behind task-oriented dialog systems as well as social chatbots like Microsoft Xiaoice, and gives us some great book recommendations along the way! Research areas Algorithms",
+        "year": "2020",
+        "retrieved_at": "2026-12-15T13:08:15+00:00",
+        "snapshot": "blobs/90/9061679dafe4dd185e355cc05e60666e0f0fcc6a77b0587ccbd32dfc84a17e65",
+        "time_basis": "来源文字中的年份或来源未明示"
+      },
+      {
+        "title": "Distinguished Scientist",
+        "source": "https://www.microsoft.com/en-us/research/people/jfgao/",
+        "raw": "ility for improving AI quality, lowering cost, and accelerating time‑to‑market through deep cross‑company partnerships. Earlier in his career, Jianfeng was a Distinguished Scientist and Vice President at Microsoft Research (MSR). As a co‑founder and long-time leader of Deep Learning Group at MSR , he helped launch Microsoft’s first large-scale AI systems for Bing search and Ads and led the development of foundational models that now underpin products across Microsoft. In the post-GPT ",
+        "year": "",
+        "retrieved_at": "2026-12-15T13:08:15+00:00",
+        "snapshot": "blobs/90/9061679dafe4dd185e355cc05e60666e0f0fcc6a77b0587ccbd32dfc84a17e65",
+        "time_basis": "来源文字中的年份或来源未明示"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "evidence_id": "E-16fd7e424407",
+    "citing_paper": "A Persona-Based Neural Conversation Model",
+    "author_position": 5,
+    "attempted_sources": [
+      "https://www.microsoft.com/en-us/research/people/jfgao/"
+    ],
+    "identity_evidence_id": "I-d12c2dabcc4e"
+  },
+  {
+    "person_id": "P-04794f849609",
+    "name": "Jianfeng Gao",
+    "identifiers": {
+      "orcid": "https://orcid.org/0000-0002-5702-6143",
+      "openalex_id": "https://openalex.org/A5114910293"
+    },
+    "affiliations": [
+      "Microsoft (United States)"
+    ],
+    "distinctions": [
+      {
+        "title": "IEEE Fellow",
+        "source": "https://www.microsoft.com/en-us/research/people/jfgao/",
+        "raw": "Going deep on deep learning with Dr. Jianfeng Gao Episode 104 | January 29, 2020 - Dr. Jianfeng Gao is a veteran computer scientist, an IEEE Fellow and the current head of the Deep Learning Group at Microsoft Research. He and his team are exploring novel approaches to advancing the state-of-the-art on deep learning in areas like NLP, computer vision, multi-modal intelligence and conversational AI. On the podcast, Dr. Gao gives us an overview of the deep learning landscape and talks about his latest work on Multi-task Deep Neural Networks, Unified Language Modeling and vision-language pre-training. He also unpacks the science behind task-oriented dialog systems as well as social chatbots like Microsoft Xiaoice, and gives us some great book recommendations along the way! Research areas Algorithms",
+        "year": "2020",
+        "retrieved_at": "2026-12-15T13:08:15+00:00",
+        "snapshot": "blobs/90/9061679dafe4dd185e355cc05e60666e0f0fcc6a77b0587ccbd32dfc84a17e65",
+        "time_basis": "来源文字中的年份或来源未明示"
+      },
+      {
+        "title": "Distinguished Scientist",
+        "source": "https://www.microsoft.com/en-us/research/people/jfgao/",
+        "raw": "ility for improving AI quality, lowering cost, and accelerating time‑to‑market through deep cross‑company partnerships. Earlier in his career, Jianfeng was a Distinguished Scientist and Vice President at Microsoft Research (MSR). As a co‑founder and long-time leader of Deep Learning Group at MSR , he helped launch Microsoft’s first large-scale AI systems for Bing search and Ads and led the development of foundational models that now underpin products across Microsoft. In the post-GPT ",
+        "year": "",
+        "retrieved_at": "2026-12-15T13:08:15+00:00",
+        "snapshot": "blobs/90/9061679dafe4dd185e355cc05e60666e0f0fcc6a77b0587ccbd32dfc84a17e65",
+        "time_basis": "来源文字中的年份或来源未明示"
+      }
+    ],
+    "status": "VERIFIED",
+    "evidence_id": "E-88dc30da5dc8",
+    "citing_paper": "A Neural Network Approach to Context-Sensitive Generation of Conversational Responses",
+    "author_position": 8,
+    "attempted_sources": [
+      "https://www.microsoft.com/en-us/research/people/jfgao/"
+    ],
+    "identity_evidence_id": "I-20dfe10b6f9e"
+  },
+  {
+    "person_id": "P-04794f849609",
+    "name": "Jianfeng Gao",
+    "identifiers": {
+      "orcid": "https://orcid.org/0000-0002-5702-6143",
+      "openalex_id": "https://openalex.org/A5114910293"
+    },
+    "affiliations": [
+      "Microsoft (United States)"
+    ],
+    "distinctions": [
+      {
+        "title": "IEEE Fellow",
+        "source": "https://www.microsoft.com/en-us/research/people/jfgao/",
+        "raw": "Going deep on deep learning with Dr. Jianfeng Gao Episode 104 | January 29, 2020 - Dr. Jianfeng Gao is a veteran computer scientist, an IEEE Fellow and the current head of the Deep Learning Group at Microsoft Research. He and his team are exploring novel approaches to advancing the state-of-the-art on deep learning in areas like NLP, computer vision, multi-modal intelligence and conversational AI. On the podcast, Dr. Gao gives us an overview of the deep learning landscape and talks about his latest work on Multi-task Deep Neural Networks, Unified Language Modeling and vision-language pre-training. He also unpacks the science behind task-oriented dialog systems as well as social chatbots like Microsoft Xiaoice, and gives us some great book recommendations along the way! Research areas Algorithms",
+        "year": "2020",
+        "retrieved_at": "2026-12-15T13:08:15+00:00",
+        "snapshot": "blobs/90/9061679dafe4dd185e355cc05e60666e0f0fcc6a77b0587ccbd32dfc84a17e65",
+        "time_basis": "来源文字中的年份或来源未明示"
+      },
+      {
+        "title": "Distinguished Scientist",
+        "source": "https://www.microsoft.com/en-us/research/people/jfgao/",
+        "raw": "ility for improving AI quality, lowering cost, and accelerating time‑to‑market through deep cross‑company partnerships. Earlier in his career, Jianfeng was a Distinguished Scientist and Vice President at Microsoft Research (MSR). As a co‑founder and long-time leader of Deep Learning Group at MSR , he helped launch Microsoft’s first large-scale AI systems for Bing search and Ads and led the development of foundational models that now underpin products across Microsoft. In the post-GPT ",
+        "year": "",
+        "retrieved_at": "2026-12-15T13:08:15+00:00",
+        "snapshot": "blobs/90/9061679dafe4dd185e355cc05e60666e0f0fcc6a77b0587ccbd32dfc84a17e65",
+        "time_basis": "来源文字中的年份或来源未明示"
+      }
+    ],
+    "status": "VERIFIED",
+    "evidence_id": "E-1f6f1f12a9d7",
+    "citing_paper": "Neural Approaches to Conversational AI",
+    "author_position": 1,
+    "attempted_sources": [
+      "https://www.microsoft.com/en-us/research/people/jfgao/"
+    ],
+    "identity_evidence_id": "I-440ce9d33244"
+  },
+  {
+    "person_id": "P-04794f849609",
+    "name": "Jianfeng Gao",
+    "identifiers": {
+      "orcid": "https://orcid.org/0000-0002-5702-6143",
+      "openalex_id": "https://openalex.org/A5114910293"
+    },
+    "affiliations": [
+      "Microsoft (United States)"
+    ],
+    "distinctions": [
+      {
+        "title": "IEEE Fellow",
+        "source": "https://www.microsoft.com/en-us/research/people/jfgao/",
+        "raw": "Going deep on deep learning with Dr. Jianfeng Gao Episode 104 | January 29, 2020 - Dr. Jianfeng Gao is a veteran computer scientist, an IEEE Fellow and the current head of the Deep Learning Group at Microsoft Research. He and his team are exploring novel approaches to advancing the state-of-the-art on deep learning in areas like NLP, computer vision, multi-modal intelligence and conversational AI. On the podcast, Dr. Gao gives us an overview of the deep learning landscape and talks about his latest work on Multi-task Deep Neural Networks, Unified Language Modeling and vision-language pre-training. He also unpacks the science behind task-oriented dialog systems as well as social chatbots like Microsoft Xiaoice, and gives us some great book recommendations along the way! Research areas Algorithms",
+        "year": "2020",
+        "retrieved_at": "2026-12-15T13:08:15+00:00",
+        "snapshot": "blobs/90/9061679dafe4dd185e355cc05e60666e0f0fcc6a77b0587ccbd32dfc84a17e65",
+        "time_basis": "来源文字中的年份或来源未明示"
+      },
+      {
+        "title": "Distinguished Scientist",
+        "source": "https://www.microsoft.com/en-us/research/people/jfgao/",
+        "raw": "ility for improving AI quality, lowering cost, and accelerating time‑to‑market through deep cross‑company partnerships. Earlier in his career, Jianfeng was a Distinguished Scientist and Vice President at Microsoft Research (MSR). As a co‑founder and long-time leader of Deep Learning Group at MSR , he helped launch Microsoft’s first large-scale AI systems for Bing search and Ads and led the development of foundational models that now underpin products across Microsoft. In the post-GPT ",
+        "year": "",
+        "retrieved_at": "2026-12-15T13:08:15+00:00",
+        "snapshot": "blobs/90/9061679dafe4dd185e355cc05e60666e0f0fcc6a77b0587ccbd32dfc84a17e65",
+        "time_basis": "来源文字中的年份或来源未明示"
+      }
+    ],
+    "status": "VERIFIED",
+    "evidence_id": "E-0b2102e2bc64",
+    "citing_paper": "PlotMachines: Outline-Conditioned Generation with Dynamic Plot State Tracking",
+    "author_position": 4,
+    "attempted_sources": [
+      "https://www.microsoft.com/en-us/research/people/jfgao/"
+    ],
+    "identity_evidence_id": "I-f9a1a7874495"
+  },
+  {
+    "person_id": "P-e9c2d88465a5",
+    "name": "Jianfeng Gao",
+    "identifiers": {
+      "orcid": "https://orcid.org/0000-0002-6371-505X",
+      "openalex_id": "https://openalex.org/A5047233371"
+    },
+    "affiliations": [
+      "Microsoft (United States)",
+      "University of Wisconsin–Madison",
+      "University of California, Santa Barbara",
+      "China National Institute of Standardization",
+      "Microsoft Research (United Kingdom)",
+      "State Administration for Market Regulation"
+    ],
+    "distinctions": [
+      {
+        "title": "IEEE Fellow",
+        "source": "https://www.microsoft.com/en-us/research/people/jfgao/",
+        "raw": "Going deep on deep learning with Dr. Jianfeng Gao Episode 104 | January 29, 2020 - Dr. Jianfeng Gao is a veteran computer scientist, an IEEE Fellow and the current head of the Deep Learning Group at Microsoft Research. He and his team are exploring novel approaches to advancing the state-of-the-art on deep learning in areas like NLP, computer vision, multi-modal intelligence and conversational AI. On the podcast, Dr. Gao gives us an overview of the deep learning landscape and talks about his latest work on Multi-task Deep Neural Networks, Unified Language Modeling and vision-language pre-training. He also unpacks the science behind task-oriented dialog systems as well as social chatbots like Microsoft Xiaoice, and gives us some great book recommendations along the way! Research areas Algorithms",
+        "year": "2020",
+        "retrieved_at": "2026-12-15T13:08:15+00:00",
+        "snapshot": "blobs/90/9061679dafe4dd185e355cc05e60666e0f0fcc6a77b0587ccbd32dfc84a17e65",
+        "time_basis": "来源文字中的年份或来源未明示"
+      },
+      {
+        "title": "Distinguished Scientist",
+        "source": "https://www.microsoft.com/en-us/research/people/jfgao/",
+        "raw": "ility for improving AI quality, lowering cost, and accelerating time‑to‑market through deep cross‑company partnerships. Earlier in his career, Jianfeng was a Distinguished Scientist and Vice President at Microsoft Research (MSR). As a co‑founder and long-time leader of Deep Learning Group at MSR , he helped launch Microsoft’s first large-scale AI systems for Bing search and Ads and led the development of foundational models that now underpin products across Microsoft. In the post-GPT ",
+        "year": "",
+        "retrieved_at": "2026-12-15T13:08:15+00:00",
+        "snapshot": "blobs/90/9061679dafe4dd185e355cc05e60666e0f0fcc6a77b0587ccbd32dfc84a17e65",
+        "time_basis": "来源文字中的年份或来源未明示"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "evidence_id": "E-95483b047e49",
+    "citing_paper": "GPT-4V in Wonderland: Large Multimodal Models for Zero-Shot Smartphone GUI Navigation",
+    "author_position": 10,
+    "attempted_sources": [
+      "https://www.microsoft.com/en-us/research/people/jfgao/"
+    ],
+    "identity_evidence_id": "I-5acd588bd9bd"
+  },
+  {
+    "person_id": "P-04794f849609",
+    "name": "Jianfeng Gao",
+    "identifiers": {
+      "orcid": "https://orcid.org/0000-0002-5702-6143",
+      "openalex_id": "https://openalex.org/A5114910293"
+    },
+    "affiliations": [
+      "Microsoft (United States)"
+    ],
+    "distinctions": [
+      {
+        "title": "IEEE Fellow",
+        "source": "https://www.microsoft.com/en-us/research/people/jfgao/",
+        "raw": "Going deep on deep learning with Dr. Jianfeng Gao Episode 104 | January 29, 2020 - Dr. Jianfeng Gao is a veteran computer scientist, an IEEE Fellow and the current head of the Deep Learning Group at Microsoft Research. He and his team are exploring novel approaches to advancing the state-of-the-art on deep learning in areas like NLP, computer vision, multi-modal intelligence and conversational AI. On the podcast, Dr. Gao gives us an overview of the deep learning landscape and talks about his latest work on Multi-task Deep Neural Networks, Unified Language Modeling and vision-language pre-training. He also unpacks the science behind task-oriented dialog systems as well as social chatbots like Microsoft Xiaoice, and gives us some great book recommendations along the way! Research areas Algorithms",
+        "year": "2020",
+        "retrieved_at": "2026-12-15T13:08:15+00:00",
+        "snapshot": "blobs/90/9061679dafe4dd185e355cc05e60666e0f0fcc6a77b0587ccbd32dfc84a17e65",
+        "time_basis": "来源文字中的年份或来源未明示"
+      },
+      {
+        "title": "Distinguished Scientist",
+        "source": "https://www.microsoft.com/en-us/research/people/jfgao/",
+        "raw": "ility for improving AI quality, lowering cost, and accelerating time‑to‑market through deep cross‑company partnerships. Earlier in his career, Jianfeng was a Distinguished Scientist and Vice President at Microsoft Research (MSR). As a co‑founder and long-time leader of Deep Learning Group at MSR , he helped launch Microsoft’s first large-scale AI systems for Bing search and Ads and led the development of foundational models that now underpin products across Microsoft. In the post-GPT ",
+        "year": "",
+        "retrieved_at": "2026-12-15T13:08:15+00:00",
+        "snapshot": "blobs/90/9061679dafe4dd185e355cc05e60666e0f0fcc6a77b0587ccbd32dfc84a17e65",
+        "time_basis": "来源文字中的年份或来源未明示"
+      }
+    ],
+    "status": "VERIFIED",
+    "evidence_id": "E-67a915854fc7",
+    "citing_paper": "GUI-World: A Video Benchmark and Dataset for Multimodal GUI-oriented Understanding",
+    "author_position": 19,
+    "attempted_sources": [
+      "https://www.microsoft.com/en-us/research/people/jfgao/"
+    ],
+    "identity_evidence_id": "I-e3376d8e5031"
+  },
+  {
+    "person_id": "P-4e8158bd29f9",
+    "name": "Jianfeng Gao",
+    "identifiers": {
+      "orcid": "https://orcid.org/0000-0002-0553-025X",
+      "openalex_id": "https://openalex.org/A5018459086"
+    },
+    "affiliations": [
+      "Microsoft (United States)",
+      "Chinese Academy of Sciences",
+      "Institute of Geochemistry",
+      "University of Chinese Academy of Sciences"
+    ],
+    "distinctions": [
+      {
+        "title": "IEEE Fellow",
+        "source": "https://www.microsoft.com/en-us/research/people/jfgao/",
+        "raw": "Going deep on deep learning with Dr. Jianfeng Gao Episode 104 | January 29, 2020 - Dr. Jianfeng Gao is a veteran computer scientist, an IEEE Fellow and the current head of the Deep Learning Group at Microsoft Research. He and his team are exploring novel approaches to advancing the state-of-the-art on deep learning in areas like NLP, computer vision, multi-modal intelligence and conversational AI. On the podcast, Dr. Gao gives us an overview of the deep learning landscape and talks about his latest work on Multi-task Deep Neural Networks, Unified Language Modeling and vision-language pre-training. He also unpacks the science behind task-oriented dialog systems as well as social chatbots like Microsoft Xiaoice, and gives us some great book recommendations along the way! Research areas Algorithms",
+        "year": "2020",
+        "retrieved_at": "2026-12-15T13:08:15+00:00",
+        "snapshot": "blobs/90/9061679dafe4dd185e355cc05e60666e0f0fcc6a77b0587ccbd32dfc84a17e65",
+        "time_basis": "来源文字中的年份或来源未明示"
+      },
+      {
+        "title": "Distinguished Scientist",
+        "source": "https://www.microsoft.com/en-us/research/people/jfgao/",
+        "raw": "ility for improving AI quality, lowering cost, and accelerating time‑to‑market through deep cross‑company partnerships. Earlier in his career, Jianfeng was a Distinguished Scientist and Vice President at Microsoft Research (MSR). As a co‑founder and long-time leader of Deep Learning Group at MSR , he helped launch Microsoft’s first large-scale AI systems for Bing search and Ads and led the development of foundational models that now underpin products across Microsoft. In the post-GPT ",
+        "year": "",
+        "retrieved_at": "2026-12-15T13:08:15+00:00",
+        "snapshot": "blobs/90/9061679dafe4dd185e355cc05e60666e0f0fcc6a77b0587ccbd32dfc84a17e65",
+        "time_basis": "来源文字中的年份或来源未明示"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "evidence_id": "E-b3322e8a4764",
+    "citing_paper": "On the Trustworthiness of Generative Foundation Models: Guideline, Assessment, and Perspective",
+    "author_position": 62,
+    "attempted_sources": [
+      "https://www.microsoft.com/en-us/research/people/jfgao/"
+    ],
+    "identity_evidence_id": "I-a7a1889a79a2"
+  },
+  {
+    "person_id": "P-36e4c9c3c049",
+    "name": "Dan Jurafsky",
+    "identifiers": {
+      "orcid": "https://orcid.org/0000-0002-6459-7745",
+      "openalex_id": "https://openalex.org/A5087088138"
+    },
+    "affiliations": [
+      "Stanford University"
+    ],
+    "distinctions": [
+      {
+        "title": "MacArthur Fellows",
+        "source": "https://www.macfound.org/fellows/class-of-2002/daniel-jurafsky",
+        "raw": "Photos of Daniel Jurafsky High-resolution photos of MacArthur Fellows are available for download, including use by media, in accordance with this copyright policy . Please credit: John D. and Catherine T. MacArthur Foundation.",
+        "year": "2002",
+        "retrieved_at": "2026-12-15T13:48:40+00:00",
+        "snapshot": "blobs/af/af019057f1e0865bc3689531e3241aa156e5a91916a8a476959b188040ced9e2",
+        "time_basis": "网页分类年份"
+      }
+    ],
+    "status": "VERIFIED",
+    "evidence_id": "E-1706e8959d63",
+    "citing_paper": "Deep Reinforcement Learning for Dialogue Generation",
+    "author_position": 4,
+    "attempted_sources": [
+      "https://www.macfound.org/fellows/class-of-2002/daniel-jurafsky"
+    ],
+    "identity_evidence_id": "I-57131eb0c7d1"
+  },
+  {
+    "person_id": "P-ab24d9bcec41",
+    "name": "S.J. Young",
+    "identifiers": {
+      "openalex_id": "https://openalex.org/A5109547422"
+    },
+    "affiliations": [
+      "University of Cambridge",
+      "BT Group (United Kingdom)",
+      "BT Research"
+    ],
+    "distinctions": [],
+    "status": "NEEDS_REVIEW",
+    "evidence_id": "E-5cda0d781f5a",
+    "citing_paper": "Neural Belief Tracker: Data-Driven Dialogue State Tracking",
+    "author_position": 5,
+    "attempted_sources": [
+      "https://royalsociety.org/people/steve-young-12525/"
+    ],
+    "identity_evidence_id": "I-54bf7c97f899"
+  },
+  {
+    "person_id": "P-ab24d9bcec41",
+    "name": "S.J. Young",
+    "identifiers": {
+      "openalex_id": "https://openalex.org/A5109547422"
+    },
+    "affiliations": [
+      "University of Cambridge",
+      "BT Group (United Kingdom)",
+      "BT Research"
+    ],
+    "distinctions": [],
+    "status": "NEEDS_REVIEW",
+    "evidence_id": "E-ce6e83b7552d",
+    "citing_paper": "Word-Based Dialog State Tracking with Recurrent Neural Networks",
+    "author_position": 3,
+    "attempted_sources": [
+      "https://royalsociety.org/people/steve-young-12525/"
+    ],
+    "identity_evidence_id": "I-205ccbe978b4"
+  },
+  {
+    "person_id": "P-ab24d9bcec41",
+    "name": "S.J. Young",
+    "identifiers": {
+      "openalex_id": "https://openalex.org/A5109547422"
+    },
+    "affiliations": [
+      "University of Cambridge",
+      "BT Group (United Kingdom)",
+      "BT Research"
+    ],
+    "distinctions": [],
+    "status": "NEEDS_REVIEW",
+    "evidence_id": "E-e06106c8440a",
+    "citing_paper": "Gaussian Processes for POMDP-Based Dialogue Manager Optimization",
+    "author_position": 2,
+    "attempted_sources": [
+      "https://royalsociety.org/people/steve-young-12525/"
+    ],
+    "identity_evidence_id": "I-a23d53888ef2"
+  },
+  {
+    "person_id": "P-ab24d9bcec41",
+    "name": "S.J. Young",
+    "identifiers": {
+      "openalex_id": "https://openalex.org/A5109547422"
+    },
+    "affiliations": [
+      "University of Cambridge",
+      "BT Group (United Kingdom)",
+      "BT Research"
+    ],
+    "distinctions": [],
+    "status": "NEEDS_REVIEW",
+    "evidence_id": "E-18b891561139",
+    "citing_paper": "POMDP-Based Statistical Spoken Dialog Systems: A Review",
+    "author_position": 1,
+    "attempted_sources": [
+      "https://royalsociety.org/people/steve-young-12525/"
+    ],
+    "identity_evidence_id": "I-9de7230e5653"
+  },
+  {
+    "person_id": "P-ab24d9bcec41",
+    "name": "S.J. Young",
+    "identifiers": {
+      "openalex_id": "https://openalex.org/A5109547422"
+    },
+    "affiliations": [
+      "University of Cambridge",
+      "BT Group (United Kingdom)",
+      "BT Research"
+    ],
+    "distinctions": [],
+    "status": "NEEDS_REVIEW",
+    "evidence_id": "E-ed81a91a851b",
+    "citing_paper": "Deep Neural Network Approach for the Dialog State Tracking Challenge",
+    "author_position": 3,
+    "attempted_sources": [
+      "https://royalsociety.org/people/steve-young-12525/"
+    ],
+    "identity_evidence_id": "I-4a9f1450ec9c"
+  },
+  {
+    "person_id": "P-ab24d9bcec41",
+    "name": "S.J. Young",
+    "identifiers": {
+      "openalex_id": "https://openalex.org/A5109547422"
+    },
+    "affiliations": [
+      "University of Cambridge",
+      "BT Group (United Kingdom)",
+      "BT Research"
+    ],
+    "distinctions": [],
+    "status": "NEEDS_REVIEW",
+    "evidence_id": "E-06a2d087f158",
+    "citing_paper": "Phrase-Based Statistical Language Generation Using Graphical Models and Active Learning",
+    "author_position": 7,
+    "attempted_sources": [
+      "https://royalsociety.org/people/steve-young-12525/"
+    ],
+    "identity_evidence_id": "I-cae1b692f95c"
+  },
+  {
+    "person_id": "P-8dbf00c52623",
+    "name": "Ji-Rong Wen",
+    "identifiers": {
+      "orcid": "https://orcid.org/0000-0002-9777-9676",
+      "openalex_id": "https://openalex.org/A5025631695"
+    },
+    "affiliations": [
+      "Renmin University of China"
+    ],
+    "distinctions": [],
+    "status": "NEEDS_REVIEW",
+    "evidence_id": "E-1e07611a5bef",
+    "citing_paper": "Towards Effective and Efficient Continual Pre-training of Large Language Models",
+    "author_position": 19,
+    "attempted_sources": [
+      "https://www.jirongwen.com/"
+    ],
+    "identity_evidence_id": "I-4e9c3ba187af"
+  },
+  {
+    "person_id": "P-3b75da941c5f",
+    "name": "Anna Korhonen",
+    "identifiers": {
+      "orcid": "https://orcid.org/0000-0002-3692-3144",
+      "openalex_id": "https://openalex.org/A5081393566"
+    },
+    "affiliations": [
+      "University of Cambridge",
+      "University of Copenhagen",
+      "Institut National des Langues et Civilisations Orientales",
+      "Ludwig-Maximilians-Universität München",
+      "University of Edinburgh"
+    ],
+    "distinctions": [],
+    "status": "NEEDS_REVIEW",
+    "evidence_id": "E-a0068b170f45",
+    "citing_paper": "Multi-SimLex: A Large-Scale Evaluation of Multilingual and Crosslingual Lexical Semantic Similarity",
+    "author_position": 12,
+    "attempted_sources": [
+      "https://www.cst.cam.ac.uk/people/alk23"
+    ],
+    "identity_evidence_id": "I-bd2bde455ff3"
+  },
+  {
+    "person_id": "P-3b75da941c5f",
+    "name": "Anna Korhonen",
+    "identifiers": {
+      "orcid": "https://orcid.org/0000-0002-3692-3144",
+      "openalex_id": "https://openalex.org/A5081393566"
+    },
+    "affiliations": [
+      "University of Cambridge",
+      "University of Copenhagen",
+      "Institut National des Langues et Civilisations Orientales",
+      "Ludwig-Maximilians-Universität München",
+      "University of Edinburgh"
+    ],
+    "distinctions": [],
+    "status": "NEEDS_REVIEW",
+    "evidence_id": "E-696863fe1ba8",
+    "citing_paper": "Specializing Unsupervised Pretraining Models for Word-Level Semantic Similarity",
+    "author_position": 4,
+    "attempted_sources": [
+      "https://www.cst.cam.ac.uk/people/alk23"
+    ],
+    "identity_evidence_id": "I-6c11459213b9"
+  }
+]

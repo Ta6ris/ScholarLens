@@ -1,0 +1,1140 @@
+{
+  "name": "代表作选择",
+  "note": "同一 20 篇入围作品，各取隔离试查后的公开入口优先、被引靠前的 3 条。缺失计入分母。对同一批原文分别用规则和 deepseek-v4.1-flash-1214（每条前 8 片段）提取实质线索。正向候选仍需身份核查。S3 另耗 144 条试查。各组样本可重叠。",
+  "columns": [
+    "方案",
+    "关系",
+    "全文",
+    "定位",
+    "规则实质",
+    "模型实质",
+    "模型正向",
+    "作品题名前缀"
+  ],
+  "rows": [
+    [
+      "S0 被引量",
+      15,
+      14,
+      8,
+      0,
+      2,
+      2,
+      "F5-TTS: A Fa / The Hidden I / Very Deep Co / Towards a ne / LGESQL: Line"
+    ],
+    [
+      "S1 学术综合",
+      15,
+      10,
+      9,
+      0,
+      1,
+      1,
+      "F5-TTS: A Fa / Developing C / Is LLM a Rel / MMAR: A Chal / SciEval: A M"
+    ],
+    [
+      "S2 多维",
+      15,
+      14,
+      7,
+      0,
+      0,
+      0,
+      "Towards Univ / Developing C / Natural beli / META-GUI: To / The Hidden I"
+    ],
+    [
+      "S3 试查与组合",
+      12,
+      11,
+      9,
+      0,
+      2,
+      2,
+      "F5-TTS: A Fa / Developing C / LGESQL: Line / SLAM-Omni: T / Towards Univ"
+    ]
+  ],
+  "details": {
+    "10.18653/v1/2025.acl-long.313": [
+      {
+        "id": "E-d9a8818c016b",
+        "title": "Spark-TTS: An Efficient LLM-Based Text-to-Speech Model with Single-Stream Decoupled Speech Tokens",
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2503.01710",
+          "sha256": "d98eddfb60715247c860c2b9b5ea34699022ba26caef4bac11f0f4cf50087339",
+          "file": "blobs/d9/d98eddfb60715247c860c2b9b5ea34699022ba26caef4bac11f0f4cf50087339"
+        },
+        "located": true,
+        "substantive": false,
+        "findings": [
+          {
+            "label": "基线比较",
+            "span_id": "S-23c2942b1410",
+            "quote": "On test-zh, Spark-TTS achieves a CER second only to the closed-source model Seed-TTS, while it ranks second only to F5-TTS (Chen et al., 2024b) for English WER.",
+            "reason": "正文的实验比较语境明确列出该模型。",
+            "confidence": 0.87,
+            "source": "rules",
+            "target_contribution": "",
+            "citing_action": "",
+            "limitations": ""
+          }
+        ],
+        "classified": [
+          {
+            "label": "基线比较",
+            "span_id": "S-23c2942b1410",
+            "quote": "On test-zh, Spark-TTS achieves a CER second only to the closed-source model Seed-TTS, while it ranks second only to F5-TTS (Chen et al., 2024b) for English WER.",
+            "reason": "正文将 F5-TTS 作为英文 WER 的比较对象，说明 Spark-TTS 仅排名第二于 F5-TTS；这是结果比较，而非采用其 flow matching 或 Sway Sampling 方法。",
+            "confidence": 0.93,
+            "source": "llm",
+            "target_contribution": "F5-TTS 的零样本英文语音生成性能（英文 WER）",
+            "citing_action": "在 Seed-TTS-eval 的零样本 TTS 对比中报告 Spark-TTS 的英文 WER 排名，并将 F5-TTS 作为比较模型。",
+            "limitations": "该句报告的是比较排名，不表明 Spark-TTS 复现了 F5-TTS 的结果或采用了其方法。"
+          },
+          {
+            "label": "基线比较",
+            "span_id": "S-4aad1dcd1fa4",
+            "quote": "F5-TTS (32 NFE) 1.56 0.741 1.83 0.647",
+            "reason": "该表行列出 F5-TTS 的数值结果，属于基准表中的比较性汇报；仅凭表格数值不能认定采用、扩展或独立复现。",
+            "confidence": 0.9,
+            "source": "llm",
+            "target_contribution": "F5-TTS 在零样本 TTS 评估中的 CER、WER 与说话人相似度结果",
+            "citing_action": "在零样本 TTS 性能表中列出 F5-TTS (32 NFE) 的评估数值，用作 Spark-TTS 的比较对象。",
+            "limitations": "表行未说明数值由本文独立复现；也未说明采用 F5-TTS 的模型或训练方法。"
+          }
+        ],
+        "gap": "S-19c11d4e6168 校验未通过：model_abstention_or_confidence。",
+        "positive": false,
+        "use": false
+      },
+      {
+        "id": "E-4378760c0683",
+        "title": "Llasa: Scaling Train-Time and Inference-Time Compute for Llama-based Speech Synthesis",
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2502.04128",
+          "sha256": "afd781aedb03993244b82b9f5399b68f4019bc359c8ad2b60d85e8a49fb430cb",
+          "file": "blobs/af/afd781aedb03993244b82b9f5399b68f4019bc359c8ad2b60d85e8a49fb430cb"
+        },
+        "located": true,
+        "substantive": false,
+        "findings": [
+          {
+            "label": "基线比较",
+            "span_id": "S-29598776284f",
+            "quote": " following baseline models: Seed-TTS (Anastassiou et al., 2024), MaskGCT (Wang et al., 2024), E2-TTS (32 NFE)† (Eskimez et al., 2024), F5-TTS (32 NFE) (Chen et al., 2024b), CosyVoice (Du et al., 2024a), CosyVoice 2 (Du et al., 2024b), and FireRedTTS (Guo et al., 2024).",
+            "reason": "正文的实验比较语境明确列出该模型。",
+            "confidence": 0.87,
+            "source": "rules",
+            "target_contribution": "",
+            "citing_action": "",
+            "limitations": ""
+          }
+        ],
+        "classified": [
+          {
+            "label": "基线比较",
+            "span_id": "S-29598776284f",
+            "quote": "For Seed-TTS-Eval, we select the following baseline models: Seed-TTS (Anastassiou et al., 2024), MaskGCT (Wang et al., 2024), E2-TTS (32 NFE)† (Eskimez et al., 2024), F5-TTS (32 NFE) (Chen et al., 2024b)",
+            "reason": "原文明确把 F5-TTS（32 NFE）列入 Seed-TTS-Eval 的基线模型列表，引用修饰的是该模型作为比较对象，而非采用其流匹配方法或采样策略。",
+            "confidence": 0.93,
+            "source": "llm",
+            "target_contribution": "F5-TTS 作为流匹配 DiT 非自回归 TTS 系统（32 NFE 配置）的整体模型。",
+            "citing_action": "在 Seed-TTS-Eval 评测中将 F5-TTS 选作基线模型，并注明结果取自原论文。",
+            "limitations": "该句为分组基线列举；后续明确说明结果取自原论文，因此不构成独立复现或性能确认。"
+          },
+          {
+            "label": "基线比较",
+            "span_id": "S-625900d49df7",
+            "quote": "F5-TTS (32 NFE) 1.56 0.741 1.83 0.6l47 8.67 0.713",
+            "reason": "表中单独一行给出 F5-TTS 在 test-zh、test-en、test-hard 上的 CER、WER 与 sim-o，是与其他系统并列的数值比较，非方法采用或扩展。",
+            "confidence": 0.9,
+            "source": "llm",
+            "target_contribution": "F5-TTS（32 NFE）的零样本 TTS 生成质量指标，用于基准对照。",
+            "citing_action": "在 Seed-TTS-Eval 结果表中列出 F5-TTS 的 CER/WER/sim-o 数值作为比较行。",
+            "limitations": "表格数值为引用自原论文的报告结果，未说明由本文作者重新运行；表格中 sim-o 数值存在排版异常字符（0.6l47），不影响将该行识别为比较。"
+          }
+        ],
+        "gap": "",
+        "positive": false,
+        "use": false
+      },
+      {
+        "id": "E-4902daa8d548",
+        "title": "Fanar: An Arabic-Centric Multimodal Generative AI Platform",
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2501.13944",
+          "sha256": "7d98e30d4c8f288e9563f9660dedc07c5d319d06ab3d8cccc62f857f68cd3a20",
+          "file": "blobs/7d/7d98e30d4c8f288e9563f9660dedc07c5d319d06ab3d8cccc62f857f68cd3a20"
+        },
+        "located": true,
+        "substantive": false,
+        "findings": [],
+        "classified": [
+          {
+            "label": "方法采用",
+            "span_id": "S-212553c8e7a5",
+            "quote": "The TTS systems leverage Diffusion Transformer with ConvNeXt V2 (Chen et al., 2024b) for better text-speech alignment during in-context learning, without the extra modules like grapheme/phoneme alignment, duration predictor, text encoder, or any aid of codec for semantic information infusion.",
+            "reason": "该句以平台TTS系统为主语，明确采用Diffusion Transformer结合ConvNeXt V2改善文本—语音对齐，并省去音素对齐、时长预测器、文本编码器等模块；这些正是目标F5-TTS的ConvNeXt文本表示与简化非自回归TTS设计，引用锚点紧接该组合后，归属明确。",
+            "confidence": 0.91,
+            "source": "llm",
+            "target_contribution": "F5-TTS以ConvNeXt建模文本表示并结合DiT/flow matching，在无需时长模型、音素对齐和文本编码器等额外模块的情况下进行文本到语音生成。",
+            "citing_action": "Fanar平台直接在TTS系统中采用DiT结合ConvNeXt V2的对齐设计，并保留省略对齐、时长预测和文本编码器等模块的架构选择。",
+            "limitations": "证据只表明采用了该项架构设计，未说明是否直接复用F5-TTS的训练权重或全部生成流程。"
+          }
+        ],
+        "gap": "S-597add3c19d5 校验未通过：model_abstention_or_confidence, invalid_attribution。",
+        "positive": true,
+        "use": true
+      }
+    ],
+    "10.1016/j.xcrp.2025.102523": [
+      {
+        "id": "E-97a6427f1acf",
+        "title": "ChemVLM: Exploring the Power of Multimodal Large Language Models in Chemistry Area",
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://ojs.aaai.org/index.php/AAAI/article/download/32020/34175",
+          "sha256": "77b71f2a1ba7f6a5092bcceaee37b0b3fa62008329d92b68c955c15f4dec7782",
+          "file": "blobs/77/77b71f2a1ba7f6a5092bcceaee37b0b3fa62008329d92b68c955c15f4dec7782"
+        },
+        "located": true,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "模型请求扩读或复核部分语义。 S-4a9d5c4a27f9 校验未通过：unknown_span_or_kind, model_abstention_or_confidence。 S-5ef45718efb5 校验未通过：unknown_span_or_kind, model_abstention_or_confidence。",
+        "positive": false,
+        "use": false
+      },
+      {
+        "id": "E-e2b2a2c39388",
+        "title": "SciKnowEval: Evaluating Multi-level Scientific Knowledge of Large Language Models",
+        "pdf": null,
+        "located": false,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "",
+        "positive": false,
+        "use": false
+      },
+      {
+        "id": "E-3ffa8cf365f3",
+        "title": "Injecting Domain-Specific Knowledge into Large Language Models: A Comprehensive Survey",
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://aclanthology.org/2025.findings-emnlp.1379.pdf",
+          "sha256": "b76b8812232a5dd7fa413cfb063fb888c685606674dbdacf79d2a6cc9afeaec4",
+          "file": "blobs/b7/b76b8812232a5dd7fa413cfb063fb888c685606674dbdacf79d2a6cc9afeaec4"
+        },
+        "located": true,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "模型请求扩读或复核部分语义。 S-1c31b900425b 校验未通过：model_abstention_or_confidence。",
+        "positive": false,
+        "use": false
+      }
+    ],
+    "10.63317/48d359hjdvog": [
+      {
+        "id": "E-a28ab38c4325",
+        "title": "AI4Research: a survey of artificial intelligence for scientific research",
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://link.springer.com/content/pdf/10.1007/s11432-025-5000-y.pdf",
+          "sha256": "9d9910be6943ac5a63558ecc92868c1a2969c8fe498adcb7613e76f78c04c04b",
+          "file": "blobs/9d/9d9910be6943ac5a63558ecc92868c1a2969c8fe498adcb7613e76f78c04c04b"
+        },
+        "located": false,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "",
+        "positive": false,
+        "use": false
+      },
+      {
+        "id": "E-9ab53ae5e92c",
+        "title": "Can You Trust LLM Judgments? Reliability of LLM-as-a-Judge",
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2412.12509",
+          "sha256": "34a4a0872964a5562f84b76dc4206ec31325a19a518b1b06aec6346190ccb400",
+          "file": "blobs/34/34a4a0872964a5562f84b76dc4206ec31325a19a518b1b06aec6346190ccb400"
+        },
+        "located": true,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "模型请求扩读或复核部分语义。 S-08455b0c6f4a 校验未通过：unknown_span_or_kind, model_abstention_or_confidence。 S-5b5b4b898da1 校验未通过：unknown_span_or_kind, model_abstention_or_confidence。",
+        "positive": false,
+        "use": false
+      },
+      {
+        "id": "E-72313cdf0795",
+        "title": "OpenReviewer: A Specialized Large Language Model for Generating Critical Scientific Paper Reviews",
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://aclanthology.org/2025.naacl-demo.44.pdf",
+          "sha256": "ece8e2a8a70836f6f4c2a422962a84049cf7def19455ff00a67a3f9c8b38833e",
+          "file": "blobs/ec/ece8e2a8a70836f6f4c2a422962a84049cf7def19455ff00a67a3f9c8b38833e"
+        },
+        "located": true,
+        "substantive": false,
+        "findings": [],
+        "classified": [
+          {
+            "label": "背景引用",
+            "span_id": "S-6938b8825454",
+            "quote": "Zhou et al. (2024) evaluate LLM-generated reviews with a questionanswering task and find that they are weak in giving critical feedback.",
+            "reason": "该句概括目标工作用问答任务评价 LLM 生成评论并得出批评性反馈较弱的发现； citing 段落随后说明其自身评估设计，未显示采用或扩展目标的模型、方法或数据。",
+            "confidence": 0.95,
+            "source": "llm",
+            "target_contribution": "使用问答任务评估 LLM 生成评论，并发现其在提供批判性反馈方面较弱。",
+            "citing_action": "在讨论评论质量评估方法时概述该先前工作及其发现。",
+            "limitations": "该引用仅作为背景综述，未显示对目标方法或数据的实际采用、复现或比较。"
+          }
+        ],
+        "gap": "",
+        "positive": false,
+        "use": false
+      }
+    ],
+    "10.52202/085713-2252": [
+      {
+        "id": "E-92a89274c312",
+        "title": "Music Flamingo: Scaling Music Understanding in Audio Language Models",
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2511.10289",
+          "sha256": "f9356baf0fc4f32f74c35b249684d00b972ae1885f35c4b86da4db62a4b35df8",
+          "file": "blobs/f9/f9356baf0fc4f32f74c35b249684d00b972ae1885f35c4b86da4db62a4b35df8"
+        },
+        "located": true,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "S-ec20642d23ab 校验未通过：model_abstention_or_confidence, invalid_attribution。",
+        "positive": false,
+        "use": false
+      },
+      {
+        "id": "E-f6bfd4094c04",
+        "title": "Do Audio LLMs Really LISTEN, or Just Transcribe? Measuring Lexical vs. Acoustic Emotion Cues Reliance",
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://aclanthology.org/2026.eacl-long.274.pdf",
+          "sha256": "02971fc7d7a64e7adbec789e0814883648e7a376d69a75ae128add1309d0bff7",
+          "file": "blobs/02/02971fc7d7a64e7adbec789e0814883648e7a376d69a75ae128add1309d0bff7"
+        },
+        "located": true,
+        "substantive": false,
+        "findings": [],
+        "classified": [
+          {
+            "label": "背景引用",
+            "span_id": "S-a3dcabf4886c",
+            "quote": "MMAR (Ma et al., 2025) added 1k real-world QA triplets with hierarchical reasoning, though limited in scale.",
+            "reason": " citing 作者在 Related work 回顾音频基准时，直接描述 MMAR 贡献为 1k 真实 QA 三元组与分层推理，并说明规模有限；这只是既有工作概述，既非采用或扩展 MMAR，也非在 MMAR 上复现或比较。",
+            "confidence": 0.96,
+            "source": "llm",
+            "target_contribution": "MMAR 是包含 1,000 个真实世界音频问答三元组并具分层推理分类的音频推理基准。",
+            "citing_action": "在音频基准相关工作综述中概括 MMAR 的数据规模与分层推理特点，并指出其规模有限。",
+            "limitations": "该句为背景性概括，未提供对 MMAR 方法的实际采用、独立复现或目标特定评价的证据。"
+          }
+        ],
+        "gap": "",
+        "positive": false,
+        "use": false
+      },
+      {
+        "id": "E-b28aab24f4ff",
+        "title": "MOSS-Audio Technical Report",
+        "pdf": null,
+        "located": false,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "",
+        "positive": false,
+        "use": false
+      }
+    ],
+    "10.1609/aaai.v38i17.29872": [
+      {
+        "id": "E-30cf411199ba",
+        "title": "Artificial intelligence and big data-driven evaluation research and practices: A systematic literature review",
+        "pdf": null,
+        "located": false,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "",
+        "positive": false,
+        "use": false
+      },
+      {
+        "id": "E-d632d0b9cdf2",
+        "title": "Watermarking techniques for large language models: a survey",
+        "pdf": null,
+        "located": false,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "",
+        "positive": false,
+        "use": false
+      },
+      {
+        "id": "E-141511bb9f0e",
+        "title": "Embracing large language model (LLM) technologies in hydrology research",
+        "pdf": null,
+        "located": false,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "",
+        "positive": false,
+        "use": false
+      }
+    ],
+    "10.18653/v1/2021.acl-long.198": [
+      {
+        "id": "E-88c0e945e7ad",
+        "title": "Searching for Better Database Queries in the Outputs of Semantic Parsers",
+        "pdf": {
+          "source": "ACL Anthology",
+          "url": "https://aclanthology.org/2023.findings-eacl.168.pdf",
+          "sha256": "b0cde022bcc03d388fd0d7490a2a94c8d563ac63728eae4bee8e563119a8dc4f",
+          "file": "blobs/b0/b0cde022bcc03d388fd0d7490a2a94c8d563ac63728eae4bee8e563119a8dc4f"
+        },
+        "located": false,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "",
+        "positive": false,
+        "use": false
+      },
+      {
+        "id": "E-548bae3ced0e",
+        "title": "Exploring the Compositional Generalization in Context Dependent Text-to-SQL Parsing",
+        "pdf": {
+          "source": "ACL Anthology",
+          "url": "https://aclanthology.org/2023.findings-acl.43.pdf",
+          "sha256": "f7d6497c76553fd1c34131032679ecbb6fa8baeb310ca9387ff2ad127e4923fb",
+          "file": "blobs/f7/f7d6497c76553fd1c34131032679ecbb6fa8baeb310ca9387ff2ad127e4923fb"
+        },
+        "located": true,
+        "substantive": false,
+        "findings": [],
+        "classified": [
+          {
+            "label": "背景引用",
+            "span_id": "S-ea1631cfbc9b",
+            "quote": "including graph-based methods such as LGESQL(Cao et al., 2021a), RAT-SQL (Wang et al., 2020) and ISESL-SQL (Liu et al., 2022a)",
+            "reason": "该句在介绍上下文无关 Text-to-SQL 研究现状时，将 LGESQL 与 RAT-SQL、ISESL-SQL 并列为例；引文属于联合背景列举，未对 LGESQL 作具体采纳、技术扩展或独立评价。",
+            "confidence": 0.93,
+            "source": "llm",
+            "target_contribution": "面向 text-to-SQL 的线图增强异构图编码模型 LGESQL，用于刻画局部与非局部关系并在 Spider 上取得结果。",
+            "citing_action": "将 LGESQL 作为上下文无关 Text-to-SQL 的图方法示例引用，用于相关工作背景。",
+            "limitations": "联合引文只提供类别级背景；未显示引用作者使用或评估 LGESQL 的具体方法或结果。"
+          }
+        ],
+        "gap": "",
+        "positive": false,
+        "use": false
+      },
+      {
+        "id": "E-ecf5b05980b6",
+        "title": "CSS: A Large-scale Cross-schema Chinese Text-to-SQL Medical Dataset",
+        "pdf": {
+          "source": "ACL Anthology",
+          "url": "https://aclanthology.org/2023.findings-acl.435.pdf",
+          "sha256": "1b90883132565f581b99a53ab16e9da9719708f2d26ec63d239e22dc16d87f3a",
+          "file": "blobs/1b/1b90883132565f581b99a53ab16e9da9719708f2d26ec63d239e22dc16d87f3a"
+        },
+        "located": true,
+        "substantive": false,
+        "findings": [],
+        "classified": [
+          {
+            "label": "方法扩展",
+            "span_id": "S-408ac07a82a8",
+            "quote": "Following Cao et al. (2021), we raise a similar auxiliary task named syntactic role prediction (SRP).",
+            "reason": "前句明确 LGESQL 的辅助任务为 graph pruning，此处 citing authors 明确以“Following Cao et al. (2021)”引入并提出类似的 SRP 任务；继承辅助任务机制并改为预测句法角色，属于方法延伸。",
+            "confidence": 0.93,
+            "source": "llm",
+            "target_contribution": "LGESQL 中用于增强编码器判别能力的 graph pruning 辅助任务。",
+            "citing_action": "借鉴 graph pruning 的辅助任务设计，提出新的 syntactic role prediction（SRP）辅助任务。",
+            "limitations": "仅表明辅助任务层面的继承与改造，不代表采用 LGESQL 的完整图编码架构方法。"
+          },
+          {
+            "label": "基线比较",
+            "span_id": "S-29e489cf6ce2",
+            "quote": "We adopt three competitive text-to-SQL models as the baseline approaches, i.e. RATSQL (Wang et al., 2020a), LGESQL (Cao et al., 2021), and PICARD (Scholak et al., 2021).",
+            "reason": "citing authors 明确将 LGESQL 选为三个基线模型之一；该句说明其在本文实验中作为比较对象，未表明采用或复现其方法。",
+            "confidence": 0.9,
+            "source": "llm",
+            "target_contribution": "LGESQL 作为 text-to-SQL 基线模型所体现的整体模型方法。",
+            "citing_action": "将 LGESQL 作为竞争性基线之一纳入实验比较。",
+            "limitations": "该引文属于分组基线列举，未提供具体数值结果或性能评价；归因依据是明确点名 LGESQL 的独立锚点。"
+          }
+        ],
+        "gap": "",
+        "positive": true,
+        "use": true
+      }
+    ],
+    "10.1109/jstsp.2025.3640535": [
+      {
+        "id": "E-8b49033e0c24",
+        "title": "Towards Holistic Evaluation of Large Audio-Language Models: A Comprehensive Survey",
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://aclanthology.org/2025.emnlp-main.514.pdf",
+          "sha256": "4c0e316410afe1d96093df08edc343e91d346a508969dc162957c38f73ab6694",
+          "file": "blobs/4c/4c0e316410afe1d96093df08edc343e91d346a508969dc162957c38f73ab6694"
+        },
+        "located": true,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "S-f4698bc34707 校验未通过：model_abstention_or_confidence。",
+        "positive": false,
+        "use": false
+      },
+      {
+        "id": "E-9952efce306b",
+        "title": "Multi-Modal Generative AI: Multi-Modal LLMs, Diffusions, and the Unification",
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2409.14993",
+          "sha256": "7cb63a82bcb11fb9cbc24f5bedeae44c0e93766aac720818fc3ee41dd95847f5",
+          "file": "blobs/7c/7cb63a82bcb11fb9cbc24f5bedeae44c0e93766aac720818fc3ee41dd95847f5"
+        },
+        "located": true,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "S-bca2c8c13b16 校验未通过：model_abstention_or_confidence。",
+        "positive": false,
+        "use": false
+      },
+      {
+        "id": "E-b7c7a2c68369",
+        "title": "Multimodal Large Language Models for Image, Text, and Speech Data Augmentation: A Survey",
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2501.18648",
+          "sha256": "fef4fc64a098ef2c29fab2fd8e557a155057d59695dc2a935c86d5cc962fdd5a",
+          "file": "blobs/fe/fef4fc64a098ef2c29fab2fd8e557a155057d59695dc2a935c86d5cc962fdd5a"
+        },
+        "located": true,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "模型请求扩读或复核部分语义。 S-54b67ee3b4db 校验未通过：model_abstention_or_confidence。",
+        "positive": false,
+        "use": false
+      }
+    ],
+    "10.18653/v1/2025.findings-acl.115": [],
+    "10.52202/079017-3421": [],
+    "10.18653/v1/2022.emnlp-main.449": [
+      {
+        "id": "E-8d74e491b2b0",
+        "title": "You Only Look at Screens: Multimodal Chain-of-Action Agents",
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://aclanthology.org/2024.findings-acl.186.pdf",
+          "sha256": "9e60265fa1f3312b35aa9f2559961fb31e648b56f4ab33909a1c6df847382cc3",
+          "file": "blobs/9e/9e60265fa1f3312b35aa9f2559961fb31e648b56f4ab33909a1c6df847382cc3"
+        },
+        "located": true,
+        "substantive": false,
+        "findings": [],
+        "classified": [
+          {
+            "label": "背景引用",
+            "span_id": "S-68dbafad92e4",
+            "quote": "Although there are studies that have considered multimodal architecture for processing inputs in different modalities (Sun et al., 2022; Yan et al., 2023), those studies still rely on fine-grained environment parsing to ensure competitive performance.",
+            "reason": "该句概述多模态输入架构的相关工作，并将 Sun et al., 2022 与 Yan et al., 2023 列入同一引用组；句中“仍依赖细粒度环境解析”适用于该组，不能单独归因于目标，因此只能作为背景提及。",
+            "confidence": 0.86,
+            "source": "llm",
+            "target_contribution": "面向移动 GUI 的多模态对话式智能体及 META-GUI 数据集和动作预测/响应模型",
+            "citing_action": "在讨论 GUI 控制与多模态输入架构的相关工作时，将其作为既有研究背景引用；未显示使用或修改目标方法。",
+            "limitations": "引用与 Yan et al., 2023 合并出现；“依赖细粒度环境解析”的概括属于群体性描述，未形成对目标的独立技术评价。"
+          }
+        ],
+        "gap": "",
+        "positive": false,
+        "use": false
+      },
+      {
+        "id": "E-e67c7ac331ba",
+        "title": "OmniACT: A Dataset and Benchmark for Enabling Multimodal Generalist Autonomous Agents for Desktop and Web",
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2402.17553",
+          "sha256": "1c17f052fc21bf1095cb5a24c96145793d9c41f739cc6bb0e2c3fe3f3d096de4",
+          "file": "blobs/1c/1c17f052fc21bf1095cb5a24c96145793d9c41f739cc6bb0e2c3fe3f3d096de4"
+        },
+        "located": false,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "",
+        "positive": false,
+        "use": false
+      },
+      {
+        "id": "E-d80ac2cd78c9",
+        "title": "Android in the Zoo: Chain-of-Action-Thought for GUI Agents",
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://aclanthology.org/2024.findings-emnlp.702.pdf",
+          "sha256": "21a881dbe9226fbc6c240352726aaad1624c921f774b39df4028582269cc5d1e",
+          "file": "blobs/21/21a881dbe9226fbc6c240352726aaad1624c921f774b39df4028582269cc5d1e"
+        },
+        "located": false,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "",
+        "positive": false,
+        "use": false
+      }
+    ],
+    "10.1016/j.csl.2009.04.001": [
+      {
+        "id": "E-5a20841fd6aa",
+        "title": "Sequential Matching Network: A New Architecture for Multi-turn Response Selection in Retrieval-Based Chatbots",
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://aclanthology.org/P17-1046.pdf",
+          "sha256": "2257209d11fcf90bb1a87024a9070f78d74c07ec8dd4e69e702adbc1ce7051c2",
+          "file": "blobs/22/2257209d11fcf90bb1a87024a9070f78d74c07ec8dd4e69e702adbc1ce7051c2"
+        },
+        "located": true,
+        "substantive": false,
+        "findings": [],
+        "classified": [
+          {
+            "label": "背景引用",
+            "span_id": "S-33a441cf6715",
+            "quote": "Dialog systems focus on helping people complete specific tasks in vertical domains (Young et al., 2010)",
+            "reason": "该句用 Young et al. (2010) 支撑任务型对话系统的背景概述；未提及 Hidden Information State 模型、具体技术或实验结果，因此只是背景性引用，且独立锚点明确指向该引用。",
+            "confidence": 0.92,
+            "source": "llm",
+            "target_contribution": "Hidden Information State 模型作为基于 POMDP 的口语对话管理框架；本句仅涉及其所属的任务型对话系统背景。",
+            "citing_action": "在引言中以该文献为任务型对话系统的定义或范例作背景说明，未采用或评价其方法。",
+            "limitations": "该引文位于任务型对话系统与开放域聊天机器人的对比句中，仅提供背景支撑，不能据此推断具体方法细节或技术采用。"
+          }
+        ],
+        "gap": "",
+        "positive": false,
+        "use": false
+      },
+      {
+        "id": "E-d9660251853c",
+        "title": "Survey on evaluation methods for dialogue systems",
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://link.springer.com/content/pdf/10.1007/s10462-020-09866-x.pdf",
+          "sha256": "feb76247b36c32507a2ac3f090acace6e7f0a33320e2acaaac549e955dde76fa",
+          "file": "blobs/fe/feb76247b36c32507a2ac3f090acace6e7f0a33320e2acaaac549e955dde76fa"
+        },
+        "located": false,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "",
+        "positive": false,
+        "use": false
+      },
+      {
+        "id": "E-4288a83b747b",
+        "title": "Sequicity: Simplifying Task-oriented Dialogue Systems with Single Sequence-to-Sequence Architectures",
+        "pdf": {
+          "source": "ACL Anthology",
+          "url": "https://aclanthology.org/P18-1133.pdf",
+          "sha256": "f41bac302c86587a5c36bb81ed50aada0948d54483937542c6e52f9c9c08ce23",
+          "file": "blobs/f4/f41bac302c86587a5c36bb81ed50aada0948d54483937542c6e52f9c9c08ce23"
+        },
+        "located": true,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "模型请求扩读或复核部分语义。 S-76cbf096c2ef 校验未通过：unknown_span_or_kind, model_abstention_or_confidence。",
+        "positive": false,
+        "use": false
+      }
+    ],
+    "10.1038/s42256-020-0183-4": [
+      {
+        "id": "E-29635ad55646",
+        "title": "University students’ intentions to learn artificial intelligence: the roles of supportive environments and expectancy–value beliefs",
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://link.springer.com/content/pdf/10.1186/s41239-023-00417-2.pdf",
+          "sha256": "19a7420116de6cdbf1803e4d6748324063bece3f38df323539c749ee71014336",
+          "file": "blobs/19/19a7420116de6cdbf1803e4d6748324063bece3f38df323539c749ee71014336"
+        },
+        "located": false,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "",
+        "positive": false,
+        "use": false
+      },
+      {
+        "id": "E-58355895e4fe",
+        "title": "Artificial intelligence research: A review on dominant themes, methods, frameworks and future research directions",
+        "pdf": null,
+        "located": false,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "",
+        "positive": false,
+        "use": false
+      },
+      {
+        "id": "E-93744076f700",
+        "title": "Artificial intelligence in sustainable development research",
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://www.nature.com/articles/s41893-025-01598-6.pdf",
+          "sha256": "d7bd44a13a9473d3411e9ff184db4605495862438ac4f4eb048c6d3bbc892ec9",
+          "file": "blobs/d7/d7bd44a13a9473d3411e9ff184db4605495862438ac4f4eb048c6d3bbc892ec9"
+        },
+        "located": false,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "",
+        "positive": false,
+        "use": false
+      }
+    ],
+    "10.18653/v1/d18-1299": [
+      {
+        "id": "E-0191dccb8cf5",
+        "title": "SUMBT: Slot-Utterance Matching for Universal and Scalable Belief Tracking",
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://aclanthology.org/P19-1546.pdf",
+          "sha256": "6e0d5be132223f50a8173988ef44bc9c9af68b1d492576382555dffd362ebe76",
+          "file": "blobs/6e/6e0d5be132223f50a8173988ef44bc9c9af68b1d492576382555dffd362ebe76"
+        },
+        "located": true,
+        "substantive": false,
+        "findings": [],
+        "classified": [
+          {
+            "label": "基线比较",
+            "span_id": "S-04eb5f8fd7b1",
+            "quote": "StateNetPSI (Ren et al., 2018) 0.889",
+            "reason": "该表项把目标的 StateNet_PSI 作为联合准确率对照模型报告（0.889），紧邻其后的为引用作者的 BERT+RNN 基线与 SUMBT 系统；这是明确的基准比较，不表明采用目标方法或复现其结果。",
+            "confidence": 0.96,
+            "source": "llm",
+            "target_contribution": "StateNet，一种参数跨槽共享、独立于槽值数量、使用预训练词向量的通用对话状态跟踪器；此处具体对应 StateNet_PSI 版本。",
+            "citing_action": "在 Joint Accuracy 对比表中将 StateNetPSI (Ren et al., 2018) 报告为 0.889 的对照系统，与 BERT+RNN 基线和所提 SUMBT 比较。",
+            "limitations": "表格只报告数值比较，未显示对 StateNet 的重新实现或独立复现；且该行标记为 grouped citation。"
+          }
+        ],
+        "gap": "S-394bd596f816 校验未通过：model_abstention_or_confidence。",
+        "positive": false,
+        "use": false
+      },
+      {
+        "id": "E-faab69d9d80e",
+        "title": "Conversational question answering: a survey",
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://link.springer.com/content/pdf/10.1007/s10115-022-01744-y.pdf",
+          "sha256": "513cda3fcd177c0ae1b86e47c8f8de429a921487c3dd94152f841a1752bd7998",
+          "file": "blobs/51/513cda3fcd177c0ae1b86e47c8f8de429a921487c3dd94152f841a1752bd7998"
+        },
+        "located": false,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "",
+        "positive": false,
+        "use": false
+      },
+      {
+        "id": "E-89070be6ab6d",
+        "title": "Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://ojs.aaai.org/index.php/AAAI/article/download/6250/6106",
+          "sha256": "9ab176a19e76a8f46ebe23a892b497deb471719a001c82074dea41c401977c5a",
+          "file": "blobs/9a/9ab176a19e76a8f46ebe23a892b497deb471719a001c82074dea41c401977c5a"
+        },
+        "located": true,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "模型请求扩读或复核部分语义。 S-a96cc7fd829f 校验未通过：model_abstention_or_confidence。",
+        "positive": false,
+        "use": false
+      }
+    ],
+    "10.1109/taslp.2016.2602884": [
+      {
+        "id": "E-06782beaa933",
+        "title": "The microsoft 2016 conversational speech recognition system",
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/1609.03528",
+          "sha256": "330f8629ccfd96b806b681883451641772a1d9f366d7c88db8a2e2381c34a808",
+          "file": "blobs/33/330f8629ccfd96b806b681883451641772a1d9f366d7c88db8a2e2381c34a808"
+        },
+        "located": true,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "模型请求扩读或复核部分语义。 S-74f882d862a7 校验未通过：model_abstention_or_confidence。 S-e223d61f20e0 校验未通过：unknown_span_or_kind, model_abstention_or_confidence, invalid_attribution。",
+        "positive": false,
+        "use": false
+      },
+      {
+        "id": "E-0be4c01118e3",
+        "title": "Handling of uncertainty in medical data using machine learning and probability theory techniques: a review of 30 years (1991–2020)",
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2008.10114",
+          "sha256": "fbc5d0ddde53780f7656bf74f3f410908061fc2c8b23ec1584826e7a5f9c41fc",
+          "file": "blobs/fb/fbc5d0ddde53780f7656bf74f3f410908061fc2c8b23ec1584826e7a5f9c41fc"
+        },
+        "located": false,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "",
+        "positive": false,
+        "use": false
+      },
+      {
+        "id": "E-37379f215bac",
+        "title": "Automated beat-wise arrhythmia diagnosis using modified U-net on extended electrocardiographic recordings with heterogeneous arrhythmia types",
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://cf002.cdn.4science.cloud/4s-assetstore-dspacecrisntu/59/97/82/59978236582479929765460919887698384706?response-content-type=application%2Fpdf&response-content-disposition=attachment%3B+filename%3D%22Automated+beat+wise+arrhythmia+diagnosis+using+modified+u+net+on+extended+electrocardiographic+recordings+with+heterogeneous+arrhythmia+types.pdf%22&Expires=1797509934&Signature=REDACTED&Key-Pair-Id=REDACTED",
+          "sha256": "7fc25b535cbd3b4201c8719f6ec78084072c0051200cfa4ee6898e727defe03c",
+          "file": "blobs/7f/7fc25b535cbd3b4201c8719f6ec78084072c0051200cfa4ee6898e727defe03c"
+        },
+        "located": false,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "",
+        "positive": false,
+        "use": false
+      }
+    ],
+    "10.1109/icassp.2017.7953080": [
+      {
+        "id": "E-cb61138def3f",
+        "title": "Introduction to Voice Presentation Attack Detection and Recent Advances",
+        "pdf": null,
+        "located": false,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "",
+        "positive": false,
+        "use": false
+      },
+      {
+        "id": "E-232dba03e4e6",
+        "title": "Speech Emotion Recognition Using Generative Adversarial Network and Deep Convolutional Neural Network",
+        "pdf": null,
+        "located": false,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "",
+        "positive": false,
+        "use": false
+      },
+      {
+        "id": "E-0ec6388f6762",
+        "title": "A survey on presentation attack detection for automatic speaker verification systems: State-of-the-art, taxonomy, issues and future direction",
+        "pdf": null,
+        "located": false,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "",
+        "positive": false,
+        "use": false
+      }
+    ],
+    "10.1109/icassp.2017.7953243": [
+      {
+        "id": "E-5119503475bd",
+        "title": "Joint Contextual Modeling for ASR Correction and Language Understanding",
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2002.00750",
+          "sha256": "bc1409bb673b411a894a514597c8c69268e0b7e1be50294e9fc3725079e444f9",
+          "file": "blobs/bc/bc1409bb673b411a894a514597c8c69268e0b7e1be50294e9fc3725079e444f9"
+        },
+        "located": true,
+        "substantive": false,
+        "findings": [],
+        "classified": [
+          {
+            "label": "背景引用",
+            "span_id": "S-9a8d5ad5cc74",
+            "quote": "Extensions include encoder-decoder models [30, 31], transformers [32], or memory [33].",
+            "reason": "该句用“[30, 31]”概括性地列举槽位填充中的编码器-解码器模型扩展，未说明引用作者采用、扩展或评价目标的具体焦点机制，且标记为联合引文，不能把其中具体贡献单独归于目标文献。",
+            "confidence": 0.9,
+            "source": "llm",
+            "target_contribution": "面向序列标注口语理解的编码器-解码器框架及用于精确对齐的焦点机制",
+            "citing_action": "在相关工作综述中，将目标文献作为编码器-解码器模型这一扩展类别的示例引用，未进行具体方法使用或评价",
+            "limitations": "引用与[31]合并为类别示例；该段未展开目标的具体模型或实验结果，因此不能认定为方法采纳、扩展或性能验证。"
+          }
+        ],
+        "gap": "",
+        "positive": false,
+        "use": false
+      },
+      {
+        "id": "E-8f938d5af91b",
+        "title": "Multitask learning for multilingual intent detection and slot filling in dialogue systems",
+        "pdf": null,
+        "located": false,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "",
+        "positive": false,
+        "use": false
+      },
+      {
+        "id": "E-b0375e29d185",
+        "title": "Unsupervised Dual Paraphrasing for Two-stage Semantic Parsing",
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://aclanthology.org/2020.acl-main.608.pdf",
+          "sha256": "e572387c89acd23132eee76adeafe1bab85d0bee1b2600e2bb35178e7c7b581e",
+          "file": "blobs/e5/e572387c89acd23132eee76adeafe1bab85d0bee1b2600e2bb35178e7c7b581e"
+        },
+        "located": false,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "",
+        "positive": false,
+        "use": false
+      }
+    ],
+    "10.21437/interspeech.2018-1545": [
+      {
+        "id": "E-38625e4b1cf3",
+        "title": "Self Multi-Head Attention for Speaker Recognition",
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/1906.09890",
+          "sha256": "dda09561970346dbf0543bcb27d9daaa0afef6e7d2621ce7285344b81cf65c11",
+          "file": "blobs/dd/dda09561970346dbf0543bcb27d9daaa0afef6e7d2621ce7285344b81cf65c11"
+        },
+        "located": false,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "",
+        "positive": false,
+        "use": false
+      },
+      {
+        "id": "E-3d00a9e844f2",
+        "title": "Deep Speaker Embedding Learning with Multi-level Pooling for Text-independent Speaker Verification",
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/1902.07821",
+          "sha256": "8b031dce36f170a15aea522a2011fb6d63a7aca730e1e9efe60a192899e14376",
+          "file": "blobs/8b/8b031dce36f170a15aea522a2011fb6d63a7aca730e1e9efe60a192899e14376"
+        },
+        "located": true,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "模型请求扩读或复核部分语义。 S-d1ba3ea92e53 校验未通过：model_abstention_or_confidence。",
+        "positive": false,
+        "use": false
+      },
+      {
+        "id": "E-7ce2bf33e4be",
+        "title": "State-of-the-Art Speaker Recognition for Telephone and Video Speech: The JHU-MIT Submission for NIST SRE18",
+        "pdf": null,
+        "located": false,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "",
+        "positive": false,
+        "use": false
+      }
+    ],
+    "10.21437/interspeech.2015-81": [
+      {
+        "id": "E-28a4fd7a5a32",
+        "title": "A Survey on Text-Dependent and Text-Independent Speaker Verification",
+        "pdf": null,
+        "located": false,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "",
+        "positive": false,
+        "use": false
+      },
+      {
+        "id": "E-4884a9cf5fcb",
+        "title": "Identity, Gender, Age, and Emotion Recognition from Speaker Voice with Multi-task Deep Networks for Cognitive Robotics",
+        "pdf": null,
+        "located": false,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "",
+        "positive": false,
+        "use": false
+      },
+      {
+        "id": "E-6dcefa50f090",
+        "title": "Decomposition and Reorganization of Phonetic Information for Speaker Embedding Learning",
+        "pdf": null,
+        "located": false,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "",
+        "positive": false,
+        "use": false
+      }
+    ],
+    "10.1016/j.specom.2015.07.003": [
+      {
+        "id": "E-6b5b38592549",
+        "title": "Time-Domain Multi-Modal Bone/Air Conducted Speech Enhancement",
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/1911.09847",
+          "sha256": "6e781cd352a0693a3430063295dca7a9daebc2e520f9d629a2eae2794eecca32",
+          "file": "blobs/6e/6e781cd352a0693a3430063295dca7a9daebc2e520f9d629a2eae2794eecca32"
+        },
+        "located": true,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "模型请求扩读或复核部分语义。 S-ed674e5c402f 校验未通过：model_abstention_or_confidence。",
+        "positive": false,
+        "use": false
+      },
+      {
+        "id": "E-dde2ef1940b2",
+        "title": "Deep Learning Backend for Single and Multisession i-Vector Speaker Recognition",
+        "pdf": null,
+        "located": false,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "",
+        "positive": false,
+        "use": false
+      },
+      {
+        "id": "E-dbc8ae305134",
+        "title": "Self-Supervised Learning Based Domain Adaptation for Robust Speaker Verification",
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2108.13843",
+          "sha256": "1c15f4e92d227ba9e2ccd96fef3e14d9d5be2c0e9285ebd45f277738872957dd",
+          "file": "blobs/1c/1c15f4e92d227ba9e2ccd96fef3e14d9d5be2c0e9285ebd45f277738872957dd"
+        },
+        "located": true,
+        "substantive": false,
+        "findings": [],
+        "classified": [
+          {
+            "label": "背景引用",
+            "span_id": "S-39c49a811991",
+            "quote": "In recent years, the thriving of deep neural network (DNN) has led to great success of speaker verification systems [1].",
+            "reason": "引用 [1] 位于开篇背景句，仅用于概括深度神经网络推动说话人验证的发展；上下文随后谈论网络骨干、池化与损失函数及领域适配，没有明确采用或评价目标论文的深度特征方法，因此判定为背景性提及。",
+            "confidence": 0.86,
+            "source": "llm",
+            "target_contribution": "面向文本相关说话人验证的深度特征方法",
+            "citing_action": "在引言中使用目标论文作为深度神经网络推动说话人验证发展的概括性背景引用，未说明具体技术使用或结果比较。",
+            "limitations": "该段属于主题性背景概括，未单独说明目标方法的具体贡献、性能或与其他方法的差异。"
+          }
+        ],
+        "gap": "",
+        "positive": false,
+        "use": false
+      }
+    ],
+    "10.21437/interspeech.2010-41": [
+      {
+        "id": "E-3e2ff1c4a5f0",
+        "title": "Using POMDP-based Reinforcement Learning for Online Optimization of Teaching Strategies in an Intelligent Tutoring System",
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://atrium.lib.uoguelph.ca/server/api/core/bitstreams/bec924c1-1f27-4550-8407-5a577d271f79/content",
+          "sha256": "b57e777cded2934ac31932188ef03ce34feb67724320de36ace1a7b12d7b51d5",
+          "file": "blobs/b5/b57e777cded2934ac31932188ef03ce34feb67724320de36ace1a7b12d7b51d5"
+        },
+        "located": false,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "",
+        "positive": false,
+        "use": false
+      },
+      {
+        "id": "E-bcc4d5e51a52",
+        "title": "Apprentissage automatique en ligne pour un dialogue homme-machine situé",
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://theses.hal.science/tel-01527728/document",
+          "sha256": "82f36c3f66d27fbbb12dfe545d28fe726940363aeab4d362a5def30db8a4263f",
+          "file": "blobs/82/82f36c3f66d27fbbb12dfe545d28fe726940363aeab4d362a5def30db8a4263f"
+        },
+        "located": false,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "",
+        "positive": false,
+        "use": false
+      },
+      {
+        "id": "E-3ff3ab71b43f",
+        "title": "Sur le rôle de l’être humain dans le dialogue humain/machine",
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://pepite-depot.univ-lille.fr/LIBRE/EDSPI/2018/50376-2018-Barlier.pdf",
+          "sha256": "ad8ec622a14b1a10f218a7159ac242dd46fddbcc9159ee77603c43f9ec4b3634",
+          "file": "blobs/ad/ad8ec622a14b1a10f218a7159ac242dd46fddbcc9159ee77603c43f9ec4b3634"
+        },
+        "located": false,
+        "substantive": false,
+        "findings": [],
+        "classified": [],
+        "gap": "",
+        "positive": false,
+        "use": false
+      }
+    ]
+  }
+}

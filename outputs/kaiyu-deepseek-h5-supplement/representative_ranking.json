@@ -1,0 +1,315 @@
+[
+  {
+    "paper": {
+      "title": "SLAM-Omni: Timbre-Controllable Voice Interaction System with Single-Stage Training",
+      "year": 2025,
+      "published": "2025-01-01",
+      "doi": "10.18653/v1/2025.findings-acl.115",
+      "openalex_id": "https://openalex.org/W4412888872",
+      "semantic_id": "",
+      "arxiv_id": "2412.15649",
+      "authors": [
+        {
+          "name": "Wenxi Chen",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0000-0002-7938-9033",
+          "openalex_id": "https://openalex.org/A5090739497",
+          "semantic_id": ""
+        },
+        {
+          "name": "Ziyang Ma",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0000-0002-8195-3262",
+          "openalex_id": "https://openalex.org/A5100438492",
+          "semantic_id": ""
+        },
+        {
+          "name": "Ruiqi Yan",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0009-0003-3889-2753",
+          "openalex_id": "https://openalex.org/A5129744505",
+          "semantic_id": ""
+        },
+        {
+          "name": "Yuzhe Liang",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5114117046",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xiquan Li",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5104326367",
+          "semantic_id": ""
+        },
+        {
+          "name": "Ruiyang Xu",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0000-0002-8521-3181",
+          "openalex_id": "https://openalex.org/A5089618727",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zhikang Niu",
+          "affiliations": [
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "https://orcid.org/0009-0007-1880-7434",
+          "openalex_id": "https://openalex.org/A5108896784",
+          "semantic_id": ""
+        },
+        {
+          "name": "Yanqiao Zhu",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0000-0003-2205-5304",
+          "openalex_id": "https://openalex.org/A5015101640",
+          "semantic_id": ""
+        },
+        {
+          "name": "Yifan Yang",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0009-0002-7965-1983",
+          "openalex_id": "https://openalex.org/A5102798566",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zhanxun Liu",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5121131055",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "openalex_id": "https://openalex.org/A5043098653",
+          "semantic_id": ""
+        },
+        {
+          "name": "Yuxuan Hu",
+          "affiliations": [
+            "Microsoft (United States)",
+            "Microsoft (Finland)"
+          ],
+          "orcid": "https://orcid.org/0000-0002-3345-7766",
+          "openalex_id": "https://openalex.org/A5101942107",
+          "semantic_id": ""
+        },
+        {
+          "name": "Jinyu Li",
+          "affiliations": [
+            "Microsoft (United States)",
+            "Shanghai Jiao Tong University",
+            "Microsoft (Finland)"
+          ],
+          "orcid": "https://orcid.org/0000-0002-1089-9748",
+          "openalex_id": "https://openalex.org/A5100365053",
+          "semantic_id": ""
+        },
+        {
+          "name": "Yan Lu",
+          "affiliations": [
+            "Microsoft (United States)",
+            "Microsoft (Finland)"
+          ],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Shujie Liu",
+          "affiliations": [
+            "Microsoft (United States)",
+            "Microsoft (Finland)"
+          ],
+          "orcid": "https://orcid.org/0009-0006-9568-1452",
+          "openalex_id": "https://openalex.org/A5062586739",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xie Chen",
+          "affiliations": [
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "https://orcid.org/0000-0001-7423-617X",
+          "openalex_id": "https://openalex.org/A5100329117",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 91,
+      "count_source": "OpenAlex",
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+      "landing": [
+        "https://doi.org/10.18653/v1/2025.findings-acl.115",
+        "http://arxiv.org/abs/2412.15649"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://aclanthology.org/2025.findings-acl.115.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2412.15649",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4412888872"
+      ],
+      "topic": "Speech Recognition and Synthesis",
+      "citation_history": {
+        "2026": 55,
+        "2025": 36
+      },
+      "citation_percentile": 0.9890427,
+      "fwci": 12.3099,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "2026-12-15T12:51:39+00:00",
+      "abstract": "Recent advancements highlight the potential of end-to-end real-time spoken dialogue systems, showcasing their low latency and high quality. In this paper, we introduce SLAM-Omni, a timbre-controllable, end-to-end voice interaction system with single-stage training. SLAM-Omni achieves zero-shot timbre control by modeling spoken language with semantic tokens and decoupling speaker information to a vocoder. By predicting grouped speech semantic tokens at each step, our method significantly reduces the sequence length of audio tokens, accelerating both training and inference. Additionally, we propose historical text prompting to compress dialogue history, facilitating efficient multi-round interactions. Comprehensive evaluations reveal that SLAM-Omni outperforms prior models of similar scale, requiring only 15 hours of training on 4 GPUs with limited data. Notably, it is the first spoken dialogue system to achieve competitive performance with a single-stage training approach, eliminating the need for pre-training on TTS or ASR tasks. Further experiments validate its multilingual and multi-turn dialogue capabilities on larger datasets."
+    },
+    "key": "10.18653/v1/2025.findings-acl.115",
+    "domain": "多模态与交互",
+    "score": 0.876416,
+    "annualized_count": 45.5,
+    "homepage_match": false,
+    "recent_complete_years": [
+      36
+    ],
+    "mature": false,
+    "components": {
+      "homepage_and_work_type": {
+        "weight": 12,
+        "value": 0.88
+      },
+      "public_access": {
+        "weight": 10,
+        "value": 1.0
+      },
+      "explicit_abstract_contribution": {
+        "weight": 8,
+        "value": 1.0
+      },
+      "total_citations": {
+        "weight": 25,
+        "value": 0.680072
+      },
+      "annualized_citations": {
+        "weight": 15,
+        "value": 0.959863
+      },
+      "recent_activity": {
+        "weight": 10,
+        "value": 0.902729
+      },
+      "normalized_percentile": {
+        "weight": 10,
+        "value": 0.989043
+      }
+    },
+    "metric_source": "OpenAlex",
+    "metric_date": "2026-12-15T12:51:39+00:00",
+    "contribution_input": "Recent advancements highlight the potential of end-to-end real-time spoken dialogue systems, showcasing their low latency and high quality. In this paper, we introduce SLAM-Omni, a timbre-controllable, end-to-end voice interaction system with single-stage training. SLAM-Omni achieves zero-shot timbre control by modeling spoken language with semantic tokens and decoupling speaker information to a vocoder. By predicting grouped speech semantic tokens at each step, our method significantly reduces the sequence length of audio tokens, accelerating both training and inference. Additionally, we propose historical text prompting to compress dialogue history, facilitating efficient multi-round interactions. Comprehensive evaluations reveal that SLAM-Omni outperforms prior models of similar scale, requiring only 15 hours of training on 4 GPUs with limited data. Notably, it is the first spoken dialogue system to achieve competitive performance with a single-stage training approach, eliminating the need for pre-training on TTS or ASR tasks. Further experiments validate its multilingual and multi-turn dialogue capabilities on larger datasets.",
+    "contribution_signal_source": "https://openalex.org/W4412888872",
+    "contribution_signal_quote": "we introduce SLAM-Omni, a timbre-controllable, end-to-end voice interaction system with single-stage training. SLAM-Omni achieves zero-shot timbre control by modeling spoken language with sema",
+    "public_link_signal": true,
+    "survey_title": false,
+    "attribution": "OpenAlex 作者 ID https://openalex.org/A5043098653 已与机构及主页论文或用户 ORCID 交叉核验。",
+    "resources": [
+      {
+        "platform": "GitHub",
+        "name": "X-LANCE/SLAM-LLM",
+        "url": "https://github.com/X-LANCE/SLAM-LLM",
+        "at": "2026-12-15T12:59:31+00:00",
+        "basis": "2412.15649",
+        "stars": 1073,
+        "forks": 119,
+        "updated": "2026-01-15T12:37:22Z",
+        "source": "https://api.github.com/repos/X-LANCE/SLAM-LLM/readme"
+      },
+      {
+        "platform": "datasets",
+        "name": "worstchan/VoiceAssistant-400K-SLAM-Omni",
+        "at": "2026-12-15T12:52:37+00:00",
+        "url": "https://huggingface.co/datasets/worstchan/VoiceAssistant-400K-SLAM-Omni",
+        "basis": "2412.15649",
+        "downloads": 7467,
+        "likes": 7,
+        "source": "https://huggingface.co/api/datasets/worstchan/VoiceAssistant-400K-SLAM-Omni"
+      },
+      {
+        "platform": "datasets",
+        "name": "worstchan/UltraChat-300K-SLAM-Omni",
+        "at": "2026-12-15T12:52:37+00:00",
+        "url": "https://huggingface.co/datasets/worstchan/UltraChat-300K-SLAM-Omni",
+        "basis": "2412.15649",
+        "downloads": 995,
+        "likes": 2,
+        "source": "https://huggingface.co/api/datasets/worstchan/UltraChat-300K-SLAM-Omni"
+      },
+      {
+        "platform": "datasets",
+        "name": "worstchan/Belle_1.4M-SLAM-Omni",
+        "at": "2026-12-15T12:52:37+00:00",
+        "url": "https://huggingface.co/datasets/worstchan/Belle_1.4M-SLAM-Omni",
+        "basis": "2412.15649",
+        "downloads": 1511,
+        "likes": 3,
+        "source": "https://huggingface.co/api/datasets/worstchan/Belle_1.4M-SLAM-Omni"
+      },
+      {
+        "platform": "datasets",
+        "name": "mwei/Belle_1.4M-SLAM-Omni",
+        "at": "2026-12-15T12:52:37+00:00",
+        "url": "https://huggingface.co/datasets/mwei/Belle_1.4M-SLAM-Omni",
+        "basis": "2412.15649",
+        "downloads": 786,
+        "likes": 1,
+        "source": "https://huggingface.co/api/datasets/mwei/Belle_1.4M-SLAM-Omni"
+      },
+      {
+        "platform": "datasets",
+        "name": "mwei/VoiceAssistant-400K-SLAM-Omni",
+        "at": "2026-12-15T12:52:37+00:00",
+        "url": "https://huggingface.co/datasets/mwei/VoiceAssistant-400K-SLAM-Omni",
+        "basis": "2412.15649",
+        "downloads": 133,
+        "likes": 0,
+        "source": "https://huggingface.co/api/datasets/mwei/VoiceAssistant-400K-SLAM-Omni"
+      },
+      {
+        "platform": "datasets",
+        "name": "mwei/UltraChat-300K-SLAM-Omni",
+        "at": "2026-12-15T12:52:37+00:00",
+        "url": "https://huggingface.co/datasets/mwei/UltraChat-300K-SLAM-Omni",
+        "basis": "2412.15649",
+        "downloads": 347,
+        "likes": 0,
+        "source": "https://huggingface.co/api/datasets/mwei/UltraChat-300K-SLAM-Omni"
+      }
+    ],
+    "probes": [],
+    "signals": {
+      "academic": 0.876416,
+      "ecosystem": 0.7746401890148532,
+      "use_signal": 0.0,
+      "author_lead": 0.0,
+      "contribution": 0.5,
+      "access": 0.0
+    },
+    "author_leads": 0,
+    "multidimensional": 0.60576,
+    "axes": {
+      "academic": 0.876416,
+      "ecosystem": 0.7746401890148532,
+      "evidence": 0.0
+    },
+    "investigation": 0.27259,
+    "held_out": 0,
+    "agent_reason": "SLAM-Omni 为单阶段训练、音色可控的端到端语音交互系统，生态分最高；在语音合成、语音理解与对话系统之间提供统一交互节点，与 F5-TTS 方法互补，资源复用潜力最大。当前定位次数为 0、证据分为 0，属需优先验证的未知项，不据此否定其价值。",
+    "selected": true,
+    "selection_reason": "多模态与交互，2025 年，OpenAlex 被引 91 次，调查优先级 0.876。已有公开全文入口线索。试调查综合分 0.273，关联资源 7 项，评测隔离 0 条试查关系。自主选文依据：SLAM-Omni 为单阶段训练、音色可控的端到端语音交互系统，生态分最高；在语音合成、语音理解与对话系统之间提供统一交互节点，与 F5-TTS 方法互补，资源复用潜力最大。当前定位次数为 0、证据分为 0，属需优先验证的未知项，不据此否定其价值。"
+  }
+]

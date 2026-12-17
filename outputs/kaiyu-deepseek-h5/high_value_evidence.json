@@ -1,0 +1,588 @@
+[
+  {
+    "author_overlap": "未发现作者重合线索",
+    "case_id": "B-E-05de2af97f94-F-2847636f9508",
+    "evidence_id": "E-05de2af97f94",
+    "target_paper_id": "10.1016/j.xcrp.2025.102523",
+    "citing_paper_id": "10.1002/qub2.67",
+    "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+    "impact_types": [
+      "POSITIVE_EVALUATION"
+    ],
+    "important_person_ids": [],
+    "important_team_ids": [],
+    "identity_evidence_ids": [],
+    "supporting_finding_ids": [
+      "F-2847636f9508"
+    ],
+    "span_id": "S-7efb3cb64067",
+    "evidence_span": "ChemDFM [70], pre-trained on LLaMa-13B with a chemically rich corpus and further enhanced through instruction tuning, exceled in a range of chemical tasks, particularly in molecular property prediction and reaction prediction, outperforming models like GPT-4 with in-context learning.",
+    "context": "Task-tuning may be combined with instruction tuning to synergize the strength of each. ChemDFM [70], pre-trained on LLaMa-13B with a chemically rich corpus and further enhanced through instruction tuning, exceled in a range of chemical tasks, particularly in molecular property prediction and reaction prediction, outperforming models like GPT-4 with in-context learning. InstructMol [71] is a multi-modality instruction-tuning-based LLM, featured by a two-stage tuning process, first by instruction tuning with molecule graph-text caption pairs to integrate molecule knowledge and then by task-specific tuning for three drug discovery-related molecular tasks. Applied to Vicuna-7B, InstructMol surpassed other leading open-source LLMs and narrows the performance gap with specialized models [71]. These developments underscore the effectiveness of both task and instruction tuning as strategies for enhancing generalized foundation models with domain-specific knowledge to address specific challenges in drug discovery.",
+    "page": 7,
+    "section": "6.3. INSTRUCTION FINETUNING",
+    "pdf_sha256": "afa95ea20669e655240277c11eadb40f8814a22f7b65057de27082d71453545c",
+    "source_url": "https://arxiv.org/pdf/2403.15274",
+    "citation_marker": "[70]",
+    "attribution_scope": "PAPER_AUTHORSHIP",
+    "target_contribution": "为ChemDFM作为化学对话基础模型的化学任务能力提供第三方综述的正面评价证据",
+    "citing_action": "将该模型作为指令微调化学LLM的代表在6.3节引用并肯定其化学任务表现",
+    "attribution_reason": "综述作者直接肯定ChemDFM在分子性质与反应预测等化学任务上的表现，并称其优于GPT-4 in-context learning，属于对目标自身属性的正面评价",
+    "confidence": 0.9,
+    "verification_status": "VERIFIED",
+    "limitations": []
+  },
+  {
+    "author_overlap": "未发现作者重合线索",
+    "case_id": "B-E-1607cb20e490-F-6eb6328aaf30",
+    "evidence_id": "E-1607cb20e490",
+    "target_paper_id": "10.18653/v1/2025.acl-long.313",
+    "citing_paper_id": "10.48550/arxiv.2504.02407",
+    "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+    "impact_types": [
+      "METHOD_ADOPTION"
+    ],
+    "important_person_ids": [],
+    "important_team_ids": [],
+    "identity_evidence_ids": [],
+    "supporting_finding_ids": [
+      "F-6eb6328aaf30"
+    ],
+    "span_id": "S-febab8691bad",
+    "evidence_span": "First, we reformulate the deterministic outputs of a flowmatching based model into probabilistic sequences, where F5-TTS [7] is adopted as the backbone for our modifications.",
+    "context": "In this paper, we introduce F5R-TTS which is a novel TTS system adapting GRPO to flow-matching models through two key innovations. First, we reformulate the deterministic outputs of a flowmatching based model into probabilistic sequences, where F5-TTS [7] is adopted as the backbone for our modifications. This reformulation enables seamless integration of RL algorithms in the subsequent phase. Second, a GRPO-driven enhancement stage is designed with WER and SIM as the reward metrics, both of which are highly correlated with human perception. Experimental results demonstrate the system’s effectiveness, showing significant improvements in both speech intelligibility (a 29.5% relative reduction in WER) and speaker consistency (a 4.6% relative increase in SIM score) compared to conventional NAR TTS baselines.",
+    "page": 2,
+    "section": "1 Introduction",
+    "pdf_sha256": "7870e2b1406a8ead1908e4dee84f67de75a9801dc6e04838917d253cf6dbe1f2",
+    "source_url": "https://arxiv.org/pdf/2504.02407",
+    "citation_marker": "[7]",
+    "attribution_scope": "PAPER_AUTHORSHIP",
+    "target_contribution": "非自回归 flow matching TTS 无 duration model/文本编码器/音素对齐，直接填补 token 后去噪生成",
+    "citing_action": "采用 F5-TTS 作为骨干并对其输出做概率化重构",
+    "attribution_reason": "当前论文明确将 F5-TTS 作为骨干模型采用，并在其上做概率化改造。",
+    "confidence": 0.9,
+    "verification_status": "VERIFIED",
+    "limitations": []
+  },
+  {
+    "author_overlap": "未发现作者重合线索",
+    "case_id": "B-E-1feeeaf37c0d-F-c49f64bf437f",
+    "evidence_id": "E-1feeeaf37c0d",
+    "target_paper_id": "10.18653/v1/2025.acl-long.313",
+    "citing_paper_id": "10.48550/arxiv.2509.06926",
+    "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+    "impact_types": [
+      "METHOD_ADOPTION"
+    ],
+    "important_person_ids": [],
+    "important_team_ids": [],
+    "identity_evidence_ids": [],
+    "supporting_finding_ids": [
+      "F-c49f64bf437f"
+    ],
+    "span_id": "S-f8a43cb3f2ff",
+    "evidence_span": "Results: We evaluate on the Librispeech test-clean set using the same protocol as F5-TTS (Chen et al., 2025).",
+    "context": "Results: We evaluate on the Librispeech test-clean set using the same protocol as F5-TTS (Chen et al., 2025). We compare against four baselines: F5-TTS (Chen et al., 2025), DSM (Zeghidour et al., 2025), DiTAR (Jia et al., 2025), and SALAD (Turetzky et al., 2024). For DiTAR and SALAD, we report the paper results since the models are closed-source. We report Word Error Rate (WER) and Character Error Rate (CER) using Whisper-large-v3 (Radford et al., 2022), Speaker Similarity using WavLM-large (Chen et al., 2021b) as well as the results of a MUSHRA test for acoustic quality and a pairwise audio test for speaker similarity. By doing distillation on the backbone, we obtain Pocket TTS, a 100M parameters model that can run faster than real-time on a CPU (see Sec.G).",
+    "page": 9,
+    "section": "5.2 TEXT-TO-SPEECH (TTS)",
+    "pdf_sha256": "230addc5416fb26992f693bb5e4defe14847b7f88905d97d67245ad1cf1eb49c",
+    "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/dd51dbce305433cd60910dc5b0147be4-Paper-Conference.pdf",
+    "citation_marker": "Chen et al., 2025)",
+    "attribution_scope": "PAPER_AUTHORSHIP",
+    "target_contribution": "F5-TTS的评测规程被后续TTS研究作为标准评测协议采用",
+    "citing_action": "沿用F5-TTS的评测协议在Librispeech test-clean上评测TTS系统",
+    "attribution_reason": "当前论文明确声明其TTS实验在Librispeech test-clean上采用与F5-TTS相同的评测规程，即沿用F5-TTS的评测协议。",
+    "confidence": 0.9,
+    "verification_status": "VERIFIED",
+    "limitations": []
+  },
+  {
+    "author_overlap": "未发现作者重合线索",
+    "case_id": "B-E-1feeeaf37c0d-F-971b4dd8a63f",
+    "evidence_id": "E-1feeeaf37c0d",
+    "target_paper_id": "10.18653/v1/2025.acl-long.313",
+    "citing_paper_id": "10.48550/arxiv.2509.06926",
+    "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+    "impact_types": [
+      "METHOD_ADOPTION"
+    ],
+    "important_person_ids": [],
+    "important_team_ids": [],
+    "identity_evidence_ids": [],
+    "supporting_finding_ids": [
+      "F-971b4dd8a63f"
+    ],
+    "span_id": "S-305538d32a36",
+    "evidence_span": "We evaluate Pocket TTS on the Librispeech test-clean set following the same protocol as F5-TTS (Chen et al., 2025), with the difference that we cleaned the audio input using Adobe Enhance Speech1 to obtain 24kHz high-quality audio.",
+    "context": "We evaluate Pocket TTS on the Librispeech test-clean set following the same protocol as F5-TTS (Chen et al., 2025), with the difference that we cleaned the audio input using Adobe Enhance Speech1 to obtain 24kHz high-quality audio. We evaluate all baselines with the enhanced samples2.",
+    "page": 20,
+    "section": "G POCKET TTS",
+    "pdf_sha256": "230addc5416fb26992f693bb5e4defe14847b7f88905d97d67245ad1cf1eb49c",
+    "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/dd51dbce305433cd60910dc5b0147be4-Paper-Conference.pdf",
+    "citation_marker": "Chen et al., 2025)",
+    "attribution_scope": "PAPER_AUTHORSHIP",
+    "target_contribution": "F5-TTS评测协议在其蒸馏模型Pocket TTS上继续被用作基准评测流程",
+    "citing_action": "遵循F5-TTS评测协议评测Pocket TTS，并对输入音频做Adobe Enhance Speech清理",
+    "attribution_reason": "当前论文在Pocket TTS评测中同样声明遵循F5-TTS的评测协议，仅增加音频增强预处理差异，直接证明协议被再次采用。",
+    "confidence": 0.9,
+    "verification_status": "VERIFIED",
+    "limitations": []
+  },
+  {
+    "author_overlap": "未发现作者重合线索",
+    "case_id": "B-E-3dd00f7ba352-F-2b442a1097b9",
+    "evidence_id": "E-3dd00f7ba352",
+    "target_paper_id": "10.18653/v1/2025.acl-long.313",
+    "citing_paper_id": "10.21437/interspeech.2025-1745",
+    "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+    "impact_types": [
+      "POSITIVE_EVALUATION"
+    ],
+    "important_person_ids": [],
+    "important_team_ids": [],
+    "identity_evidence_ids": [],
+    "supporting_finding_ids": [
+      "F-2b442a1097b9"
+    ],
+    "span_id": "S-e44022a857a0",
+    "evidence_span": "F5-TTS [12] further optimizes the process by incorporating a text encoder to refine the text representations and inferencetime sway sampling strategy, improving performance and efficiency.",
+    "context": "This paradigm has been successfully applied in speech generation tasks. In text-to-speech (TTS). MATCHA-TTS [10] uses a flow-matching model conditioned by an input text. E2-TTS [11] introduces a flow-matching-based approach for endto-end TTS, demonstrating simple and efficient speech synthesis. F5-TTS [12] further optimizes the process by incorporating a text encoder to refine the text representations and inferencetime sway sampling strategy, improving performance and efficiency. Flow matching has also been explored for speech enhancement and separation. Nugraha et al. proposed GF-VAE, combining Glow flows with VAEs for spectrogram modeling and semi-supervised enhancement [13]. Jung et al. introduced FlowAVSE, which conditions flow matching on both audio and visual cues via a U-Net architecture to perform single-step audiovisual enhancement [14]. More recently, Yuan et al. presented FlowSep, using rectified flow matching in a VAE latent space for language-conditioned audio source separation [15].",
+    "page": 2,
+    "section": "2.2. Flow Matching for Generative Modeling",
+    "pdf_sha256": "23965e035b83d26dc9404c69ed129082d5279ecc12233d874991374c9911a8da",
+    "source_url": "https://arxiv.org/pdf/2505.19476",
+    "citation_marker": "[12]",
+    "attribution_scope": "PAPER_AUTHORSHIP",
+    "target_contribution": "将 F5-TTS 定位为 flow matching 在语音合成中取得先进结果并优化性能与效率的代表性工作",
+    "citing_action": "引用 F5-TTS 作为 flow matching 在语音合成中的成功应用示例",
+    "attribution_reason": "当前论文在讨论 flow matching 在语音任务中的应用时，明确肯定 F5-TTS 通过文本编码器和 sway sampling 提升了性能与效率",
+    "confidence": 0.9,
+    "verification_status": "VERIFIED",
+    "limitations": []
+  },
+  {
+    "author_overlap": "未发现作者重合线索",
+    "case_id": "B-E-5ce06d5a5012-F-5914d8685ccd",
+    "evidence_id": "E-5ce06d5a5012",
+    "target_paper_id": "10.1016/j.xcrp.2025.102523",
+    "citing_paper_id": "10.48550/arxiv.2503.24047",
+    "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+    "impact_types": [
+      "POSITIVE_EVALUATION"
+    ],
+    "important_person_ids": [],
+    "important_team_ids": [],
+    "identity_evidence_ids": [],
+    "supporting_finding_ids": [
+      "F-5914d8685ccd"
+    ],
+    "span_id": "S-1e104a71aa1c",
+    "evidence_span": "ChemDFM (Zhao et al., 2025) pioneers domainspecific LLM development",
+    "context": "Representative systems illustrate varied approaches to constructing intrinsic knowledge. ChemDFM (Zhao et al., 2025) pioneers domainspecific LLM development through pre-training on 34B tokens from chemical literature and textbooks followed by fine-tuning using 2.7M chemical instructions, enabling free-form chemical dialogue, self-correction in multi-turn interactions, reaction prediction, and reasoning about unforeseen situations—demonstrating comprehensive chemical expertise encoded in parameters. AstroMLab’s AstroSage (de Haan et al., 2025) underwent extensive continued pretraining ( 168,000 GPU-hours) on astronomical literature, with supervised fine-tuning incorporating explicit reasoning chains enabling either immediate answers or step-by-step thought processes, imbuing stellar evolution, cosmological models, and observational techniques into weights. MatChat (Chen et al., 2023) enhances Llama2-7B with structured material knowledge data demonstrating targeted fine-tuning efficacy, while Tx-LLM (Chaves et al., 2024) distinguishes itself by fine-tuning from PaLM-2 (Anil et al., 2023) on 709 datasets encompassing 66 drug discovery tasks, creating a generalist therapeutics model with broad pipeline coverage. NatureLM (Xia et al., 2025b) adopts multi-domain pre-training on small molecules, materials, proteins, DNA and RNA, offering a unified versatile model across scientific applications rather than single-domain specialization. ProLLaMA (Lv et al., 2024) introduces Low-Rank Adaptation for efficient Protein Language Model fine-tuning, improving learning efficiency while reducing computational requirements. PaSa (He et al., 2025) optimizes an LLM agent for academic search via reinforcement learning with synthetic query-paper datasets. Agent Laboratory (Schmidgall et al., 2025) activates parametric knowledge in GPT-4o/o1 backends through role descriptions (\"expert machine learning engineer,\" \"AI researcher reviewing a paper\"), while MOOSE-Chem (Yang et al., 2024b) builds chemical memory via multi-modal (SMILES, SELFIES, molecular graphs) pretraining enhancing molecular understanding beyond text-only models.",
+    "page": 20,
+    "section": "2.2.3 M3. Intrinsic Knowledge",
+    "pdf_sha256": "0091c33932764e85c269746f813dd78582bc524f48d8a890ee1bbb1fea06865f",
+    "source_url": "https://arxiv.org/pdf/2503.24047",
+    "citation_marker": "Zhao et al., 2025)",
+    "attribution_scope": "PAPER_AUTHORSHIP",
+    "target_contribution": "确立ChemDFM作为化学领域开创性基础模型的地位",
+    "citing_action": "将ChemDFM作为领域特定化学LLM的代表性系统加以介绍并作出开创性评价",
+    "attribution_reason": "综述在M3 Intrinsic Knowledge的Discussion/代表性系统段中明确用'pioneers'肯定ChemDFM在领域特定LLM开发上的开创地位。",
+    "confidence": 0.9,
+    "verification_status": "VERIFIED",
+    "limitations": []
+  },
+  {
+    "author_overlap": "未发现作者重合线索",
+    "case_id": "B-E-5d2145d86208-F-b25e5f857afd",
+    "evidence_id": "E-5d2145d86208",
+    "target_paper_id": "10.18653/v1/d18-1299",
+    "citing_paper_id": "10.18653/v1/2020.acl-main.563",
+    "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+    "impact_types": [
+      "METHOD_ADOPTION"
+    ],
+    "important_person_ids": [],
+    "important_team_ids": [],
+    "identity_evidence_ids": [],
+    "supporting_finding_ids": [
+      "F-b25e5f857afd"
+    ],
+    "span_id": "S-71e1e3b89436",
+    "evidence_span": "We follow Ren et al. (2018) to adopt L2 norm to compute the distance.",
+    "context": "We follow Ren et al. (2018) to adopt L2 norm to compute the distance. Therefore, the probability distribution of value vt and the training objective can be defined as: p(vt|U≤t, R≤t, s) = exp(−∥os,t−hv",
+    "page": 4,
+    "section": "2.1 Problem Statement",
+    "pdf_sha256": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b",
+    "source_url": "https://arxiv.org/pdf/2006.01554v1",
+    "citation_marker": "Ren et al. (2018)",
+    "attribution_scope": "PAPER_AUTHORSHIP",
+    "target_contribution": "StateNet 采用预训练词向量、跨槽共享参数、不依赖显式语义词典的通用状态跟踪器",
+    "citing_action": "在值打分/概率分布计算中采用 Ren et al. (2018) 的 L2 范数计算距离",
+    "attribution_reason": "当前论文明确声明沿用 Ren et al. (2018) 的 L2 范数距离计算方式，并将其用于值概率分布与训练目标的定义。",
+    "confidence": 0.9,
+    "verification_status": "VERIFIED",
+    "limitations": []
+  },
+  {
+    "author_overlap": "未发现作者重合线索",
+    "case_id": "B-E-5dd9992e2b27-F-89c789f25a9b",
+    "evidence_id": "E-5dd9992e2b27",
+    "target_paper_id": "10.18653/v1/2021.acl-long.198",
+    "citing_paper_id": "10.18653/v1/2025.xllm-1.8",
+    "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+    "impact_types": [
+      "POSITIVE_EVALUATION"
+    ],
+    "important_person_ids": [],
+    "important_team_ids": [],
+    "identity_evidence_ids": [],
+    "supporting_finding_ids": [
+      "F-89c789f25a9b"
+    ],
+    "span_id": "S-fce4d917bd73",
+    "evidence_span": "LGESQL(Cao et al., 2021) enhances line graph coding and improves the parsing performance of heterogeneous graphs.",
+    "context": "to perform booting, significantly reducing inference time. LGESQL(Cao et al., 2021) enhances line graph coding and improves the parsing performance of heterogeneous graphs. S2SQL(Hui et al., 2022) uses syntax-dependent information to strengthen the connection between the question and the database. Proton(Wang et al., 2022) extracted the relational structure from PLMs through the Poincare distance detection process to optimize the schema linking. RESDSQL(Li et al., 2023a) relieves the burden of schema linking in SQL parsing by decoupling schema linking from skeleton parsing.",
+    "page": 7,
+    "section": "5.1 Text-to-SQL",
+    "pdf_sha256": "51b97e901925c94268869e8332f5e663e5dd1d3a2b4cf8d56654b5d6a1c661e9",
+    "source_url": "https://aclanthology.org/2025.xllm-1.8.pdf",
+    "citation_marker": "Cao et al., 2021)",
+    "attribution_scope": "PAPER_AUTHORSHIP",
+    "target_contribution": "为本文提出的自对比思维循环方法提供文本到SQL图编码方法的背景与正面参照",
+    "citing_action": "在相关工作综述中肯定 LGESQL 的线图编码增强与解析性能提升",
+    "attribution_reason": "当前作者在相关工作第5.1节明确肯定LGESQL的线图编码增强作用及其对异构图解析性能的提升，属于对目标方法自身属性的正面评价，而非仅罗列结论数值。",
+    "confidence": 0.9,
+    "verification_status": "VERIFIED",
+    "limitations": []
+  },
+  {
+    "author_overlap": "存在同名作者，待核验",
+    "case_id": "B-E-9b121e5179c9-F-969f0c75b0d3",
+    "evidence_id": "E-9b121e5179c9",
+    "target_paper_id": "10.1016/j.xcrp.2025.102523",
+    "citing_paper_id": "10.48550/arxiv.2412.19994",
+    "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+    "impact_types": [
+      "POSITIVE_EVALUATION"
+    ],
+    "important_person_ids": [],
+    "important_team_ids": [],
+    "identity_evidence_ids": [],
+    "supporting_finding_ids": [
+      "F-969f0c75b0d3"
+    ],
+    "span_id": "S-83e31fc698da",
+    "evidence_span": "Through pre-training on this chemical text, ChemDFM can acquire a solid understanding of chemistry and emerge as the top open-source model (Feng et al., 2024).",
+    "context": "and Gold Books3. Through pre-training on this chemical text, ChemDFM can acquire a solid understanding of chemistry and emerge as the top open-source model (Feng et al., 2024). Another T5-based chemistry LM, Nach0 (Livne et al., 2024), collects 13 million abstracts from PubMed, 119K patent descriptions from the USPTO, and incorporates approximately 100 million documents from ZINC.",
+    "page": 3,
+    "section": "2.1 Pre-training",
+    "pdf_sha256": "6ced18e0f710c1bbd640e40fed93f55f7a5ee3a19a27378e5d8f4f81290bc1d0",
+    "source_url": "https://arxiv.org/pdf/2412.19994",
+    "citation_marker": "ChemDFM",
+    "attribution_scope": "PAPER_AUTHORSHIP",
+    "target_contribution": "Developing ChemDFM as a large language foundation model for chemistry",
+    "citing_action": "在预训练章节概述 ChemDFM 的化学语料预训练及其能力表现。",
+    "attribution_reason": "调查文直接以肯定语气描述 ChemDFM 预训练后的化学理解能力及开源模型地位。",
+    "confidence": 0.9,
+    "verification_status": "VERIFIED",
+    "limitations": [
+      "存在同名作者，待核验"
+    ]
+  },
+  {
+    "author_overlap": "未发现作者重合线索",
+    "case_id": "B-E-b3e1b5948879-F-104239db9f19",
+    "evidence_id": "E-b3e1b5948879",
+    "target_paper_id": "10.18653/v1/d18-1299",
+    "citing_paper_id": "10.1561/1500000074",
+    "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+    "impact_types": [
+      "POSITIVE_EVALUATION"
+    ],
+    "important_person_ids": [],
+    "important_team_ids": [],
+    "identity_evidence_ids": [],
+    "supporting_finding_ids": [
+      "F-104239db9f19"
+    ],
+    "span_id": "S-e67b9704a764",
+    "evidence_span": "the StateNet tracker of Ren et al. (2018b) that is more scalable with the domain size (number of slots and number of slot values).",
+    "context": "Many alternatives have also been used in the literature, such as a compact, binary representation recently proposed by Kotti et al. (2018), and the StateNet tracker of Ren et al. (2018b) that is more scalable with the domain size (number of slots and number of slot values).",
+    "page": 43,
+    "section": "4.3.2 Dialogue State Tracking",
+    "pdf_sha256": "315dfbb56839d898a958d239f73acde9c7aba38ae3bac915240b2c99c5cccc7d",
+    "source_url": "https://arxiv.org/pdf/1809.08267",
+    "citation_marker": "Ren et al. (2018b)",
+    "attribution_scope": "PAPER_AUTHORSHIP",
+    "target_contribution": "对 StateNet 可扩展性属性的引用性肯定",
+    "citing_action": "在综述中列举并评价 StateNet 的可扩展性",
+    "attribution_reason": "当前作者在文献综述中明确肯定 StateNet 相比其他状态表示更具领域规模可扩展性",
+    "confidence": 0.9,
+    "verification_status": "VERIFIED",
+    "limitations": []
+  },
+  {
+    "author_overlap": "未发现作者重合线索",
+    "case_id": "A-E-b3e1b5948879-F-104239db9f19",
+    "evidence_id": "E-b3e1b5948879",
+    "target_paper_id": "10.18653/v1/d18-1299",
+    "citing_paper_id": "10.1561/1500000074",
+    "evidence_type": "DISTINGUISHED_CITER_POSITIVE",
+    "impact_types": [
+      "POSITIVE_EVALUATION"
+    ],
+    "important_person_ids": [
+      "P-04794f849609"
+    ],
+    "important_team_ids": [],
+    "identity_evidence_ids": [
+      "I-7291e5f198c7"
+    ],
+    "supporting_finding_ids": [
+      "F-104239db9f19"
+    ],
+    "span_id": "S-e67b9704a764",
+    "evidence_span": "the StateNet tracker of Ren et al. (2018b) that is more scalable with the domain size (number of slots and number of slot values).",
+    "context": "Many alternatives have also been used in the literature, such as a compact, binary representation recently proposed by Kotti et al. (2018), and the StateNet tracker of Ren et al. (2018b) that is more scalable with the domain size (number of slots and number of slot values).",
+    "page": 43,
+    "section": "4.3.2 Dialogue State Tracking",
+    "pdf_sha256": "315dfbb56839d898a958d239f73acde9c7aba38ae3bac915240b2c99c5cccc7d",
+    "source_url": "https://arxiv.org/pdf/1809.08267",
+    "citation_marker": "Ren et al. (2018b)",
+    "attribution_scope": "PAPER_AUTHORSHIP",
+    "target_contribution": "对 StateNet 可扩展性属性的引用性肯定",
+    "citing_action": "在综述中列举并评价 StateNet 的可扩展性",
+    "attribution_reason": "当前作者在文献综述中明确肯定 StateNet 相比其他状态表示更具领域规模可扩展性",
+    "confidence": 0.9,
+    "verification_status": "VERIFIED",
+    "limitations": [
+      "评价与行动归于论文作者集体，署名只用于确认参与。"
+    ]
+  },
+  {
+    "author_overlap": "未发现作者重合线索",
+    "case_id": "B-E-c9d2400600b4-F-14608acd9c2a",
+    "evidence_id": "E-c9d2400600b4",
+    "target_paper_id": "10.1016/j.xcrp.2025.102523",
+    "citing_paper_id": "10.1145/3732786",
+    "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+    "impact_types": [
+      "POSITIVE_EVALUATION"
+    ],
+    "important_person_ids": [],
+    "important_team_ids": [],
+    "identity_evidence_ids": [],
+    "supporting_finding_ids": [
+      "F-14608acd9c2a"
+    ],
+    "span_id": "S-2d835d271407",
+    "evidence_span": "Trained on extensive chemistry literature and general data, ChemDFM exhibits proficiency in various chemistry tasks such as molecular recognition, molecular design, and beyond.",
+    "context": "The molecular graph is a way of representing molecules, where the nodes represent atoms, and the edges represent the bonds between the atoms. With the emergence of LLMs, researchers have explored their performance in tasks related to molecular graphs. Methods like MolReGPT [112] and GPT-MolBERTa [5] adopt a similar approach, converting molecular graphs into textual descriptions using SMILES language. They create prompts based on SMILES data, asking the LLM to provide detailed information about functional groups, shapes, chemical properties, etc. This information is then used to train a smaller LM for molecular property prediction. In contrast to methods directly using LLMs for prediction, ReLM [177] first uses GNNs to predict high-probability candidate products, and then leverages LLMs to make the final selection from these candidates. In addition to the above research, LLMs are further utilized in drug discovery and materials design. Bran et al. [9] present ChemCrow, a chemistry agent integrating LLMs and 18 specialized tools for diverse tasks across drug discovery, materials design, and organic synthesis. InstructMol [13] presents a two-stage framework for aligning language and molecule graph modalities in drug discovery. Initially, the framework maintains the LLM and graph encoder parameters fixed, focusing on training the projector to align molecule-graph representations. Subsequently, instruction tuning is conducted on the LLM to address drug discovery tasks. Zhao et al. [263] propose ChemDFM, the first dialogue foundation model for chemistry. Trained on extensive chemistry literature and general data, ChemDFM exhibits proficiency in various chemistry tasks such as molecular recognition, molecular design, and beyond.",
+    "page": 24,
+    "section": "5.2 KG-enhanced LLM Inference",
+    "pdf_sha256": "73aa0c678900c01544146722ff30cfdc990d35dddad01d7cf7148092981a83e3",
+    "source_url": "https://arxiv.org/pdf/2404.14928",
+    "citation_marker": "ChemDFM",
+    "attribution_scope": "PAPER_AUTHORSHIP",
+    "target_contribution": "为 ChemDFM 提供综述层面的能力肯定与领域定位",
+    "citing_action": "在 AI for Science 章节中将 ChemDFM 作为化学对话基础模型进行评述",
+    "attribution_reason": "综述作者直接肯定 ChemDFM 具备多种化学任务能力，属对目标自身的正面评价",
+    "confidence": 0.9,
+    "verification_status": "VERIFIED",
+    "limitations": []
+  },
+  {
+    "author_overlap": "未发现作者重合线索",
+    "case_id": "B-E-cb6c87b9d202-F-9d5b2ae710fa",
+    "evidence_id": "E-cb6c87b9d202",
+    "target_paper_id": "10.18653/v1/2025.acl-long.313",
+    "citing_paper_id": "10.1109/asru65441.2025.11433841",
+    "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+    "impact_types": [
+      "POSITIVE_EVALUATION"
+    ],
+    "important_person_ids": [],
+    "important_team_ids": [],
+    "identity_evidence_ids": [],
+    "supporting_finding_ids": [
+      "F-9d5b2ae710fa"
+    ],
+    "span_id": "S-77e11629020a",
+    "evidence_span": "Among the three baselines, the flow-matching-based model F5-TTS demonstrates the strongest performance, demonstrating the robustness of flowmatching model.",
+    "context": "As shown in Table III, in the small-scale data setting, ZipVoice still shows competitive performance. Among the three baselines, the flow-matching-based model F5-TTS demonstrates the strongest performance, demonstrating the robustness of flowmatching model. Although with smaller model size and fewer",
+    "page": 5,
+    "section": "B. Comparison with Baseline Models on Small-Scale Datasets",
+    "pdf_sha256": "d288761dc6f5fb090f5300d5c7956082a2c68495671d724cce2f416ebc80c9af",
+    "source_url": "https://arxiv.org/pdf/2506.13053",
+    "citation_marker": "F5-TTS",
+    "attribution_scope": "PAPER_AUTHORSHIP",
+    "target_contribution": "作为对比中的目标方法获得作者明确正向评价，并据此论证流匹配建模的稳健性",
+    "citing_action": "基于小规模 LibriTTS 设定下的对比结果，评价 F5-TTS 为三个基线中表现最强者",
+    "attribution_reason": "当前作者在讨论中明确肯定 F5-TTS 在三个基线中表现最强，体现流匹配方法的稳健性。",
+    "confidence": 0.9,
+    "verification_status": "VERIFIED",
+    "limitations": []
+  },
+  {
+    "author_overlap": "未发现作者重合线索",
+    "case_id": "B-E-deb681eeadf2-F-104239db9f19",
+    "evidence_id": "E-deb681eeadf2",
+    "target_paper_id": "10.18653/v1/d18-1299",
+    "citing_paper_id": "10.1561/9781680835533",
+    "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+    "impact_types": [
+      "POSITIVE_EVALUATION"
+    ],
+    "important_person_ids": [],
+    "important_team_ids": [],
+    "identity_evidence_ids": [],
+    "supporting_finding_ids": [
+      "F-104239db9f19"
+    ],
+    "span_id": "S-e67b9704a764",
+    "evidence_span": "the StateNet tracker of Ren et al. (2018b) that is more scalable with the domain size (number of slots and number of slot values).",
+    "context": "Many alternatives have also been used in the literature, such as a compact, binary representation recently proposed by Kotti et al. (2018), and the StateNet tracker of Ren et al. (2018b) that is more scalable with the domain size (number of slots and number of slot values).",
+    "page": 43,
+    "section": "4.3.2 Dialogue State Tracking",
+    "pdf_sha256": "315dfbb56839d898a958d239f73acde9c7aba38ae3bac915240b2c99c5cccc7d",
+    "source_url": "https://arxiv.org/pdf/1809.08267",
+    "citation_marker": "Ren et al. (2018b)",
+    "attribution_scope": "PAPER_AUTHORSHIP",
+    "target_contribution": "To tackle these challenges, we propose StateNet, a universal dialogue state tracker. It is independent of the number of values, shares parameters across all slots",
+    "citing_action": "将 StateNet 归入文献中使用的替代性对话状态跟踪方法，并对其可扩展性作正面陈述",
+    "attribution_reason": "当前论文将 StateNet 列为文献框架中的替代方法，并直接评价其随领域规模（槽位数与取值数）扩展的更好可扩展性，这对应目标论文 StateNet 的核心卖点。",
+    "confidence": 0.9,
+    "verification_status": "VERIFIED",
+    "limitations": []
+  },
+  {
+    "author_overlap": "未发现作者重合线索",
+    "case_id": "B-E-e181c5877f17-F-b5dfa684867e",
+    "evidence_id": "E-e181c5877f17",
+    "target_paper_id": "10.18653/v1/2025.acl-long.313",
+    "citing_paper_id": "10.1609/aaai.v40i31.39827",
+    "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+    "impact_types": [
+      "METHOD_ADOPTION"
+    ],
+    "important_person_ids": [],
+    "important_team_ids": [],
+    "identity_evidence_ids": [],
+    "supporting_finding_ids": [
+      "F-b5dfa684867e"
+    ],
+    "span_id": "S-168fadf0b487",
+    "evidence_span": "We utilize F5-TTS (Chen et al. 2024) to synthesize speech from CNN/DailyMail summarization",
+    "context": "preserving key information along the temporal line, emphasizing both high-level semantic extraction and lowlevel grounding ability. We utilize F5-TTS (Chen et al. 2024) to synthesize speech from CNN/DailyMail summarization (Nallapati et al. 2016). Beyond synthetic data, We further collect Librispeech (Panayotov et al. 2015) segments for the task.",
+    "page": 5,
+    "section": "Abstract",
+    "pdf_sha256": "8a18fb0e9533649182286c57c07211b7453046c9a6a1f3b8a678f53172e85802",
+    "source_url": "https://ojs.aaai.org/index.php/AAAI/article/download/39827/43788",
+    "citation_marker": "Chen et al. 2024)",
+    "attribution_scope": "PAPER_AUTHORSHIP",
+    "target_contribution": "本工作用 F5-TTS 合成语音扩展时间推理训练数据，支撑 TimeAudio/FTAR 任务的搭建。",
+    "citing_action": "当前作者调用 F5-TTS 将 CNN/DailyMail 摘要合成语音，并与 Librispeech 片段一起纳入该任务的数据构建流程。",
+    "attribution_reason": "当前论文明确使用 F5-TTS 从 CNN/DailyMail 摘要文本合成语音，用于构建带有多模态语料的 FTAR 时间推理数据，是将其作为语音合成工具直接采用以扩展数据来源，而非将其作为被比较或重训的基线。",
+    "confidence": 0.9,
+    "verification_status": "VERIFIED",
+    "limitations": []
+  },
+  {
+    "author_overlap": "未发现作者重合线索",
+    "case_id": "B-E-ea715e99384f-F-32f10759c339",
+    "evidence_id": "E-ea715e99384f",
+    "target_paper_id": "10.18653/v1/2021.acl-long.198",
+    "citing_paper_id": "10.1007/978-981-99-7022-3_24",
+    "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+    "impact_types": [
+      "METHOD_ADOPTION"
+    ],
+    "important_person_ids": [],
+    "important_team_ids": [],
+    "identity_evidence_ids": [],
+    "supporting_finding_ids": [
+      "F-32f10759c339"
+    ],
+    "span_id": "S-ea00d36314bb",
+    "evidence_span": "Following Cao et al. (2021), we randomly shuffle the order of tables and columns in different mini-batches to alleviate the risk of over-fitting.",
+    "context": "Following Cao et al. (2021), we randomly shuffle the order of tables and columns in different mini-batches to alleviate the risk of over-fitting. Moreover, since each table name or column name may consist of multiple words, we use the average of the beginning and ending hidden vector as the schema element representation. Finally, the joint embedding vector of X is represented as X = Concat(Xu; Xctx; Xsc).",
+    "page": 5,
+    "section": "4.3.1 Pre-trained Language Model Encoder",
+    "pdf_sha256": "871782e0161e428f20724c3f26f702f44f0d309bb0e40b7a871ff96a8b24209c",
+    "source_url": "https://arxiv.org/pdf/2305.06655",
+    "citation_marker": "Cao et al. (2021)",
+    "attribution_scope": "PAPER_AUTHORSHIP",
+    "target_contribution": "采用LGESQL的表列打乱训练策略以降低过拟合风险",
+    "citing_action": "在实验训练中按该论文做法随机打乱表和列顺序",
+    "attribution_reason": "原文明确写明当前作者遵循 Cao et al. (2021) 的做法，在各 mini-batch 中随机打乱表和列顺序以缓解过拟合，属于具体实验训练动作的采用。",
+    "confidence": 0.9,
+    "verification_status": "VERIFIED",
+    "limitations": []
+  },
+  {
+    "author_overlap": "存在同名作者，待核验",
+    "case_id": "B-E-ecf5b05980b6-F-580e23063716",
+    "evidence_id": "E-ecf5b05980b6",
+    "target_paper_id": "10.18653/v1/2021.acl-long.198",
+    "citing_paper_id": "10.18653/v1/2023.findings-acl.435",
+    "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+    "impact_types": [
+      "METHOD_ADOPTION"
+    ],
+    "important_person_ids": [],
+    "important_team_ids": [],
+    "identity_evidence_ids": [],
+    "supporting_finding_ids": [
+      "F-580e23063716"
+    ],
+    "span_id": "S-408ac07a82a8",
+    "evidence_span": "Following Cao et al. (2021), we raise a similar auxiliary task named syntactic role prediction (SRP).",
+    "context": "The text-to-SQL model LGESQL (Cao et al., 2021) add an auxiliary task named graph pruning in order to improve the model performance. Given the natural language question and the database schema, the model is required to predict whether each schema item occurs in the SQL query. Following Cao et al. (2021), we raise a similar auxiliary task named syntactic role prediction (SRP). Under",
+    "page": 5,
+    "section": "5.2 Syntactic Role Prediction",
+    "pdf_sha256": "1b90883132565f581b99a53ab16e9da9719708f2d26ec63d239e22dc16d87f3a",
+    "source_url": "https://aclanthology.org/2023.findings-acl.435.pdf",
+    "citation_marker": "Cao et al. (2021)",
+    "attribution_scope": "PAPER_AUTHORSHIP",
+    "target_contribution": "auxiliary task design",
+    "citing_action": "沿用 LGESQL 的图剪枝辅助任务设计，并将其扩展为句法角色预测（SRP）辅助任务",
+    "attribution_reason": "原文明确说明遵循 Cao et al. (2021) 提出类似辅助任务 SRP，表明当前作者沿用了 LGESQL 的图剪枝辅助任务思路并扩展为句法角色预测。",
+    "confidence": 0.9,
+    "verification_status": "VERIFIED",
+    "limitations": [
+      "存在同名作者，待核验"
+    ]
+  },
+  {
+    "author_overlap": "未发现作者重合线索",
+    "case_id": "B-E-fab603e98b26-F-c8d8e3609e9e",
+    "evidence_id": "E-fab603e98b26",
+    "target_paper_id": "10.18653/v1/d18-1299",
+    "citing_paper_id": "10.18653/v1/2022.naacl-main.242",
+    "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+    "impact_types": [
+      "METHOD_ADOPTION"
+    ],
+    "important_person_ids": [],
+    "important_team_ids": [],
+    "identity_evidence_ids": [],
+    "supporting_finding_ids": [
+      "F-c8d8e3609e9e"
+    ],
+    "span_id": "S-f08b786eda0b",
+    "evidence_span": "Following Ren et al. (2018), we adopt the L2-norm to compute the distance between a slot and a candidate value.",
+    "context": "Following Ren et al. (2018), we adopt the L2-norm to compute the distance between a slot and a candidate value. Thereby, the value prediction probability distribution can be formulated as follows: p(V t",
+    "page": 5,
+    "section": "3.3 Value Prediction",
+    "pdf_sha256": "2a37b13da19761c3b09482c05a73f434c0f4855c7fcf9f6bce8197ab91242185",
+    "source_url": "https://aclanthology.org/2022.naacl-main.242.pdf",
+    "citation_marker": "Ren et al. (2018)",
+    "attribution_scope": "PAPER_AUTHORSHIP",
+    "target_contribution": "将 StateNet 的槽值距离度量纳入 LUNA 的值预测模块",
+    "citing_action": "在值预测中采用 L2-norm 计算槽位与候选值的距离",
+    "attribution_reason": "LUNA 明确声明在值预测中沿用 Ren et al. (2018)（StateNet）的 L2-norm 槽位-候选值距离计算，作为自身值预测分布的组成部分。",
+    "confidence": 0.9,
+    "verification_status": "VERIFIED",
+    "limitations": []
+  }
+]

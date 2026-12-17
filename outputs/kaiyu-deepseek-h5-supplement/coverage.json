@@ -1,0 +1,108 @@
+{
+  "candidates": 44,
+  "scheduled": 44,
+  "attempted": 44,
+  "pdf_obtained": 40,
+  "body_located": 30,
+  "prose_located": 30,
+  "table_located": 2,
+  "stages": {
+    "fulltext_unavailable": 4,
+    "reference_unresolved": 3,
+    "reference_only": 7,
+    "located_unknown": 10,
+    "classified": 20
+  },
+  "status": {
+    "VERIFIED": 20,
+    "NEEDS_REVIEW": 20,
+    "UNVERIFIABLE": 4
+  },
+  "verified_labels": {
+    "背景引用": 15,
+    "基线比较": 2,
+    "负面引用": 2,
+    "方法采用": 2,
+    "明确正面评价": 1
+  },
+  "classification_sources": {
+    "llm": 20
+  },
+  "sample_citing_years": {
+    "2025": 27,
+    "2026": 17
+  },
+  "substantive": 3,
+  "recognition": 1,
+  "positive_evidence": 3,
+  "resolved_nonpositive": 6,
+  "high_value": {
+    "a_papers": 0,
+    "b_papers": 3,
+    "overlap_papers": 0,
+    "distinct_papers": 3,
+    "a_relations": 0,
+    "b_relations": 3
+  },
+  "important_people_verified": 0,
+  "important_teams_verified": 0,
+  "important_identity_pending": 0,
+  "pdf_coverage_of_candidates": 0.9090909090909091,
+  "pdf_coverage_of_attempts": 0.9090909090909091,
+  "candidate_fill_rate": 0.88,
+  "location_rate_of_pdfs": 0.75,
+  "classification_rate_of_located": 0.6666666666666666,
+  "model_request_outcomes": {},
+  "identity_records": 463,
+  "verified_identity_records": 317,
+  "verified_public_role_records": 6,
+  "decisions": 324,
+  "distinct_pdf_hashes": 40,
+  "per_work": [
+    {
+      "title": "SLAM-Omni: Timbre-Controllable Voice Interaction System with Single-Stage Training",
+      "doi": "10.18653/v1/2025.findings-acl.115",
+      "observed_before_sampling": 44,
+      "source_counts": {
+        "cached OpenAlex / kaiyu-qwen-study": 44
+      },
+      "candidates": 44,
+      "scheduled": 44,
+      "attempted": 44,
+      "pdf_obtained": 40,
+      "body_located": 30,
+      "prose_located": 30,
+      "table_located": 2,
+      "stages": {
+        "fulltext_unavailable": 4,
+        "reference_unresolved": 3,
+        "reference_only": 7,
+        "located_unknown": 10,
+        "classified": 20
+      },
+      "status": {
+        "VERIFIED": 20,
+        "NEEDS_REVIEW": 20,
+        "UNVERIFIABLE": 4
+      },
+      "verified_labels": {
+        "背景引用": 15,
+        "基线比较": 2,
+        "负面引用": 2,
+        "方法采用": 2,
+        "明确正面评价": 1
+      },
+      "classification_sources": {
+        "llm": 20
+      },
+      "sample_citing_years": {
+        "2025": 27,
+        "2026": 17
+      },
+      "substantive": 3,
+      "recognition": 1,
+      "positive_evidence": 3,
+      "resolved_nonpositive": 6
+    }
+  ]
+}

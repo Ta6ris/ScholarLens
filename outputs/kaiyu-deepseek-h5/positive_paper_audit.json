@@ -1,0 +1,328 @@
+[
+  {
+    "run": "kaiyu-deepseek-h5",
+    "work": "Developing ChemDFM as a large language foundation model for chemistry",
+    "title": "Bioinformatics and biomedical informatics with ChatGPT: Year one review",
+    "sha256": "afa95ea20669e655240277c11eadb40f8814a22f7b65057de27082d71453545c",
+    "ids": [
+      "E-05de2af97f94"
+    ],
+    "overlap": "未发现作者重合线索",
+    "source": "https://arxiv.org/pdf/2403.15274",
+    "page": 7,
+    "quote": "ChemDFM [70], pre-trained on LLaMa-13B with a chemically rich corpus and further enhanced through instruction tuning, exceled in a range of chemical tasks, particularly in molecular property prediction and reaction prediction, outperforming models like GPT-4 with in-context learning."
+  },
+  {
+    "run": "kaiyu-deepseek-h5",
+    "work": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+    "title": "F5R-TTS: Improving Flow-Matching based Text-to-Speech with Group Relative Policy Optimization",
+    "sha256": "7870e2b1406a8ead1908e4dee84f67de75a9801dc6e04838917d253cf6dbe1f2",
+    "ids": [
+      "E-1607cb20e490"
+    ],
+    "overlap": "未发现作者重合线索",
+    "source": "https://arxiv.org/pdf/2504.02407",
+    "page": 2,
+    "quote": "First, we reformulate the deterministic outputs of a flowmatching based model into probabilistic sequences, where F5-TTS [7] is adopted as the backbone for our modifications."
+  },
+  {
+    "run": "kaiyu-deepseek-h5",
+    "work": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+    "title": "Continuous Audio Language Models",
+    "sha256": "230addc5416fb26992f693bb5e4defe14847b7f88905d97d67245ad1cf1eb49c",
+    "ids": [
+      "E-1feeeaf37c0d"
+    ],
+    "overlap": "未发现作者重合线索",
+    "source": "https://proceedings.iclr.cc/paper_files/paper/2026/file/dd51dbce305433cd60910dc5b0147be4-Paper-Conference.pdf",
+    "page": 9,
+    "quote": "Results: We evaluate on the Librispeech test-clean set using the same protocol as F5-TTS (Chen et al., 2025)."
+  },
+  {
+    "run": "kaiyu-deepseek-h5",
+    "work": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+    "title": "FlowSE: Efficient and High-Quality Speech Enhancement via Flow Matching",
+    "sha256": "23965e035b83d26dc9404c69ed129082d5279ecc12233d874991374c9911a8da",
+    "ids": [
+      "E-3dd00f7ba352"
+    ],
+    "overlap": "未发现作者重合线索",
+    "source": "https://arxiv.org/pdf/2505.19476",
+    "page": 2,
+    "quote": "F5-TTS [12] further optimizes the process by incorporating a text encoder to refine the text representations and inferencetime sway sampling strategy, improving performance and efficiency."
+  },
+  {
+    "run": "kaiyu-deepseek-h5",
+    "work": "Developing ChemDFM as a large language foundation model for chemistry",
+    "title": "Towards Scientific Intelligence: A Survey of LLM-based Scientific Agents",
+    "sha256": "0091c33932764e85c269746f813dd78582bc524f48d8a890ee1bbb1fea06865f",
+    "ids": [
+      "E-5ce06d5a5012"
+    ],
+    "overlap": "未发现作者重合线索",
+    "source": "https://arxiv.org/pdf/2503.24047",
+    "page": 20,
+    "quote": "ChemDFM (Zhao et al., 2025) pioneers domainspecific LLM development"
+  },
+  {
+    "run": "kaiyu-deepseek-h5",
+    "work": "Towards Universal Dialogue State Tracking",
+    "title": "A Contextual Hierarchical Attention Network with Adaptive Objective for Dialogue State Tracking",
+    "sha256": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b",
+    "ids": [
+      "E-5d2145d86208"
+    ],
+    "overlap": "未发现作者重合线索",
+    "source": "https://arxiv.org/pdf/2006.01554v1",
+    "page": 4,
+    "quote": "We follow Ren et al. (2018) to adopt L2 norm to compute the distance."
+  },
+  {
+    "run": "kaiyu-deepseek-h5",
+    "work": "LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations",
+    "title": "Self-Contrastive Loop of Thought Method for Text-to-SQL Based on Large Language Model",
+    "sha256": "51b97e901925c94268869e8332f5e663e5dd1d3a2b4cf8d56654b5d6a1c661e9",
+    "ids": [
+      "E-5dd9992e2b27"
+    ],
+    "overlap": "未发现作者重合线索",
+    "source": "https://aclanthology.org/2025.xllm-1.8.pdf",
+    "page": 7,
+    "quote": "LGESQL(Cao et al., 2021) enhances line graph coding and improves the parsing performance of heterogeneous graphs."
+  },
+  {
+    "run": "kaiyu-deepseek-h5",
+    "work": "Developing ChemDFM as a large language foundation model for chemistry",
+    "title": "From Generalist to Specialist: A Survey of Large Language Models for Chemistry",
+    "sha256": "6ced18e0f710c1bbd640e40fed93f55f7a5ee3a19a27378e5d8f4f81290bc1d0",
+    "ids": [
+      "E-9b121e5179c9"
+    ],
+    "overlap": "存在同名作者，待核验",
+    "source": "https://arxiv.org/pdf/2412.19994",
+    "page": 3,
+    "quote": "Through pre-training on this chemical text, ChemDFM can acquire a solid understanding of chemistry and emerge as the top open-source model (Feng et al., 2024)."
+  },
+  {
+    "run": "kaiyu-deepseek-h5",
+    "work": "Towards Universal Dialogue State Tracking",
+    "title": "Neural Approaches to Conversational AI",
+    "sha256": "315dfbb56839d898a958d239f73acde9c7aba38ae3bac915240b2c99c5cccc7d",
+    "ids": [
+      "E-b3e1b5948879",
+      "E-deb681eeadf2"
+    ],
+    "overlap": "未发现作者重合线索",
+    "source": "https://arxiv.org/pdf/1809.08267",
+    "page": 43,
+    "quote": "the StateNet tracker of Ren et al. (2018b) that is more scalable with the domain size (number of slots and number of slot values)."
+  },
+  {
+    "run": "kaiyu-deepseek-h5",
+    "work": "Developing ChemDFM as a large language foundation model for chemistry",
+    "title": "Graph Machine Learning in the Era of Large Language Models (LLMs)",
+    "sha256": "73aa0c678900c01544146722ff30cfdc990d35dddad01d7cf7148092981a83e3",
+    "ids": [
+      "E-c9d2400600b4"
+    ],
+    "overlap": "未发现作者重合线索",
+    "source": "https://arxiv.org/pdf/2404.14928",
+    "page": 24,
+    "quote": "Trained on extensive chemistry literature and general data, ChemDFM exhibits proficiency in various chemistry tasks such as molecular recognition, molecular design, and beyond."
+  },
+  {
+    "run": "kaiyu-deepseek-h5",
+    "work": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+    "title": "ZipVoice: Fast and High-Quality Zero-Shot Text-to-Speech with Flow Matching",
+    "sha256": "d288761dc6f5fb090f5300d5c7956082a2c68495671d724cce2f416ebc80c9af",
+    "ids": [
+      "E-cb6c87b9d202"
+    ],
+    "overlap": "未发现作者重合线索",
+    "source": "https://arxiv.org/pdf/2506.13053",
+    "page": 5,
+    "quote": "Among the three baselines, the flow-matching-based model F5-TTS demonstrates the strongest performance, demonstrating the robustness of flowmatching model."
+  },
+  {
+    "run": "kaiyu-deepseek-h5",
+    "work": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+    "title": "Listening Between the Frames: Bridging Temporal Gaps in Large Audio-Language Models",
+    "sha256": "8a18fb0e9533649182286c57c07211b7453046c9a6a1f3b8a678f53172e85802",
+    "ids": [
+      "E-e181c5877f17"
+    ],
+    "overlap": "未发现作者重合线索",
+    "source": "https://ojs.aaai.org/index.php/AAAI/article/download/39827/43788",
+    "page": 5,
+    "quote": "We utilize F5-TTS (Chen et al. 2024) to synthesize speech from CNN/DailyMail summarization"
+  },
+  {
+    "run": "kaiyu-deepseek-h5",
+    "work": "LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations",
+    "title": "QURG: Question Rewriting Guided Context-Dependent Text-to-SQL Semantic Parsing",
+    "sha256": "871782e0161e428f20724c3f26f702f44f0d309bb0e40b7a871ff96a8b24209c",
+    "ids": [
+      "E-ea715e99384f"
+    ],
+    "overlap": "未发现作者重合线索",
+    "source": "https://arxiv.org/pdf/2305.06655",
+    "page": 5,
+    "quote": "Following Cao et al. (2021), we randomly shuffle the order of tables and columns in different mini-batches to alleviate the risk of over-fitting."
+  },
+  {
+    "run": "kaiyu-deepseek-h5",
+    "work": "LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations",
+    "title": "CSS: A Large-scale Cross-schema Chinese Text-to-SQL Medical Dataset",
+    "sha256": "1b90883132565f581b99a53ab16e9da9719708f2d26ec63d239e22dc16d87f3a",
+    "ids": [
+      "E-ecf5b05980b6"
+    ],
+    "overlap": "存在同名作者，待核验",
+    "source": "https://aclanthology.org/2023.findings-acl.435.pdf",
+    "page": 5,
+    "quote": "Following Cao et al. (2021), we raise a similar auxiliary task named syntactic role prediction (SRP)."
+  },
+  {
+    "run": "kaiyu-deepseek-h5",
+    "work": "Towards Universal Dialogue State Tracking",
+    "title": "LUNA: Learning Slot-Turn Alignment for Dialogue State Tracking",
+    "sha256": "2a37b13da19761c3b09482c05a73f434c0f4855c7fcf9f6bce8197ab91242185",
+    "ids": [
+      "E-fab603e98b26"
+    ],
+    "overlap": "未发现作者重合线索",
+    "source": "https://aclanthology.org/2022.naacl-main.242.pdf",
+    "page": 5,
+    "quote": "Following Ren et al. (2018), we adopt the L2-norm to compute the distance between a slot and a candidate value."
+  },
+  {
+    "run": "kaiyu-deepseek-h5-supplement",
+    "work": "SLAM-Omni: Timbre-Controllable Voice Interaction System with Single-Stage Training",
+    "title": "URO-Bench: Towards Comprehensive Evaluation for End-to-End Spoken Dialogue Models",
+    "sha256": "c4b45aa6a7f7ed020ba7a74784ddff03b13374737d6ba45eb315cab928f65b45",
+    "ids": [
+      "E-0e79facf99fd"
+    ],
+    "overlap": "标识符确认作者重合",
+    "source": "https://aclanthology.org/2025.findings-emnlp.933.pdf",
+    "page": 7,
+    "quote": "(3) GLM-4-Voice and SLAM-Omni exhibit notable contextfollowing and memory capabilities in multi-turn conversations."
+  },
+  {
+    "run": "kaiyu-deepseek-h5-supplement",
+    "work": "SLAM-Omni: Timbre-Controllable Voice Interaction System with Single-Stage Training",
+    "title": "SLAM-LLM: A Modular, Open-Source Multimodal Large Language Model Framework and Best Practice for Speech, Language, Audio and Music Processing",
+    "sha256": "789c644a55c334b4e86583f456805b3cdd6912acdc8ac512fef5a4785a9facb2",
+    "ids": [
+      "E-4397a5eaf4fa"
+    ],
+    "overlap": "标识符确认作者重合",
+    "source": "https://arxiv.org/pdf/2601.09385",
+    "page": 3,
+    "quote": "SLAM-LLM incorporated SLAM-Omni [28], an end-to-end, multi-turn speech dialogue system, processing continuous speech representations and generating discrete speech tokens as output."
+  },
+  {
+    "run": "kaiyu-deepseek-h5-supplement",
+    "work": "SLAM-Omni: Timbre-Controllable Voice Interaction System with Single-Stage Training",
+    "title": "EmoVoice: LLM-based Emotional Text-To-Speech Model with Freestyle Text Prompting",
+    "sha256": "5f86d43a3f4e8a2125132cbf64154090f30fb6f35f3bea71164006499a2b5779",
+    "ids": [
+      "E-56c497645745"
+    ],
+    "overlap": "标识符确认作者重合",
+    "source": "https://arxiv.org/pdf/2504.12867",
+    "page": 3,
+    "quote": "Additionally, we employ semantic group modeling proposed in SLAM-Omni to compress the generated sequence length, which accelerates training and reduces modeling difficulty."
+  },
+  {
+    "run": "kaiyu-qwen-study",
+    "work": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+    "title": "F5R-TTS: Improving Flow-Matching based Text-to-Speech with Group Relative Policy Optimization",
+    "sha256": "7870e2b1406a8ead1908e4dee84f67de75a9801dc6e04838917d253cf6dbe1f2",
+    "ids": [
+      "E-1607cb20e490"
+    ],
+    "overlap": "未发现作者重合线索",
+    "source": "https://arxiv.org/pdf/2504.02407",
+    "page": 2,
+    "quote": "Our model is designed mainly following F5-TTS [7], which is a novel flow-matching based TTS model with zero-shot ability."
+  },
+  {
+    "run": "kaiyu-qwen-study",
+    "work": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+    "title": "Evaluating and challenging the reasoning capabilities of generative artificial intelligence for technology-assisted chemistry education",
+    "sha256": "05c2bba43005cbda614ee2394b07187ebe77c9734756b0c0c9f336ec8e175e7e",
+    "ids": [
+      "E-27685dbb4a16"
+    ],
+    "overlap": "未发现作者重合线索",
+    "source": "https://link.springer.com/content/pdf/10.1007/s10639-024-13295-6.pdf",
+    "page": 9,
+    "quote": "SciEval serves as an essential benchmarking tool aimed at measuring artificial intelligence (AI) developments."
+  },
+  {
+    "run": "kaiyu-qwen-study",
+    "work": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+    "title": "Fanar: An Arabic-Centric Multimodal Generative AI Platform",
+    "sha256": "7d98e30d4c8f288e9563f9660dedc07c5d319d06ab3d8cccc62f857f68cd3a20",
+    "ids": [
+      "E-4902daa8d548"
+    ],
+    "overlap": "未发现作者重合线索",
+    "source": "https://arxiv.org/pdf/2501.13944",
+    "page": 8,
+    "quote": "The TTS systems leverage Diffusion Transformer with ConvNeXt V2 (Chen et al., 2024b) for better text-speech alignment during in-context learning, without the extra modules like grapheme/phoneme alignment, duration predictor, text encoder, or any aid of codec for semantic information infusion."
+  },
+  {
+    "run": "kaiyu-qwen-study",
+    "work": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+    "title": "Scientific Large Language Models: A Survey on Biological & Chemical Domains",
+    "sha256": "86de1dd9b2db2fd87f2a29b56f2b3d59724acb14a3626540a1754bb6f846ea2d",
+    "ids": [
+      "E-8cdb5ad5c15d"
+    ],
+    "overlap": "未发现作者重合线索",
+    "source": "https://arxiv.org/pdf/2401.14656",
+    "page": 20,
+    "quote": "A subset in the SciEval dataset [309] is one of the few benchmarks that can reflect such capabilities of LLMs."
+  },
+  {
+    "run": "kaiyu-qwen-study",
+    "work": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+    "title": "Vevo2: A Unified and Controllable Framework for Speech and Singing Voice Generation",
+    "sha256": "82cce8089795a18363c591d4139516a2daa01738432691f7e8cfca443e8e7588",
+    "ids": [
+      "E-ae46bbaf0f42"
+    ],
+    "overlap": "未发现作者重合线索",
+    "source": "https://arxiv.org/pdf/2508.16332",
+    "page": 10,
+    "quote": "For editing tasks, following F5-TTS [34], we calculate the target duration based on the linear relationship between the lengths of edited and raw text."
+  },
+  {
+    "run": "kaiyu-qwen-study",
+    "work": "Towards Universal Dialogue State Tracking",
+    "title": "Neural Approaches to Conversational AI",
+    "sha256": "315dfbb56839d898a958d239f73acde9c7aba38ae3bac915240b2c99c5cccc7d",
+    "ids": [
+      "E-b3e1b5948879"
+    ],
+    "overlap": "未发现作者重合线索",
+    "source": "https://arxiv.org/pdf/1809.08267",
+    "page": 43,
+    "quote": "the StateNet tracker of Ren et al. (2018b) that is more scalable with the domain size (number of slots and number of slot values)."
+  },
+  {
+    "run": "kaiyu-qwen-study",
+    "work": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+    "title": "Listening Between the Frames: Bridging Temporal Gaps in Large Audio-Language Models",
+    "sha256": "8a18fb0e9533649182286c57c07211b7453046c9a6a1f3b8a678f53172e85802",
+    "ids": [
+      "E-e181c5877f17"
+    ],
+    "overlap": "未发现作者重合线索",
+    "source": "https://ojs.aaai.org/index.php/AAAI/article/download/39827/43788",
+    "page": 5,
+    "quote": "We utilize F5-TTS (Chen et al. 2024) to synthesize speech from CNN/DailyMail summarization"
+  }
+]

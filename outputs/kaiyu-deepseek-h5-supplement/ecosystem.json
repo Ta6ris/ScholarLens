@@ -1,0 +1,87 @@
+[
+  {
+    "target": "SLAM-Omni: Timbre-Controllable Voice Interaction System with Single-Stage Training",
+    "selected": true,
+    "platform": "GitHub",
+    "name": "X-LANCE/SLAM-LLM",
+    "url": "https://github.com/X-LANCE/SLAM-LLM",
+    "at": "2026-12-15T12:59:31+00:00",
+    "basis": "2412.15649",
+    "stars": 1073,
+    "forks": 119,
+    "updated": "2026-01-15T12:37:22Z",
+    "source": "https://api.github.com/repos/X-LANCE/SLAM-LLM/readme"
+  },
+  {
+    "target": "SLAM-Omni: Timbre-Controllable Voice Interaction System with Single-Stage Training",
+    "selected": true,
+    "platform": "datasets",
+    "name": "worstchan/VoiceAssistant-400K-SLAM-Omni",
+    "at": "2026-12-15T12:52:37+00:00",
+    "url": "https://huggingface.co/datasets/worstchan/VoiceAssistant-400K-SLAM-Omni",
+    "basis": "2412.15649",
+    "downloads": 7467,
+    "likes": 7,
+    "source": "https://huggingface.co/api/datasets/worstchan/VoiceAssistant-400K-SLAM-Omni"
+  },
+  {
+    "target": "SLAM-Omni: Timbre-Controllable Voice Interaction System with Single-Stage Training",
+    "selected": true,
+    "platform": "datasets",
+    "name": "worstchan/UltraChat-300K-SLAM-Omni",
+    "at": "2026-12-15T12:52:37+00:00",
+    "url": "https://huggingface.co/datasets/worstchan/UltraChat-300K-SLAM-Omni",
+    "basis": "2412.15649",
+    "downloads": 995,
+    "likes": 2,
+    "source": "https://huggingface.co/api/datasets/worstchan/UltraChat-300K-SLAM-Omni"
+  },
+  {
+    "target": "SLAM-Omni: Timbre-Controllable Voice Interaction System with Single-Stage Training",
+    "selected": true,
+    "platform": "datasets",
+    "name": "worstchan/Belle_1.4M-SLAM-Omni",
+    "at": "2026-12-15T12:52:37+00:00",
+    "url": "https://huggingface.co/datasets/worstchan/Belle_1.4M-SLAM-Omni",
+    "basis": "2412.15649",
+    "downloads": 1511,
+    "likes": 3,
+    "source": "https://huggingface.co/api/datasets/worstchan/Belle_1.4M-SLAM-Omni"
+  },
+  {
+    "target": "SLAM-Omni: Timbre-Controllable Voice Interaction System with Single-Stage Training",
+    "selected": true,
+    "platform": "datasets",
+    "name": "mwei/Belle_1.4M-SLAM-Omni",
+    "at": "2026-12-15T12:52:37+00:00",
+    "url": "https://huggingface.co/datasets/mwei/Belle_1.4M-SLAM-Omni",
+    "basis": "2412.15649",
+    "downloads": 786,
+    "likes": 1,
+    "source": "https://huggingface.co/api/datasets/mwei/Belle_1.4M-SLAM-Omni"
+  },
+  {
+    "target": "SLAM-Omni: Timbre-Controllable Voice Interaction System with Single-Stage Training",
+    "selected": true,
+    "platform": "datasets",
+    "name": "mwei/VoiceAssistant-400K-SLAM-Omni",
+    "at": "2026-12-15T12:52:37+00:00",
+    "url": "https://huggingface.co/datasets/mwei/VoiceAssistant-400K-SLAM-Omni",
+    "basis": "2412.15649",
+    "downloads": 133,
+    "likes": 0,
+    "source": "https://huggingface.co/api/datasets/mwei/VoiceAssistant-400K-SLAM-Omni"
+  },
+  {
+    "target": "SLAM-Omni: Timbre-Controllable Voice Interaction System with Single-Stage Training",
+    "selected": true,
+    "platform": "datasets",
+    "name": "mwei/UltraChat-300K-SLAM-Omni",
+    "at": "2026-12-15T12:52:37+00:00",
+    "url": "https://huggingface.co/datasets/mwei/UltraChat-300K-SLAM-Omni",
+    "basis": "2412.15649",
+    "downloads": 347,
+    "likes": 0,
+    "source": "https://huggingface.co/api/datasets/mwei/UltraChat-300K-SLAM-Omni"
+  }
+]

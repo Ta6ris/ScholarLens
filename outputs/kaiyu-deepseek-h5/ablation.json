@@ -1,0 +1,1084 @@
+{
+  "name": "引用语义消融",
+  "note": "kaiyu-impact-verified 的已定位关系，模型为 deepseek-v4.1-flash-1214。各组共用定位结果，H4 两种策略复用 H3 首轮和相同复核输出，补缺策略为事后分析。待核查与部分通过可重叠，均非准确率。",
+  "columns": [
+    "条件",
+    "关系",
+    "有合格片段",
+    "有反馈缺口",
+    "正向候选"
+  ],
+  "rows": [
+    [
+      "H0 规则",
+      14,
+      2,
+      0,
+      0
+    ],
+    [
+      "H1 引用句",
+      14,
+      8,
+      9,
+      2
+    ],
+    [
+      "H2 上下文",
+      14,
+      10,
+      8,
+      0
+    ],
+    [
+      "H3 加目标摘要",
+      14,
+      8,
+      7,
+      2
+    ],
+    [
+      "H4a 复核替换",
+      14,
+      8,
+      6,
+      2
+    ],
+    [
+      "H4b 复核补缺",
+      14,
+      9,
+      6,
+      2
+    ]
+  ],
+  "details": [
+    {
+      "id": "E-0191dccb8cf5",
+      "gaps": [
+        "",
+        "S-394bd596f816 校验未通过：model_abstention_or_confidence。",
+        "",
+        "S-394bd596f816 校验未通过：model_abstention_or_confidence。",
+        "S-394bd596f816 校验未通过：model_abstention_or_confidence。 S-04eb5f8fd7b1 校验未通过：model_abstention_or_confidence。",
+        "S-394bd596f816 校验未通过：model_abstention_or_confidence。 S-04eb5f8fd7b1 校验未通过：model_abstention_or_confidence。"
+      ],
+      "cells": [
+        [],
+        [
+          {
+            "label": "基线比较",
+            "span_id": "S-04eb5f8fd7b1",
+            "quote": "StateNetPSI (Ren et al., 2018) 0.889",
+            "reason": "在联合准确率结果表中，目标方法以 StateNetPSI 单列一行并给出 0.889，与 SUMBT 及其他模型比较；这是报告比较结果，不表明引文复现目标方法或采用其算法。",
+            "confidence": 0.9,
+            "source": "llm",
+            "target_contribution": "目标论文的 StateNetPSI 对话状态跟踪方法及其在联合准确率基准上的报告结果。",
+            "citing_action": "在联合准确率性能表中将 StateNetPSI 列为对比模型，报告其 0.889 的数值并与本文提出的 SUMBT 等方法比较。",
+            "limitations": "表中数值来自引文作者报告，段落未说明其是否自行复现；因此只能视为基准对比，不能视为性能验证或方法采用。"
+          }
+        ],
+        [
+          {
+            "label": "背景引用",
+            "span_id": "S-394bd596f816",
+            "quote": "the previously proposed methods either individually model each domain and/or slot (Zhong et al., 2018; Ren et al., 2018; Goel et al., 2018)",
+            "reason": "该句在综述中把 Ren et al., 2018 与另外两项并列，作为逐个建模域/槽位的既有工作来引出可扩展性问题，未单独评价或采用其方法，故为背景性提及。",
+            "confidence": 0.86,
+            "source": "llm",
+            "target_contribution": "面向通用对话状态跟踪、按域/槽位分别建模的神经信念跟踪器（Ren et al., 2018）。",
+            "citing_action": "在引言中与其他工作并列引用，用以说明既有方法难以扩展。",
+            "limitations": "属联合引用，具体归因至该条目的特性描述依赖分组整体陈述。"
+          },
+          {
+            "label": "基线比较",
+            "span_id": "S-04eb5f8fd7b1",
+            "quote": "StateNetPSI (Ren et al., 2018) 0.889",
+            "reason": "结果表把 Ren et al., 2018 作为一条数值对照项（Joint Accuracy 0.889），与 SUMBT 及其他基线并列比较，属于基准比较而非复现或采用。",
+            "confidence": 0.88,
+            "source": "llm",
+            "target_contribution": "Ren et al., 2018 的神经信念跟踪方法及其在联合准确率指标上的报告结果。",
+            "citing_action": "在表格中将该模型列为比较对象并展示其 Joint Accuracy 数值。",
+            "limitations": "表格行仅给出分数，未说明该分数为本文复现结果。"
+          }
+        ],
+        [
+          {
+            "label": "基线比较",
+            "span_id": "S-04eb5f8fd7b1",
+            "quote": "StateNetPSI (Ren et al., 2018) 0.889",
+            "reason": "结果表逐行列出 StateNetPSI 的 Joint Accuracy 为 0.889，并与 SUMBT 等方法比较；这只是将目标方法作为基准对比报告，表格未说明复现、采用或扩展目标方法。",
+            "confidence": 0.9,
+            "source": "llm",
+            "target_contribution": "StateNet 对话状态跟踪方法及其在各数据集上的 Joint Accuracy 性能。",
+            "citing_action": "在 Joint Accuracy 性能表中报告 StateNetPSI 的 0.889 结果，并与其他对话状态跟踪模型及作者提出的 SUMBT 对比。",
+            "limitations": "该行仅体现基准结果对比；不能据此认定 SUMBT 采用了 StateNet 方法，也不能认定其结果被独立复现。"
+          }
+        ],
+        [],
+        [
+          {
+            "label": "基线比较",
+            "span_id": "S-04eb5f8fd7b1",
+            "quote": "StateNetPSI (Ren et al., 2018) 0.889",
+            "reason": "结果表逐行列出 StateNetPSI 的 Joint Accuracy 为 0.889，并与 SUMBT 等方法比较；这只是将目标方法作为基准对比报告，表格未说明复现、采用或扩展目标方法。",
+            "confidence": 0.9,
+            "source": "llm",
+            "target_contribution": "StateNet 对话状态跟踪方法及其在各数据集上的 Joint Accuracy 性能。",
+            "citing_action": "在 Joint Accuracy 性能表中报告 StateNetPSI 的 0.889 结果，并与其他对话状态跟踪模型及作者提出的 SUMBT 对比。",
+            "limitations": "该行仅体现基准结果对比；不能据此认定 SUMBT 采用了 StateNet 方法，也不能认定其结果被独立复现。"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "E-03b24dd40993",
+      "gaps": [
+        "",
+        "模型请求扩读或复核部分语义。 S-40ab053f4da4 校验未通过：model_abstention_or_confidence。",
+        "S-40ab053f4da4 校验未通过：model_abstention_or_confidence。",
+        "模型请求扩读或复核部分语义。 S-40ab053f4da4 校验未通过：unknown_span_or_kind, model_abstention_or_confidence。",
+        "模型请求扩读或复核部分语义。 S-40ab053f4da4 校验未通过：unknown_span_or_kind, model_abstention_or_confidence。",
+        "模型请求扩读或复核部分语义。 S-40ab053f4da4 校验未通过：unknown_span_or_kind, model_abstention_or_confidence。"
+      ],
+      "cells": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "E-303c4c6784c0",
+      "gaps": [
+        "",
+        "S-c8cd40fbc92b 校验未通过：model_abstention_or_confidence。",
+        "S-c8cd40fbc92b 校验未通过：unknown_span_or_kind, model_abstention_or_confidence。",
+        "",
+        "",
+        ""
+      ],
+      "cells": [
+        [],
+        [
+          {
+            "label": "性能验证",
+            "span_id": "S-b8d0b907cdee",
+            "quote": "While proprietary models like Gemini 2.0 Flash and GPT-4o Audio lead with accuracy scores around 60–66%, most open-source systems perform significantly worse, with many results falling below 35% [157].",
+            "reason": "该段报告不同模型在相关基准上的准确率区间，并以 [157] 指向 MMAR；这属于对基准结果的归纳性性能报道，而非采用 MMAR 的方法或增加新的技术扩展。",
+            "confidence": 0.8,
+            "source": "llm",
+            "target_contribution": "MMAR 基准及其用于评估模型复杂音频推理能力的准确率结果。",
+            "citing_action": "在综述中概括模型表现：闭源模型约 60–66%，多数开源系统低于 35%。",
+            "limitations": "引文只给出汇总准确率区间，未列出具体数据集名称或复现实验；无法据此确认引用作者独立复现了 MMAR 结果。"
+          }
+        ],
+        [
+          {
+            "label": "背景引用",
+            "span_id": "S-d763a7f621ef",
+            "quote": "MMAR [157] Speech/Music/Sound/Mixed + text query",
+            "reason": "该表格式条目仅把 MMAR 介绍为涵盖语音、音乐、声音及混合内容并配文本查询的数据集，属于对已有基准的背景列举，未表明采纳其方法。",
+            "confidence": 0.94,
+            "source": "llm",
+            "target_contribution": "MMAR 这一面向语音、音频、音乐及混合内容深度推理的基准数据集。",
+            "citing_action": "在综述的数据集列举中描述 MMAR 的内容类型和文本查询形式。",
+            "limitations": "该短条目没有展示数据集实际使用，也不能单独支持性能评价。"
+          },
+          {
+            "label": "基线比较",
+            "span_id": "S-b8d0b907cdee",
+            "quote": "While proprietary models like Gemini 2.0 Flash and GPT-4o Audio lead with accuracy scores around 60–66%, most open-source systems perform significantly worse, with many results falling below 35% [157].",
+            "reason": "该句引用 MMAR 报告不同语音大模型在该基准上的准确率差距，表明 MMAR 被用作模型能力比较的基准；引用归于目标条目，但未说明表中结果由综述作者复现，因此不是性能验证或方法采纳。",
+            "confidence": 0.91,
+            "source": "llm",
+            "target_contribution": "MMAR 基准及其上报告的模型准确率结果。",
+            "citing_action": "在表 VI 的性能讨论中引用 MMAR 上的准确率结果，比较专有模型与多数开源系统的表现。",
+            "limitations": "该段可能描述涉及深层理解的多个基准；引文支持 MMAR 上的性能比较，但不表明综述作者独立复现或采用 MMAR 的方法。"
+          }
+        ],
+        [
+          {
+            "label": "背景引用",
+            "span_id": "S-c8cd40fbc92b",
+            "quote": "It is exemplified by MMAR [157] and MMAU [157], where models are demanded with more complex reasoning ability based solely on the input audio content.",
+            "reason": "该引文把 MMAR 与其他数据集作为具备复杂音频推理任务的示例，属于综述性背景介绍；引文是联合引用，不能据此推断作者采用或验证了 MMAR 的具体方法。",
+            "confidence": 0.86,
+            "source": "llm",
+            "target_contribution": "MMAR 作为覆盖多领域、多模态音频综合场景的深层推理基准，提供大量需要复杂推理的音频问答题目。",
+            "citing_action": "在综述中将 MMAR 列举为需要复杂音频推理能力的代表性基准，并概述其题型特征。",
+            "limitations": "该句同时引用 MMAR 与 MMAU，不能单独归因 MMAR 的具体结果或方法贡献。"
+          },
+          {
+            "label": "性能验证",
+            "span_id": "S-b8d0b907cdee",
+            "quote": "While proprietary models like Gemini 2.0 Flash and GPT-4o Audio lead with accuracy scores around 60–66%, most open-source systems perform significantly worse, with many results falling below 35% [157].",
+            "reason": "引文锚点用于说明 MMAR 上报告的模型准确率范围和闭源与开源模型之间的差距，是对基准结果的性能报告；这并非作者自行复现或验证 MMAR 方法。",
+            "confidence": 0.8,
+            "source": "llm",
+            "target_contribution": "MMAR 基准的评测结果，显示当前模型在深层音频推理任务上的性能差异与整体困难度。",
+            "citing_action": "综述汇总并引用 MMAR 上的准确率结果，用闭源模型约 60–66%、多数开源系统低于 35% 的差距支持关于语音大模型深层理解能力不足的讨论。",
+            "limitations": "该段未明确给出逐模型表格或复现实验细节，只能确认作者引用了 MMAR 的结果范围；联合语境涉及其他基准，不能将具体数值进一步拆分到每个模型或断言作者独立验证。"
+          }
+        ],
+        [
+          {
+            "label": "背景引用",
+            "span_id": "S-c8cd40fbc92b",
+            "quote": "It is exemplified by MMAR [157] and MMAU [157], where models are demanded with more complex reasoning ability based solely on the input audio content.",
+            "reason": "该引文把 MMAR 与其他数据集作为具备复杂音频推理任务的示例，属于综述性背景介绍；引文是联合引用，不能据此推断作者采用或验证了 MMAR 的具体方法。",
+            "confidence": 0.86,
+            "source": "llm",
+            "target_contribution": "MMAR 作为覆盖多领域、多模态音频综合场景的深层推理基准，提供大量需要复杂推理的音频问答题目。",
+            "citing_action": "在综述中将 MMAR 列举为需要复杂音频推理能力的代表性基准，并概述其题型特征。",
+            "limitations": "该句同时引用 MMAR 与 MMAU，不能单独归因 MMAR 的具体结果或方法贡献。"
+          },
+          {
+            "label": "性能验证",
+            "span_id": "S-b8d0b907cdee",
+            "quote": "While proprietary models like Gemini 2.0 Flash and GPT-4o Audio lead with accuracy scores around 60–66%, most open-source systems perform significantly worse, with many results falling below 35% [157].",
+            "reason": "引文锚点用于说明 MMAR 上报告的模型准确率范围和闭源与开源模型之间的差距，是对基准结果的性能报告；这并非作者自行复现或验证 MMAR 方法。",
+            "confidence": 0.8,
+            "source": "llm",
+            "target_contribution": "MMAR 基准的评测结果，显示当前模型在深层音频推理任务上的性能差异与整体困难度。",
+            "citing_action": "综述汇总并引用 MMAR 上的准确率结果，用闭源模型约 60–66%、多数开源系统低于 35% 的差距支持关于语音大模型深层理解能力不足的讨论。",
+            "limitations": "该段未明确给出逐模型表格或复现实验细节，只能确认作者引用了 MMAR 的结果范围；联合语境涉及其他基准，不能将具体数值进一步拆分到每个模型或断言作者独立验证。"
+          }
+        ],
+        [
+          {
+            "label": "背景引用",
+            "span_id": "S-c8cd40fbc92b",
+            "quote": "It is exemplified by MMAR [157] and MMAU [157], where models are demanded with more complex reasoning ability based solely on the input audio content.",
+            "reason": "该引文把 MMAR 与其他数据集作为具备复杂音频推理任务的示例，属于综述性背景介绍；引文是联合引用，不能据此推断作者采用或验证了 MMAR 的具体方法。",
+            "confidence": 0.86,
+            "source": "llm",
+            "target_contribution": "MMAR 作为覆盖多领域、多模态音频综合场景的深层推理基准，提供大量需要复杂推理的音频问答题目。",
+            "citing_action": "在综述中将 MMAR 列举为需要复杂音频推理能力的代表性基准，并概述其题型特征。",
+            "limitations": "该句同时引用 MMAR 与 MMAU，不能单独归因 MMAR 的具体结果或方法贡献。"
+          },
+          {
+            "label": "性能验证",
+            "span_id": "S-b8d0b907cdee",
+            "quote": "While proprietary models like Gemini 2.0 Flash and GPT-4o Audio lead with accuracy scores around 60–66%, most open-source systems perform significantly worse, with many results falling below 35% [157].",
+            "reason": "引文锚点用于说明 MMAR 上报告的模型准确率范围和闭源与开源模型之间的差距，是对基准结果的性能报告；这并非作者自行复现或验证 MMAR 方法。",
+            "confidence": 0.8,
+            "source": "llm",
+            "target_contribution": "MMAR 基准的评测结果，显示当前模型在深层音频推理任务上的性能差异与整体困难度。",
+            "citing_action": "综述汇总并引用 MMAR 上的准确率结果，用闭源模型约 60–66%、多数开源系统低于 35% 的差距支持关于语音大模型深层理解能力不足的讨论。",
+            "limitations": "该段未明确给出逐模型表格或复现实验细节，只能确认作者引用了 MMAR 的结果范围；联合语境涉及其他基准，不能将具体数值进一步拆分到每个模型或断言作者独立验证。"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "E-3cda63af26d5",
+      "gaps": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "cells": [
+        [],
+        [
+          {
+            "label": "背景引用",
+            "span_id": "S-1bcb4fca3e7e",
+            "quote": "SciEval (Sun et al., 2023) consists of a total of about 18,000 challenging scientific questions, spanning three important basic science fields: chemistry, physics and biology.",
+            "reason": "该句明确以 SciEval 为主体，仅介绍其约 18,000 道科学问题及化学、物理、生物三个领域；引用出现在 Related Work 中，作者没有说明实际采用其方法、复用其资源或将其作为比较对象。",
+            "confidence": 0.93,
+            "source": "llm",
+            "target_contribution": "SciEval 作为多学科科学问题评测基准，包含约 18,000 道科学问题，覆盖化学、物理和生物。",
+            "citing_action": "在相关工作中概述 SciEval 的规模和学科覆盖范围。",
+            "limitations": "该段仅提供规模和领域概述，未反映 SciEval 的多层级或其他具体评测设计；不能据此判断是否复用其数据或评测协议。"
+          }
+        ],
+        [
+          {
+            "label": "背景引用",
+            "span_id": "S-1bcb4fca3e7e",
+            "quote": "SciEval (Sun et al., 2023) consists of a total of about 18,000 challenging scientific questions, spanning three important basic science fields: chemistry, physics and biology.",
+            "reason": "该句单独引用 SciEval，仅概述其约有 18,000 道具挑战性的科学问题，覆盖化学、物理和生物三大学科；这是对既有基准的简介，没有表明 OlympiadBench 采用或扩展其方法，也没有进行独立复现或明确褒贬评价。",
+            "confidence": 0.96,
+            "source": "llm",
+            "target_contribution": "SciEval 科学评测基准及其题量与学科覆盖范围。",
+            "citing_action": "在相关工作的物理基准介绍中，用一句话概述 SciEval 的规模和覆盖学科。",
+            "limitations": "仅能确认背景介绍；摘录未涉及其数据、题目或评测协议是否被 OlympiadBench 实际复用。"
+          }
+        ],
+        [
+          {
+            "label": "背景引用",
+            "span_id": "S-1bcb4fca3e7e",
+            "quote": "SciEval (Sun et al., 2023) consists of a total of about 18,000 challenging scientific questions, spanning three important basic science fields: chemistry, physics and biology.",
+            "reason": "该句位于 Related Work，仅概述 SciEval 的题量与化学、物理、生物覆盖范围，未说明作者采用其方法、扩展其设计、复现其实验或对其进行褒贬评价，因此应判为背景引用。",
+            "confidence": 0.93,
+            "source": "llm",
+            "target_contribution": "SciEval：覆盖化学、物理、生物等学科的约 18,000 道科学类评测题目及其基准规模与学科范围。",
+            "citing_action": "在相关工作中概述 SciEval 的数据规模和学科覆盖，并将其与其他物理/科学基准并列介绍。",
+            "limitations": "仅涉及 SciEval 的题目数量与学科范围，未涉及动态子集、Bloom 分类维度或主客观题设计；无法据此推断采用或评价。"
+          }
+        ],
+        [
+          {
+            "label": "背景引用",
+            "span_id": "S-1bcb4fca3e7e",
+            "quote": "SciEval (Sun et al., 2023) consists of a total of about 18,000 challenging scientific questions, spanning three important basic science fields: chemistry, physics and biology.",
+            "reason": "该句位于 Related Work，仅概述 SciEval 的题量与化学、物理、生物覆盖范围，未说明作者采用其方法、扩展其设计、复现其实验或对其进行褒贬评价，因此应判为背景引用。",
+            "confidence": 0.93,
+            "source": "llm",
+            "target_contribution": "SciEval：覆盖化学、物理、生物等学科的约 18,000 道科学类评测题目及其基准规模与学科范围。",
+            "citing_action": "在相关工作中概述 SciEval 的数据规模和学科覆盖，并将其与其他物理/科学基准并列介绍。",
+            "limitations": "仅涉及 SciEval 的题目数量与学科范围，未涉及动态子集、Bloom 分类维度或主客观题设计；无法据此推断采用或评价。"
+          }
+        ],
+        [
+          {
+            "label": "背景引用",
+            "span_id": "S-1bcb4fca3e7e",
+            "quote": "SciEval (Sun et al., 2023) consists of a total of about 18,000 challenging scientific questions, spanning three important basic science fields: chemistry, physics and biology.",
+            "reason": "该句位于 Related Work，仅概述 SciEval 的题量与化学、物理、生物覆盖范围，未说明作者采用其方法、扩展其设计、复现其实验或对其进行褒贬评价，因此应判为背景引用。",
+            "confidence": 0.93,
+            "source": "llm",
+            "target_contribution": "SciEval：覆盖化学、物理、生物等学科的约 18,000 道科学类评测题目及其基准规模与学科范围。",
+            "citing_action": "在相关工作中概述 SciEval 的数据规模和学科覆盖，并将其与其他物理/科学基准并列介绍。",
+            "limitations": "仅涉及 SciEval 的题目数量与学科范围，未涉及动态子集、Bloom 分类维度或主客观题设计；无法据此推断采用或评价。"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "E-696863fe1ba8",
+      "gaps": [
+        "",
+        "模型请求扩读或复核部分语义。 S-81cc66844854 校验未通过：model_abstention_or_confidence。",
+        "模型请求扩读或复核部分语义。 S-81cc66844854 校验未通过：model_abstention_or_confidence。",
+        "S-81cc66844854 校验未通过：unknown_span_or_kind, model_abstention_or_confidence。",
+        "",
+        ""
+      ],
+      "cells": [
+        [],
+        [],
+        [],
+        [],
+        [
+          {
+            "label": "背景引用",
+            "span_id": "S-81cc66844854",
+            "quote": "e.g., in dialog state tracking (Mrkˇsi ́c et al., 2017; Ren et al., 2018)",
+            "reason": "该句以“e.g.”把 Ren et al., 2018 与另一文献并列，作为对话状态跟踪受益于词汇强化词向量的例证；主语是既有文献所述的收益，而非本文对 StateNet 的实施、扩展或独立测评，因此只能支持背景提及。",
+            "confidence": 0.88,
+            "source": "llm",
+            "target_contribution": "StateNet 通用对话状态跟踪框架，使用预训练词向量替代显式语义词典并跨槽位共享参数。",
+            "citing_action": "在介绍外部词汇知识注入静态词嵌入的背景段落中，将目标论文列为对话状态跟踪应用示例之一，未开展方法采用或评价。",
+            "limitations": "锚点属于分组引用，句中对目标论文没有独立的方法或结果描述；只能确认其在对话状态跟踪与词向量应用背景中被提及。"
+          }
+        ],
+        [
+          {
+            "label": "背景引用",
+            "span_id": "S-81cc66844854",
+            "quote": "e.g., in dialog state tracking (Mrkˇsi ́c et al., 2017; Ren et al., 2018)",
+            "reason": "该句以“e.g.”把 Ren et al., 2018 与另一文献并列，作为对话状态跟踪受益于词汇强化词向量的例证；主语是既有文献所述的收益，而非本文对 StateNet 的实施、扩展或独立测评，因此只能支持背景提及。",
+            "confidence": 0.88,
+            "source": "llm",
+            "target_contribution": "StateNet 通用对话状态跟踪框架，使用预训练词向量替代显式语义词典并跨槽位共享参数。",
+            "citing_action": "在介绍外部词汇知识注入静态词嵌入的背景段落中，将目标论文列为对话状态跟踪应用示例之一，未开展方法采用或评价。",
+            "limitations": "锚点属于分组引用，句中对目标论文没有独立的方法或结果描述；只能确认其在对话状态跟踪与词向量应用背景中被提及。"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "E-7e119e38787c",
+      "gaps": [
+        "",
+        "S-527de8524144 校验未通过：invalid_attribution。",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "cells": [
+        [],
+        [],
+        [
+          {
+            "label": "基线比较",
+            "span_id": "S-527de8524144",
+            "quote": "we utilize MMAU (Sakshi et al., 2024), MMAR (Ma et al., 2025a), MMSU (Wang et al., 2025a), RUL-MuchoMusic (Zang et al., 2025), and SongFormBench (Hao et al., 2025)",
+            "reason": "锚点所在句以“we utilize”列举多个音频理解基准，明确指出作者使用 MMAR 进行评测。MMAR 被作为基准工具之一，而非其模型或算法被采用；同组引用也未提供方法级归属，因此按数据集/基准复用理解最稳妥。",
+            "confidence": 0.93,
+            "source": "llm",
+            "target_contribution": "MMAR 音频理解基准及其评测任务。",
+            "citing_action": "将 MMAR 与其他基准一起用于评估音频到文本的音频理解能力。",
+            "limitations": "该句只说明将 MMAR 纳入评测基准集合，未给出具体任务、分数或实现细节；联合引用不允许推断对其他基准的逐项使用方式。"
+          }
+        ],
+        [
+          {
+            "label": "基线比较",
+            "span_id": "S-527de8524144",
+            "quote": "For audio understanding, we utilize MMAU (Sakshi et al., 2024), MMAR (Ma et al., 2025a), MMSU (Wang et al., 2025a)",
+            "reason": "该句由 Qwen3.5-Omni 作者说明音频理解评测所用基准，明确把 MMAR 作为被使用的评测基准列为并列项；动作是使用基准评测，并未采用论文中的模型、方法或独立确认其结果。",
+            "confidence": 0.96,
+            "source": "llm",
+            "target_contribution": "MMAR 深度音频推理基准及其评测任务集。",
+            "citing_action": "在音频到文本能力评测中选用 MMAR 作为音频理解基准之一。",
+            "limitations": "引用与多个基准并列且未报告 MMAR 的具体分数或评价；只能确认其被选作评测基准，不能确认模型方法采用、完整复现或结果验证。"
+          }
+        ],
+        [
+          {
+            "label": "基线比较",
+            "span_id": "S-527de8524144",
+            "quote": "For audio understanding, we utilize MMAU (Sakshi et al., 2024), MMAR (Ma et al., 2025a), MMSU (Wang et al., 2025a)",
+            "reason": "该句由 Qwen3.5-Omni 作者说明音频理解评测所用基准，明确把 MMAR 作为被使用的评测基准列为并列项；动作是使用基准评测，并未采用论文中的模型、方法或独立确认其结果。",
+            "confidence": 0.96,
+            "source": "llm",
+            "target_contribution": "MMAR 深度音频推理基准及其评测任务集。",
+            "citing_action": "在音频到文本能力评测中选用 MMAR 作为音频理解基准之一。",
+            "limitations": "引用与多个基准并列且未报告 MMAR 的具体分数或评价；只能确认其被选作评测基准，不能确认模型方法采用、完整复现或结果验证。"
+          }
+        ],
+        [
+          {
+            "label": "基线比较",
+            "span_id": "S-527de8524144",
+            "quote": "For audio understanding, we utilize MMAU (Sakshi et al., 2024), MMAR (Ma et al., 2025a), MMSU (Wang et al., 2025a)",
+            "reason": "该句由 Qwen3.5-Omni 作者说明音频理解评测所用基准，明确把 MMAR 作为被使用的评测基准列为并列项；动作是使用基准评测，并未采用论文中的模型、方法或独立确认其结果。",
+            "confidence": 0.96,
+            "source": "llm",
+            "target_contribution": "MMAR 深度音频推理基准及其评测任务集。",
+            "citing_action": "在音频到文本能力评测中选用 MMAR 作为音频理解基准之一。",
+            "limitations": "引用与多个基准并列且未报告 MMAR 的具体分数或评价；只能确认其被选作评测基准，不能确认模型方法采用、完整复现或结果验证。"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "E-8cdb5ad5c15d",
+      "gaps": [
+        "",
+        "",
+        "S-4e9f5f5c17e9 校验未通过：non_verbatim。",
+        "",
+        "",
+        ""
+      ],
+      "cells": [
+        [],
+        [
+          {
+            "label": "背景引用",
+            "span_id": "S-30774ab5c95c",
+            "quote": "recently, SciEval [309] has suggested assessing scientific LLMs across four dimensions: basic knowledge, knowledge application, scientific calculation, and research ability.",
+            "reason": "引用仅概述 SciEval 对科学 LLM 的四个评价维度，属于综述中的背景性介绍，未表明作者采用或扩展其方法。",
+            "confidence": 0.93,
+            "source": "llm",
+            "target_contribution": "SciEval 提出的科学 LLM 多维度评价基准框架，包括基础知识、知识应用、科学计算和研究能力。",
+            "citing_action": "在综述的评价部分概述 SciEval 的四个评价维度。",
+            "limitations": "该片段描述基准的评价维度，但没有证据表明综述作者实际运行或采用该基准。"
+          },
+          {
+            "label": "明确正面评价",
+            "span_id": "S-401570e54aee",
+            "quote": "A subset in the SciEval dataset [309] is one of the few benchmarks that can reflect such capabilities of LLMs.",
+            "reason": "作者明确称 SciEval 数据集中的一个子集是少数能够反映相关能力的基准之一，这是针对 SciEval 的正面评价；引用锚点直接归属于 SciEval。",
+            "confidence": 0.86,
+            "source": "llm",
+            "target_contribution": "SciEval 数据集中能够反映特定科学能力的子集。",
+            "citing_action": "在综述中将 SciEval 的某一子集评价为少数能反映相关能力的基准。",
+            "limitations": "评价仅针对 SciEval 的该子集，而非整个基准；片段未具体说明所指能力或评价实验依据。"
+          },
+          {
+            "label": "背景引用",
+            "span_id": "S-1bac7c963f32",
+            "quote": "SciEval [309] SciKnowEval [97] GAOKAO-Bench [405] SciAssess [36]",
+            "reason": "SciEval 仅出现在成组的基准名称列表中，属于综述罗列相关工作，无法从该分组锚点推断单独采用、比较或评价。",
+            "confidence": 0.9,
+            "source": "llm",
+            "target_contribution": "SciEval 作为科学领域 LLM 评价基准。",
+            "citing_action": "在基准列表中将 SciEval 与其他基准并列提及。",
+            "limitations": "分组列表不能将组内其他基准的属性或动作转嫁给 SciEval。"
+          }
+        ],
+        [
+          {
+            "label": "背景引用",
+            "span_id": "S-30774ab5c95c",
+            "quote": "recently, SciEval [309] has suggested assessing scientific LLMs across four dimensions: basic knowledge, knowledge application, scientific calculation, and research ability.",
+            "reason": "该句只总结 SciEval 提出的四个评估维度；引用锚点明确指向目标，但 citing 作者没有说明自己采用或扩展这些维度。",
+            "confidence": 0.97,
+            "source": "llm",
+            "target_contribution": "Science LLM 在基础知识、知识应用、科学计算和研究能力四个维度上的评估框架",
+            "citing_action": "在评估章节中概括 SciEval 的评估维度",
+            "limitations": "属于综述性描述，不能据此认定为采用评估框架。"
+          },
+          {
+            "label": "背景引用",
+            "span_id": "S-401570e54aee",
+            "quote": "A subset in the SciEval dataset [309] is one of the few benchmarks that can reflect such capabilities of LLMs.",
+            "reason": "该句对 SciEval 的某个子集作出正面概括，可作为其覆盖相关能力的背景性评价；但没有报告作者实际使用该数据或独立验证结果。",
+            "confidence": 0.86,
+            "source": "llm",
+            "target_contribution": "SciEval 中可反映特定科学能力的评测子集",
+            "citing_action": "称 SciEval 的某个子集是少数能反映所述能力的基准之一",
+            "limitations": "正面提及较为概括，未指明具体评测子集、实验或复现过程。"
+          }
+        ],
+        [
+          {
+            "label": "明确正面评价",
+            "span_id": "S-401570e54aee",
+            "quote": "A subset in the SciEval dataset [309] is one of the few benchmarks that can reflect such capabilities of LLMs.",
+            "reason": "该句以独立单引文形式直接评价 SciEval 的某个子集，称其是少数能反映相应能力的基准之一，构成对目标基准的明确、目标特定的正面评价；非仅背景列举。",
+            "confidence": 0.9,
+            "source": "llm",
+            "target_contribution": "SciEval 中用于评估研究能力的子集及其对科学 LLM 能力的反映能力",
+            "citing_action": "综述指出 SciEval 数据集的该子集是少数能反映这类能力的基准之一",
+            "limitations": "评价仅针对 SciEval 的特定子集，未说明具体评测结果或复现实验。"
+          },
+          {
+            "label": "背景引用",
+            "span_id": "S-30774ab5c95c",
+            "quote": "recently, SciEval [309] has suggested assessing scientific LLMs across four dimensions: basic knowledge, knowledge application, scientific calculation, and research ability.",
+            "reason": "该处仅概括 SciEval 提出的四维评估框架，作为科学 LLM 评测方法的综述性介绍，未显示综述作者采用、复现或扩展该方法。",
+            "confidence": 0.85,
+            "source": "llm",
+            "target_contribution": "SciEval 基于 Bloom 分类法的四维科学 LLM 评估维度（基础知识、知识应用、科学计算、研究能力）",
+            "citing_action": "综述性地复述 SciEval 所建议的四个评估维度",
+            "limitations": "仅为对该基准设计的概括性描述，未涉及具体使用或比较。"
+          }
+        ],
+        [
+          {
+            "label": "明确正面评价",
+            "span_id": "S-401570e54aee",
+            "quote": "A subset in the SciEval dataset [309] is one of the few benchmarks that can reflect such capabilities of LLMs.",
+            "reason": "该句以独立单引文形式直接评价 SciEval 的某个子集，称其是少数能反映相应能力的基准之一，构成对目标基准的明确、目标特定的正面评价；非仅背景列举。",
+            "confidence": 0.9,
+            "source": "llm",
+            "target_contribution": "SciEval 中用于评估研究能力的子集及其对科学 LLM 能力的反映能力",
+            "citing_action": "综述指出 SciEval 数据集的该子集是少数能反映这类能力的基准之一",
+            "limitations": "评价仅针对 SciEval 的特定子集，未说明具体评测结果或复现实验。"
+          },
+          {
+            "label": "背景引用",
+            "span_id": "S-30774ab5c95c",
+            "quote": "recently, SciEval [309] has suggested assessing scientific LLMs across four dimensions: basic knowledge, knowledge application, scientific calculation, and research ability.",
+            "reason": "该处仅概括 SciEval 提出的四维评估框架，作为科学 LLM 评测方法的综述性介绍，未显示综述作者采用、复现或扩展该方法。",
+            "confidence": 0.85,
+            "source": "llm",
+            "target_contribution": "SciEval 基于 Bloom 分类法的四维科学 LLM 评估维度（基础知识、知识应用、科学计算、研究能力）",
+            "citing_action": "综述性地复述 SciEval 所建议的四个评估维度",
+            "limitations": "仅为对该基准设计的概括性描述，未涉及具体使用或比较。"
+          }
+        ],
+        [
+          {
+            "label": "明确正面评价",
+            "span_id": "S-401570e54aee",
+            "quote": "A subset in the SciEval dataset [309] is one of the few benchmarks that can reflect such capabilities of LLMs.",
+            "reason": "该句以独立单引文形式直接评价 SciEval 的某个子集，称其是少数能反映相应能力的基准之一，构成对目标基准的明确、目标特定的正面评价；非仅背景列举。",
+            "confidence": 0.9,
+            "source": "llm",
+            "target_contribution": "SciEval 中用于评估研究能力的子集及其对科学 LLM 能力的反映能力",
+            "citing_action": "综述指出 SciEval 数据集的该子集是少数能反映这类能力的基准之一",
+            "limitations": "评价仅针对 SciEval 的特定子集，未说明具体评测结果或复现实验。"
+          },
+          {
+            "label": "背景引用",
+            "span_id": "S-30774ab5c95c",
+            "quote": "recently, SciEval [309] has suggested assessing scientific LLMs across four dimensions: basic knowledge, knowledge application, scientific calculation, and research ability.",
+            "reason": "该处仅概括 SciEval 提出的四维评估框架，作为科学 LLM 评测方法的综述性介绍，未显示综述作者采用、复现或扩展该方法。",
+            "confidence": 0.85,
+            "source": "llm",
+            "target_contribution": "SciEval 基于 Bloom 分类法的四维科学 LLM 评估维度（基础知识、知识应用、科学计算、研究能力）",
+            "citing_action": "综述性地复述 SciEval 所建议的四个评估维度",
+            "limitations": "仅为对该基准设计的概括性描述，未涉及具体使用或比较。"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "E-92a89274c312",
+      "gaps": [
+        "",
+        "模型请求扩读或复核部分语义。 S-5e73580981a6 校验未通过：unknown_span_or_kind, model_abstention_or_confidence。 S-ca7a3af712a0 校验未通过：model_abstention_or_confidence。",
+        "",
+        "S-5e73580981a6 校验未通过：invalid_attribution。",
+        "模型请求扩读或复核部分语义。 S-ca7a3af712a0 校验未通过：unknown_span_or_kind, model_abstention_or_confidence, non_verbatim。",
+        "模型请求扩读或复核部分语义。 S-ca7a3af712a0 校验未通过：unknown_span_or_kind, model_abstention_or_confidence, non_verbatim。"
+      ],
+      "cells": [
+        [],
+        [],
+        [
+          {
+            "label": "数据集复用",
+            "span_id": "S-ca7a3af712a0",
+            "quote": "MMAR (Ma et al., 2025).",
+            "reason": "该锚点单独对应 MMAR，上下文明确写“Evaluation Datasets... we evaluate AF3 across... benchmarks”，说明作者将 MMAR 作为评测基准实际使用，而非背景提及或方法采纳。",
+            "confidence": 0.9,
+            "source": "llm",
+            "target_contribution": "MMAR 作为覆盖语音、音频、音乐及其混合场景的深度推理评测基准数据集。",
+            "citing_action": "将 MMAR 加入 QA and reasoning 类评测数据集清单，用于评测 AF3。",
+            "limitations": "仅表明作为评测基准使用，未显示采用其原始评估协议或方法，也无性能评价。"
+          }
+        ],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "E-b28aab24f4ff",
+      "gaps": [
+        "",
+        "模型请求扩读或复核部分语义。 S-b87b7de33f76 校验未通过：model_abstention_or_confidence。 S-4475a97dc552 校验未通过：unknown_span_or_kind, model_abstention_or_confidence。",
+        "模型请求扩读或复核部分语义。 S-b87b7de33f76 校验未通过：model_abstention_or_confidence。 S-4475a97dc552 校验未通过：model_abstention_or_confidence。",
+        "模型请求扩读或复核部分语义。 S-b87b7de33f76 校验未通过：model_abstention_or_confidence。 S-4475a97dc552 校验未通过：unknown_span_or_kind, model_abstention_or_confidence。",
+        "模型请求扩读或复核部分语义。 S-b87b7de33f76 校验未通过：model_abstention_or_confidence。 S-4475a97dc552 校验未通过：unknown_span_or_kind, model_abstention_or_confidence。",
+        "模型请求扩读或复核部分语义。 S-b87b7de33f76 校验未通过：model_abstention_or_confidence。 S-4475a97dc552 校验未通过：unknown_span_or_kind, model_abstention_or_confidence。"
+      ],
+      "cells": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "E-b3e1b5948879",
+      "gaps": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "cells": [
+        [],
+        [
+          {
+            "label": "明确正面评价",
+            "span_id": "S-e67b9704a764",
+            "quote": "the StateNet tracker of Ren et al. (2018b) that is more scalable with the domain size (number of slots and number of slot values).",
+            "reason": "该独立片段将 StateNet tracker 明确归于 Ren et al. (2018b)（对应目标论文提出的 StateNet），并正面评价其随领域规模——槽位数量和槽位值数量——更具可扩展性。评价对象唯一，属于对目标方法的明确肯定，而不是采纳或基准对比。",
+            "confidence": 0.9,
+            "source": "llm",
+            "target_contribution": "StateNet 对话状态追踪器，以及其随槽位数和槽位值数增长而保持可扩展的设计。",
+            "citing_action": "综述性工作中将 StateNet 列为已有方法之一，并明确指出其相对其他方法在领域规模增长时更具可扩展性。",
+            "limitations": "仅为叙述性正面评价，未提供实验数据、复现或与其他方法的具体量化比较；也未说明 citing 作者是否采用该方法。"
+          }
+        ],
+        [
+          {
+            "label": "背景引用",
+            "span_id": "S-e67b9704a764",
+            "quote": "the StateNet tracker of Ren et al. (2018b) that is more scalable with the domain size (number of slots and number of slot values).",
+            "reason": "该锚点单独命名 Ren et al. (2018b) 的 StateNet，并将其作为文献中的一种替代方案概述，未表明作者采用或复现该方法，因此是背景性提及。",
+            "confidence": 0.88,
+            "source": "llm",
+            "target_contribution": "StateNet：可随领域规模（槽位数量及槽值数量）扩展的对话状态跟踪器。",
+            "citing_action": "在对话状态跟踪的替代方法综述中介绍 StateNet，并指出其相对于领域规模的可扩展性。",
+            "limitations": "仅概述方法及其可扩展性，未提供实验、比较或具体采用行为；扩展性描述不是独立复现结果。"
+          }
+        ],
+        [
+          {
+            "label": "明确正面评价",
+            "span_id": "S-e67b9704a764",
+            "quote": "the StateNet tracker of Ren et al. (2018b) that is more scalable with the domain size (number of slots and number of slot values).",
+            "reason": "该独立锚点直接将 Ren et al. 的 StateNet 描述为在槽位和槽值数量增加时更具可扩展性，具体呼应目标关于跨槽共享参数、不依赖槽位数量以扩展大规模领域的贡献，并非仅作一般性背景列举或对比表记录。",
+            "confidence": 0.86,
+            "source": "llm",
+            "target_contribution": "StateNet：跨槽共享参数且独立于槽值数量的通用对话状态追踪方法，旨在提升对大领域（槽位及槽值数量）的可扩展性。",
+            "citing_action": "在对话状态追踪综述中明确评价 StateNet 随领域规模（槽位数和槽值数）更具可扩展性；未声称采用或复现该方法。",
+            "limitations": "属于概念性、目标特定的正面评价，没有实验复现、性能数值或方法采用；该判断仅依据已分离的独立锚点，不依赖同句中的联合引文。"
+          }
+        ],
+        [
+          {
+            "label": "明确正面评价",
+            "span_id": "S-e67b9704a764",
+            "quote": "the StateNet tracker of Ren et al. (2018b) that is more scalable with the domain size (number of slots and number of slot values).",
+            "reason": "该独立锚点直接将 Ren et al. 的 StateNet 描述为在槽位和槽值数量增加时更具可扩展性，具体呼应目标关于跨槽共享参数、不依赖槽位数量以扩展大规模领域的贡献，并非仅作一般性背景列举或对比表记录。",
+            "confidence": 0.86,
+            "source": "llm",
+            "target_contribution": "StateNet：跨槽共享参数且独立于槽值数量的通用对话状态追踪方法，旨在提升对大领域（槽位及槽值数量）的可扩展性。",
+            "citing_action": "在对话状态追踪综述中明确评价 StateNet 随领域规模（槽位数和槽值数）更具可扩展性；未声称采用或复现该方法。",
+            "limitations": "属于概念性、目标特定的正面评价，没有实验复现、性能数值或方法采用；该判断仅依据已分离的独立锚点，不依赖同句中的联合引文。"
+          }
+        ],
+        [
+          {
+            "label": "明确正面评价",
+            "span_id": "S-e67b9704a764",
+            "quote": "the StateNet tracker of Ren et al. (2018b) that is more scalable with the domain size (number of slots and number of slot values).",
+            "reason": "该独立锚点直接将 Ren et al. 的 StateNet 描述为在槽位和槽值数量增加时更具可扩展性，具体呼应目标关于跨槽共享参数、不依赖槽位数量以扩展大规模领域的贡献，并非仅作一般性背景列举或对比表记录。",
+            "confidence": 0.86,
+            "source": "llm",
+            "target_contribution": "StateNet：跨槽共享参数且独立于槽值数量的通用对话状态追踪方法，旨在提升对大领域（槽位及槽值数量）的可扩展性。",
+            "citing_action": "在对话状态追踪综述中明确评价 StateNet 随领域规模（槽位数和槽值数）更具可扩展性；未声称采用或复现该方法。",
+            "limitations": "属于概念性、目标特定的正面评价，没有实验复现、性能数值或方法采用；该判断仅依据已分离的独立锚点，不依赖同句中的联合引文。"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "E-b56105eff0ca",
+      "gaps": [
+        "",
+        "S-7bf772941bcc 校验未通过：invalid_attribution。",
+        "S-7bf772941bcc 校验未通过：invalid_attribution。",
+        "",
+        "",
+        ""
+      ],
+      "cells": [
+        [
+          {
+            "label": "背景引用",
+            "span_id": "S-d858fa158b52",
+            "quote": "Several recent large-scale audio question answering datasets were proposed to test audio LLMs, including MMAU [4] and MMAR [5].",
+            "reason": "该引用句在描述既有研究时提及目标论文。",
+            "confidence": 0.8,
+            "source": "rules",
+            "target_contribution": "",
+            "citing_action": "",
+            "limitations": ""
+          }
+        ],
+        [
+          {
+            "label": "背景引用",
+            "span_id": "S-65a014f41864",
+            "quote": "MMAR [5] is a more recent benchmark designed to elicit deep reasoning from audio LLMs.",
+            "reason": "独立引文直接说明 MMAR 是用于引出音频 LLM 深度推理的近期基准，属于对目标工作的背景性介绍，而非对单一实验结果的评价。",
+            "confidence": 0.92,
+            "source": "llm",
+            "target_contribution": "面向音频大语言模型深度推理的基准构建。",
+            "citing_action": "在相关工作部分概述 MMAR 的基准目的。",
+            "limitations": "属于背景性描述；不能单独说明方法采用、性能验证或明确评价。"
+          }
+        ],
+        [
+          {
+            "label": "背景引用",
+            "span_id": "S-65a014f41864",
+            "quote": "MMAR [5] is a more recent benchmark designed to elicit deep reasoning from audio LLMs.",
+            "reason": "相关工作部分对 MMAR 的目标、任务类型与题目格式作事实性介绍，属背景铺陈，未对目标作出独立评价或方法沿用。",
+            "confidence": 0.85,
+            "source": "llm",
+            "target_contribution": "MMAR 作为面向音频 LLM 深度推理的基准设计",
+            "citing_action": "在 Related Work 中概述 MMAR 的定位、覆盖任务与答题格式",
+            "limitations": "仅为描述性介绍，不构成对基准质量的评价。"
+          }
+        ],
+        [
+          {
+            "label": "基线比较",
+            "span_id": "S-59563fc91528",
+            "quote": "We obtained similar gains on the MMAR [5] benchmark leading to SOTA results.",
+            "reason": "作者明确在 MMAR 基准上报告与其模型相关的增益和 SOTA 结果，属于以 MMAR 作为评测基准进行性能比较；引用只承载基准使用，不涉及 MMAR 的方法。",
+            "confidence": 0.96,
+            "source": "llm",
+            "target_contribution": "MMAR：用于评估音频语言模型深度推理能力的音频问答基准。",
+            "citing_action": "在 MMAR 基准上评估 Omni-R1，并报告性能增益与 SOTA 结果。",
+            "limitations": "未显示对 MMAR 原方法的使用或修改；仅体现基准评测与结果报告。"
+          },
+          {
+            "label": "背景引用",
+            "span_id": "S-65a014f41864",
+            "quote": "MMAR [5] is a more recent benchmark designed to elicit deep reasoning from audio LLMs.",
+            "reason": "相关工作中单独描述 MMAR 的基准设计目的，属于背景介绍，而非对目标的具体评价或方法采用。",
+            "confidence": 0.9,
+            "source": "llm",
+            "target_contribution": "MMAR 的基准定位：用于引发音频大模型深度推理的音频问答基准。",
+            "citing_action": "在相关工作概述中介绍 MMAR 的设计目的与覆盖范围。",
+            "limitations": "该段仅为背景概述，不体现独立实验或方法采用。"
+          }
+        ],
+        [
+          {
+            "label": "基线比较",
+            "span_id": "S-59563fc91528",
+            "quote": "We obtained similar gains on the MMAR [5] benchmark leading to SOTA results.",
+            "reason": "作者明确在 MMAR 基准上报告与其模型相关的增益和 SOTA 结果，属于以 MMAR 作为评测基准进行性能比较；引用只承载基准使用，不涉及 MMAR 的方法。",
+            "confidence": 0.96,
+            "source": "llm",
+            "target_contribution": "MMAR：用于评估音频语言模型深度推理能力的音频问答基准。",
+            "citing_action": "在 MMAR 基准上评估 Omni-R1，并报告性能增益与 SOTA 结果。",
+            "limitations": "未显示对 MMAR 原方法的使用或修改；仅体现基准评测与结果报告。"
+          },
+          {
+            "label": "背景引用",
+            "span_id": "S-65a014f41864",
+            "quote": "MMAR [5] is a more recent benchmark designed to elicit deep reasoning from audio LLMs.",
+            "reason": "相关工作中单独描述 MMAR 的基准设计目的，属于背景介绍，而非对目标的具体评价或方法采用。",
+            "confidence": 0.9,
+            "source": "llm",
+            "target_contribution": "MMAR 的基准定位：用于引发音频大模型深度推理的音频问答基准。",
+            "citing_action": "在相关工作概述中介绍 MMAR 的设计目的与覆盖范围。",
+            "limitations": "该段仅为背景概述，不体现独立实验或方法采用。"
+          }
+        ],
+        [
+          {
+            "label": "基线比较",
+            "span_id": "S-59563fc91528",
+            "quote": "We obtained similar gains on the MMAR [5] benchmark leading to SOTA results.",
+            "reason": "作者明确在 MMAR 基准上报告与其模型相关的增益和 SOTA 结果，属于以 MMAR 作为评测基准进行性能比较；引用只承载基准使用，不涉及 MMAR 的方法。",
+            "confidence": 0.96,
+            "source": "llm",
+            "target_contribution": "MMAR：用于评估音频语言模型深度推理能力的音频问答基准。",
+            "citing_action": "在 MMAR 基准上评估 Omni-R1，并报告性能增益与 SOTA 结果。",
+            "limitations": "未显示对 MMAR 原方法的使用或修改；仅体现基准评测与结果报告。"
+          },
+          {
+            "label": "背景引用",
+            "span_id": "S-65a014f41864",
+            "quote": "MMAR [5] is a more recent benchmark designed to elicit deep reasoning from audio LLMs.",
+            "reason": "相关工作中单独描述 MMAR 的基准设计目的，属于背景介绍，而非对目标的具体评价或方法采用。",
+            "confidence": 0.9,
+            "source": "llm",
+            "target_contribution": "MMAR 的基准定位：用于引发音频大模型深度推理的音频问答基准。",
+            "citing_action": "在相关工作概述中介绍 MMAR 的设计目的与覆盖范围。",
+            "limitations": "该段仅为背景概述，不体现独立实验或方法采用。"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "E-d0142596e077",
+      "gaps": [
+        "",
+        "",
+        "S-446a28c9b8c8 校验未通过：non_verbatim, missing_anchor。",
+        "模型请求扩读或复核部分语义。 S-a4155403a462 校验未通过：model_abstention_or_confidence。 S-446a28c9b8c8 校验未通过：model_abstention_or_confidence。",
+        "模型请求扩读或复核部分语义。 S-a4155403a462 校验未通过：model_abstention_or_confidence。 S-446a28c9b8c8 校验未通过：model_abstention_or_confidence。",
+        "模型请求扩读或复核部分语义。 S-a4155403a462 校验未通过：model_abstention_or_confidence。 S-446a28c9b8c8 校验未通过：model_abstention_or_confidence。"
+      ],
+      "cells": [
+        [
+          {
+            "label": "背景引用",
+            "span_id": "S-a4155403a462",
+            "quote": "Many single-domain DST algorithms have been proposed (Mrkˇsi ́c et al., 2017; Ren et al., 2018; Zhong et al., 2018).",
+            "reason": "该引用句在描述既有研究时提及目标论文。",
+            "confidence": 0.8,
+            "source": "rules",
+            "target_contribution": "",
+            "citing_action": "",
+            "limitations": ""
+          },
+          {
+            "label": "背景引用",
+            "span_id": "S-446a28c9b8c8",
+            "quote": "Ren et al. (2018) propose to share all parameters between slots and fix the word embeddings during training, so that they can handle new slots and values during infe",
+            "reason": "该引用句在描述既有研究时提及目标论文。",
+            "confidence": 0.8,
+            "source": "rules",
+            "target_contribution": "",
+            "citing_action": "",
+            "limitations": ""
+          }
+        ],
+        [
+          {
+            "label": "背景引用",
+            "span_id": "S-a4155403a462",
+            "quote": "Many single-domain DST algorithms have been proposed (Mrkˇsi ́c et al., 2017; Ren et al., 2018; Zhong et al., 2018).",
+            "reason": "该句仅将 Ren et al. (2018) 与其他工作并列，作为已有单域 DST 算法的背景列举；分组引用且无独立动作或评价可归属到目标。",
+            "confidence": 0.86,
+            "source": "llm",
+            "target_contribution": "单域对话状态跟踪算法",
+            "citing_action": "在引言中将该工作列为已提出的单域 DST 算法之一",
+            "limitations": "分组引文，无法据此推断对目标方法的具体采用或评估。"
+          },
+          {
+            "label": "背景引用",
+            "span_id": "S-446a28c9b8c8",
+            "quote": "Ren et al. (2018) propose to share all parameters between slots and fix the word embeddings during training, so that they can handle new slots and values during inference.",
+            "reason": "该句在 Related Works 中概述目标工作共享槽位参数并固定词向量的做法，用于说明其处理未见槽位与值的能力；未显示作者采用、扩展或独立评价该方法。",
+            "confidence": 0.82,
+            "source": "llm",
+            "target_contribution": "共享槽位参数并固定词嵌入以在推理时处理新槽位与值的通用状态跟踪方法",
+            "citing_action": "在相关工作部分概括介绍该方法的参数共享与词嵌入固定设计",
+            "limitations": "属于背景性方法概述，未给出技术改进或比较结果。"
+          }
+        ],
+        [
+          {
+            "label": "背景引用",
+            "span_id": "S-a4155403a462",
+            "quote": "Many single-domain DST algorithms have been proposed (Mrkˇsi ́c et al., 2017; Ren et al., 2018; Zhong et al., 2018).",
+            "reason": "该句将 Ren et al. (2018) 与多个工作并列，仅用于说明已有单域对话状态跟踪算法；这是历史背景列举，未表示采用、扩展或单独评价该方法。",
+            "confidence": 0.94,
+            "source": "llm",
+            "target_contribution": "单域对话状态跟踪方法。",
+            "citing_action": "在引言中将目标工作列为已有单域 DST 算法之一，随后以 Zhong et al. (2018) 为例说明局部与全局模型。",
+            "limitations": "引用为三项工作的联合列举；只能确认其作为背景类别成员，不能从该句推出对目标方法的具体采用或评价。"
+          }
+        ],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "E-e17a04eae70c",
+      "gaps": [
+        "",
+        "模型请求扩读或复核部分语义。 S-a80ab1c998b3 校验未通过：model_abstention_or_confidence。",
+        "S-a80ab1c998b3 校验未通过：model_abstention_or_confidence。",
+        "模型请求扩读或复核部分语义。 S-a80ab1c998b3 校验未通过：model_abstention_or_confidence。",
+        "模型请求扩读或复核部分语义。 S-a80ab1c998b3 校验未通过：model_abstention_or_confidence。",
+        "模型请求扩读或复核部分语义。 S-a80ab1c998b3 校验未通过：model_abstention_or_confidence。"
+      ],
+      "cells": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "E-fc1c591050c3",
+      "gaps": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "cells": [
+        [],
+        [
+          {
+            "label": "背景引用",
+            "span_id": "S-180f4935497a",
+            "quote": "SciEval (Sun et al., 2023) ✓ ✓ ✓ ✓",
+            "reason": "该表将 SciEval 与其他科学评测基准并列，并标注若干覆盖维度，属于既有基准的背景性梳理，未见采用其方法或对其独立评价。",
+            "confidence": 0.86,
+            "source": "llm",
+            "target_contribution": "SciEval 这一多层级科学评测基准及其覆盖领域/任务类别。",
+            "citing_action": "在比较表中列举 SciEval 并标记其所属维度，未采用或扩展该基准方法。",
+            "limitations": "表内仅为勾选式概览，无法据此判断性能比较、数据复用或方法采用。"
+          },
+          {
+            "label": "背景引用",
+            "span_id": "S-2d858411a4bf",
+            "quote": "SciEval (Sun et al., 2023) includes a mix of objective and subjective questions across multiple scientific fields",
+            "reason": "作者以单句概述 SciEval 的题型和科学领域范围，属于相关工作的背景介绍；没有明确的正面/负面评价或技术采用。",
+            "confidence": 0.9,
+            "source": "llm",
+            "target_contribution": "SciEval 的客观与主观题型设计及多科学领域覆盖。",
+            "citing_action": "在 Related Work 中概括 SciEval 的题型和评测范围，作为既有基准介绍。",
+            "limitations": "该句只描述基准构成，未说明 SciBench 对 SciEval 的采用、比较结果或评价。"
+          }
+        ],
+        [
+          {
+            "label": "背景引用",
+            "span_id": "S-2d858411a4bf",
+            "quote": "SciEval (Sun et al., 2023) includes a mix of objective and subjective questions across multiple scientific fields to assess understanding, application, and research capabilities.",
+            "reason": "该句单独点名 SciEval，并概括其包含客观与主观题、覆盖多个科学领域及对应能力，属于相关工作背景介绍；未说明作者实际使用 SciEval 数据或方法、扩展或复现其结果。",
+            "confidence": 0.93,
+            "source": "llm",
+            "target_contribution": "SciEval 作为面向科学研究的综合性大语言模型评测基准，其题目构成、科学领域覆盖和评测能力范围。",
+            "citing_action": "在 Related Work 中概述 SciEval 的题目类型、覆盖领域和评测目标，作为已有科学评测基准背景。",
+            "limitations": "仅描述基准构成，未显示 SciBench 使用 SciEval 的题目、评测协议或结果。"
+          }
+        ],
+        [
+          {
+            "label": "背景引用",
+            "span_id": "S-2d858411a4bf",
+            "quote": "SciEval (Sun et al., 2023) includes a mix of objective and subjective questions across multiple scientific fields to assess understanding, application, and research capabilities.",
+            "reason": "该句位于 Related Work，仅概述 SciEval 包含客观与主观问题及其科学领域覆盖，没有描述 SciBench 采用、扩展、复现或评价 SciEval，故属背景介绍。",
+            "confidence": 0.93,
+            "source": "llm",
+            "target_contribution": "SciEval 是一个覆盖多科学领域、同时包含客观题与主观题的科学能力评估基准。",
+            "citing_action": "在 Related Work 中概述 SciEval 的题型和评估维度，作为相关基准背景。",
+            "limitations": "仅说明基准覆盖，不涉及 SciEval 的动态子集、防泄漏设计或具体实验结果。"
+          },
+          {
+            "label": "背景引用",
+            "span_id": "S-180f4935497a",
+            "quote": "SciEval (Sun et al., 2023) ✓ ✓ ✓ ✓ JEEBench (Arora et al., 2023) ✓ ✓ ✓ ✓ ✓ ✓ SCIBENCH ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ problem-solving.",
+            "reason": "该锚点出现在引言中的基准维度对照表，SciEval 仅作为被列出的既有基准之一；表格没有给出 SciEval 的性能结果或说明 SciBench 采用了其方法。",
+            "confidence": 0.86,
+            "source": "llm",
+            "target_contribution": "SciEval 作为科学领域 LLM 评估基准被纳入现有基准概览。",
+            "citing_action": "在基准特性对照表中列出 SciEval，用于背景性比较基准范围。",
+            "limitations": "表格勾选项的具体列标题在该摘录中不完整，无法据此推断 SciEval 与 SciBench 的方法继承或性能高下。"
+          }
+        ],
+        [
+          {
+            "label": "背景引用",
+            "span_id": "S-2d858411a4bf",
+            "quote": "SciEval (Sun et al., 2023) includes a mix of objective and subjective questions across multiple scientific fields to assess understanding, application, and research capabilities.",
+            "reason": "该句位于 Related Work，仅概述 SciEval 包含客观与主观问题及其科学领域覆盖，没有描述 SciBench 采用、扩展、复现或评价 SciEval，故属背景介绍。",
+            "confidence": 0.93,
+            "source": "llm",
+            "target_contribution": "SciEval 是一个覆盖多科学领域、同时包含客观题与主观题的科学能力评估基准。",
+            "citing_action": "在 Related Work 中概述 SciEval 的题型和评估维度，作为相关基准背景。",
+            "limitations": "仅说明基准覆盖，不涉及 SciEval 的动态子集、防泄漏设计或具体实验结果。"
+          },
+          {
+            "label": "背景引用",
+            "span_id": "S-180f4935497a",
+            "quote": "SciEval (Sun et al., 2023) ✓ ✓ ✓ ✓ JEEBench (Arora et al., 2023) ✓ ✓ ✓ ✓ ✓ ✓ SCIBENCH ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ problem-solving.",
+            "reason": "该锚点出现在引言中的基准维度对照表，SciEval 仅作为被列出的既有基准之一；表格没有给出 SciEval 的性能结果或说明 SciBench 采用了其方法。",
+            "confidence": 0.86,
+            "source": "llm",
+            "target_contribution": "SciEval 作为科学领域 LLM 评估基准被纳入现有基准概览。",
+            "citing_action": "在基准特性对照表中列出 SciEval，用于背景性比较基准范围。",
+            "limitations": "表格勾选项的具体列标题在该摘录中不完整，无法据此推断 SciEval 与 SciBench 的方法继承或性能高下。"
+          }
+        ],
+        [
+          {
+            "label": "背景引用",
+            "span_id": "S-2d858411a4bf",
+            "quote": "SciEval (Sun et al., 2023) includes a mix of objective and subjective questions across multiple scientific fields to assess understanding, application, and research capabilities.",
+            "reason": "该句位于 Related Work，仅概述 SciEval 包含客观与主观问题及其科学领域覆盖，没有描述 SciBench 采用、扩展、复现或评价 SciEval，故属背景介绍。",
+            "confidence": 0.93,
+            "source": "llm",
+            "target_contribution": "SciEval 是一个覆盖多科学领域、同时包含客观题与主观题的科学能力评估基准。",
+            "citing_action": "在 Related Work 中概述 SciEval 的题型和评估维度，作为相关基准背景。",
+            "limitations": "仅说明基准覆盖，不涉及 SciEval 的动态子集、防泄漏设计或具体实验结果。"
+          },
+          {
+            "label": "背景引用",
+            "span_id": "S-180f4935497a",
+            "quote": "SciEval (Sun et al., 2023) ✓ ✓ ✓ ✓ JEEBench (Arora et al., 2023) ✓ ✓ ✓ ✓ ✓ ✓ SCIBENCH ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ problem-solving.",
+            "reason": "该锚点出现在引言中的基准维度对照表，SciEval 仅作为被列出的既有基准之一；表格没有给出 SciEval 的性能结果或说明 SciBench 采用了其方法。",
+            "confidence": 0.86,
+            "source": "llm",
+            "target_contribution": "SciEval 作为科学领域 LLM 评估基准被纳入现有基准概览。",
+            "citing_action": "在基准特性对照表中列出 SciEval，用于背景性比较基准范围。",
+            "limitations": "表格勾选项的具体列标题在该摘录中不完整，无法据此推断 SciEval 与 SciBench 的方法继承或性能高下。"
+          }
+        ]
+      ]
+    }
+  ],
+  "requests": 49
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "type": "公开托管 API · 未核实客户使用",
+    "name": "fal",
+    "target": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+    "quote": "fal.subscribe(\"fal-ai/f5-tts\"",
+    "url": "https://fal.ai/models/fal-ai/f5-tts/api",
+    "at": "2026-12-15T13:06:25+00:00",
+    "sha256": "a0a6b3b013907cb3e3dd96f7d3ddf3e573f0546149e5fd34fc961eb95e36c655"
+  },
+  {
+    "type": "移植声明",
+    "name": "lucasnewman/f5-tts-mlx",
+    "url": "https://huggingface.co/lucasnewman/f5-tts-mlx/raw/main/README.md",
+    "target": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+    "quote": "[F5 TTS](https://arxiv.org/abs/2410.06885) for the [MLX](https://github.com/ml-explore/mlx) framework.",
+    "at": "2026-12-15T13:06:26+00:00",
+    "sha256": "5fe89ba77cd8e0dbd9c48508af3c846ffd5033ae8454a0316f8b59e1ac2c20e5"
+  },
+  {
+    "type": "基础模型声明",
+    "name": "mp3pintyo/F5-TTS-Hun",
+    "url": "https://huggingface.co/mp3pintyo/F5-TTS-Hun/raw/main/README.md",
+    "target": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+    "quote": "base_model: SWivid/F5-TTS",
+    "at": "2026-12-15T13:06:27+00:00",
+    "sha256": "2a72d592af248cb0a0ec8b378a930871bc9c341ca77ef4af5cc0a337f7d85a8e"
+  },
+  {
+    "type": "微调声明",
+    "name": "PetrosStav/F5-TTS-Greek",
+    "url": "https://huggingface.co/PetrosStav/F5-TTS-Greek/raw/main/README.md",
+    "target": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+    "quote": "## F5-TTS model finetuned to speak Greek",
+    "at": "2026-12-15T13:06:27+00:00",
+    "sha256": "08a8b6df4f674a531c7f0fe7cd483e2c5ff30e85c36ba82b0a895c6617c061e3"
+  },
+  {
+    "type": "基础模型声明",
+    "name": "marduk-ra/F5-TTS-Turkish",
+    "url": "https://huggingface.co/marduk-ra/F5-TTS-Turkish/raw/main/README.md",
+    "target": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+    "quote": "base_model: SWivid/F5-TTS",
+    "at": "2026-12-15T13:06:28+00:00",
+    "sha256": "80541eb7cf78b5ddd77b07218eaee20e4df2bf841d4b67d7532e8dafe51ee9bc"
+  },
+  {
+    "type": "量化声明",
+    "name": "RichardErkhov/OpenDFM_-_ChemDFM-13B-v1.0-gguf",
+    "url": "https://huggingface.co/RichardErkhov/OpenDFM_-_ChemDFM-13B-v1.0-gguf/raw/main/README.md",
+    "target": "Developing ChemDFM as a large language foundation model for chemistry",
+    "quote": "Quantization made by Richard Erkhov.",
+    "at": "2026-12-15T13:06:29+00:00",
+    "sha256": "eea4d885e5f95076062e36bdd4058069d23e12e8113ff808b26e830125272631"
+  },
+  {
+    "type": "量化声明",
+    "name": "RichardErkhov/OpenDFM_-_ChemDFM-v1.5-8B-4bits",
+    "url": "https://huggingface.co/RichardErkhov/OpenDFM_-_ChemDFM-v1.5-8B-4bits/raw/main/README.md",
+    "target": "Developing ChemDFM as a large language foundation model for chemistry",
+    "quote": "Quantization made by Richard Erkhov.",
+    "at": "2026-12-15T13:06:29+00:00",
+    "sha256": "46318b2494f3ae2294d3b299e1b39fd0cf2f2350f8bc8812e4e5b80b971969cc"
+  },
+  {
+    "type": "量化声明",
+    "name": "RichardErkhov/OpenDFM_-_ChemDFM-v1.5-8B-8bits",
+    "url": "https://huggingface.co/RichardErkhov/OpenDFM_-_ChemDFM-v1.5-8B-8bits/raw/main/README.md",
+    "target": "Developing ChemDFM as a large language foundation model for chemistry",
+    "quote": "Quantization made by Richard Erkhov.",
+    "at": "2026-12-15T13:06:30+00:00",
+    "sha256": "4a3347df382a787cd156820fcb7c62531cad085967ead7aabfd2754191509c28"
+  }
+]

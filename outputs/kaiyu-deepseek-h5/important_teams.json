@@ -1,0 +1,103 @@
+[
+  {
+    "team_id": "T-QWEN",
+    "name": "Qwen Team",
+    "institution": "Alibaba Cloud",
+    "research": "端到端多模态模型、实时语音理解与生成",
+    "outputs": [
+      "Qwen3-Omni Technical Report"
+    ],
+    "identifiers": {
+      "arxiv_id": "2509.17765"
+    },
+    "publication_year": 2025,
+    "time_basis": "对应论文发表年份及项目页采集时间",
+    "source": "https://github.com/QwenLM/Qwen3-Omni",
+    "raw": "html GitHub - QwenLM/Qwen3-Omni: Qwen3-omni is a natively end-to-end, omni-modal LLM developed by the Qwen team at Alibaba Cloud, capable of understanding text, audio, images, and video, as well as generating speech in real time. · GitHub Skip to content Navigation Menu",
+    "snapshot": "blobs/0c/0c60ba584603c12e452be4e7cc383566297063793730c4890e3a1afc50760b33",
+    "publication_snapshot": "",
+    "retrieved_at": "2026-12-15T13:48:43+00:00",
+    "status": "VERIFIED",
+    "evidence_id": "E-8b892f75cdb6",
+    "citing_paper": "Qwen3-Omni Technical Report",
+    "basis": "官方团队项目页明确链接对应论文标识",
+    "recurring_coauthors": [
+      {
+        "person_id": "P-4fc38af1f56e",
+        "name": "Hangrui Hu"
+      },
+      {
+        "person_id": "P-066cc7ef42ad",
+        "name": "Shuai Bai"
+      },
+      {
+        "person_id": "P-79c40e754aef",
+        "name": "Keqin Chen"
+      }
+    ],
+    "identity_evidence_id": "I-15287abc7edc"
+  },
+  {
+    "team_id": "T-QWEN",
+    "name": "Qwen Team",
+    "institution": "Alibaba Cloud",
+    "research": "多模态语音理解与生成",
+    "outputs": [
+      "Qwen2.5-Omni Technical Report"
+    ],
+    "identifiers": {
+      "arxiv_id": "2503.20215"
+    },
+    "publication_year": 2025,
+    "time_basis": "对应论文发表年份及项目页采集时间",
+    "source": "https://github.com/QwenLM/Qwen2.5-Omni",
+    "raw": "html GitHub - QwenLM/Qwen2.5-Omni: Qwen2.5-Omni is an end-to-end multimodal model by Qwen team at Alibaba Cloud, capable of understanding text, audio, vision, video, and performing real-time speech generation. · GitHub Skip to content Navigation Menu",
+    "snapshot": "blobs/f5/f5da3304e02ac7b04cac35ea88d2b9059b9d3ed0bc5a7a4fc5c69cf83e29e378",
+    "publication_snapshot": "",
+    "retrieved_at": "2026-12-15T15:02:42+00:00",
+    "status": "VERIFIED",
+    "evidence_id": "E-eeded59dee7e",
+    "citing_paper": "Qwen2.5-Omni Technical Report",
+    "basis": "官方团队项目页明确链接对应论文标识",
+    "recurring_coauthors": [
+      {
+        "person_id": "P-4fc38af1f56e",
+        "name": "Hangrui Hu"
+      },
+      {
+        "person_id": "P-066cc7ef42ad",
+        "name": "Shuai Bai"
+      },
+      {
+        "person_id": "P-79c40e754aef",
+        "name": "Keqin Chen"
+      }
+    ],
+    "identity_evidence_id": "I-dfcb87595400"
+  },
+  {
+    "team_id": "T-COSYVOICE",
+    "name": "FunAudioLLM / CosyVoice",
+    "institution": "Alibaba",
+    "research": "零样本、多语言和跨语言语音合成",
+    "outputs": [
+      "CosyVoice 3: Towards In-the-wild Speech Generation via Scaling-up and Post-training"
+    ],
+    "identifiers": {
+      "arxiv_id": "2505.17589"
+    },
+    "publication_year": 2025,
+    "time_basis": "对应论文发表年份及项目页采集时间",
+    "source": "https://github.com/QwenAudio/CosyVoice",
+    "raw": "html GitHub - QwenAudio/CosyVoice: Multi-lingual large voice generation model, providing inference, training and deployment full-stack ability. · GitHub Skip to content Navigation Menu",
+    "snapshot": "blobs/e6/e6db8ccbe97d0429e752c3b1c2799dd97e50ea31378723a7fc1871d9c5dfec07",
+    "publication_snapshot": "",
+    "retrieved_at": "2026-12-15T13:08:23+00:00",
+    "status": "VERIFIED",
+    "evidence_id": "E-934af4fff9c7",
+    "citing_paper": "CosyVoice 3: Towards In-the-wild Speech Generation via Scaling-up and Post-training",
+    "basis": "官方团队项目页明确链接对应论文标识",
+    "recurring_coauthors": [],
+    "identity_evidence_id": "I-d844fd1ae873"
+  }
+]

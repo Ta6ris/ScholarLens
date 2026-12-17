@@ -1,0 +1,142 @@
+{
+  "P-97544f2124dc": {
+    "id": "P-97544f2124dc",
+    "question": "核实其所属机构（上海交通大学 / 上海人工智能实验室）及在该综述中的作者贡献与身份。",
+    "tool": "orcid"
+  },
+  "P-a8ad10e58b9f": {
+    "id": "P-a8ad10e58b9f",
+    "question": "核实其是否同时隶属上海交通大学与蚂蚁集团，以及其头衔/身份（如是否为教授或研究员）。",
+    "tool": "orcid"
+  },
+  "P-bfd2a39c8b82": {
+    "id": "P-bfd2a39c8b82",
+    "question": "核实其蚂蚁集团具体部门/角色及与上海交通大学的关联。",
+    "tool": "orcid"
+  },
+  "P-d621683127bf": {
+    "id": "P-d621683127bf",
+    "question": "核实其是否同时隶属阿里集团与浙江大学，并确认其学术身份/头衔。",
+    "tool": "orcid"
+  },
+  "P-0de84292e39c": {
+    "id": "P-0de84292e39c",
+    "question": "核实其是否同时隶属阿里集团与浙江大学，及在 WavReward 中的第一作者身份。",
+    "tool": "orcid"
+  },
+  "P-73a241858aad": {
+    "id": "P-73a241858aad",
+    "question": "该候选无机构信息，核实其真实身份、所属机构及在 Fun-Audio-Chat 中的角色。",
+    "tool": "official"
+  },
+  "P-189f8b2fe622": {
+    "id": "P-189f8b2fe622",
+    "question": "是否为马里兰大学帕克分校从事语音/音频推理研究的 Fangxu Yu，且在该论文中为第一作者",
+    "tool": "official"
+  },
+  "P-1c6d9c6ca45b": {
+    "id": "P-1c6d9c6ca45b",
+    "question": "是否为天津大学从事语音大模型研究的 Xianzhao Chen（同名作者消歧）",
+    "tool": "orcid"
+  },
+  "P-1cd7a85e6f97": {
+    "id": "P-1cd7a85e6f97",
+    "question": "是否为伊利诺伊大学芝加哥分校从事音频推理研究的 Dehai Min",
+    "tool": "orcid"
+  },
+  "P-1d74d5dc5e5f": {
+    "id": "P-1d74d5dc5e5f",
+    "question": "是否为同时关联中国石油大学（北京）与浙江大学的 Yijun Chen，并确认两机构归属",
+    "tool": "orcid"
+  },
+  "P-1e281b073ef2": {
+    "id": "P-1e281b073ef2",
+    "question": "是否为新加坡国立大学/南洋理工大学从事语音模型研究的 Hongyu Li，核实 ORCID 记录与署名一致",
+    "tool": "orcid"
+  },
+  "P-3bc1989538cd": {
+    "id": "P-3bc1989538cd",
+    "question": "是否为上海交通大学/上海人工智能实验室的 Zhanxun Liu，且为 X-Talk 第一作者",
+    "tool": "official"
+  },
+  "P-5be3ce3fde8a": {
+    "id": "P-5be3ce3fde8a",
+    "question": "是否为 Northeastern University 的研究生或教师身份",
+    "tool": "official"
+  },
+  "P-63a9d2015e58": {
+    "id": "P-63a9d2015e58",
+    "question": "是否为中国电信 AI 系统研究者（Hang Lv 同名消歧）",
+    "tool": "orcid"
+  },
+  "P-7f3465a3b09f": {
+    "id": "P-7f3465a3b09f",
+    "question": "是否为清华大学研究者（Wenyi Yu 同名消歧）",
+    "tool": "orcid"
+  },
+  "P-651d15b3f2d3": {
+    "id": "P-651d15b3f2d3",
+    "question": "是否为 Microsoft 的 Mingqiu Wang 或同名研究者",
+    "tool": "orcid"
+  },
+  "P-a9ea3f8ceb10": {
+    "id": "P-a9ea3f8ceb10",
+    "question": "确认 Qingkai Fang 的 ORCID 身份及其在中国科学院计算技术研究所的研究身份",
+    "tool": "orcid"
+  },
+  "P-b0bc61015012": {
+    "id": "P-b0bc61015012",
+    "question": "确认 Jiaming Zhou 的 ORCID 身份及南开大学/美团双重任职情况",
+    "tool": "orcid"
+  },
+  "P-95f8af7dce6f": {
+    "id": "P-95f8af7dce6f",
+    "question": "确认 Yifan Peng 的卡内基梅隆大学身份及语音语言模型综述署名归属",
+    "tool": "orcid"
+  },
+  "P-a99246b0780f": {
+    "id": "P-a99246b0780f",
+    "question": "确认 Qinglin Zhang 的 ORCID 身份及其在 Fun-Audio-Chat 中的机构归属",
+    "tool": "orcid"
+  },
+  "P-9d8fd5a753ac": {
+    "id": "P-9d8fd5a753ac",
+    "question": "确认 Xiang Lv 的阿里巴巴身份及 DrVoice 作者归属",
+    "tool": "orcid"
+  },
+  "P-9db7a8686e94": {
+    "id": "P-9db7a8686e94",
+    "question": "确认 Xiaoqi Jiao 的身份及语音语言模型综述的机构归属",
+    "tool": "orcid"
+  },
+  "P-dbd3fae1d009": {
+    "id": "P-dbd3fae1d009",
+    "question": "确认其是否为清华大学该研究方向的第一作者，并核实当前研究身份",
+    "tool": "official"
+  },
+  "P-d394fcf4a59d": {
+    "id": "P-d394fcf4a59d",
+    "question": "核实其上海交通大学/上海人工智能实验室身份及ORCID记录是否对应",
+    "tool": "orcid"
+  },
+  "P-e54f89b4e420": {
+    "id": "P-e54f89b4e420",
+    "question": "核实其西安交通大学身份及ORCID记录是否对应",
+    "tool": "orcid"
+  },
+  "P-f62caeb0d41d": {
+    "id": "P-f62caeb0d41d",
+    "question": "核实其新加坡国立大学/南洋理工大学隶属关系是否与ORCID记录一致",
+    "tool": "orcid"
+  },
+  "P-ff4db6e5ea99": {
+    "id": "P-ff4db6e5ea99",
+    "question": "确认其香港大学研究身份及在音频推理综述中的署名归属",
+    "tool": "official"
+  },
+  "P-e9b32791d719": {
+    "id": "P-e9b32791d719",
+    "question": "核实其阿里巴巴集团身份及ORCID记录是否对应",
+    "tool": "orcid"
+  }
+}

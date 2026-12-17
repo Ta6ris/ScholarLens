@@ -1,0 +1,104 @@
+[
+  {
+    "author_overlap": "标识符确认作者重合",
+    "case_id": "B-E-0e79facf99fd-F-d4ec3c0f66ce",
+    "evidence_id": "E-0e79facf99fd",
+    "target_paper_id": "10.18653/v1/2025.findings-acl.115",
+    "citing_paper_id": "10.18653/v1/2025.findings-emnlp.933",
+    "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+    "impact_types": [
+      "POSITIVE_EVALUATION"
+    ],
+    "important_person_ids": [],
+    "important_team_ids": [],
+    "identity_evidence_ids": [],
+    "supporting_finding_ids": [
+      "F-d4ec3c0f66ce"
+    ],
+    "span_id": "S-7f5e3b50e310",
+    "evidence_span": "(3) GLM-4-Voice and SLAM-Omni exhibit notable contextfollowing and memory capabilities in multi-turn conversations.",
+    "context": "Pro Track (1) All the SDMs fail to interpret environmental sounds or music, performing almost like random guessing, which suggests that their ability to process audio beyond spoken language is severely limited. Additionally, while SDMs show a faint grasp of speech emotion, their scores are very similar to those of the backbone LLMs. This leads us to speculate that the SDMs primarily rely on the speech content for information, rather than being able to discern and utilize cues from the speaker’s tone. (2) SDM’s ability to distinguish between different speakers based on paralinguistic information, like timbre and pitch, is extremely weak, further limiting their effectiveness in tasks involving multiple speakers. (3) GLM-4-Voice and SLAM-Omni exhibit notable contextfollowing and memory capabilities in multi-turn conversations. GLM-4-Voice shows a slight ability to handle multiple languages, whereas the other models either lack multilingual capability entirely or can produce text as expected but fail to generate corresponding speech outputs effectively. When it comes to speech emotion generation, GLM-4-Voice is the only model that performs somewhat acceptably, though still not outstandingly. In addition, all the SDMs struggle significantly with tasks of singing or recitation. (4) GPT-4o-Audio-Preview demonstrates strong capabilities to handle cross-lingual conversations and understand music or environmental sounds, which is not available in open-source SDMs. However, it still has some shortcomings in emotion generation capabilities, and it refuses to sing songs in SRT tests.",
+    "page": 7,
+    "section": "4.2 Results and Analysis",
+    "pdf_sha256": "c4b45aa6a7f7ed020ba7a74784ddff03b13374737d6ba45eb315cab928f65b45",
+    "source_url": "https://aclanthology.org/2025.findings-emnlp.933.pdf",
+    "citation_marker": "SLAM-Omni",
+    "attribution_scope": "PAPER_AUTHORSHIP",
+    "target_contribution": "目标的多轮对话能力获得第三方基准的明确正面评价",
+    "citing_action": "作者在 Pro Track 结果分析中肯定 SLAM-Omni 的多轮对话上下文与记忆能力",
+    "attribution_reason": "该句由当前作者直接肯定 SLAM-Omni 在多轮对话中具有显著的上下文跟随与记忆能力，是明确的正向评价。",
+    "confidence": 0.9,
+    "verification_status": "VERIFIED",
+    "limitations": [
+      "标识符确认作者重合"
+    ]
+  },
+  {
+    "author_overlap": "标识符确认作者重合",
+    "case_id": "B-E-4397a5eaf4fa-F-8175403a5372",
+    "evidence_id": "E-4397a5eaf4fa",
+    "target_paper_id": "10.18653/v1/2025.findings-acl.115",
+    "citing_paper_id": "10.1109/jstsp.2026.3653157",
+    "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+    "impact_types": [
+      "METHOD_ADOPTION"
+    ],
+    "important_person_ids": [],
+    "important_team_ids": [],
+    "identity_evidence_ids": [],
+    "supporting_finding_ids": [
+      "F-8175403a5372"
+    ],
+    "span_id": "S-d6e15f23bd70",
+    "evidence_span": "SLAM-LLM incorporated SLAM-Omni [28], an end-to-end, multi-turn speech dialogue system, processing continuous speech representations and generating discrete speech tokens as output.",
+    "context": "While SLAM-LLM is primarily designed to facilitate LLM-based understanding tasks (i.e., mapping audio inputs to natural language text), it has been extended to support speech generation and multi-turn dialogue to further its utility as a general-purpose framework. For generation tasks, the framework supports codec-based text-to-speech (TTS) models such as VALL-E X [27], leveraging its native support for codec language models. Furthermore, SLAM-LLM incorporated SLAM-Omni [28], an end-to-end, multi-turn speech dialogue system, processing continuous speech representations and generating discrete speech tokens as output. Such a design demonstrates the framework’s flexibility in supporting complex, interaction-oriented applications that go beyond static tasks like automated audio captioning or speech recognition.",
+    "page": 3,
+    "section": "C. Task Support",
+    "pdf_sha256": "789c644a55c334b4e86583f456805b3cdd6912acdc8ac512fef5a4785a9facb2",
+    "source_url": "https://arxiv.org/pdf/2601.09385",
+    "citation_marker": "[28]",
+    "attribution_scope": "PAPER_AUTHORSHIP",
+    "target_contribution": "SLAM-LLM 框架向 speech generation 与 multi-turn dialogue 的扩展能力",
+    "citing_action": "将 SLAM-Omni 纳入/集成进 SLAM-LLM 框架以支持多轮语音对话与语音生成",
+    "attribution_reason": "当前论文明确以其框架“incorporated SLAM-Omni [28]”，将 SLAM-Omni 作为框架中支持的多轮语音对话系统纳入，并说明其对连续语音表示与离散语音 token 输出的处理。",
+    "confidence": 0.9,
+    "verification_status": "VERIFIED",
+    "limitations": [
+      "标识符确认作者重合"
+    ]
+  },
+  {
+    "author_overlap": "标识符确认作者重合",
+    "case_id": "B-E-56c497645745-F-f7c22d31d100",
+    "evidence_id": "E-56c497645745",
+    "target_paper_id": "10.18653/v1/2025.findings-acl.115",
+    "citing_paper_id": "10.1145/3746027.3754829",
+    "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+    "impact_types": [
+      "METHOD_ADOPTION"
+    ],
+    "important_person_ids": [],
+    "important_team_ids": [],
+    "identity_evidence_ids": [],
+    "supporting_finding_ids": [
+      "F-f7c22d31d100"
+    ],
+    "span_id": "S-64ae534e4921",
+    "evidence_span": "Additionally, we employ semantic group modeling proposed in SLAM-Omni to compress the generated sequence length, which accelerates training and reduces modeling difficulty.",
+    "context": "Additionally, we employ semantic group modeling proposed in SLAM-Omni to compress the generated sequence length, which accelerates training and reduces modeling difficulty. At each prediction step, we predict Gsemantic tokens, where Gis the group size. Specifically, we use a linear layer to project the audio logits Lainto group-sized logits Lg, and Lg∈R|Va|×G. Meanwhile, the model’s input at each prediction step is the average embedding value of each semantic token within the group. We calculate the cross-entropy loss on the output semantic tokens, following standard practice. EmoVoice-PP EmoVoice-PP is a phoneme boost variant model of EmoVoice. It adopts parallel audio-phoneme modeling on the output side, simultaneously predicting both semantic and phoneme tokens. Ground truth phoneme sequences are extracted by the Phonemizer[2] toolkit for teacher forcing training. In the inference stage, due to the lower token rate of phoneme tokens(~11Hz) compared to audio tokens( ~17Hz), they are predicted earlier and serve as intermediate supervision signals to guide the final generation of audio tokens, which improves content consistency. Since the Qwen2.5-0.5B tokenizer’s vocabulary does not include phonemes, we first add each phoneme as a new token to its vocabulary, resulting in a modified vocabulary V′",
+    "page": 3,
+    "section": "2.2 LLM-based TTS",
+    "pdf_sha256": "5f86d43a3f4e8a2125132cbf64154090f30fb6f35f3bea71164006499a2b5779",
+    "source_url": "https://arxiv.org/pdf/2504.12867",
+    "citation_marker": "SLAM-Omni",
+    "attribution_scope": "PAPER_AUTHORSHIP",
+    "target_contribution": "语义分组建模，用于压缩生成序列长度、加速训练并降低建模难度。",
+    "citing_action": "在自身模型中采用 SLAM-Omni 的语义分组，并将音频 logits 投影为分组 logits 进行预测。",
+    "attribution_reason": "EmoVoice 明确将 SLAM-Omni 提出的语义分组建模用作自身预测步的组件。",
+    "confidence": 0.9,
+    "verification_status": "VERIFIED",
+    "limitations": [
+      "标识符确认作者重合"
+    ]
+  }
+]

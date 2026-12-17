@@ -1,0 +1,1487 @@
+[
+  {
+    "title": "A Survey on Speech Large Language Models for Understanding",
+    "year": 2026,
+    "published": "",
+    "doi": "",
+    "openalex_id": "",
+    "semantic_id": "",
+    "arxiv_id": "",
+    "authors": [
+      {
+        "name": "Jing Peng",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Yucheng Wang",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Bohan Li",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Yiwei Guo",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Hankun Wang",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "YanGui Fang",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Yu Xi",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Haoyu Li",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Xu Li",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Ke Zhang",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Shuai Wang",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Kai Yu",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      }
+    ],
+    "cited_by_count": null,
+    "count_source": "",
+    "venue": "",
+    "landing": [],
+    "pdf_links": [],
+    "sources": [
+      "https://x-lance.sjtu.edu.cn/~kaiyu/"
+    ],
+    "topic": "Review and Perspective",
+    "citation_history": {},
+    "citation_percentile": null,
+    "fwci": null,
+    "work_type": "",
+    "metrics_retrieved_at": "",
+    "abstract": ""
+  },
+  {
+    "title": "Recent Advances in Discrete Speech Tokens: A Review",
+    "year": 2026,
+    "published": "",
+    "doi": "",
+    "openalex_id": "",
+    "semantic_id": "",
+    "arxiv_id": "",
+    "authors": [
+      {
+        "name": "Yiwei Guo",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Zhihan Li",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Hankun Wang",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Bohan Li",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Chongtian Shao",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Hanglei Zhang",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Chenpeng Du",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Xie Chen",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Shujie Liu",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Kai Yu",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      }
+    ],
+    "cited_by_count": null,
+    "count_source": "",
+    "venue": "",
+    "landing": [],
+    "pdf_links": [],
+    "sources": [
+      "https://x-lance.sjtu.edu.cn/~kaiyu/"
+    ],
+    "topic": "Review and Perspective",
+    "citation_history": {},
+    "citation_percentile": null,
+    "fwci": null,
+    "work_type": "",
+    "metrics_retrieved_at": "",
+    "abstract": ""
+  },
+  {
+    "title": "Detect, Attend and Extract: Keyword Guided Target Speaker Extraction",
+    "year": 2026,
+    "published": "",
+    "doi": "",
+    "openalex_id": "",
+    "semantic_id": "",
+    "arxiv_id": "",
+    "authors": [
+      {
+        "name": "Haoyu Li",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Yu Xi",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Yidi Jiang",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Shuai Wang",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Kate Knill",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Mark Gales",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Haizhou Li",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Kai Yu",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      }
+    ],
+    "cited_by_count": null,
+    "count_source": "",
+    "venue": "",
+    "landing": [],
+    "pdf_links": [],
+    "sources": [
+      "https://x-lance.sjtu.edu.cn/~kaiyu/"
+    ],
+    "topic": "Speech and Audio Processing",
+    "citation_history": {},
+    "citation_percentile": null,
+    "fwci": null,
+    "work_type": "",
+    "metrics_retrieved_at": "",
+    "abstract": ""
+  },
+  {
+    "title": "TASU: Text-only alignment for speech understanding",
+    "year": 2026,
+    "published": "",
+    "doi": "",
+    "openalex_id": "",
+    "semantic_id": "",
+    "arxiv_id": "",
+    "authors": [
+      {
+        "name": "Jing Peng",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Yi Yang",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Xu Li",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Yu Xi",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Quanwei Tang",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Yangui Fang",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Junjie Li",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Kai Yu",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      }
+    ],
+    "cited_by_count": null,
+    "count_source": "",
+    "venue": "",
+    "landing": [],
+    "pdf_links": [],
+    "sources": [
+      "https://x-lance.sjtu.edu.cn/~kaiyu/"
+    ],
+    "topic": "Speech and Audio Processing",
+    "citation_history": {},
+    "citation_percentile": null,
+    "fwci": null,
+    "work_type": "",
+    "metrics_retrieved_at": "",
+    "abstract": ""
+  },
+  {
+    "title": "AHAMask: Reliable Task Specification for Large Audio Language Models without Instructions",
+    "year": 2026,
+    "published": "",
+    "doi": "",
+    "openalex_id": "",
+    "semantic_id": "",
+    "arxiv_id": "",
+    "authors": [
+      {
+        "name": "Yiwei Guo",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Bohan Li",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Hankun Wang",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Zhihan Li",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Shuai Wang",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Xie Chen",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Kai Yu",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      }
+    ],
+    "cited_by_count": null,
+    "count_source": "",
+    "venue": "",
+    "landing": [],
+    "pdf_links": [],
+    "sources": [
+      "https://x-lance.sjtu.edu.cn/~kaiyu/"
+    ],
+    "topic": "Speech and Audio Processing",
+    "citation_history": {},
+    "citation_percentile": null,
+    "fwci": null,
+    "work_type": "",
+    "metrics_retrieved_at": "",
+    "abstract": ""
+  },
+  {
+    "title": "VALL-T: Decoder-Only Generative Transducer for Robust and Decoding-Controllable Text-to-Speech",
+    "year": 2025,
+    "published": "",
+    "doi": "",
+    "openalex_id": "",
+    "semantic_id": "",
+    "arxiv_id": "",
+    "authors": [
+      {
+        "name": "Chenpeng Du",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Yiwei Guo",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Hankun Wang",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Yifan Yang",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Zhikang Niu",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Shuai Wang",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Hui Zhang",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Xie Chen",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Kai Yu",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      }
+    ],
+    "cited_by_count": null,
+    "count_source": "",
+    "venue": "",
+    "landing": [],
+    "pdf_links": [],
+    "sources": [
+      "https://x-lance.sjtu.edu.cn/~kaiyu/"
+    ],
+    "topic": "Speech and Audio Processing",
+    "citation_history": {},
+    "citation_percentile": null,
+    "fwci": null,
+    "work_type": "",
+    "metrics_retrieved_at": "",
+    "abstract": ""
+  },
+  {
+    "title": "TDT-KWS: Fast and Accurate Keyword Spotting Using Token-and-duration Transducer",
+    "year": 2024,
+    "published": "",
+    "doi": "",
+    "openalex_id": "",
+    "semantic_id": "",
+    "arxiv_id": "",
+    "authors": [
+      {
+        "name": "Yu Xi",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Hao Li",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Baochen Yang",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Haoyu Li",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Hainan Xu",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Kai Yu",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      }
+    ],
+    "cited_by_count": null,
+    "count_source": "",
+    "venue": "",
+    "landing": [],
+    "pdf_links": [],
+    "sources": [
+      "https://x-lance.sjtu.edu.cn/~kaiyu/"
+    ],
+    "topic": "Speech and Audio Processing",
+    "citation_history": {},
+    "citation_percentile": null,
+    "fwci": null,
+    "work_type": "",
+    "metrics_retrieved_at": "",
+    "abstract": ""
+  },
+  {
+    "title": "DiSRouter: Distributed Self-Routing for LLM Selections",
+    "year": 2026,
+    "published": "",
+    "doi": "",
+    "openalex_id": "",
+    "semantic_id": "",
+    "arxiv_id": "",
+    "authors": [
+      {
+        "name": "Hang Zheng",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Hongshen Xu",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Yongkai Lin",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Shuai Fan",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Lu Chen",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Kai Yu",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      }
+    ],
+    "cited_by_count": null,
+    "count_source": "",
+    "venue": "",
+    "landing": [],
+    "pdf_links": [],
+    "sources": [
+      "https://x-lance.sjtu.edu.cn/~kaiyu/"
+    ],
+    "topic": "Natural Language Processing and Conversational Agent",
+    "citation_history": {},
+    "citation_percentile": null,
+    "fwci": null,
+    "work_type": "",
+    "metrics_retrieved_at": "",
+    "abstract": ""
+  },
+  {
+    "title": "Reducing Tool Hallucination via Reliability Alignment",
+    "year": 2025,
+    "published": "",
+    "doi": "",
+    "openalex_id": "",
+    "semantic_id": "",
+    "arxiv_id": "",
+    "authors": [
+      {
+        "name": "Hongshen Xu",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Zichen Zhu",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Lei Pan",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Zihan Wang",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Su Zhu",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Da Ma",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Ruisheng Cao",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Lu Chen",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Kai Yu",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      }
+    ],
+    "cited_by_count": null,
+    "count_source": "",
+    "venue": "",
+    "landing": [],
+    "pdf_links": [],
+    "sources": [
+      "https://x-lance.sjtu.edu.cn/~kaiyu/"
+    ],
+    "topic": "Natural Language Processing and Conversational Agent",
+    "citation_history": {},
+    "citation_percentile": null,
+    "fwci": null,
+    "work_type": "",
+    "metrics_retrieved_at": "",
+    "abstract": ""
+  },
+  {
+    "title": "Rejection Improves Reliability: Training LLMs to Refuse Unknown Questions Using RL from Knowledge Feedback",
+    "year": 2024,
+    "published": "",
+    "doi": "",
+    "openalex_id": "",
+    "semantic_id": "",
+    "arxiv_id": "",
+    "authors": [
+      {
+        "name": "Hongshen Xu",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Zichen Zhu",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Situo Zhang",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Da Ma",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Shuai Fan",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Lu Chen",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Kai Yu",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      }
+    ],
+    "cited_by_count": null,
+    "count_source": "",
+    "venue": "",
+    "landing": [],
+    "pdf_links": [],
+    "sources": [
+      "https://x-lance.sjtu.edu.cn/~kaiyu/"
+    ],
+    "topic": "Natural Language Processing and Conversational Agent",
+    "citation_history": {},
+    "citation_percentile": null,
+    "fwci": null,
+    "work_type": "",
+    "metrics_retrieved_at": "",
+    "abstract": ""
+  },
+  {
+    "title": "Developing ChemDFM as a large language foundation model for chemistry",
+    "year": 2025,
+    "published": "",
+    "doi": "",
+    "openalex_id": "",
+    "semantic_id": "",
+    "arxiv_id": "",
+    "authors": [
+      {
+        "name": "Zihan Zhao",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Da Ma",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Lu Chen",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Liangtai Sun",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Zihao Li",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Yi Xia",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Bo Chen",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Hongshen Xu",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Zichen Zhu",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Su Zhu",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Shuai Fan",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Guodong Shen  Kai Yu",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Xin Chen",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      }
+    ],
+    "cited_by_count": null,
+    "count_source": "",
+    "venue": "",
+    "landing": [],
+    "pdf_links": [],
+    "sources": [
+      "https://x-lance.sjtu.edu.cn/~kaiyu/"
+    ],
+    "topic": "Natural Language Processing and Conversational Agent",
+    "citation_history": {},
+    "citation_percentile": null,
+    "fwci": null,
+    "work_type": "",
+    "metrics_retrieved_at": "",
+    "abstract": ""
+  },
+  {
+    "title": "Large Language Models Are Semi-Parametric Reinforcement Learning Agents.",
+    "year": 2023,
+    "published": "",
+    "doi": "",
+    "openalex_id": "",
+    "semantic_id": "",
+    "arxiv_id": "",
+    "authors": [
+      {
+        "name": "Danyang Zhang",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Lu Chen",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Situo Zhang",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Hongshen Xu",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Zihan Zhao",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Kai Yu",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      }
+    ],
+    "cited_by_count": null,
+    "count_source": "",
+    "venue": "",
+    "landing": [],
+    "pdf_links": [],
+    "sources": [
+      "https://x-lance.sjtu.edu.cn/~kaiyu/"
+    ],
+    "topic": "Natural Language Processing and Conversational Agent",
+    "citation_history": {},
+    "citation_percentile": null,
+    "fwci": null,
+    "work_type": "",
+    "metrics_retrieved_at": "",
+    "abstract": ""
+  },
+  {
+    "title": "A Heterogeneous Graph to Abstract Syntax Tree Framework for Text-to-SQL",
+    "year": 2023,
+    "published": "",
+    "doi": "",
+    "openalex_id": "",
+    "semantic_id": "",
+    "arxiv_id": "",
+    "authors": [
+      {
+        "name": "Ruisheng Cao",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Lu Chen",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Jieyu Li",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Hanchong Zhang",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Hongshen Xu",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Wangyou Zhang",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Kai Yu",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      }
+    ],
+    "cited_by_count": null,
+    "count_source": "",
+    "venue": "",
+    "landing": [],
+    "pdf_links": [],
+    "sources": [
+      "https://x-lance.sjtu.edu.cn/~kaiyu/"
+    ],
+    "topic": "Natural Language Processing and Conversational Agent",
+    "citation_history": {},
+    "citation_percentile": null,
+    "fwci": null,
+    "work_type": "",
+    "metrics_retrieved_at": "",
+    "abstract": ""
+  },
+  {
+    "title": "MobA: Multifaceted Memory-Enhanced Adaptive Planning for Efficient Mobile Task Automation",
+    "year": 2025,
+    "published": "",
+    "doi": "",
+    "openalex_id": "",
+    "semantic_id": "",
+    "arxiv_id": "",
+    "authors": [
+      {
+        "name": "Zichen Zhu",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Hao Tang",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Yansi Li",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Dingye Liu",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Hongshen Xu",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Kunyao Lan",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Danyang Zhang",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Yixuan Jiang",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Hao Zhou",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Chenrun Wang",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Situo Zhang",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Liangtai Sun",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Yixiao Wang",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Yuheng Sun",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Lu Chen",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Kai Yu",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      }
+    ],
+    "cited_by_count": null,
+    "count_source": "",
+    "venue": "",
+    "landing": [],
+    "pdf_links": [],
+    "sources": [
+      "https://x-lance.sjtu.edu.cn/~kaiyu/"
+    ],
+    "topic": "Multi-modal LLM and Interaction",
+    "citation_history": {},
+    "citation_percentile": null,
+    "fwci": null,
+    "work_type": "",
+    "metrics_retrieved_at": "",
+    "abstract": ""
+  },
+  {
+    "title": "VQTalker: Towards Multilingual Talking Avatars Through Facial Motion Tokenization",
+    "year": 2025,
+    "published": "",
+    "doi": "",
+    "openalex_id": "",
+    "semantic_id": "",
+    "arxiv_id": "",
+    "authors": [
+      {
+        "name": "Tao Liu",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Ziyang Ma",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Qi Chen",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Feilong Chen",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Shuai Fan",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Xie Chen",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Kai Yu",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      }
+    ],
+    "cited_by_count": null,
+    "count_source": "",
+    "venue": "",
+    "landing": [],
+    "pdf_links": [],
+    "sources": [
+      "https://x-lance.sjtu.edu.cn/~kaiyu/"
+    ],
+    "topic": "Multi-modal LLM and Interaction",
+    "citation_history": {},
+    "citation_percentile": null,
+    "fwci": null,
+    "work_type": "",
+    "metrics_retrieved_at": "",
+    "abstract": ""
+  },
+  {
+    "title": "ChemDFM-X: towards large multimodal model for chemistry",
+    "year": 2024,
+    "published": "",
+    "doi": "",
+    "openalex_id": "",
+    "semantic_id": "",
+    "arxiv_id": "",
+    "authors": [
+      {
+        "name": "Zihan Zhao",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Bo Chen",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Jingpiao Li",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Lu Chen",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Liyang Wen",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Pengyu Wang",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Zichen Zhu",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Danyang Zhang",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Yansi Li",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Zhongyang Dai",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Xin Chen",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Kai Yu",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      }
+    ],
+    "cited_by_count": null,
+    "count_source": "",
+    "venue": "",
+    "landing": [],
+    "pdf_links": [],
+    "sources": [
+      "https://x-lance.sjtu.edu.cn/~kaiyu/"
+    ],
+    "topic": "Multi-modal LLM and Interaction",
+    "citation_history": {},
+    "citation_percentile": null,
+    "fwci": null,
+    "work_type": "",
+    "metrics_retrieved_at": "",
+    "abstract": ""
+  },
+  {
+    "title": "Towards Multi-modal Conversational Agents on Mobile GUI",
+    "year": 2022,
+    "published": "",
+    "doi": "",
+    "openalex_id": "",
+    "semantic_id": "",
+    "arxiv_id": "",
+    "authors": [
+      {
+        "name": "Liangtai Sun",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Xingyu Chen",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Lu Chen",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Tianle Dai",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Zichen Zhu",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      },
+      {
+        "name": "Kai Yu",
+        "affiliations": [],
+        "orcid": "",
+        "openalex_id": "",
+        "semantic_id": ""
+      }
+    ],
+    "cited_by_count": null,
+    "count_source": "",
+    "venue": "",
+    "landing": [],
+    "pdf_links": [],
+    "sources": [
+      "https://x-lance.sjtu.edu.cn/~kaiyu/"
+    ],
+    "topic": "Multi-modal LLM and Interaction",
+    "citation_history": {},
+    "citation_percentile": null,
+    "fwci": null,
+    "work_type": "",
+    "metrics_retrieved_at": "",
+    "abstract": ""
+  }
+]

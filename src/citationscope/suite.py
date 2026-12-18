@@ -31,6 +31,12 @@ def main():
     args = parser.parse_args()
     folder = Path("outputs") / args.run
     if not args.summarize:
+        manifest = folder / "manifest.json"
+        if manifest.is_file():
+            scope = json.loads(manifest.read_bytes()).get("scope", {})
+            if (scope.get("ecosystem_impact") or {}).get("enabled"):
+                subprocess.run([sys.executable, "-X", "utf8", "-m", "citationscope.ecosystem_impact", args.run],
+                               check=False)
         for module in ["downstream","holdout","ablation"]:
             subprocess.run([sys.executable, "-X", "utf8", "-m", "citationscope." + module, args.run],check=True)
         from .paired import run as paired

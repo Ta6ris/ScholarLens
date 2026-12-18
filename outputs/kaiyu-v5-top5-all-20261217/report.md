@@ -6,7 +6,7 @@
 
 ## 摘要
 
-入选 5 篇代表作，冻结 428 条目标—后续论文关系。本轮尝试 400 条关系，取得 292 条对应的匹配版全文，定位 225 条正文或表格引用并核实 108 条分类。A 类覆盖 0 篇，B 类覆盖 5 篇，交叉 0 篇，合计 5 篇独立引用论文。
+入选 5 篇代表作，冻结 428 条目标—后续论文关系。本轮尝试 400 条关系，取得 292 条对应的匹配版全文，定位 225 条正文或表格引用并核实 110 条分类。A 类覆盖 0 篇，B 类覆盖 5 篇，交叉 0 篇，合计 5 篇独立引用论文。
 
 ## 代表作概览
 
@@ -33,7 +33,7 @@ experiment\_input
 - 方法采用 3 条。[E-1607cb20e490](#E-1607cb20e490)、[E-ade4e31960bb](#E-ade4e31960bb)、[E-bc9e2f3ad90c](#E-bc9e2f3ad90c)
 - 其他用途 · 基线比较 16 条。[E-0a783e239985](#E-0a783e239985)、[E-0fdbc36ad0ff](#E-0fdbc36ad0ff)、[E-1607cb20e490](#E-1607cb20e490)、[E-1feeeaf37c0d](#E-1feeeaf37c0d)、[E-2d827fad625b](#E-2d827fad625b)、[E-4378760c0683](#E-4378760c0683)、[E-6de8e1f69315](#E-6de8e1f69315)、[E-71f526e7546f](#E-71f526e7546f)、[E-871426ca467d](#E-871426ca467d)、[E-8b892f75cdb6](#E-8b892f75cdb6)、[E-9ee94bfe1f6e](#E-9ee94bfe1f6e)、[E-a581d1de0089](#E-a581d1de0089)、[E-b131fca0d7c0](#E-b131fca0d7c0)、[E-bdc9bf76c71a](#E-bdc9bf76c71a)、[E-d9a8818c016b](#E-d9a8818c016b)、[E-fc63d727dae2](#E-fc63d727dae2)
 - 其他用途 · 负面引用 1 条。[E-b131fca0d7c0](#E-b131fca0d7c0)
-- 其他用途 · 背景引用 19 条。[E-05abd61a5cb7](#E-05abd61a5cb7)、[E-1fe7c837f0d7](#E-1fe7c837f0d7)、[E-255f0cd5995a](#E-255f0cd5995a)、[E-2c03cc54aceb](#E-2c03cc54aceb)、[E-372f5f58347f](#E-372f5f58347f)、[E-40ca45cddaa4](#E-40ca45cddaa4)、[E-476ae3a19167](#E-476ae3a19167)、[E-4dec0e27a7b9](#E-4dec0e27a7b9)、[E-871164a2a7c9](#E-871164a2a7c9)、[E-934af4fff9c7](#E-934af4fff9c7)、[E-989dfd015a02](#E-989dfd015a02)、[E-9933730f4d40](#E-9933730f4d40)、[E-9f53e454892e](#E-9f53e454892e)、[E-a7d37ec6a2fa](#E-a7d37ec6a2fa)、[E-c61a61b3e6d1](#E-c61a61b3e6d1)、[E-d117ac8e1d8b](#E-d117ac8e1d8b)、[E-d9a8818c016b](#E-d9a8818c016b)、[E-e4d979c2ef90](#E-e4d979c2ef90)、[E-fcc83008318b](#E-fcc83008318b)
+- 其他用途 · 背景引用 21 条。[E-05abd61a5cb7](#E-05abd61a5cb7)、[E-1fe7c837f0d7](#E-1fe7c837f0d7)、[E-255f0cd5995a](#E-255f0cd5995a)、[E-2c03cc54aceb](#E-2c03cc54aceb)、[E-33917956631c](#E-33917956631c)、[E-372f5f58347f](#E-372f5f58347f)、[E-40ca45cddaa4](#E-40ca45cddaa4)、[E-476ae3a19167](#E-476ae3a19167)、[E-4dec0e27a7b9](#E-4dec0e27a7b9)、[E-871164a2a7c9](#E-871164a2a7c9)、[E-934af4fff9c7](#E-934af4fff9c7)、[E-989dfd015a02](#E-989dfd015a02)、[E-9933730f4d40](#E-9933730f4d40)、[E-9f53e454892e](#E-9f53e454892e)、[E-a7d37ec6a2fa](#E-a7d37ec6a2fa)、[E-bdc9bf76c71a](#E-bdc9bf76c71a)、[E-c61a61b3e6d1](#E-c61a61b3e6d1)、[E-d117ac8e1d8b](#E-d117ac8e1d8b)、[E-d9a8818c016b](#E-d9a8818c016b)、[E-e4d979c2ef90](#E-e4d979c2ef90)、[E-fcc83008318b](#E-fcc83008318b)
 - 其他用途 · 性能验证 2 条。[E-4981efc75ae2](#E-4981efc75ae2)、[E-8a806a8f70c3](#E-8a806a8f70c3)
 
 已定位 3 条来自综述的引用。[E-66f94974f753](#E-66f94974f753)、[E-871164a2a7c9](#E-871164a2a7c9)、[E-d117ac8e1d8b](#E-d117ac8e1d8b)
@@ -58,7 +58,7 @@ experiment\_input
 
 **学术传播与同行认可**
 
-- 其他用途 · 背景引用 12 条。[E-0b2102e2bc64](#E-0b2102e2bc64)、[E-2df5240c1259](#E-2df5240c1259)、[E-486d64110b09](#E-486d64110b09)、[E-4bd1b08ca703](#E-4bd1b08ca703)、[E-6ac11d5ae2de](#E-6ac11d5ae2de)、[E-9b5cb3558c0d](#E-9b5cb3558c0d)、[E-abd03337c049](#E-abd03337c049)、[E-ae96a2728d92](#E-ae96a2728d92)、[E-da67c1b72d47](#E-da67c1b72d47)、[E-e13eea1d12dc](#E-e13eea1d12dc)、[E-f2441fb79522](#E-f2441fb79522)、[E-f7c0040398bd](#E-f7c0040398bd)
+- 其他用途 · 背景引用 13 条。[E-0b2102e2bc64](#E-0b2102e2bc64)、[E-2df5240c1259](#E-2df5240c1259)、[E-486d64110b09](#E-486d64110b09)、[E-4bd1b08ca703](#E-4bd1b08ca703)、[E-6ac11d5ae2de](#E-6ac11d5ae2de)、[E-9b5cb3558c0d](#E-9b5cb3558c0d)、[E-9e39574d889a](#E-9e39574d889a)、[E-abd03337c049](#E-abd03337c049)、[E-ae96a2728d92](#E-ae96a2728d92)、[E-da67c1b72d47](#E-da67c1b72d47)、[E-e13eea1d12dc](#E-e13eea1d12dc)、[E-f2441fb79522](#E-f2441fb79522)、[E-f7c0040398bd](#E-f7c0040398bd)
 
 已定位 4 条来自综述的引用。[E-7001558f969b](#E-7001558f969b)、[E-701944ccd0d7](#E-701944ccd0d7)、[E-abd03337c049](#E-abd03337c049)、[E-f2441fb79522](#E-f2441fb79522)
 
@@ -248,11 +248,11 @@ VERIFIED · PDF 第 3 页 · A. Semantic-Aware Speech Language Model · 锚点 `
 
 ## 过滤与未知情况
 
-已核验的非正向分类（同一关系可有多项）包括 背景引用 78 条、负面引用 6 条、基线比较 29 条、数据集复用 0 条、性能验证 2 条。
+已核验的非正向分类（同一关系可有多项）包括 背景引用 81 条、负面引用 6 条、基线比较 29 条、数据集复用 0 条、性能验证 2 条。
 
-有 57 条关系的已定位片段均归入非正向类别。其他已分类关系仍可能包含用途未定的片段，按原文片段分别记录。
+有 60 条关系的已定位片段均归入非正向类别。其他已分类关系仍可能包含用途未定的片段，按原文片段分别记录。
 
-已取得全文但用途或归属尚需复核 184 条，未取得可查全文 108 条。重要身份线索待核实 0 条。 [待复核清单](review_queue.csv)
+已取得全文但用途或归属尚需复核 182 条，未取得可查全文 108 条。重要身份线索待核实 0 条。 [待复核清单](review_queue.csv)
 
 共登记 3256 条论文作者记录，核验 129 条身份，确认 4 条公开头衔或任职记录。候选中核验的重要学者 0 人、团队 0 个。 [人物档案](important_people.json) · [团队档案](important_teams.json) · [作者核验表](identity_evidence.csv)
 
@@ -287,7 +287,7 @@ The citing document has no available PDF sections, pages, or HTML options; only 
 ### E-02c3ff281832 · A Comparative Survey on Large Language Models for Biological Data
 
 目标论文 Developing ChemDFM as a large language foundation model for chemistry。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+The citing paper's single mention of ChemDFM (S-204f4e752d46) is a neutral background description in a survey of textual scientific LLMs. It reports training data size and instruction count consistent with the target's contribution. No evaluation, comparison, adaptation, retraining, or reuse is present. The sentence cites reference \[94\] (the target) but makes no evaluative, comparative, or methodological claims. Further searches for additional mentions in other sections yielded no new evidence;
 
 参考条目第 52 页，匹配方式为 `arxiv_id`。
 
@@ -482,7 +482,7 @@ The target reference was not found in the citing paper after searching for 'Hidd
 ### E-1081ebf108f7 · SpeechJudge: Towards Human-Level Judgment for Speech Naturalness
 
 目标论文 F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+Evidence in the introduction, data construction, Section 4, and Appendix B.1 shows F5-TTS is used as a data synthesis model and is part of the benchmark discussion and prompt examples. No evidence of retraining or method extension. Remaining ambiguity on whether F5-TTS appears in actual benchmark results (Section D) requires further section reading, but current evidence is sufficient for the main reuse and comparison behavior.
 
 参考条目第 12 页，匹配方式为 `title_author`。
 
@@ -495,7 +495,7 @@ The target reference was not found in the citing paper after searching for 'Hidd
 ### E-10f0a5452f68 · Interleaved Speech-Text Language Models for Simple Streaming Text-to-Speech Synthesis
 
 目标论文 F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+The citation in the Introduction places F5-TTS among existing offline zero-shot TTS systems. The current paper uses it as background to motivate streaming TTS. No further research behavior (evaluation, comparison, reuse, retraining) is described for the target in the cited context.
 
 参考条目第 9 页，匹配方式为 `arxiv_id`。
 
@@ -542,7 +542,7 @@ The HTML version of AudioGen-Omni is available but F5-TTS is not mentioned in th
 ### E-143bee26ce2b · User Simulation for Evaluating Information Access Systems
 
 目标论文 The Hidden Information State model: A practical framework for POMDP-based spoken dialogue management。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+Unresolved questions in the full citing document but remaining limited value. Reviews focused on user simulation sections do not mention the Hidden Information State model or POMDP-based dialogue management; the single identified reference to the target authors is to Schatzmann and Young (2009) on agenda-based simulation, not the target work. Further citation searches could confirm absence but yield limited value given the document's scope.
 
 参考条目第 226 页，匹配方式为 `doi`。
 
@@ -769,7 +769,7 @@ No bound passage found for target LGESQL; the citing survey likely only mentions
 ### E-1c574432bbb1 · CapSpeech: Enabling Downstream Applications in Style-Captioned Text-to-Speech
 
 目标论文 F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+Initial evidence from the Baselines and Implementation Details sections confirms explicit acknowledgment and technical adoption of F5-TTS, but comparative results are not yet located. Further investigation of the Results and Analysis section is required to determine the nature and outcome of CapSpeech's comparison against F5-TTS.
 
 参考条目第 10 页，匹配方式为 `arxiv_id`。
 
@@ -782,7 +782,7 @@ No bound passage found for target LGESQL; the citing survey likely only mentions
 ### E-1cb47a105982 · C3: Zero-shot Text-to-SQL with ChatGPT
 
 目标论文 LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+Confirmed that LGESQL is explicitly mentioned in Related Work as an example of GNN-based schema-encoding methods with a brief description, but no evidence found of active use, evaluation, or baseline comparison in experiments. Searches for 'LGESQL' and section 5.1 yielded no experimental references; the paper focuses on ChatGPT and does not include LGESQL in comparisons. Further searches would likely not change this conclusion.
 
 参考条目第 10 页，匹配方式为 `short_title_author_year`。
 
@@ -795,7 +795,7 @@ No bound passage found for target LGESQL; the citing survey likely only mentions
 ### E-1e358805c2bf · Ovi: Twin Backbone Cross-Modal Fusion for Audio-Video Generation
 
 目标论文 F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+Comparison evidence confirms the citing paper evaluated F5-TTS as a TTS baseline, but no adverse evaluation, method adoption, or code reuse was found. Further searching showed no other mentions, so additional research has limited value.
 
 参考条目第 10 页，匹配方式为 `arxiv_id`。
 
@@ -869,7 +869,7 @@ Explicit statement of protocol reuse and comparison setup. The text states Pocke
 ### E-2031fe9bd4b6 · AudioGenie: A Training-Free Multi-Agent Framework for Diverse Multimodality-to-Multiaudio Generation
 
 目标论文 F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+Unable to confirm whether F5-TTS was actually retrained or only cited as a comparison baseline. The available evidence is a table row with the citation marker only. Further searches in sections 4.4 and 4.5 did not yield additional verbatim context. Given the constraint of remaining attempts, further exploration has limited value.
 
 参考条目第 9 页，匹配方式为 `arxiv_id`。
 
@@ -951,7 +951,7 @@ The single citation appears in Section 2.3 as background literature; no experime
 ### E-26c2845a955f · SE-HCL: Schema Enhanced Hybrid Curriculum Learning for Multi-Turn Text-to-SQL
 
 目标论文 LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+Two relevant citations found. Evidence S-0b25c5cd4799 supports a background mention grouping LGESQL with other works; evidence S-fa62c87de0cc positively evaluates LGESQL's line graph neural network approach. However, no evidence of method adoption, extension, or experimental use was found in the cited sections. Remaining sections (INTRODUCTION, METHODS, EXPERIMENTS) could contain additional citations; a search across these sections may reveal further uses.
 
 参考条目第 10 页，匹配方式为 `title_author`。
 
@@ -1028,7 +1028,7 @@ The sentence lists \[8, 17, 42\] together in a broad statement about non-autoreg
 ### E-2cea38db575f · A survey on deep learning approaches for text-to-SQL
 
 目标论文 LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+The available context only confirms that \[12\] is cited for the graph pruning auxiliary task in the Neural training section. No evidence directly links citation \[12\] to LGESQL or establishes a research behavior from the current paper toward the LGESQL work. Further searching may not resolve the binding without access to the bibliography, and remaining tool attempts are limited.
 
 参考条目第 29 页，匹配方式为 `short_title_author_year`。
 
@@ -1120,14 +1120,14 @@ No PDF or bound passages are available; only the alternate tool is offered, and 
 
 ### E-33917956631c · DiTAR: Diffusion Transformer Autoregressive Modeling for Speech Generation
 
-目标论文 F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+目标论文 F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching。VERIFIED · 背景引用。 分类来源 llm。
+The cited passage groups Chen et al. 2024c (F5-TTS) with other diffusion TTS works that employ non-causal attention transformers, matching the target paper's architecture description.
 
 参考条目第 10 页，匹配方式为 `arxiv_id`。
 
 > Diffusion based on the non-causal attention transformer is the primary method employed(Chen et al., 2024c; Eskimez et al., 2024; Gao et al., 2023; Le et al., 2024).
 
-待核查片段位于 PDF 第 2 页，2. Related Works。 [公开 PDF](https://raw.githubusercontent.com/mlresearch/v267/main/assets/jia25a/jia25a.pdf)
+背景引用，PDF 第 2 页，2. Related Works，片段 `S-75e2f4649520`。 [公开 PDF](https://raw.githubusercontent.com/mlresearch/v267/main/assets/jia25a/jia25a.pdf)
 
 <a id="E-33d6c4f79c34"></a>
 
@@ -1200,7 +1200,7 @@ The current document has no PDF or HTML sources available (diagnostics: empty/sc
 ### E-3d02208e536c · Rethinking Molecular Text Representations for LLMs: An Empirical Study
 
 目标论文 Developing ChemDFM as a large language foundation model for chemistry。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+The only captured evidence describes performance of both reasoning and non-reasoning variants of ChemDFM, but does not explicitly state that the current authors retrained the model. The prior submission lacked adjacent training evidence. Searching may clarify whether the paper reports retraining or simply uses a public checkpoint, but only 7 steps remain and the current evidence is insufficient to confirm retraining.
 
 参考条目第 13 页，匹配方式为 `arxiv_id`。
 
@@ -1213,7 +1213,7 @@ The current document has no PDF or HTML sources available (diagnostics: empty/sc
 ### E-3dd00f7ba352 · FlowSE: Efficient and High-Quality Speech Enhancement via Flow Matching
 
 目标论文 F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+Verified two citations of F5-TTS in the citing paper: a grouped background mention in Section 1 and a specific methodological description in Section 2.2. The grouped citation attribution remains uncertain, and no evidence of the citing authors adopting, extending, evaluating, or retraining F5-TTS was found. Given the scope of the citing paper (speech enhancement) and limited remaining steps, further search is unlikely to yield additional behavioral claims.
 
 参考条目第 5 页，匹配方式为 `arxiv_id`。
 
@@ -1493,7 +1493,7 @@ No accessible PDF, HTML, or reference list is available for the citing paper SPS
 ### E-4c80d48b1c22 · Celeb-DF++: A Large-scale Challenging Video DeepFake Benchmark for Generalizable Forensics
 
 目标论文 F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+The only citation of the target F5-TTS is reference \[56\] in a general sentence about audio-based forgeries; the full context shows no evaluation, use, or methodological discussion of F5-TTS. The paper does not evaluate or use F5-TTS beyond the brief mention. Since the target is not a video deepfake method, no deeper analysis is warranted. Further work has little value.
 
 参考条目第 11 页，匹配方式为 `arxiv_id`。
 
@@ -1519,7 +1519,7 @@ The table in Section B clearly lists ChemDFM-8B and ChemDFM-13B with official Hu
 ### E-4de7e315f0eb · Evaluating Cross-Domain Text-to-SQL Models and Benchmarks
 
 目标论文 LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+The only located citation of the target is a background grouping; no further sections show deeper interaction, and the search limit was reached without finding evaluation, adoption, or retraining evidence.
 
 参考条目第 10 页，匹配方式为 `arxiv_id`。
 
@@ -1620,7 +1620,7 @@ The cited sentences in the introduction describe the example and the beam search
 ### E-533e21e5a6ce · SafeSpeech: Robust and Universal Voice Protection Against Malicious Speech Synthesis
 
 目标论文 F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+The current paper uses F5-TTS as a test model for its defense evaluation in zero-shot voice cloning. Specific SIM values are provided, confirming F5-TTS was actually used at inference time. Further investigation is unnecessary.
 
 参考条目第 17 页，匹配方式为 `title_author`。
 
@@ -1714,7 +1714,7 @@ No PDF or bound passages are available; the available tools are restricted to 's
 ### E-571c740a5c2c · SciCUEval: A Comprehensive Dataset for Evaluating Scientific Context Understanding in Large Language Models
 
 目标论文 Developing ChemDFM as a large language foundation model for chemistry。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+Found one piece of evidence: ChemDFM is listed in a table as a model with weights. This indicates the target is referenced, but no detailed discussion of its role or performance was identified. Further search in other sections may clarify whether it is used in benchmark comparisons or as a baseline.
 
 参考条目第 11 页，匹配方式为 `arxiv_id`。
 
@@ -1741,7 +1741,7 @@ No extractable text, references, or bound passages are available in the current 
 ### E-5a20841fd6aa · Sequential Matching Network: A New Architecture for Multi-turn Response Selection in Retrieval-Based Chatbots
 
 目标论文 The Hidden Information State model: A practical framework for POMDP-based spoken dialogue management。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+The only citation to the target appears as a general background mention in the introduction. The current paper does not adopt, extend, evaluate, or reuse the target's method, model, data, or code. Further investigation of other sections is unlikely to change the finding, as the remaining sections focus on the SMN model and experiments with no reference to the target.
 
 参考条目第 10 页，匹配方式为 `title_author`。
 
@@ -1907,7 +1907,7 @@ The citing paper has no PDF and no bound passages, references, pages, or HTML op
 ### E-66f94974f753 · Audio-Language Models for Audio-Centric Tasks: A Systematic Survey
 
 目标论文 F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+Only a table entry showing 'F5-TTS \[79\]' under Task-specific Fine-tuning was found. The surrounding text needed to assess accurate representation of F5-TTS's specific contribution is not available in the bound evidence. Further investigation of the surrounding text is required, but the current search capabilities did not yield additional context. Therefore, the accuracy of the citation's representation cannot be verified from available evidence.
 
 参考条目第 18 页，匹配方式为 `arxiv_id`。
 
@@ -1920,7 +1920,7 @@ The citing paper has no PDF and no bound passages, references, pages, or HTML op
 ### E-66f96f9c5f8c · Large-Scale Multi-Domain Belief Tracking with Knowledge Sharing
 
 目标论文 The Hidden Information State model: A practical framework for POMDP-based spoken dialogue management。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+The two citations to Young et al. (2010) are general background references to POMDP-based belief tracking and robustness to noisy environments. The paper does not mention the Hidden Information State model specifically, nor does it adopt, extend, evaluate, or compare against its methods. Both citations are correctly classified as BACKGROUND\_MENTION with neutral sentiment and discussion role. Further investigation is unnecessary.
 
 参考条目第 6 页，匹配方式为 `title_author`。
 
@@ -1956,7 +1956,7 @@ No PDF content is available for the citing paper, and no HTML versions were foun
 ### E-698be48ac6ba · Qwen-Audio-3.0-TTS: Freely Controllable and Highly Robust Speech Synthesis with Multi-Stage Training Paradigm
 
 目标论文 F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+Verified two distinct uses of F5-TTS: a background mention in the introduction and a benchmark comparison in objective evaluations. No evidence found for method adoption, extension, positive/negative evaluation, dataset reuse, retraining, or code reuse within available sections. Further search of sections 3.1, 3.3, and 4 could refine comparison details but remaining budget is limited; current evidence sufficiently supports the two claims.
 
 参考条目第 17 页，匹配方式为 `arxiv_id`。
 
@@ -2057,7 +2057,7 @@ The table on page 10 reports F5-TTS alongside other TTS systems with specific me
 ### E-6ead0d6528a2 · dots.tts Technical Report
 
 目标论文 F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+The target F5-TTS is referenced in the citing paper in background/introduction, as a baseline in experiments, and as a named reference for a specific data file. Sufficient context observations confirm non-retraining comparison and indirect positive/negative evaluation via metrics.
 
 参考条目第 19 页，匹配方式为 `title_author`。
 
@@ -2084,7 +2084,7 @@ The current document has no PDF, no bound passages, and no usable sections or pa
 ### E-7001558f969b · A Systematic Review of Chatbots: Classification, Development, and Their Impact on Tourism
 
 目标论文 The Hidden Information State model: A practical framework for POMDP-based spoken dialogue management。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+The target work is mentioned in the citing paper via citation \[48\] in section V. DISCUSSION with the text 'This category covers a wide range of domains, for instance, goal/task dialogues \[47\], \[48\].' The only available evidence is this single background/classification mention. Attempting to read additional sections or search for more context did not yield new information, and the exact reference bindings for \[48\] remain unknown. Further exploration has limited value given the minimal role this c
 
 参考条目第 12 页，匹配方式为 `title_author`。
 
@@ -2097,7 +2097,7 @@ The current document has no PDF, no bound passages, and no usable sections or pa
 ### E-701944ccd0d7 · Recent Neural Methods on Slot Filling and Intent Classification for Task-Oriented Dialogue Systems: A Survey
 
 目标论文 The Hidden Information State model: A practical framework for POMDP-based spoken dialogue management。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+The survey cites the target likely as a generic background reference for dialogue pipeline architecture (Young et al., 2010), but explicit identification of the HIS model or any discussion of its POMDP-based dialogue management, inference methods, or practical framework aspects is absent. Searches for 'Hidden Information State' returned no hits, and the only potentially relevant passage is the ambiguous pipeline citation in Section 2.1. The survey's scope (SF/IC) does not require deep treatment
 
 参考条目第 16 页，匹配方式为 `title_author`。
 
@@ -2110,7 +2110,7 @@ The current document has no PDF, no bound passages, and no usable sections or pa
 ### E-7099bade4e9a · CHASE-SQL: Multi-Path Reasoning and Preference Optimized Candidate Selection in Text-to-SQL
 
 目标论文 LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+The citing paper only mentions LGESQL via a citation to Cao et al. (2021) in the related works section as one of several early GNN-based text-to-SQL methods. There is no evidence of experiments, baseline comparison, reuse, or evaluation involving LGESQL elsewhere in the paper. The citation is a background mention only.
 
 参考条目第 11 页，匹配方式为 `arxiv_id`。
 
@@ -2317,7 +2317,7 @@ The cited sentence in the Related Work section provides a neutral, descriptive a
 ### E-80817a00d979 · BERT-DST: Scalable End-to-End Dialogue State Tracking with Bidirectional Encoder Representations from Transformer
 
 目标论文 The Hidden Information State model: A practical framework for POMDP-based spoken dialogue management。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+Only one reference to the target was found, a general background mention with no methodological adoption, extension, or evaluation. Further inspection of sections like 5. Results and Discussion or 6. Conclusions might reveal additional engagement, but the remaining budget is limited and the current evidence suggests little direct interaction.
 
 参考条目第 5 页，匹配方式为 `title_author`。
 
@@ -2330,7 +2330,7 @@ The cited sentence in the Related Work section provides a neutral, descriptive a
 ### E-8165ce50c3d4 · Dynamic Multistep Reasoning based on Video Scene Graph for Video Question Answering
 
 目标论文 LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+A duplicate search for 'LGESQL' returned no hits, and the Related Work section and available text show no mention of LGESQL or text-to-SQL. The citing paper focuses on video QA and graph-based methods, so the target LGESQL is not used or evaluated. Further inspection of unrelated sections is unlikely to resolve the remaining questions; the target is absent from the cited and accessible content, making further work of little value.
 
 参考条目第 9 页，匹配方式为 `arxiv_id`。
 
@@ -2343,7 +2343,7 @@ The cited sentence in the Related Work section provides a neutral, descriptive a
 ### E-818ee75a340e · Hierarchical Recurrent Attention Network for Response Generation
 
 目标论文 The Hidden Information State model: A practical framework for POMDP-based spoken dialogue management。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+Only one background mention on page 1 was located; the Related Work section and other pages may contain additional behavior but are not yet inspected. Further reading could confirm other claims, but the single observation supports a background mention only.
 
 参考条目第 8 页，匹配方式为 `title_author`。
 
@@ -2517,7 +2517,7 @@ No PDF text is available and the only available tool is 'alternate', which requi
 ### E-88dc30da5dc8 · A Neural Network Approach to Context-Sensitive Generation of Conversational Responses
 
 目标论文 The Hidden Information State model: A practical framework for POMDP-based spoken dialogue management。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+The citation in S-9ee56dbf276c is ambiguous regarding target binding; the broader context confirms a background mention, but the target's specific model is not discussed or evaluated. Further work is limited by the available evidence.
 
 参考条目第 10 页，匹配方式为 `title_author`。
 
@@ -2705,7 +2705,7 @@ The sentence groups LGESQL (Cao et al., 2021) with other state-of-the-art models
 ### E-948a68f75797 · Towards Generalizable and Robust Text-to-SQL Parsing
 
 目标论文 LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+Found two mentions of LGESQL (Cao et al., 2021): (1) in the Introduction as an example of graph-based encoders for text-to-SQL (background mention), and (2) in the TKK framework's experimental results table reporting 'LGESQL + ELECTRA 75.1' with a dash indicating no improvement score. The table entry appears to be a comparative baseline rather than a retrained model, but there is insufficient context to determine whether the authors reran the model. The citing paper's approach appears to be a di
 
 参考条目第 9 页，匹配方式为 `title_author`。
 
@@ -2905,14 +2905,18 @@ Exhausted all available search and reading tools: search for 'ChemDFM' returned 
 
 ### E-9e39574d889a · Towards Universal Dialogue State Tracking
 
-目标论文 The Hidden Information State model: A practical framework for POMDP-based spoken dialogue management。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+目标论文 The Hidden Information State model: A practical framework for POMDP-based spoken dialogue management。VERIFIED · 背景引用。 分类来源 llm。
+The citation appears in a general statement defining terminology without any evaluation or adoption of the target framework's methodology. The cited sentence lists Young et al., 2010 and 2013 alongside other generative statistical models, indicating only a broad classification rather than direct engagement with the target framework.
 
 参考条目第 7 页，匹配方式为 `title_author`。
 
 > The control module is also referred to as dialogue management (Young et al., 2010; Yu et al., 2014).
 
-待核查片段位于 PDF 第 1 页，1 Introduction。 [公开 PDF](https://aclanthology.org/D18-1299.pdf)
+背景引用，PDF 第 1 页，1 Introduction，片段 `S-24268e79db1d`。 [公开 PDF](https://aclanthology.org/D18-1299.pdf)
+
+> ng and Lemon, 2013; Sun et al., 2014a; Yu et al., 2015, 2016; Sun et al., 2016b), generative statistical models (Thomson and Young, 2010; Young et al., 2010, 2013), and discriminative statistical models (Lee and Eskenazi, 2013; Lee, 2013; Sun et al., 2014b; Xie et al., 2015; Sun et al., 2016a; Xie e
+
+背景引用，PDF 第 1 页，1 Introduction，片段 `S-848c8dbae427`。 [公开 PDF](https://aclanthology.org/D18-1299.pdf)
 
 <a id="E-9ee94bfe1f6e"></a>
 
@@ -2932,7 +2936,7 @@ The table in section 2 W REAL lists F5-TTS with MOS and other scores, indicating
 ### E-9f333361abf9 · Zero-shot Voice Conversion with Diffusion Transformers
 
 目标论文 F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+Insufficient evidence found. Only one citation \[25\] to the target F5-TTS was identified, in a brief background sentence noting that in-context learning improves speaker similarity in zero-shot TTS models but is seldom used in VC. No evidence of the citing paper adopting, extending, positively evaluating, comparing, retraining, or reusing F5-TTS in experiments or methodology. Search and section inspection across available pages yielded no further mentions. Reached remaining-tool limit with no add
 
 参考条目第 13 页，匹配方式为 `arxiv_id`。
 
@@ -2962,7 +2966,7 @@ The sentence 'While vocoders are an important component of many speech generativ
 ### E-a1e870d2a540 · Harmony: Harmonizing Audio and Video Generation through Cross-Task Synergy
 
 目标论文 F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+The citation of F5-TTS is confirmed as a component reuse and positive evaluation, with exact proof from the paper's method section.
 
 参考条目第 9 页，匹配方式为 `arxiv_id`。
 
@@ -3389,7 +3393,7 @@ The citing sentence explicitly cites LGESQL in a background overview of pre-LLM 
 ### E-ba878df96616 · InstructTTSEval: Benchmarking Complex Natural-Language Instruction Following in Text-to-Speech Systems
 
 目标论文 F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+The only located citation of F5-TTS is the background mention in the introduction, and the evaluation section explicitly lists the compared systems without including F5-TTS. No further use or evaluation was found.
 
 参考条目第 9 页，匹配方式为 `arxiv_id`。
 
@@ -3402,7 +3406,7 @@ The citing sentence explicitly cites LGESQL in a background overview of pre-LLM 
 ### E-bae106b9c9d5 · Chem3DLLM: 3D Multimodal Large Language Models for Chemistry
 
 目标论文 Developing ChemDFM as a large language foundation model for chemistry。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+The search for 'ChemDFM' returned no hits, and the only citation (Zhao et al. 2025) appears in a general background sentence in the Abstract. The paper likely does not explicitly discuss or evaluate ChemDFM as a target work. Further inspection of the introduction and related work sections could potentially reveal more engagement, but given the single abstract citation and no other mentions, additional searching is unlikely to yield substantive claims.
 
 参考条目第 9 页，匹配方式为 `title_author`。
 
@@ -3454,14 +3458,18 @@ The sentence lists LGESQL with other works as introducing novel encoder architec
 
 ### E-bdc9bf76c71a · Qwen3-TTS Technical Report
 
-目标论文 F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching。VERIFIED · 基线比较。 分类来源 llm。
-The table lists F5-TTS (Chen et al., 2024) with Sim-O and Sim-R scores, directly comparing its performance with the current model.
+目标论文 F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching。VERIFIED · 基线比较、背景引用。 分类来源 llm。
+The table lists F5-TTS (Chen et al., 2024) with Sim-O and Sim-R scores, directly comparing its performance with the current model. The citation appears in a general list of prior works supporting the claim that modern TTS models deliver exceptional capability; no specific assessment of F5-TTS is given.
 
 参考条目第 12 页，匹配方式为 `arxiv_id`。
 
 > F5-TTS (Chen et al., 2024) 1.56 | 1.83
 
 基线比较，PDF 第 8 页，Table 5: Zero-shot speech generation on the Seed-TTS test set. Performance is measured by Word Error Rate (WER, ↓), where lower is better. The best results are highlighted in bold.，片段 `S-07f1acab4e8d`。 [公开 PDF](https://arxiv.org/pdf/2601.15621)
+
+> seconds of reference audio (Wang et al., 2023; Shen et al., 2023; Ju et al., 2024; Yang et al., 2023; Eskimez et al., 2024; Chen et al., 2024; Du et al., 2024a; Wang et al., 2025; 2024; Ye et al., 2025b).
+
+背景引用，PDF 第 1 页，1 Introduction，片段 `S-5b0a2f956f5d`。 [公开 PDF](https://arxiv.org/pdf/2601.15621)
 
 <a id="E-be73f15ac7b5"></a>
 
@@ -3665,7 +3673,7 @@ No bound anchor passages were found for the citation to LGESQL in the current do
 ### E-c7ca379fb42a · X-MAS: Towards Building Multi-Agent Systems with Heterogeneous LLMs
 
 目标论文 Developing ChemDFM as a large language foundation model for chemistry。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+The citing paper lists ChemDFM among domain-specific science chatbots via citations \[44,45\] but provides no detailed evaluation, comparison, or performance outcomes. The context mentions the group of science chatbots evaluated in X-MAS-Bench, but does not name ChemDFM explicitly or describe any adoption, extension, or direct assessment. Further search is unlikely to yield more specific information, as the citation is a grouped reference and the paper's experiments do not break down individual ch
 
 参考条目第 12 页，匹配方式为 `title_author`。
 
@@ -3757,7 +3765,7 @@ The survey uses LGESQL as a background mention and benchmark comparison in the t
 ### E-ce6e83b7552d · Word-Based Dialog State Tracking with Recurrent Neural Networks
 
 目标论文 The Hidden Information State model: A practical framework for POMDP-based spoken dialogue management。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+The only located citation (S-62dee254adaf) is a joint background reference to Young et al. 2009 in a general POMDP discussion. No evidence of deeper engagement (method adoption, evaluation, retraining, etc.) was found in the available pages; further searches may be limited by remaining steps but a full-text search for the target's title or model name (e.g., 'Hidden Information State') could yield additional mentions.
 
 参考条目第 8 页，匹配方式为 `title_author`。
 
@@ -3790,7 +3798,7 @@ No usable document content is available for the citing paper 'The Dialog State T
 ### E-d01429fa7837 · Syncspeech: Efficient and Low-Latency Text-to-Speech Based on Temporal Masked Transformer
 
 目标论文 F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+F5-TTS \[13\] appears only as a background citation in the introduction, grouped with other NAR TTS methods. Searches for experimental mentions or interactions beyond the introduction returned no results. However, remaining sections (e.g., experiments, analysis) have not been fully inspected, and the abstract and conclusion were not checked. Further reading could still reveal a comparison or baseline use, but current evidence points to a background mention only.
 
 参考条目第 5 页，匹配方式为 `arxiv_id`。
 
@@ -3803,7 +3811,7 @@ No usable document content is available for the citing paper 'The Dialog State T
 ### E-d0389e049afd · Parameterizing Context: Unleashing the Power of Parameter-Efficient Fine-Tuning and In-Context Tuning for Continual Table Semantic Parsing
 
 目标论文 LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+The citing paper mentions LGESQL as a compared method in Section 5.1.2 with a bracketed citation, confirming a benchmark comparison and baseline usage. However, no experimental results for LGESQL were identified in the available sections, leaving whether the method was retrained or cited from prior results unclear. Given the 8 remaining steps and limited sections inspected, further targeted search of experimental setup tables may still help, but core behavior is sufficiently established.
 
 参考条目第 13 页，匹配方式为 `title_author`。
 
@@ -3816,7 +3824,7 @@ No usable document content is available for the citing paper 'The Dialog State T
 ### E-d0ddd3bc4e5f · Hierarchical Neural Data Synthesis for Semantic Parsing
 
 目标论文 LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+The benchmark comparison claim is fully verified by direct evidence: the main results table lists LGESQL (Cao et al., 2021) with explicit EM scores, and the text acknowledges the small gap to this baseline. Retraining and other behaviors are not supported by available evidence, so the investigation is complete.
 
 参考条目第 8 页，匹配方式为 `short_title_author_year`。
 
@@ -3942,7 +3950,7 @@ No PDF is available for the citing paper SpeakerVid-5M, and the accessible HTML 
 ### E-d80a0f4f9d65 · PRESTO: Progressive Pretraining Enhances Synthetic Chemistry Outcomes
 
 目标论文 Developing ChemDFM as a large language foundation model for chemistry。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+Remaining steps are limited; available evidence clearly shows ChemDFM is used as a comparison baseline with results sourced from the target paper. Further investigation is constrained by the remaining attempt count but existing observations are sufficient for the claim.
 
 参考条目第 9 页，匹配方式为 `arxiv_id`。
 
@@ -4260,7 +4268,7 @@ Anchor citation to LGESQL not found; no bound passages or evidence located. Furt
 ### E-e90ecaa33b55 · CHESS: Contextual Harnessing for Efficient SQL Synthesis
 
 目标论文 LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+The only located evidence is a brief related-work mention; no support for adoption, extension, evaluation, or comparison. These limited findings indicate that further search has little value.
 
 参考条目第 11 页，匹配方式为 `arxiv_id`。
 
@@ -4273,7 +4281,7 @@ Anchor citation to LGESQL not found; no bound passages or evidence located. Furt
 ### E-eb05aba79b15 · ChemATP: A Training-Free Chemical Reasoning Framework for Large Language Models
 
 目标论文 Developing ChemDFM as a large language foundation model for chemistry。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+The only located evidence is a background mention in Related Work. No adoption, extension, evaluation, dataset reuse, or baseline retraining could be verified.
 
 参考条目第 9 页，匹配方式为 `arxiv_id`。
 
@@ -4286,7 +4294,7 @@ Anchor citation to LGESQL not found; no bound passages or evidence located. Furt
 ### E-ecd36b952b82 · TripPy: A Triple Copy Strategy for Value Independent Neural Dialog State Tracking
 
 目标论文 The Hidden Information State model: A practical framework for POMDP-based spoken dialogue management。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+The only located citation is a background mention. No other evidence of the target was found in the Abstract, Introduction, Related Work, or other cited sections. Further searches may clarify exact target attribution but remaining budget is limited and additional value is low.
 
 参考条目第 10 页，匹配方式为 `title_author`。
 
@@ -4668,7 +4676,7 @@ The evidence states the mechanism in a purely descriptive manner, without evalua
 ### E-fcca78c7501a · A Comprehensive Survey of Scientific Large Language Models and Their Applications in Scientific Discovery
 
 目标论文 Developing ChemDFM as a large language foundation model for chemistry。NEEDS_REVIEW · 无法判断。 分类来源 llm。
-完成性复审未完成
+Evidence shows the citing survey only mentions ChemDFM as an example without describing adoption, evaluation, comparison, or other research behavior. Inspecting surrounding sections may reveal category context but no further action is needed given the evidence is explicit.
 
 参考条目第 27 页，匹配方式为 `arxiv_id`。
 
@@ -4692,9 +4700,9 @@ The document has no PDF, no parsed sections, no bound passages, and no usable HT
 
 ## 调研覆盖与样本限制
 
-- 全文获取率（尝试关系） 73.0%，定位率（已取得全文） 77.1%，分类完成率（已定位） 48.0%。台账按目标—后续论文关系统计，候选名额填充率基于本轮样本配额。
-- 匹配参考条目后未找到引用 34 条，定位成功但用途未定 117 条，参考条目尚未确认 33 条。
-- 正文未获取 108 条，需人工复核 184 条，抽样后尚未尝试 28 条。 [覆盖统计](coverage.json)
+- 全文获取率（尝试关系） 73.0%，定位率（已取得全文） 77.1%，分类完成率（已定位） 48.9%。台账按目标—后续论文关系统计，候选名额填充率基于本轮样本配额。
+- 匹配参考条目后未找到引用 34 条，定位成功但用途未定 115 条，参考条目尚未确认 33 条。
+- 正文未获取 108 条，需人工复核 182 条，抽样后尚未尝试 28 条。 [覆盖统计](coverage.json)
 - 每篇候选最多 100 条，以被引数、开放入口或方向相关性和固定随机种子 42 抽样。全文尝试跨代表作轮转安排，优先检查已知开放版本。数据库索引、同年发表或预印本版本差异会影响覆盖。
 - PDF 多栏、断行、同一作者同年发表、组引及缩略题名都可能造成漏定位或错误归属。缺页或未定位记录保留未知状态。规则判定偏向识别明确句式，可能漏掉跨句、委婉评价与同段多个作用。 [人工复核清单](review_queue.csv)
 - 同一后续论文的多处正文证据按关系聚合，各标签可重叠。署名重合或同名未消解的条目应谨慎用于同行认可结论。

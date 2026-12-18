@@ -124,10 +124,46 @@ def unused_paths(index, state, action):
     return [arg for arg in options if fingerprint(action, arg, index.digest, state.subject) not in state.attempts]
 
 
+def completion_result(reply):
+    if not isinstance(reply, dict):
+        return None
+    wrapped = ("completeness_review", "completeness_evaluation", "completeness_analysis", "completeness", "completeness_eval",
+               "completeness_report", "overall_assessment", "omissions", "completeness_check")
+    candidates = [reply] + [reply[key] for key in wrapped if isinstance(reply.get(key), dict)]
+    results = []
+    for body in candidates:
+        verdict = body.get("verdict", body.get("completeness_verdict", body.get("recommendation")))
+        if not isinstance(verdict, str) or verdict.strip().upper() not in {"ACCEPT", "REJECT", "INVESTIGATE"}:
+            continue
+        normalized_body = {**body, "verdict": verdict.strip().upper()}
+        if any(key in body and not isinstance(body[key], list) for key in (
+                "potential_missing_claims", "unresolved_questions", "evidence_conflicts")):
+            return None
+        results.append(normalized_body)
+    if not results or len({body["verdict"] for body in results}) != 1:
+        return None
+    selected = results[0].copy()
+    for body in results[1:]:
+        for key in ("potential_missing_claims", "unresolved_questions", "evidence_conflicts"):
+            if body.get(key) and selected.get(key) and body[key] != selected[key]:
+                return None
+            if body.get(key):
+                selected[key] = body[key]
+    return selected
+
+
 def completion(model, edge, state, index, reason, multi):
     if multi:
-        check = review(model, edge, list(state.claims.values()), index, completeness=True, state=state)
-        if not check or check.get("verdict") not in {"ACCEPT", "REJECT", "INVESTIGATE"}:
+        result = review(model, edge, list(state.claims.values()), index, completeness=True, state=state)
+        check = completion_result(result)
+        if check is None:
+            repaired = review(model, edge, list(state.claims.values()), index, completeness=True, state=state,
+                              response_shape_retry=True)
+            check = completion_result(repaired)
+        elif "verdict" not in result:
+            model.store.event("completion_envelope_recovered", {"evidence_id": edge.evidence_id,
+                                                                "verdict": check["verdict"]})
+        if check is None:
             return None
         questions = check.get("potential_missing_claims") or []
         if not isinstance(questions, list):

@@ -10,6 +10,7 @@ from pydantic import BaseModel, Field, ValidationError, field_validator
 from .models import Author, Paper, PDFLink, canonical_doi
 from .scholarly import OA, S2, CR, S2_FIELDS, arxiv_id, crossref_paper, open_alex_paper, semantic_paper
 from .source_health import ToolResult, ToolStatus, error_status
+from .web_search import TAVILY_URL, provider
 
 
 class Query(BaseModel):
@@ -40,7 +41,7 @@ SOURCES = {
     "europe_pmc": Source("https://www.ebi.ac.uk/europepmc/webservices/rest/search", "Life sciences"),
     "arxiv": Source("https://export.arxiv.org/api/query", "Open preprints in covered disciplines",
                     ("search_preprints", "find_public_versions", "search_papers_by_query")),
-    "brave": Source("https://api.search.brave.com/res/v1/web/search", "Public web and official profile discovery",
+    "tavily": Source(TAVILY_URL + "/search", "Public web and official profile discovery",
                     ("search_public_web",)),
 }
 
@@ -106,7 +107,7 @@ class Retrieval:
             if operation not in source.operations:
                 continue
             health = self.web.health.snapshot(urlsplit(source.url).hostname) if self.web.health else {"available": True}
-            if name == "brave" and not self.credentials("brave_search_api_key"):
+            if name == "tavily" and not provider(self.web, self.settings).available:
                 health.update(available=False, status=ToolStatus.AUTH_REQUIRED)
             output[name] = {**health, "coverage": source.coverage}
         return output
@@ -143,10 +144,9 @@ class Retrieval:
                     ("resultList", "result"), pmc)
         if source == "arxiv":
             return {"search_query": 'all:"' + q.replace('"', "") + '"', "max_results": n}, {}, (), preprint
-        return ({"q": q, "count": n}, {"X-Subscription-Token": self.credentials("brave_search_api_key")},
-                ("web", "results"), lambda row, _: {k: row[k] for k in ("title", "url", "description") if k in row})
+        raise ValueError(f"unsupported publication search source {source}")
 
-    def search(self, source, query, limit=10, *, operation="search_papers_by_query", author=""):
+    def search(self, source, query, limit=10, *, operation="search_papers_by_query", author="", cache_days=None):
         try:
             parsed = Query(source=source, query=query, limit=limit, author=author)
             spec = SOURCES[parsed.source]
@@ -160,9 +160,8 @@ class Retrieval:
             if not valid:
                 return ToolResult(status=ToolStatus.INVALID_INPUT, source=source, query=parsed.query,
                                   failure_detail={"error": "missing supported author identifier or name"})
-        if source == "brave" and not self.credentials("brave_search_api_key"):
-            return ToolResult(status=ToolStatus.AUTH_REQUIRED, source=source, query=parsed.query,
-                              failure_detail={"configuration": "BRAVE_SEARCH_API_KEY"})
+        if source == "tavily":
+            return provider(self.web, self.settings, search_cache_days=cache_days or 3).search(parsed.query, parsed.limit)
         params, headers, path, convert = self.request(parsed, operation)
 
         def rows(data):
@@ -176,8 +175,6 @@ class Retrieval:
                 hits = (value.get("result") or {}).get("hits") or {}
                 if str(hits.get("@total")) == "0":
                     return []
-            if source == "brave" and isinstance(value, dict) and value.get("type") == "search" and "web" not in value:
-                return []
             if source == "semantic" and isinstance(value, dict) and value.get("total") == 0:
                 return []
             try:
@@ -185,7 +182,7 @@ class Retrieval:
             except (KeyError, TypeError) as error:
                 raise ValueError("missing results field") from error
 
-        reply = self.web.get(spec.url, source, params=params, headers=headers, validate=rows)
+        reply = self.web.get(spec.url, source, params=params, headers=headers, validate=rows, cache_days=cache_days)
         common = dict(source=source, query=parsed.query, coverage={"domain": spec.coverage, "limit": limit,
                       "operation": operation, "author": parsed.author},
                       limitations=["Search metadata is a lead. Citation and identity require independent verification."])

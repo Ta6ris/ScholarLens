@@ -49,9 +49,10 @@ def verify_title(record, raw, proof, identity_quote, title, homonyms=1):
 def investigate(scholarly, model, authors, leads, by_name, limit):
     tool = Retrieval(scholarly)
     store = model.store
-    if not tool.catalog("search_public_web")["brave"]["available"]:
+    source = tool.catalog("search_public_web")[tool.settings.web_search_provider]
+    if not source["available"]:
         store.event("identity_tool_status", {"tool": "search_public_web",
-                    "status": tool.catalog("search_public_web")["brave"].get("status", "SOURCE_UNAVAILABLE")})
+                    "status": source.get("status", "SOURCE_UNAVAILABLE")})
         return []
     verified = []
     for pid in list(leads)[:limit]:
@@ -74,6 +75,7 @@ def investigate(scholarly, model, authors, leads, by_name, limit):
 
 def inspect_person(tool, model, record, by_name):
     observations, choices, pages, attempted = [], [], [], set()
+    source = tool.settings.web_search_provider
     person = {k: record[k] for k in ("name", "identifiers", "affiliations", "papers")}
     for _ in range(5):
         reply = model.ask("person_research", dict(person=person, observations=observations,
@@ -85,10 +87,10 @@ def inspect_person(tool, model, record, by_name):
         if action == "search":
             query = str(reply.get("query", ""))[:240]
             if (not query.strip() or normalized(query) in attempted
-                    or not tool.catalog("search_public_web")["brave"]["available"]):
+                    or not tool.catalog("search_public_web")[source]["available"]):
                 break
             attempted.add(normalized(query))
-            result = tool.search("brave", query, 8, operation="search_public_web")
+            result = tool.search(source, query, 8, operation="search_public_web")
             obs = result.model_dump(mode="json")
             observations.append({k: v for k, v in obs.items() if k != "results"})
             for row in result.results:

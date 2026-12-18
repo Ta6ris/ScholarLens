@@ -6,8 +6,8 @@
     "harness": "V5",
     "disabled": [],
     "layer": "B",
-    "git_commit": "91ed65c1e7100266da0aec826ff2044b4773ddc0",
-    "source_sha256": "1205e0e8afd7a21c85e44b4b9ae458d4330ebc50d8f3484f99a5a62fc1aa2f14",
+    "git_commit": "d45d6c0957ddb01d54a00dce3fc9517659c7cc94",
+    "source_sha256": "1eec4a58c21fcb3992ecac80d4fd7fcf68f98ebbd8f3bc74d24024124f8b2fef",
     "prompt_sha256": {
       "attribution.md": "c3856a2f83902f57f99fb88cc1692a9f848c651c7c64bba432c94900df1cd149",
       "citation_analysis.md": "ac06b8603f72cc98f06fe3e2125507d5c97cd8140fe4bb04645a746832121fb4",
@@ -22,7 +22,7 @@
       "retrieval_research.md": "136799ba719f89d6969d64f7b219c8990775ff851933f6f6251d86f4af24e255",
       "stop_review.md": "dc110ae728dac11762a1f395645bb82ab22f86e8161eab77e07201fe82bc6060"
     },
-    "tool_version": "1205e0e8afd7a21c85e44b4b9ae458d4330ebc50d8f3484f99a5a62fc1aa2f14",
+    "tool_version": "1eec4a58c21fcb3992ecac80d4fd7fcf68f98ebbd8f3bc74d24024124f8b2fef",
     "input_sha256": "6962c68397a94bcf57e9ffb1c133be1d70016911f0c527fb735cd71443a20f61",
     "model_parameters": {
       "disable_thinking": false,
@@ -90,36 +90,36 @@
       "rate": 0.7705479452054794
     },
     "end_to_end": {
-      "numerator": 112,
+      "numerator": 114,
       "denominator": 400,
-      "rate": 0.28
+      "rate": 0.285
     },
     "legacy_label_resolution": {
-      "numerator": 108,
+      "numerator": 110,
       "denominator": 400,
-      "rate": 0.27
+      "rate": 0.275
     },
     "resolved_of_located": {
-      "numerator": 112,
+      "numerator": 114,
       "denominator": 225,
-      "rate": 0.49777777777777776
+      "rate": 0.5066666666666667
     }
   },
   "agent": {
     "valid_tool_actions": {
-      "numerator": 302,
-      "denominator": 461,
-      "rate": 0.6550976138828634
+      "numerator": 321,
+      "denominator": 486,
+      "rate": 0.6604938271604939
     },
     "duplicate_actions": {
-      "numerator": 25,
-      "denominator": 1815,
-      "rate": 0.013774104683195593
+      "numerator": 26,
+      "denominator": 1985,
+      "rate": 0.01309823677581864
     },
     "no_progress": {
-      "numerator": 1167,
-      "denominator": 1580,
-      "rate": 0.7386075949367089
+      "numerator": 1313,
+      "denominator": 1744,
+      "rate": 0.7528669724770642
     },
     "retrieval_recovery": {
       "numerator": 0,
@@ -132,27 +132,26 @@
       "rate": 0.0
     },
     "stop_review_returns": {
-      "numerator": 15,
-      "denominator": 19,
-      "rate": 0.7894736842105263
+      "numerator": 43,
+      "denominator": 103,
+      "rate": 0.4174757281553398
     },
-    "new_claims_after_review_return": 9,
+    "new_claims_after_review_return": 13,
     "new_high_value_claims_after_review_return": 1,
     "step_limit": {
-      "numerator": 141,
+      "numerator": 170,
       "denominator": 428,
-      "rate": 0.3294392523364486
+      "rate": 0.397196261682243
     },
     "claim_revisions": 0,
     "unintentional_overwrites": 0,
     "stop_reasons": {
-      "INSUFFICIENT_EVIDENCE": 159,
+      "INSUFFICIENT_EVIDENCE": 193,
       "ACCESS_BLOCKED": 35,
-      "TOOL_FAILURE": 84,
-      "LIMIT_REACHED": 61,
-      "NO_PROGRESS": 11,
-      "PARTIALLY_VERIFIED": 76,
-      "VERIFIED": 2
+      "LIMIT_REACHED": 64,
+      "NO_PROGRESS": 13,
+      "PARTIALLY_VERIFIED": 101,
+      "VERIFIED": 22
     }
   },
   "outcomes": {
@@ -169,43 +168,43 @@
       "COAUTHOR": 44,
       "POSSIBLE_OVERLAP": 9
     },
-    "verified_claims": 224,
+    "verified_claims": 228,
     "high_value_per_target": {
       "10.18653/v1/2025.acl-long.313": 3,
-      "10.18653/v1/2021.acl-long.198": 1,
-      "10.1016/j.xcrp.2025.102523": 1
+      "10.1016/j.xcrp.2025.102523": 1,
+      "10.18653/v1/2021.acl-long.198": 1
     },
     "method_adoption_or_extension": 11
   },
   "runtime": {
     "http": {
-      "cache_hit": 562,
-      "source_cooldown": 348,
+      "cache_hit": 664,
+      "source_cooldown": 417,
       "http_404": 4,
       "downloaded": 261,
       "http_400": 3,
       "http_429": 3,
-      "http_403": 29,
+      "http_403": 31,
       "body_transfer_timeout": 9,
       "http_405": 2,
       "ReadTimeout": 1,
       "ConnectTimeout": 1,
       "not_pdf": 7,
-      "ConnectError": 20,
+      "ConnectError": 22,
       "http_503": 2,
       "body_size_limit": 6
     },
-    "model_requests": 2421,
+    "model_requests": 2551,
     "model_outcomes": {
-      "parsed": 2295,
-      "JSONDecodeError": 96,
-      "ValueError": 12,
-      "ReadTimeout": 16,
+      "parsed": 2407,
+      "JSONDecodeError": 103,
+      "ValueError": 14,
+      "ReadTimeout": 25,
       "AttributeError": 1,
       "HTTPStatusError": 1
     },
-    "model_retries": 126,
-    "model_cache_hits": 673,
+    "model_retries": 144,
+    "model_cache_hits": 844,
     "model_names": [
       "deepseek-chat"
     ],

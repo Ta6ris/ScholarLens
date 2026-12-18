@@ -10,23 +10,23 @@
     "fulltext_unavailable": 108,
     "reference_unresolved": 33,
     "reference_only": 34,
-    "located_unknown": 117,
-    "classified": 108
+    "located_unknown": 115,
+    "classified": 110
   },
   "status": {
-    "VERIFIED": 108,
-    "NEEDS_REVIEW": 184,
+    "VERIFIED": 110,
+    "NEEDS_REVIEW": 182,
     "UNVERIFIABLE": 108
   },
   "verified_labels": {
     "基线比较": 29,
-    "背景引用": 78,
+    "背景引用": 81,
     "性能验证": 2,
     "方法采用": 5,
     "负面引用": 6
   },
   "classification_sources": {
-    "llm": 108
+    "llm": 110
   },
   "sample_citing_years": {
     "2010": 9,
@@ -50,7 +50,7 @@
   "substantive": 7,
   "recognition": 2,
   "positive_evidence": 5,
-  "resolved_nonpositive": 57,
+  "resolved_nonpositive": 60,
   "high_value": {
     "a_papers": 0,
     "b_papers": 5,
@@ -66,12 +66,12 @@
   "pdf_coverage_of_attempts": 0.73,
   "candidate_fill_rate": null,
   "location_rate_of_pdfs": 0.7705479452054794,
-  "classification_rate_of_located": 0.48,
+  "classification_rate_of_located": 0.4888888888888889,
   "model_request_outcomes": {},
   "identity_records": 3256,
   "verified_identity_records": 129,
   "verified_public_role_records": 4,
-  "decisions": 100,
+  "decisions": 121,
   "distinct_pdf_hashes": 292,
   "per_work": [
     {
@@ -93,23 +93,23 @@
         "fulltext_unavailable": 7,
         "reference_unresolved": 5,
         "reference_only": 5,
-        "located_unknown": 45,
-        "classified": 38
+        "located_unknown": 44,
+        "classified": 39
       },
       "status": {
-        "VERIFIED": 38,
-        "NEEDS_REVIEW": 55,
+        "VERIFIED": 39,
+        "NEEDS_REVIEW": 54,
         "UNVERIFIABLE": 7
       },
       "verified_labels": {
         "基线比较": 16,
-        "背景引用": 19,
+        "背景引用": 21,
         "性能验证": 2,
         "方法采用": 3,
         "负面引用": 1
       },
       "classification_sources": {
-        "llm": 38
+        "llm": 39
       },
       "sample_citing_years": {
         "2024": 6,
@@ -119,7 +119,7 @@
       "substantive": 5,
       "recognition": 2,
       "positive_evidence": 3,
-      "resolved_nonpositive": 15
+      "resolved_nonpositive": 17
     },
     {
       "title": "The Hidden Information State model: A practical framework for POMDP-based spoken dialogue management",
@@ -140,19 +140,19 @@
         "fulltext_unavailable": 51,
         "reference_unresolved": 11,
         "reference_only": 4,
-        "located_unknown": 22,
-        "classified": 12
+        "located_unknown": 21,
+        "classified": 13
       },
       "status": {
-        "VERIFIED": 12,
-        "NEEDS_REVIEW": 37,
+        "VERIFIED": 13,
+        "NEEDS_REVIEW": 36,
         "UNVERIFIABLE": 51
       },
       "verified_labels": {
-        "背景引用": 12
+        "背景引用": 13
       },
       "classification_sources": {
-        "llm": 12
+        "llm": 13
       },
       "sample_citing_years": {
         "2010": 9,
@@ -174,7 +174,7 @@
       "substantive": 0,
       "recognition": 0,
       "positive_evidence": 0,
-      "resolved_nonpositive": 11
+      "resolved_nonpositive": 12
     },
     {
       "title": "Developing ChemDFM as a large language foundation model for chemistry",

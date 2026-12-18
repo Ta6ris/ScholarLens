@@ -122,6 +122,7 @@ function rank(){
     list.sort((a,b)=>(b.score??-1)-(a.score??-1))
     $('ranking').innerHTML='<p class="sub">模拟分仅供比较，实际入选还考虑研究方向和成熟作品。展开论文查看试调查。</p>'+table(['论文 / 取舍','学术排名','被引','试查定位','学术','证据潜力','生态','模拟分'],list.map(({r,i,score})=>[
       `<details><summary>${r.selected?tag('入选'):''}${esc(r.paper.title)}</summary><p>${esc(r.selection_reason)}</p>
+      ${r.portfolio_status?'<p>'+tag(r.portfolio_status,true)+' '+esc((Array.isArray(r.evidence_gap)?r.evidence_gap:[r.evidence_gap]).join(' · '))+'</p>':''}
       ${r.probes?'<p>实际调查分 '+r.investigation+' · 生态记录 '+r.resources.length+' · 身份线索 '+r.author_leads+' · 评测隔离 '+r.held_out+' 条</p>':''}
       ${(r.probes||[]).map(p=>entry(esc(p.paper)+tag(p.located?'已定位':'未定位',!p.located)+(p.positive?tag('正向候选'):'')+(p.overlap?tag(p.overlap,true):'')+link(p.pdf?.url,'原文')+'<p>'+esc(p.quote||'')+'</p>')).join('')}</details>`,
       i+1,count(r.paper.cited_by_count),r.probes?r.probes.filter(x=>x.located).length+' / '+r.probes.length:'—',...['academic','evidence','ecosystem'].map(k=>r.axes?.[k]?.toFixed(3)??'—'),score?.toFixed(3)||'—']))
@@ -149,9 +150,21 @@ async function detail(id){
   const people=[...data.important_people,...data.important_teams].filter(p=>p.evidence_id===id)
   const url=e.document?.url
   const pageNo=e.excerpts[0]?.page||e.reference?.page||1
+  const research=data.research_traces?.findLast(r=>r.evidence_id===id)
+  const claims=(data.impact_claims||[]).filter(c=>c.evidence_id===id)
+  const independence=data.research_evaluation?.independence[id]
   $('detail').innerHTML=`<h2>${esc(e.citing.title)}</h2>${tag(e.target.title,true)} ${buttonTrace(id)}
   <div class="dual"><div id="pdf">${link(url,'打开公开全文')}</div><div><h3>核查结果 · ${esc(id)}</h3><p>${esc(e.reason)}</p>
   <p>${tag(e.author_overlap||'作者重合情况未知',true)}</p>
+  ${independence?entry(tag(independence.status,true)+' '+esc(independence.basis||independence.limitation||'')):''}
+  ${research?entry('<b>调查停止</b> '+tag(research.stop,true)+'<p>'+esc(research.reason)+'</p>'+
+      Object.entries(research.questions||{}).map(([q,status])=>'<p>'+esc(q)+' '+tag(status,true)+'</p>').join('')+
+      '<details><summary>工具观察与复审</summary>'+research.steps.map(s=>entry(
+        '<b>'+esc(s.action)+'</b> '+esc(s.arg||'')+'<p>'+esc(s.question||'')+'</p>'+
+        '<pre>'+esc(JSON.stringify(s.completion_review||s.review||s.hits||s.error||s.result||s.progress||{},null,2))+'</pre>')).join('')+'</details>'):''}
+  ${claims.map(c=>entry(tag(c.kind)+' '+tag(c.role,true)+' '+tag(c.attribution_scope||'原文绑定',true)+
+      '<p>'+esc(c.action)+'</p><blockquote>'+esc(c.proof)+'</blockquote>'+
+      (c.evidence_fragments||[]).map(f=>'<small>第 '+esc(f.page)+' 页 · '+esc(f.section||'')+'</small><blockquote>'+esc(f.text)+'</blockquote>').join(''))).join('')}
   ${high(id).filter(h=>h.evidence_type==='SUBSTANTIVE_POSITIVE_IMPACT').map(h=>entry(tag('正向证据')+'<p>目标贡献　'+esc(h.target_contribution)+'</p><p>引用方行为　'+esc(h.citing_action)+'</p><small>'+esc(h.limitations.join(' '))+'</small>')).join('')}
   ${people.map(p=>entry(esc(p.name||p.team_id)+' '+tag(p.status,true)+(p.distinctions||[]).map(d=>link(d.source,d.title)).join(' ')+link(p.source,'团队来源'))).join('')}
   ${e.excerpts.map(s=>entry(`<button data-pdf="${s.page}">第 ${s.page} 页</button> ${esc(s.section)}<blockquote>${s.anchor?esc(s.quote).replace(esc(s.anchor),'<mark>'+esc(s.anchor)+'</mark>'):esc(s.quote)}</blockquote>
@@ -251,6 +264,7 @@ function trace(){
 }
 function evaluation(){
   const c=data.coverage,v=data.validation,x=data.experiments
+  const lab=data.research_evaluation
   $('view').innerHTML=title('实验评测','自动指标衡量覆盖和可回查性。人工语义评分待独立标注。')+
   metrics([['决策次数',c.decisions],['回查关系',v?.checked_evidence],['验证错误',v?.errors?.length],['模型响应解析',c.model_request_outcomes.parsed||0]])+
   comparison()+ '<br>'+card('<h2>未核实原因</h2>'+Object.entries({fulltext_unavailable:'未取得全文',reference_unresolved:'参考文献未匹配',reference_only:'未找到正文',located_unknown:'引用用途存疑'}).map(([k,v])=>{
@@ -259,7 +273,14 @@ function evaluation(){
   }).join(''))+'<br>'+
   card('<h2>模型请求</h2>'+Object.entries(c.model_request_outcomes).map(([k,n])=>tag(k+' · '+n)).join('')+
     '<p>定位率 '+((c.location_rate_of_pdfs||0)*100).toFixed(1)+'%　已定位关系分类核实率 '+((c.classification_rate_of_located||0)*100).toFixed(1)+'%</p>')+
-  (x?x.groups.map(g=>'<br>'+card('<h2>'+esc(g.name)+'</h2><p class="sub">'+esc(g.note)+'</p>'+table(g.columns.map(esc),g.rows.map(r=>r.map(v=>/^E-[a-f0-9]{12}$/.test(v)?button(v,v):esc(v))))+experimentDetails(g))).join(''):'<p>本轮暂无独立对照实验。</p>')
+  (lab?'<br>'+card('<h2>研究架构 · '+esc(lab.protocol.harness)+' / '+esc(lab.protocol.layer)+'</h2>'+
+    metrics([['独立正向论文',lab.outcomes.independent_positive_works],['去重引用论文',lab.outcomes.unique_citing_works],
+             ['已核实主张',lab.outcomes.verified_claims],['主动检索核实新增',lab.retrieval.new_confirmed_relations]])+
+    '<details><summary>主动检索与发现路径</summary>'+Object.entries(data.active_leads||{}).map(([key,leads])=>
+      '<h3>'+esc(key)+'</h3>'+leads.map(l=>entry('<b>'+esc(l.paper.title)+'</b> '+tag(l.overlaps_graph?'图谱重叠':'主动检索线索',true)+
+        l.paths.map(p=>'<p>'+esc(p.source)+' · '+esc(p.query)+' '+link(p.provenance?.[0]?.url,'来源')+'</p>').join(''))).join('')).join('')+
+    (data.retrieval_observations||[]).map(o=>entry(tag(o.status,true)+' '+esc(o.source)+' · '+esc(o.query))).join('')+'</details>'):'')+
+  (x?x.groups.map(g=>'<br>'+card('<h2>'+esc(g.name)+'</h2><p class="sub">'+esc(g.note)+'</p>'+table(g.columns.map(esc),g.rows.map(r=>r.map(v=>/^E-[a-f0-9]{12}$/.test(v)?button(v,v):esc(v))))+experimentDetails(g))).join(''):'')
 }
 function experimentDetails(g){
   if(g.orders)return '<details><summary>核查顺序与原始证据</summary>'+Object.entries(g.orders).map(([k,ids])=>entry('<b>'+esc(k)+'</b><br>'+ids.map(id=>button(id,id)).join(' '))).join('')+'</details>'

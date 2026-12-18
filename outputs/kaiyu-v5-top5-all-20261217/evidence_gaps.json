@@ -1,0 +1,3900 @@
+[
+  {
+    "evidence_id": "E-007425ff5aaf",
+    "stage": "fulltext_unavailable",
+    "reason": "This task has no PDF and no bound passages. The available tools in the current step are limited to stop and alternate, and no public HTML options were supplied. The document text and tool observations were inspected, but they contain no extractable citation-bearing sentences to verify the target's actual research behavior. Further work on the current document has little value, and the only remaining option would be to try alternate documentation sources, which is outside the available tool set h",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-016c60df0827",
+    "stage": "fulltext_unavailable",
+    "reason": "The citing document has no available PDF sections, pages, or HTML options; only stop and alternate tools are available. The system reports empty/scanned content with no bound passages and zero references. Therefore, we cannot locate any text about LGESQL in SchemaRAG, and further verification is impossible without access to a readable version.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-02c3ff281832",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-204f4e752d46"
+    ]
+  },
+  {
+    "evidence_id": "E-03ae7cd35888",
+    "stage": "reference_only",
+    "reason": "The previous submission attempted to use an unavailable tool and returned no evidence. The goal is to verify the current paper's research behavior toward ChemDFM, but no anchor or bound evidence has been found. I have 7 remaining steps and the relevant materials (34 pages, HTML version) are accessible. The most promising next actions are to search the document text for 'ChemDFM' to locate the citation-bearing passage(s), and to examine the Introduction and Benchmark sections where the target mod",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-04a6c98722e0",
+    "stage": "located_unknown",
+    "reason": "Confirmed F5-TTS is mentioned as a non-autoregressive model and listed as a comparison entry in the evaluation table. However, no evidence of specific behavior such as method adoption, extension, direct evaluation, or baseline retraining was found in the examined fragments. Further reading of sections 2-4 and the full table context may clarify the nature of F5-TTS usage.",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-021751a042d8",
+      "S-410ccea17548",
+      "S-79d1368a1542",
+      "S-476a361028a2",
+      "S-a53274b042eb"
+    ]
+  },
+  {
+    "evidence_id": "E-04e2a94a8f11",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-8048f23476d0",
+      "S-73a699e38fc4",
+      "S-d67f36258d06",
+      "S-bef56c506e9a"
+    ]
+  },
+  {
+    "evidence_id": "E-05abd61a5cb7",
+    "stage": "classified",
+    "reason": "The sentence explicitly states both E2-TTS and F5-TTS remove the need for phoneme alignment and duration modeling, with positive quality note.",
+    "overlap": "存在机构重合线索，待核验",
+    "missing": "",
+    "unclassified": [
+      "S-8f258b808718"
+    ]
+  },
+  {
+    "evidence_id": "E-05de2af97f94",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-7efb3cb64067"
+    ]
+  },
+  {
+    "evidence_id": "E-0695d7b2866c",
+    "stage": "located_unknown",
+    "reason": "The objective evaluation table (Section 3.1) includes F5-TTS as a comparison baseline with reported metrics (e.g., RTF 1.56, UTMOS 0.741, SIM 1.83, WER 0.647, WER-IP 8.67) and citation [28], confirming a benchmark comparison. However, the excerpt does not clarify whether these metrics were obtained by the authors' own experiments or copied from the original paper, nor does it provide metric definitions or statistical significance tests. The mixed results (e.g., FireRedTTS-1S-FM has lower CER but",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-a1af67e7a474"
+    ]
+  },
+  {
+    "evidence_id": "E-08939460f8d2",
+    "stage": "classified",
+    "reason": "The evidence sentence is a general statement about NL2SQL methods; it does not single out LGESQL, discuss its details, or evaluate it. Therefore, the citation is a background mention rather than adoption, extension, or evaluation. The evidence sentence groups citation [15] with a broad set of references and does not single out LGESQL for discussion, evaluation, or comparison.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-094947a8b29a",
+    "stage": "fulltext_unavailable",
+    "reason": "The current document has no PDF/HTML content available (problem: no_pdf) and only the 'alternate' tool is available, but no alternate sources are listed in html_options. The HTML attempt failed due to a work identity mismatch. No sections, pages, or bound evidence exist to inspect. Further progress is impossible with current tools and content.",
+    "overlap": "存在机构重合线索，待核验",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-0a783e239985",
+    "stage": "classified",
+    "reason": "The evidence sentence explicitly states that F5-TTS is evaluated against, positioning it as a comparison baseline.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-0a881629af5b",
+    "stage": "reference_only",
+    "reason": "达到调查步数上限",
+    "overlap": "标识符确认作者重合",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-0b2102e2bc64",
+    "stage": "classified",
+    "reason": "The text: 'There is a plethora of work in state tracking for dialogue where memory states are updated after each utterance (Thomson and Young, 2010; Young et al., 2010; Lee, 2013; Chao and Lane, 2019).' This is a general description of state tracking, not a specific adoption or evaluation.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-3e6c84e52f96",
+      "S-e1a436400b49",
+      "S-1b444b6b4ba6"
+    ]
+  },
+  {
+    "evidence_id": "E-0ce78ee7007a",
+    "stage": "classified",
+    "reason": "The evidence S-b361ead405a0 shows a citation group [6, 7, 44, 75] in the introduction, placing the target among related work on graph relation-enhanced encoders. There is no further engagement, evaluation, or comparison in the extracted text.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-0d54768fa251",
+    "stage": "reference_only",
+    "reason": "No citation passage or bound anchor for the target ChemDFM was located in the current document; no evidence of any research behavior toward that target could be verified within the available PDF sections.",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-0e1c22ac6291",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF content is available (problem='no_pdf'), no sections, pages, bound passages, or html_options were provided, and the only available tool is 'stop' or 'alternate'. Without any accessible source text or alternative versions, it is impossible to verify or extract any claims about the target work. Further work has no value under current conditions.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-0fdbc36ad0ff",
+    "stage": "classified",
+    "reason": "The text explicitly states: 'For audio quality, ... its WER further outperforming F5-TTS—underscoring stronger alignment with linguistic content.' This establishes F5-TTS as a competitive baseline and provides a direct head-to-head metric comparison.",
+    "overlap": "存在机构重合线索，待核验",
+    "missing": "",
+    "unclassified": [
+      "S-49092c149d82",
+      "S-e3c24e90e0cf",
+      "S-f5c36a53489b"
+    ]
+  },
+  {
+    "evidence_id": "E-10313244c5f6",
+    "stage": "reference_unresolved",
+    "reason": "The target reference was not found in the citing paper after searching for 'Hidden Information State', 'Young', and related POMDP terms. The citing paper mentions Young (2002) in the Introduction and Related Work but not the target 2010 paper, and the bibliography remains unresolved. Further searching is unlikely to locate the target, as the paper appears to rely on broader related-work citations rather than this specific reference.",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-1081ebf108f7",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-54f0c1ea60be",
+      "S-0bb44dbfdfbb",
+      "S-be49499f3f4d",
+      "S-b0c09ad8c834",
+      "S-1bc68923829e",
+      "S-5856897cc59c",
+      "S-ecb3c9130758",
+      "S-3083bef8d629"
+    ]
+  },
+  {
+    "evidence_id": "E-10f0a5452f68",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "标识符确认作者重合",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-b1c10f8b752f"
+    ]
+  },
+  {
+    "evidence_id": "E-11435a4e6cbb",
+    "stage": "reference_unresolved",
+    "reason": "The target reference LGESQL was not found in the available first page (Abstract and Introduction fragments) and the document search returned no hits, with only bibliographic records unresolved. The available sections cover only the title page and abstract, and the question of how LGESQL is cited (background, adopted, or evaluated) remains unresolved. Further searching within the currently accessible pages is unlikely to yield the citation, as only page 1 is available and the search already faile",
+    "overlap": "标识符确认作者重合",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-115d86012206",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "标识符确认作者重合",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-3bd4dc2129a5",
+      "S-23c8aca0ccd7",
+      "S-318a84d21278",
+      "S-83e558abfbf8",
+      "S-0463d327a31f",
+      "S-4977839933d9",
+      "S-3255b641b04a",
+      "S-a848f65a9d2c"
+    ]
+  },
+  {
+    "evidence_id": "E-11a0da7de7ef",
+    "stage": "reference_unresolved",
+    "reason": "The citing survey is a deep learning focused systematic review. Its table of contents and sections on dialogue state tracking and policy learning mention only deep learning and reinforcement learning methods, with no detectable citation of the Hidden Information State model or POMDP-based spoken dialogue management framework. Searches for 'hidden information pomdp state' were unsuccessful, section readings returned no target mentions, and the reference list remains unresolved. With only 3 steps ",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-13b5762030cd",
+    "stage": "fulltext_unavailable",
+    "reason": "The HTML version of AudioGen-Omni is available but F5-TTS is not mentioned in the visible Introduction, Related Work, Method, or Experiments sections. The available tools (alternate) could search arXiv HTML or other public versions, but the problem flag no_pdf and remaining 6 suggest limited additional sources. Further work has little value without PDF access or a full-text search tool.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-143bee26ce2b",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-b5886f500947"
+    ]
+  },
+  {
+    "evidence_id": "E-14aaf1a7fc76",
+    "stage": "reference_unresolved",
+    "reason": "The search for 'LGESQL' returned no hits, and the Related Work section does not mention LGESQL or related text-to-SQL methods. The citation appears only in the bibliography without in-text reference, so the citing paper likely does not discuss or evaluate LGESQL. Further exploration of other sections is unlikely to change this conclusion.",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-14bd270c3d49",
+    "stage": "reference_only",
+    "reason": "Found one citation discussing LGESQL in error analysis with negative performance observation; no evidence of baseline comparison or method adoption. Further searches for LGESQL in other sections yielded no additional hits, and reading repeated sections provided no new information. The value of further work is limited.",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-1509603502f5",
+    "stage": "classified",
+    "reason": "The cited sentence lists LGESQL alongside IRNet, RAT-SQL, and S2SQL as GNN-based Text-to-SQL approaches, but the paper does not adopt, extend, or evaluate LGESQL elsewhere.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-153672fc0558",
+    "stage": "fulltext_unavailable",
+    "reason": "The document is flagged as 'empty or scanned' with no PDF available, no bound passages, and no accessible sections or pages. The only available tools are 'stop' and 'alternate', but no alternate public versions are listed. Without any readable content, the citing paper's actual research behavior toward the target cannon be verified. Further investigation is not possible.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-1607cb20e490",
+    "stage": "classified",
+    "reason": "The Introduction states 'F5-TTS [7] is adopted as the backbone for our modifications' and the Abstract says the pretraining model is 'derived from F5-TTS'. The Introduction explicitly states 'F5-TTS [7] is adopted as the backbone for our modifications' and the Abstract confirms the pretraining model is 'derived from F5-TTS'. Section 3.1 explicitly states 'we compared the performance of vanilla F5-TTS, outputprobabilized F5-TTS, and the proposed method' in the experiment setup.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-b4f12610e1b7",
+      "S-f14b2b591582",
+      "S-fe75624f4a83",
+      "S-8410340c6a70",
+      "S-e4183da2215e"
+    ]
+  },
+  {
+    "evidence_id": "E-1652f737577b",
+    "stage": "classified",
+    "reason": "Evidence S-1b46fc89a69d lists ChemDFM results on CHEBI-20 text-based molecule generation (0.846/15.652) alone with other models; S-8c93890e975f and S-edb5d92a4e03 show similar side-by-side results on USPTO-Mixed and USPTO-50 tasks, confirming active benchmark comparisons.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-71f79b12e2e4",
+      "S-767b6bbe6421",
+      "S-edb5d92a4e03",
+      "S-0388e9c09a84",
+      "S-471bc66abe8b",
+      "S-f9e5bded592e",
+      "S-048e14498a8b",
+      "S-f69f3f319219",
+      "S-8c93890e975f",
+      "S-130625d1d7bc",
+      "S-023942e3f308",
+      "S-dd450d054e88",
+      "S-28f744fe3de8",
+      "S-a86804a22424",
+      "S-55061a4baa17",
+      "S-3121e498b082",
+      "S-9b610bafc909",
+      "S-e5a382684fa2",
+      "S-9fbc425bad98",
+      "S-f04cdf9f8ee0",
+      "S-ea1bb975e1ba",
+      "S-289ab3ae2dc7",
+      "S-f2499c45734e",
+      "S-0383f764d860",
+      "S-2fda2d54f59b",
+      "S-608f14e58670",
+      "S-832f43735cc7",
+      "S-531638909023",
+      "S-b482cbd2faa7",
+      "S-38c68d211e8f",
+      "S-ab66f9e72338",
+      "S-fd382f000f93",
+      "S-3a696826042e",
+      "S-cf2462e05f58",
+      "S-35d468ecf0c6",
+      "S-33f08ef8f8e2",
+      "S-cb25809a2224",
+      "S-04f6eb0ca803"
+    ]
+  },
+  {
+    "evidence_id": "E-16fc0ac035f5",
+    "stage": "located_unknown",
+    "reason": "The related work excerpt mentions GNNs generally but does not name LGESQL or attribute any specific contribution. No further sections reference LGESQL, and the benchmark focus on LLM agents makes detailed treatment of older text-to-SQL methods unlikely. Additional context or search is unlikely to yield direct acknowledgment.",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-81147eff9279"
+    ]
+  },
+  {
+    "evidence_id": "E-16fd7e424407",
+    "stage": "located_unknown",
+    "reason": "Verified that Young et al. (2010) appears only once in a grouped related-work citation as an example of hand-coded-rule-based systems. The citing paper does not mention the Hidden Information State model or its POMDP-based framework. Characterization as rule-based is contradicted by the target's actual contribution, which uses statistical POMDP techniques, but the citation is a single background grouping and no further mentions were found in the document. No additional claims are warranted.",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-1693e53f1944"
+    ]
+  },
+  {
+    "evidence_id": "E-1706e8959d63",
+    "stage": "located_unknown",
+    "reason": "The citation confirms the cited paper belongs to POMDP models for spoken dialogue management, but deeper evaluation or practical contribution is not explicitly discussed in this sentence. Further examination of the Related Work section may clarify context, but remaining steps are limited.",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-95d021bae7ce"
+    ]
+  },
+  {
+    "evidence_id": "E-184e73d89ebd",
+    "stage": "reference_unresolved",
+    "reason": "Target reference is absent from the citing paper's bibliography (0 references detected). The current paper's text is available (6 pages, sections), but without a citation marker or bibliography entry, no verified claim about the citing paper's use of the target work can be established. Initial search and section inspection can be attempted, but ultimately the evidence is insufficient. Further work has limited value unless new bound passages or reference lists become available.",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-18b891561139",
+    "stage": "fulltext_unavailable",
+    "reason": "The target document has no usable text, references, pages, bound passages, or HTML versions (flags: empty/scanned and no_bound_passage). The citing document's content and available tools are limited to 'stop' and 'alternate'; no search, read, or evidence-gathering tools are available. No observations could be made to verify any research behavior such as method adoption, extension, evaluation, or retraining. Further work has no value until a text or HTML version is provided or additional tools ar",
+    "overlap": "标识符确认作者重合",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-18e32e310b61",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-7d14aeb5c226",
+      "S-39092936af0f",
+      "S-24c8f0cc71ca",
+      "S-abd73bde56e3"
+    ]
+  },
+  {
+    "evidence_id": "E-1902c483a262",
+    "stage": "classified",
+    "reason": "The citation appears within a general survey-style list of recent LLM applications in computational chemistry, alongside 20+ other citations, and no further mention or detail is provided in the surrounding section.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-19a5f53eb85b",
+    "stage": "reference_only",
+    "reason": "The document search for 'LGESQL' returned zero hits, and the only readable related section (2.1 Text-to-SQL Semantic Parsing) discusses broad decoding strategies without naming LGESQL. Because the anchor could not be found and no page-level index is available, further section reads are unlikely to reveal a precise citation. The available evidence is insufficient to confirm any specific behavior toward LGESQL.",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-1a3123736248",
+    "stage": "fulltext_unavailable",
+    "reason": "All available tools and alternate routes have been exhausted without successfully accessing the citing document. The system has no PDF, no bound passages, no sections, and HTML access failed due to identity mismatch. The 'stop' tool is the only available action, and further work with current resources cannot yield evidence about how ChemDFM is cited. The diagnosis flags indicate empty or scanned content with no accessible bound passages, making it impossible to verify any research behavior claim",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-1a4d96f94c84",
+    "stage": "fulltext_unavailable",
+    "reason": "The available HTML snapshot (PMC13474564) does not contain any mention of ChemDFM in the sections inspected so far (Abstract, Introduction, Sections 1-2, and headings visible through Section 4.1). The tool set is restricted to stop and alternate; no section reads, page reads, or searches are possible within this environment. The first read_html attempt failed due to an unavailable_tool error, and the subsequent read_html succeeded but provided no ChemDFM-specific content. The question 'How does ",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-1a669e093ead",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF text, bound passages, sections, or HTML options are available for the selected citing document, and only the stop tool is available for the current record/problem. The goal to verify the citing paper's actual research behavior toward the target 'The Hidden Information State model' cannot be pursued because there is no readable content or alternate access options provided. Further work within this record has no value until a readable version or additional tools/options are supplied.",
+    "overlap": "标识符确认作者重合",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-1acea94691bf",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-232e4d633221"
+    ]
+  },
+  {
+    "evidence_id": "E-1b4524223a13",
+    "stage": "classified",
+    "reason": "The cited sentence lists LGESQL alongside other graph-based methods such as RAT-SQL, SADGA, and S2SQL, indicating a categorization rather than a detailed analysis or comparison.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-1bdbabeb5148",
+    "stage": "reference_only",
+    "reason": "No bound passage found for target LGESQL; the citing survey likely only mentions LGESQL in background or comparison without detailed evaluation. Further reading may locate the mention, but building verified claims requires locating the citation-bearing context.",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-1c574432bbb1",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-b511d0762c62",
+      "S-1cf88045a0dc",
+      "S-b738414b4dd2"
+    ]
+  },
+  {
+    "evidence_id": "E-1cb47a105982",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "存在同名作者，待核验",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-d87b787808ee"
+    ]
+  },
+  {
+    "evidence_id": "E-1e358805c2bf",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-33ee59e7604f",
+      "S-e4d162002733"
+    ]
+  },
+  {
+    "evidence_id": "E-1eb2a1cfafe5",
+    "stage": "fulltext_unavailable",
+    "reason": "The document has no PDF, no bound passages, and no searchable sections; only alternate search and stop are available. Further investigation cannot progress without access to the citing paper's text content.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-1f6f1c8df90a",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF content or bound passages are available, and the only available tool is 'alternate'. The problem flag is 'no_pdf', and diagnostics show zero references, pages, body fragments, and bound passages. The current document cannot be inspected with read_section/read_page/read_context; without an alternate public version URL provided in html_options, there is no way to access the citing paper's text. Attempting alternate without a concrete target version or URL would not resolve the research-beha",
+    "overlap": "标识符确认作者重合",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-1f6f1f12a9d7",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-ebbfbc0a88d2",
+      "S-d11361ef0a41"
+    ]
+  },
+  {
+    "evidence_id": "E-1fe7c837f0d7",
+    "stage": "classified",
+    "reason": "The sentence lists F5-TTS alongside multiple other systems and describes general capabilities without any specific evaluation, comparison, or further analysis of F5-TTS. The sentence groups F5-TTS with multiple other systems and describes general capabilities without any specific reference to F5-TTS's architecture, performance, or any subsequent use in the paper. The paper's experiments focus on its own model and baselines that do not include F5-TTS.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-1feeeaf37c0d",
+    "stage": "classified",
+    "reason": "Explicit statement of protocol reuse and comparison setup. The text states Pocket TTS has the lowest WER and better audio quality than F5-TTS.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-be04852670a3",
+      "S-54da0ff56d27",
+      "S-305538d32a36",
+      "S-f5b181a0ed6c",
+      "S-01e4fd6fe0e0"
+    ]
+  },
+  {
+    "evidence_id": "E-2031fe9bd4b6",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-10501c661984"
+    ]
+  },
+  {
+    "evidence_id": "E-204722240e5e",
+    "stage": "fulltext_unavailable",
+    "reason": "The current PDF is not available, and the available tools are limited to stop and alternate. No sections, pages, or bound evidence IDs are present, so the exact context of the target citation cannot be inspected. Attempting an alternate search may help but would consume the remaining budget without guaranteeing access to the required document.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-22073454cdd7",
+    "stage": "classified",
+    "reason": "Evidence S-108f3bbeeeb1 contains the LGESQL + ELECTRA entry in Table 1 with citation (Cao et al., 2021), and S-e86c2d736aed states verbatim 'These numbers are on par or higher than those of the closest competitor, LGESQL + ELECTRA (Cao et al., 2021) (see Table 1).'",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-108f3bbeeeb1"
+    ]
+  },
+  {
+    "evidence_id": "E-23d6dc05bf10",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF or section/page content is available; only the stop and alternate tools are provided, but no alternate versions or HTML options were listed. The document appears to be empty or scanned with no bound passages, and the goal of verifying specific research behavior on the target POMDP work cannot be pursued.",
+    "overlap": "标识符确认作者重合",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-25451799c5c1",
+    "stage": "reference_only",
+    "reason": "Two searches for 'ChemDFM' returned no hits, no bound passages exist, and the remaining budget is low. Further searching would replicate failures or consume resources without a clear lead, so the investigation of the citing paper's treatment of ChemDFM is inconclusive.",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-25495ea2b012",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF is available and the task is specifically to verify the citing paper's actual research behavior on record. The only available tool is 'alternate', which searches public versions of the claimed manuscript, but the current document provides no valid PDF evidence. Record diagnostics show zero body fragments, zero bound passages, and an empty reference list, making any behavioral verification impossible. Since the available_tools list for this task only contains 'stop' and 'alternate', and 'a",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-255f0cd5995a",
+    "stage": "classified",
+    "reason": "The single citation appears in Section 2.3 as background literature; no experimental use of F5-TTS is described elsewhere.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-258ae00cde60",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-02c36a0ebcc1",
+      "S-ff043ef5da4a",
+      "S-1ee4f5435af7",
+      "S-35668eea565e",
+      "S-70a730cbce9b",
+      "S-74414b8b0d01"
+    ]
+  },
+  {
+    "evidence_id": "E-26c2845a955f",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-0b25c5cd4799",
+      "S-fa62c87de0cc"
+    ]
+  },
+  {
+    "evidence_id": "E-27a354801178",
+    "stage": "classified",
+    "reason": "The evidence S-e00bada4e7b3 states 'Treating database schema as a heterogeneous graph (Cao et al., 2021; Wang et al., 2020a) to build the relations between question, column and table and learning the embedding of these relations to encode schema information into proposed models is a straightforward idea.' This is a general mention within the introduction and does not assess LGESQL's performance. Evidence S-0592061f3384 states 'LGESQL (Cao et al., 2021) constructs an edge-centric graph to explicitly considers'. This is in section 2.1, likely as related work, and no adoption or extension is indicated in the extracted text.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-2a8bdcc48867",
+    "stage": "reference_only",
+    "reason": "Multiple targeted searches for F5-TTS in the citing paper returned no mentions. The sections most likely to discuss it (zero-shot TTS data and evaluation) were inspected without finding any reference. The remaining 4 steps would not overcome the apparent absence of any citation or behavioral evidence, making further exploration low-value.",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-2ac71c2a8250",
+    "stage": "classified",
+    "reason": "The citation appears in a list of systems under the subsection '3.1.1 External Memory' without further evaluation or specific description; it is a group attribution shared with seven other cited works. The citation appears in a list of scientific agents such as AI-coscientist and SciAgents, with no individual discussion or evaluation. The text mentions ChemDFM in what appears to be a figure caption or summary paragraph, with no further elaboration.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-2c03cc54aceb",
+    "stage": "classified",
+    "reason": "The sentence lists [8, 17, 42] together in a broad statement about non-autoregressive implementations, providing no specific attributes or assessment of the target The sentence claims that simple priors are common, citing [8] alongside [23, 27], with no further elaboration on the target",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-2cea38db575f",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-a9e474e4af36",
+      "S-36564c194b24",
+      "S-cbaacf353f17"
+    ]
+  },
+  {
+    "evidence_id": "E-2d827fad625b",
+    "stage": "classified",
+    "reason": "The table statically compiles metrics from multiple systems as reported in their original papers; no text indicates the current authors independently evaluated F5-TTS. The table compiles reported metrics from various systems; the current authors use them for comparison but did not run new experiments on F5-TTS.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-38204badcc37"
+    ]
+  },
+  {
+    "evidence_id": "E-2df5240c1259",
+    "stage": "classified",
+    "reason": "The citation appears in a group reference indicating general background influence rather than a specific adoption or evaluation of the target work. The text at page 26 states: 'Our plan is to extend the MDP framework for social skills execution to a POMDP framework along the lines of work in dialogue management research [Young et al. 2010]', indicating inspiration for future work rather than current implementation. The text at page 20 mentions: 'a common representation for speech inputs is an n-best list of parsed dialogue acts, each with a normalised confidence score [Williams and Young 2007; Thomson and Young 2010]'.",
+    "overlap": "标识符确认作者重合",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-2f160b486d8b",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "存在机构重合线索，待核验",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-aced75f2e24c",
+      "S-34b6dae551e5",
+      "S-9cfc5bb5dca4",
+      "S-49748e6c57ce"
+    ]
+  },
+  {
+    "evidence_id": "E-2f8d3b82a696",
+    "stage": "reference_only",
+    "reason": "No citation anchor for the target reference was found in the bound sections or memory. The abstract and section list do not show any apparent citation to the Hidden Information State model. With 8 remaining actions, I should continue searching targeted sections (Related Work, Introduction) for the citation marker or any POMDP mention before concluding.",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-3105d776871a",
+    "stage": "located_unknown",
+    "reason": "The target work is not explicitly cited or named in the available text. The citation 'Young et al., 2010' is potentially associated with the target work in the reference list, but no textual evidence within the document body explicitly names or describes 'The Hidden Information State model' framework, so its inclusion in that citation cannot be verified. The full reference list was not retrieved. Further inspection of the bibliography or reference section could resolve the identity of 'Young et ",
+    "overlap": "标识符确认作者重合",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-17ecee1ac5be"
+    ]
+  },
+  {
+    "evidence_id": "E-3249f1c76dba",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF or bound passages are available; only the alternate tool is offered, and no html_options are present. The detection target is provided, but the citing paper has no accessible content to inspect. Further work is blocked by the absence of usable document data.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-33917956631c",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-75e2f4649520"
+    ]
+  },
+  {
+    "evidence_id": "E-33d6c4f79c34",
+    "stage": "classified",
+    "reason": "The evidence from Section 2 states: 'Cao et al. (2021) further integrate non-local and local features via taking advantage of both schema-linking graph and its corresponding line graph.' This is a factual description, not an evaluation.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-d5f72013ca8b",
+      "S-644ffdc5720b"
+    ]
+  },
+  {
+    "evidence_id": "E-348a96362e35",
+    "stage": "classified",
+    "reason": "The evidence explicitly lists LGESQL (Cao et al. 2021) among compared baseline models. The introduction cites Cao et al. 2021, alongside other works, when discussing the challenge of generating structure-rich SQLs requiring multi-hop reasoning, placing LGESQL in the background context.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-9c451baeb7e4",
+      "S-b1e11b85b91e",
+      "S-b70dc61ab56e"
+    ]
+  },
+  {
+    "evidence_id": "E-367870ee2128",
+    "stage": "reference_unresolved",
+    "reason": "已通过全文搜索和 HTML 交叉验证，确认当前论文（EGC2）完全未提及 LGESQL。目标工作不存在于当前论文中。由于 problem 为 reference_not_found，进一步检索无价值。结论：无任何行为可核实。",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-372f5f58347f",
+    "stage": "classified",
+    "reason": "The evidence shows the citation appears in a general introduction listing diffusion models among recent advances without details of usage, comparison, or evaluation.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-37d576b68edd",
+    "stage": "reference_only",
+    "reason": "The full name 'LGESQL' was not found in any section. Only indirect comparisons are implied via the SPIDER baseline discussion, but without explicit citation identifiers, evidence is insufficient to confirm the specific research behavior.",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-3865948016b2",
+    "stage": "fulltext_unavailable",
+    "reason": "The current document has no PDF or HTML sources available (diagnostics: empty/scanned, no bound passages; tool set restricted to stop and alternate). The target is a well-known prior work on POMDP-based dialogue management, but without access to the citing paper's text, no verbatim evidence can be gathered to verify any research behavior (e.g., adoption, extension, evaluation, retraining). Further work is not possible with the current tool set.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-3d02208e536c",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-4459a7150076"
+    ]
+  },
+  {
+    "evidence_id": "E-3dd00f7ba352",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-f8a779527ce9",
+      "S-e44022a857a0"
+    ]
+  },
+  {
+    "evidence_id": "E-3e129d77cc3c",
+    "stage": "fulltext_unavailable",
+    "reason": "The PDF content is empty or scanned, no bound passages or references are available, the only available tool is alternate, and the success criterion cannot be satisfied without readable text or any section evidence. Further work has no immediate value; a reparse of an alternative public version might be the only possible next step, but no such version is listed in html_options at present.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-3ffa8cf365f3",
+    "stage": "classified",
+    "reason": "ChemDFM appears only in a comparison table of 4.2 Biomedicine with paradigm 'Static Knowledge Embedding' and no evaluative language or further analysis.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-403a048d7cfd",
+    "stage": "reference_unresolved",
+    "reason": "The search for 'Hidden Information State' in the citing paper returned no direct mentions, and the citation appears only in the bibliography (page 11) without an in-text reference. The citing paper's Related Work and full text do not discuss the target work. The target citation is likely unresolved, with no evidence of the citing paper using or evaluating the target research. Further searches across sections and pages (1-11) found no additional references. Given the page limit and the absence of",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-40b562899c43",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF content is available; the only accessible tool is 'alternate', which would search public versions but cannot provide the detailed citing-paper passages needed to verify the target research behavior. The available diagnostics show no references, no bound passages, and no body fragments; one previous HTML read failed with identity mismatch. Further attempts are unlikely to yield sufficient verbatim evidence within the remaining step budget.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-40ca45cddaa4",
+    "stage": "classified",
+    "reason": "The evidence sentence in Section VII-B (Speech Generation) lists F5-TTS among references [250]-[253] as examples of an emerging framework for speech generation based on diffusion or flow matching, in contrast to discrete token methods. The citation is a brief literature mention without further use or evaluation of F5-TTS.",
+    "overlap": "标识符确认作者重合",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-42247230e56f",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-a284e2cf7d2a",
+      "S-c6e85bbd13a9",
+      "S-faa33cbde836"
+    ]
+  },
+  {
+    "evidence_id": "E-4288a83b747b",
+    "stage": "located_unknown",
+    "reason": "The available evidence confirms the target is cited as a background mention in the Related Work section. However, the exact characterization of the target's contributions or limitations remains unclear from the excerpt. Further searches for additional references in other sections could be attempted, but limited progress is expected given the current evidence and the remaining steps.",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-76cbf096c2ef"
+    ]
+  },
+  {
+    "evidence_id": "E-4336407d8438",
+    "stage": "reference_only",
+    "reason": "No anchor passage or citation marker could be located; the target contribution 'ChemDFM' does not appear in the available sections. The citing PDF sections are miscataloged and no abstract, introduction, or reference list is accessible. Further search has limited value without corrected document segmentation or alternate public versions.",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-4378760c0683",
+    "stage": "classified",
+    "reason": "The evidence from Section 4 shows F5-TTS with metrics in the table, indicating a direct comparison.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-29598776284f",
+      "S-b935c17faa9f"
+    ]
+  },
+  {
+    "evidence_id": "E-44631fc65fc3",
+    "stage": "reference_only",
+    "reason": "The citing paper 'LLM Agent Memory: A Survey' is a broad agent-memory survey with no relevant sections, evidence bindings, or search hits linking it to the target ChemDFM paper. The target contribution (developing ChemDFM as a chemistry LLM) and all probed behaviors (e.g., method adoption, positive evaluation, benchmark comparison) remain unverified. Further searches and section inspections are unlikely to yield evidence because the survey's scope and diagnostics show no citation or discussion o",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-45c43ea215de",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "标识符确认作者重合",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-5ff43b740cc0",
+      "S-d28028a678bb"
+    ]
+  },
+  {
+    "evidence_id": "E-4655998dddb7",
+    "stage": "classified",
+    "reason": "The sentence explicitly lists ChemDFM as one of several recent chemical LLMs. The sentence explicitly says 'less competitive' and provides the 17.9% accuracy figure, which is negative for ChemDFM.",
+    "overlap": "存在同名作者，待核验",
+    "missing": "",
+    "unclassified": [
+      "S-257ff81889f5"
+    ]
+  },
+  {
+    "evidence_id": "E-46ddc07ff267",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF or page-level content is available for the citing paper; html_options and alternate sources are empty, and the bound-passage search returned no evidence. The goal of verifying the cited paper's research behavior toward the target work cannot be achieved with current tools or accessible records.",
+    "overlap": "标识符确认作者重合",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-476ae3a19167",
+    "stage": "classified",
+    "reason": "The citation appears in a related work survey grouping F5-TTS with other systems; no direct evaluation or detailed comparison is provided.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-483424dfd9bc",
+    "stage": "fulltext_unavailable",
+    "reason": "PDF is unavailable, HTML identity mismatches block reads, and no alternative public access is provided by the tool. The run budget and not the evidence quality forces termination; no claims can be objectively grounded.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-486d64110b09",
+    "stage": "classified",
+    "reason": "The excerpt explicitly references the target in the context of RL tractability, but the neutral phrasing places it as background rather than adoption, extension, or evaluation.",
+    "overlap": "标识符确认作者重合",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-48e1b19ed6d0",
+    "stage": "reference_only",
+    "reason": "No bound anchor passage or citation evidence was found in the current document; the LGESQL target is not mentioned in any accessible section, and the document contains no bound evidence. Without an anchor or any reference to LGESQL, the actual research behavior cannot be verified. Further reading is unlikely to resolve this because the anchor is missing.",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-4902daa8d548",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-212553c8e7a5",
+      "S-597add3c19d5"
+    ]
+  },
+  {
+    "evidence_id": "E-492cb3ea51e3",
+    "stage": "classified",
+    "reason": "The sentence groups LGESQL (citation [48]) with abstract syntax tree decoding methods, indicating a contextual mention without detailed evaluation. The sentence cites [48, 2] together with other non-seq2seq methods [43, 1, 14], describing general characteristics (relation-aware self-attention encoding and various decoders), not specific performance or detailed evaluation.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-4981efc75ae2",
+    "stage": "classified",
+    "reason": "Evidence S-4d8dcd761c24 explicitly states: 'it slightly underperforms Conditional Flow Matching (CFM)-based systems (F5-TTS and E2-TTS), which leverage 100k+ hours of speech data, compared to 21k hours for our largest model.' This validates F5-TTS as a strong performing system while the current method is deemed competitive.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-9a3984b28492",
+      "S-387ed5974d92",
+      "S-e3870f8f4d43",
+      "S-29fb0fa56775",
+      "S-39f885ad2427"
+    ]
+  },
+  {
+    "evidence_id": "E-49c40bd2effa",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF is available, no sections or pages are bound, and no alternative public versions are offered (html_options empty). The only permitted action is stop; no further tools can recover evidence of the citing paper's treatment of ChemDFM. Further work has no value under the current access state.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-4a49e74cc4c7",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF or text content is available for the citing paper. The document is flagged as empty or scanned, with zero body fragments, zero bound passages, and no accessible sections, pages, or HTML options. The only available tool is 'alternate', which searches public versions, but no alternate URL or source is provided and no further evidence can be obtained from the current document. Without any accessible text or PDF pages, it is impossible to verify how the citing paper uses or evaluates LGESQL. ",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-4b62e08c1d66",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF, no bound passages, and no html_options or alternate versions are available. The diagnostics show zero references, body fragments, and bound evidence. With only stop and alternate tools (and no alternate sources exposed), further verification of the citing paper's actual use of LGESQL is impossible. Record tool limitations and stop to avoid wasted effort.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-4bd1b08ca703",
+    "stage": "classified",
+    "reason": "Evidence S-60f28b170b29 shows the citation in the introduction where belief state is defined with reference to Young et al. (2010), and no further mention or evaluation of the target is present.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-4bea1f7ec0dc",
+    "stage": "fulltext_unavailable",
+    "reason": "No accessible PDF, HTML, or reference list is available for the citing paper SPS-SQL. The only available tool is 'alternate', but no public version or URL has been provided in html_options or diagnostics. Further targeted verification of the claimed research behavior toward LGESQL is impossible without access to the citing document's full text, bibliography, or other searchable content. The investigation cannot progress beyond the current state; stopping with LIMIT_REACHED.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-4c80d48b1c22",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-7fb0d9eb3729"
+    ]
+  },
+  {
+    "evidence_id": "E-4c9e59f748d4",
+    "stage": "classified",
+    "reason": "The table in Section B clearly lists ChemDFM-8B and ChemDFM-13B with official HuggingFace identifiers, confirming their inclusion in the experiments.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-423d52ba286b"
+    ]
+  },
+  {
+    "evidence_id": "E-4de7e315f0eb",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-484b57abfd38"
+    ]
+  },
+  {
+    "evidence_id": "E-4dec0e27a7b9",
+    "stage": "classified",
+    "reason": "The evidence shows a grouped citation in section 2.2; the specific target (F5-TTS) is not explicitly named in the sentence, and the citation is presented as background rather than a direct adoption.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-64078e95b79e"
+    ]
+  },
+  {
+    "evidence_id": "E-4e0b0a520b52",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-94b0aac0c27d",
+      "S-554b258fabfb"
+    ]
+  },
+  {
+    "evidence_id": "E-4f0c402f1a6a",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF or document content is accessible; the work is cited as 'empty or scanned' with no bound passage, so the nature of the target work's use in the citing paper cannot be verified. Alternate public versions are available but no exact URLs were provided in html_options, and no further tools (search_document, read_section) are available to inspect sections or pages.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-4f189b89768d",
+    "stage": "reference_only",
+    "reason": "Searches for ChemDFM in the document returned no hits, and the Related Work section discusses MLLM benchmarks without mentioning ChemDFM. The current paper appears not to cite or discuss ChemDFM despite it being listed as the target; no evidence of any research behavior toward the target was found. Further searching is unlikely to yield results given the empty search and the focus of available sections.",
+    "overlap": "存在同名作者，待核验",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-4ffdc50a1b55",
+    "stage": "located_unknown",
+    "reason": "Insufficient steps to explore further sections; the baseline retraining evidence is partially verified but more specific retraining statements could not be checked within the remaining steps.",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-d4f49459e03c"
+    ]
+  },
+  {
+    "evidence_id": "E-4ffde9a12122",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF text is available in the current document and the only remaining tools are stop and alternate. The diagnostics flag empty/scanned content with no bound passages and no readable sections, so a targeted verification of the cited target work's treatment cannot be performed here.",
+    "overlap": "标识符确认作者重合",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-50f4fe45d463",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-5cf863093e83",
+      "S-81f1e8b6b56a"
+    ]
+  },
+  {
+    "evidence_id": "E-51d89126bc31",
+    "stage": "classified",
+    "reason": "The cited sentences in the introduction describe the example and the beam search outputs of LGESQL, but do not contain evaluative language, making this a background mention.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-b814bea9cd45",
+      "S-2a70025fc03d",
+      "S-0394e8c6e1d9"
+    ]
+  },
+  {
+    "evidence_id": "E-533e21e5a6ce",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-02ad04839d4b",
+      "S-e0b5c3e4c114",
+      "S-e183c9aa73c3",
+      "S-d7eda095871a",
+      "S-746ff7585f1f",
+      "S-03d9722dc229",
+      "S-09c1ae318764",
+      "S-4e2bc11a3090",
+      "S-9b6770c5ce1e"
+    ]
+  },
+  {
+    "evidence_id": "E-534f12f8c4a1",
+    "stage": "classified",
+    "reason": "The sentence explicitly states that LGESQL fails to handle schema-linking relations when a synonym is used, indicating a limitation in robustness.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-83d4491cab55",
+      "S-00a29341d82e",
+      "S-1b9dfec51688",
+      "S-eaf95fabf143"
+    ]
+  },
+  {
+    "evidence_id": "E-536647a3762b",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-fd5f0a30c185"
+    ]
+  },
+  {
+    "evidence_id": "E-53aca898bb6b",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF or document content is available for the selected citing paper ('Graph Reasoning Enhanced Language Models for Text-to-SQL'). The problem is marked 'no_pdf', the diagnostics show 'empty or scanned' and 'no_bound_passage', no sections or pages are available, and the only available tools are 'stop' and 'alternate'. The 'alternate' tool could not be used because no alternative public versions were listed in html_options or available_parameters. Further inspection is impossible because there a",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-5427b80939b8",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-4b1b1eadb4e1",
+      "S-b28c67c4e00a",
+      "S-e06f15b7101f",
+      "S-8e26498da799",
+      "S-5f9fe1d66b60",
+      "S-1c1173c07ab8",
+      "S-78e7709e93cd",
+      "S-15c83cb7f778",
+      "S-e83bb106fd26",
+      "S-4baa3711bbc1",
+      "S-667a9257b07c",
+      "S-06a85e3cdafb"
+    ]
+  },
+  {
+    "evidence_id": "E-543a1ac12355",
+    "stage": "classified",
+    "reason": "The citing paper lists LGESQL in a background discussion of graph encoders without detailed evaluation; the attribution is joint and neutral. The sentence names LGESQL among works employing PLM encoders for node initialization, but treats it as a shared technique rather than a distinctive LGESQL contribution. The sentence 'The input is one or more heterogeneous graphs (Wang et al. 2020a; Hui et al. 2022; Cao et al. 2021; Cai et al. 2021)...' explicitly includes Cao et al. (2021) as an example of graph encoders, with no further evaluation or elaboration.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-e626e068232d",
+      "S-954815263a3c",
+      "S-e6fa7f748529"
+    ]
+  },
+  {
+    "evidence_id": "E-5537a00f98e6",
+    "stage": "reference_unresolved",
+    "reason": "No usable evidence could be obtained because the only previous submit call failed (unavailable_tool) and no search/read actions were performed. The task is therefore unresolved; further work is still valuable, but no progress has been made in this step.",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-5677489f2c54",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF or bound passages are available; the available tools are restricted to 'stop'. The HTML attempt failed due to identity mismatch, and the alternate search returned no PDF. Without access to the citing document's content, it is impossible to determine whether or how LGESQL is mentioned or evaluated. Further work with the current toolset would not produce evidence.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-571c740a5c2c",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-765d9041a890"
+    ]
+  },
+  {
+    "evidence_id": "E-584702b58c56",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF or bound passages available, and the only attempted HTML URL failed with a work identity mismatch. The current evidence set contains no usable text excerpts from the citing paper to verify how ChemDFM is used or evaluated. Further work with the available tools (only stop and alternate) cannot recover the content needed to substantiate any claim about the citing paper's treatment of ChemDFM. The available_parameters are empty, leaving no alternative paths for fresh reads.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-59152a180fa0",
+    "stage": "fulltext_unavailable",
+    "reason": "No extractable text, references, or bound passages are available in the current document (no PDF, empty sections/pages, no bound evidence). The available tools are limited to 'stop' and 'alternate', so I cannot inspect the citing paper's content to verify any research behavior toward ChemDFM. Further work is not possible without additional document access or text extraction capability.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-5a20841fd6aa",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-d6f144ac6ab7",
+      "S-33a441cf6715"
+    ]
+  },
+  {
+    "evidence_id": "E-5a942b55dc03",
+    "stage": "reference_only",
+    "reason": "No bound citation anchor was found in the S2S-Arena paper's extracted body fragments, and the sections mention F5-TTS only if at all in the references or as part of general TTS baselines. The available sections (Introduction, Related Work, Experiments) do not contain retrievable verbatim mentions of F5-TTS or evidence of model adoption, evaluation, retraining, or dataset reuse. Further reading may still locate a citation in later experiment or appendix pages, but the search has produced no targe",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-5b8821c3536d",
+    "stage": "reference_only",
+    "reason": "No bound passages, table spans, or evidence IDs were available, and the diagnostics flagged no_bound_passage. The current document has no anchored citation data, so verbatim proof for any target-related claim cannot be established. With 8 actions remaining and no direct way to retrieve citation-bound evidence from the supplied tools, further work has little value.",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-5cda0d781f5a",
+    "stage": "located_unknown",
+    "reason": "Recorded two background mentions; further search may reveal more specific uses, but remaining budget is adequate for targeted reading.",
+    "overlap": "标识符确认作者重合",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-3f58af36888f",
+      "S-5b79d5c77fbf",
+      "S-3bf5d24d7ca8",
+      "S-289fd576e8cf"
+    ]
+  },
+  {
+    "evidence_id": "E-5ce06d5a5012",
+    "stage": "classified",
+    "reason": "Each citation appears in survey contexts (memory components, intrinsic knowledge taxonomy, applications, verifier discussion, and conclusion tables) providing only descriptive or enumerative content, lacking evaluative, comparative, or experimental language. The context provides a brief descriptive summary without comparison, evaluation, or experiment.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-a5c20087bd69",
+      "S-a100c8fb7abb",
+      "S-eceea8d4ce17",
+      "S-9b977e4382cf",
+      "S-291f37cceec7",
+      "S-178022b79a1f",
+      "S-95d71a4d7234",
+      "S-8c6dcebbe59d",
+      "S-cdeddcf64b19",
+      "S-3a7aae078b94",
+      "S-22a065b6ef34",
+      "S-5a2b2a19bb72",
+      "S-5d8729d26b7b"
+    ]
+  },
+  {
+    "evidence_id": "E-5dc6caa9e3ed",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "标识符确认作者重合",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-379be215d9df",
+      "S-f2a216eac1fc",
+      "S-4a146146acfe",
+      "S-0407aa38511b",
+      "S-b0ed0d15ca7a",
+      "S-01ef517081dd",
+      "S-0752664eb5f8",
+      "S-f63090624efc",
+      "S-2568ae8bc59f",
+      "S-e860e8f36292",
+      "S-8ff01fde6a47",
+      "S-1c8618d33fe9",
+      "S-f765ed6742f9",
+      "S-08977ec5dba8",
+      "S-6456389dbbff"
+    ]
+  },
+  {
+    "evidence_id": "E-5e185d24719b",
+    "stage": "classified",
+    "reason": "The only occurrence is in the Introduction, providing context for the citing paper's own framework; no further use or evaluation appears in methods, experiments, or results.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-6079105702cf",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF or HTML source is available; the document is flagged as empty/scanned with no bound passages, references, or sections. The only tools are stop and alternate, and no alternate public versions are currently provided. Further investigation is impossible without access to the full text.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-61541c0d3756",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF or bound passages are available and no alternate public version is offered. The only available tool is alternate, but no html_options are provided, preventing a public-version search. The citing paper's research behavior toward ChemDFM cannot be assessed from the current document state.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-644f0f57df20",
+    "stage": "fulltext_unavailable",
+    "reason": "The PDF is unavailable (no_pdf), no sections, pages, or bound evidence exist, and only alternate or stop tools are available. The relevant target ChemDFM is the subject of the citing paper itself, so its role is background mention at best; without accessible content I cannot verify the citing paper's actual research behavior toward the target. Further work has no value without document access.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-649246262416",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF is available for the citing paper, no sections or pages are provided, and the only available tool besides stop is accessing a single HTML URL. The HTML URL likely points to the target paper (F5-TTS) rather than the citing paper FlowTSE, so it cannot be used to verify the citing paper's research behavior. Without access to the citing paper's content, further progress is impossible under the current constraints.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-652d8a5f3acf",
+    "stage": "classified",
+    "reason": "Table in Section 3 Evaluation lists 'ChemDFM-sft [5]' as a baseline, and the Evaluation Setup describes ChemDFM as specifically trained for Chemistry. Related Works explicitly states ChemDFM is the first LLM towards CGI, is trained on chemical literature, and that extensive quantitative evaluation shows it significantly outperforms representative open-sourced LLMs.",
+    "overlap": "存在同名作者，待核验",
+    "missing": "",
+    "unclassified": [
+      "S-cb5b6bb87990",
+      "S-2518e57003f0",
+      "S-900d877fe294"
+    ]
+  },
+  {
+    "evidence_id": "E-655bc67d003f",
+    "stage": "fulltext_unavailable",
+    "reason": "The citing document has no PDF or bound passages; the only target-related evidence is a generated abstract indicating that exact POMDP optimization is intractable. No specific citation, experiment, or evaluation of the Hidden Information State model is visible. The remaining 8 steps could be used to find an alternate public version or reconfigure the reader, but plain 'alternate' may not retrieve POMDP citation context. Further work has low value unless a citable corpus version appears.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-65bbd2b6554a",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF is available and no document sections, pages, or HTML options were provided. The current environment does not expose any searchable content for the citing paper, so it is impossible to locate evidence about how the citing paper uses or evaluates LGESQL. Further work with the available tools cannot produce evidence.",
+    "overlap": "标识符确认作者重合",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-65c225bef008",
+    "stage": "classified",
+    "reason": "The available evidence sentence groups the LGESQL citation with other Text-to-SQL studies in a general remark, showing no methodological adoption or experimental use.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-6695228e7d64",
+    "stage": "fulltext_unavailable",
+    "reason": "The citing paper has no PDF and no bound passages, references, pages, or HTML options are available. Available tools are limited to stop and alternate, but alternate has no usable parameters in this state. We cannot locate any sentence-level evidence about how SpCQL treats LGESQL, so no claim can be verified with the required verbatim proof. Further document inspection tools are unavailable and no other public version link is provided.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-66f94974f753",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-c61e11c81d1c"
+    ]
+  },
+  {
+    "evidence_id": "E-66f96f9c5f8c",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "标识符确认作者重合",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-1649134cc564",
+      "S-ed375fbf3bb8"
+    ]
+  },
+  {
+    "evidence_id": "E-6787b90ad799",
+    "stage": "reference_only",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-67e8edee66d0",
+    "stage": "fulltext_unavailable",
+    "reason": "The selected document has no extractable PDF or bound passage, and no HTML URL was available to inspect (read_html requires an exact URL, but html_options is empty). The evidence base is empty, so no claims about the citing paper's behavior toward LGESQL could be verified. Further work is not possible without a readable document or an HTML source.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-67fecc397883",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF content is available for the citing paper, and no HTML versions were found. The document appears to be empty or scanned with no extractable text, and the available tools are limited to stop and alternate. Further progress is impossible without access to the full text.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-698be48ac6ba",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-971b070c3b09",
+      "S-aa1216461828",
+      "S-e091311e747b"
+    ]
+  },
+  {
+    "evidence_id": "E-69a685fd7348",
+    "stage": "located_unknown",
+    "reason": "The evidence clearly states that ChemDFM-13B is evaluated as a generalist chemical LLM in the experiments. However, the exact experimental protocol and results are not visible in this extract. The instructions were followed, pending further confirmation of the nature of the evaluation (e.g., benchmark comparison vs. retraining). Further inspection of the experimental sections would be needed to fully characterize the behavior.",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-75236c7d0d49"
+    ]
+  },
+  {
+    "evidence_id": "E-6a43713f2292",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF or section content was available in this attempt. The environment reports no bound passages, no pages, and no body fragments; the only available tools are stop and alternate, and the cited paper is marked as having no PDF access. Without any accessible text, I cannot locate a citation marker or any verbatim claim-supporting evidence for the target work. Further work within this attempt is not possible because no reading or search tools are available.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-6ac11d5ae2de",
+    "stage": "classified",
+    "reason": "The sentence lists multiple POMDP citations together and does not name or describe the target specifically, indicating a background mention rather than reuse, comparison, or evaluation.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-6be43c682c9a",
+    "stage": "reference_only",
+    "reason": "The citing paper, 'Evaluating the state-of-the-art of End-to-End Natural Language Generation: The E2E NLG challenge,' does not mention the target work 'The Hidden Information State model' or the term POMDP anywhere in its text. Searches for 'POMDP' and 'Hidden Information State' returned no hits, and the introduction contains no reference to the target. The paper focuses entirely on E2E NLG, with no discussion of spoken dialogue management frameworks. Therefore, the target is not used or evaluat",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-6c9a1d149303",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF or bound passages are available, the only tool is stop, HTML parsing failed due to work identity mismatch, and alternate search returned no PDF. Further investigation is impossible without additional tools or document access.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-6d1ada22b32c",
+    "stage": "classified",
+    "reason": "The sentence groups LGESQL with RATSQL as earlier text-to-SQL systems using BERT to improve representations; the phrase 'acquire better representations' is a general description of the joint approach, not a specific evaluation of LGESQL",
+    "overlap": "存在机构重合线索，待核验",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-6d3a27ee50e5",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-2ce1a75c9cfb",
+      "S-83ff5fee7175",
+      "S-d61cd62f9186",
+      "S-1a2967457120"
+    ]
+  },
+  {
+    "evidence_id": "E-6de8e1f69315",
+    "stage": "classified",
+    "reason": "The table on page 10 reports F5-TTS alongside other TTS systems with specific metrics, suggesting its role as a comparison baseline in speech generation experiments.",
+    "overlap": "存在机构重合线索，待核验",
+    "missing": "",
+    "unclassified": [
+      "S-b9d5d0ff07fc",
+      "S-42307a9f282a",
+      "S-37f393f83eaf"
+    ]
+  },
+  {
+    "evidence_id": "E-6ead0d6528a2",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "标识符确认作者重合",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-f7cfb8183d73",
+      "S-160fe023425d",
+      "S-c6a2aa028f6b",
+      "S-67dfb5fffd60",
+      "S-6e93c35ea7d3",
+      "S-fe2a24657cbf"
+    ]
+  },
+  {
+    "evidence_id": "E-6ede51eea4ae",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF content is available (no_pdf). No sections, pages, bound passages, or HTML options were provided. The only available tool is 'alternate', which searches public versions. However, no specific alternates or documents are listed, and no HTML URLs are available for read_html. Given the absence of any accessible document content and the lack of further tools, no evidence can be gathered. Further work has little value without document access or alternate sources.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-6f0f9dbaee36",
+    "stage": "fulltext_unavailable",
+    "reason": "The current document has no PDF, no bound passages, and no usable sections or pages. Available tools are limited to stop and alternate, with no HTML options or search/read parameters. The evidence list is empty, and diagnostics indicate an empty or scanned document with no bound passages. Therefore, no verification of the citing paper's research behavior toward the target work is possible at this step. Further progress requires access to a readable version or alternative document.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-7001558f969b",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-25b982f0f1dc"
+    ]
+  },
+  {
+    "evidence_id": "E-701944ccd0d7",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-dce6f11cd6ef"
+    ]
+  },
+  {
+    "evidence_id": "E-7099bade4e9a",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-c13fb5b91623"
+    ]
+  },
+  {
+    "evidence_id": "E-71f526e7546f",
+    "stage": "classified",
+    "reason": "The evidence table row shows 'F5-TTS (Chen et al., 2025)' followed by numeric metrics among many other TTS systems, indicating a benchmark comparison.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-73b61582f46e",
+    "stage": "reference_unresolved",
+    "reason": "All available in-text searches returned no hits for 'Hidden Information State' or related phrases, and the relevant pages show no mention of the HIS model beyond an unresolved reference list entry. The bibliography is unresolved and no bound passage exists, preventing further analysis. Remaining actions have low value because repeated searches across the document show no in-text occurrence.",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-74553c9e5a38",
+    "stage": "fulltext_unavailable",
+    "reason": "The accessible HTML full text and abstract page of the citing paper do not mention ChemDFM. The full text mentions related work on 'Retrosynthesis and chemistry copilots' and 'language models that combine learned search' but no explicit ChemDFM citation or baseline. Search and section-reading tools are unavailable; only 'alternate' is offered, which could seek public versions but would require a specific alternate URL. With no PDF and no direct mention of ChemDFM in the inspected HTML, further w",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-74ade6c8b7d6",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF or document content is available: the current document has zero references, zero pages, zero bound passages, and returns no HTML options. The available tools are limited to 'stop' and 'alternate', and no alternate public versions are listed. There is no way to reach any citation-bearing passage, section, or evidence. Further work has no value with the current document state.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-75aacf2ff024",
+    "stage": "fulltext_unavailable",
+    "reason": "The current document has no accessible PDF or section content (no_pdf, empty/scanned, no bound passages). Available tools are limited to stop and alternate, with no HTML options. Without any retrievable text, it is impossible to locate the citation marker, context, or any evidence of the target work's use or evaluation. Further work with current resources cannot progress.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-764c005fef49",
+    "stage": "classified",
+    "reason": "Evidence S-61ff28c1e3a8 states 'Schema linking has been an important design choice for existing text-to-SQL models (Guo et al., 2019; Bogin et al., 2019; Wang et al., 2020; Chen et al., 2020; Cao et al., 2021)', which is a neutral background acknowledgment. Evidence S-61ff28c1e3a8 lists 'Cao et al., 2021' in a sentence stating 'Schema linking has been an important design choice for existing text-to-SQL models,' indicating a general contextual mention without detailed evaluation.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-0f5921945c12",
+      "S-b4ea574d1242",
+      "S-5eee6fa2bfe9"
+    ]
+  },
+  {
+    "evidence_id": "E-771f3f0eeb69",
+    "stage": "classified",
+    "reason": "The citation appears only in a literature review context, with no indication of adoption, comparison, or experimentation involving LGESQL. The second citation similarly occurs in a non-experimental section and merely categorizes LGESQL among traditional methods.",
+    "overlap": "存在同名作者，待核验",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-7731b9796555",
+    "stage": "fulltext_unavailable",
+    "reason": "The document has no available PDF or sections and only the 'stop' and 'alternate' tools are present. html_options is empty, no sections/pages/evidence are available, and diagnostics indicate an empty or scanned document with no bound passages. Without any readable content or ability to access a public version, there is no way to verify how the citing paper uses or evaluates the target work. Further steps cannot yield evidence.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-7751c326349d",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-ce6cb57133f4",
+      "S-d1b4600bbf4a",
+      "S-467c1b083723",
+      "S-e58d1e1f6b6d",
+      "S-352d0a7bc6d2"
+    ]
+  },
+  {
+    "evidence_id": "E-776ce9ecb1e2",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF or bound passages available; only 'stop' and 'alternate' tools remain. The corpus flags indicate empty or scanned material with no bound passage. Cannot inspect the review's treatment of the target HIS model. Further direct verification is impossible with current tools.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-7830d1dec2d7",
+    "stage": "reference_unresolved",
+    "reason": "Located three relevant passages: (1) Related Work describes ChemDFM as the first LLM toward Chemical General Intelligence trained on 34B tokens and various data sources—clearly a background mention and dataset/method characterization; (2) Methodology lists ChemDFM among domain-specific baselines and notes that ReactGPT surpasses it, constituting a benchmark comparison; (3) Methodology repeats the background characterization that ChemDFM is pretrained/fine-tuned based on LLaMA2-13B. No evidence i",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-78ff33b94adf",
+    "stage": "fulltext_unavailable",
+    "reason": "The citing survey's HTML was fetched and its section headings inspected, but no paragraph or section explicitly mentioning ChemDFM was found in the retrieved content. The goal was to verify how the survey uses or evaluates ChemDFM, but no citation or discussion of ChemDFM was observed; the target may be mentioned only in the references (not accessible) or elsewhere in the HTML not retrieved. With no PDF, no bound passages, and limited remaining steps, further document inspection is unlikely to y",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-7958f36cb73c",
+    "stage": "reference_only",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-7b28ddd852a3",
+    "stage": "fulltext_unavailable",
+    "reason": "The task requires verifying how the citing paper uses ChemDFM. However, no PDF text, bound passages, sections, pages, or HTML options are available (flags: 'empty or scanned', 'no_bound_passage'; problem: 'no_pdf'; available_tools only stop and alternate). The alternate tool may search public versions but no URL or additional parameters are provided, and no evidence bindings exist. Further work has no value with current tools and inputs.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-7b37bb753287",
+    "stage": "reference_unresolved",
+    "reason": "The target phrase 'Hidden Information State' did not appear after a document search, and the references section could not be resolved because the document geometry is broken. With no direct search hits and no bound passages available, exhaustive manual reading of 26 pages and 14 corrupted sections would have low yield. The most likely finding is at most a background mention or brief comparison in the dialogue management survey, but without a working references list or a readable passage, this ca",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-7b6b227ba69d",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF or searchable content is available for the citing paper. The tool set is restricted to stop and alternate, but no public HTML options were provided, and the document appears empty or scanned with no bound passages. Further work cannot make progress with the available tools.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-7bf62e176b9e",
+    "stage": "reference_only",
+    "reason": "No passage bound to the target citation was found (anchor_not_found), and no candidate sections are confirmed to mention the target. Without cross-referencing the target citation string in the document, further targeted section reading is inefficient and unlikely to resolve the research behavior reliably.",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-7d02f39f6220",
+    "stage": "classified",
+    "reason": "The citation marker [16, 19, 43, 57, 113] appears in a sentence that broadly asserts schema linking is error-prone and a primary focus of recent advancements, without specific analysis of LGESQL's approach or results.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-933a3ea905b0"
+    ]
+  },
+  {
+    "evidence_id": "E-7dd40887a2c6",
+    "stage": "classified",
+    "reason": "The cited sentence in the Related Work section provides a neutral, descriptive account of LGESQL's method without any evaluative language, performance comparison, or criticism. It is a background mention placing LGESQL among graph encoder approaches before introducing the current work's differences.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-410e92733d49",
+      "S-a01cb5831ad5",
+      "S-8fa712e8bc5e"
+    ]
+  },
+  {
+    "evidence_id": "E-7f2dc2b38b92",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-6101d33e89ea",
+      "S-e7708f90f65a",
+      "S-357499c64b27"
+    ]
+  },
+  {
+    "evidence_id": "E-80817a00d979",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-953b362830a7"
+    ]
+  },
+  {
+    "evidence_id": "E-8165ce50c3d4",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-ba79b15e886f"
+    ]
+  },
+  {
+    "evidence_id": "E-818ee75a340e",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-3c63298d21eb"
+    ]
+  },
+  {
+    "evidence_id": "E-82c490e2f882",
+    "stage": "reference_unresolved",
+    "reason": "Found ChemDFM mentioned in Section 5.2 (Existing GPMs for Chemical Science) on page 68. The citing paper describes ChemDFM as scaling domain pre-training on 34 billion tokens and instruction tuning, and distinguishes it from materials-focused models like LLaMat. This is a descriptive comparison in a survey context, not an evaluation with performance metrics or experiment reuse. No evidence of retraining, dataset reuse, or positive/negative evaluation of ChemDFM. Further search is unlikely to rev",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-8330455c9d17",
+    "stage": "classified",
+    "reason": "The evidence lists 'LGESQL + ELECTRA (Cao et al., 2021) 75.1' in a results table, indicating the target is used solely as a comparative baseline in a benchmark",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-836482d58d4a",
+    "stage": "fulltext_unavailable",
+    "reason": "The target paper is not accessible: no PDF or page evidence is available, the only candidate HTML URL failed with a work identity mismatch, and the alternate search returned no accessible versions. With only the stop tool available and no bound or section evidence, further extraction is impossible, so the citation behavior cannot be verified.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-83cbf9ff3728",
+    "stage": "classified",
+    "reason": "ChemDFM is grouped with UniMol2 and Chemformer as tools that remain constrained by atomic capabilities; no specific contribution of ChemDFM is detailed The task description of predicting SMILES from description is attributed to Zhao et al., 2024 The paper explicitly states ChemDFM performs poorly under zero-shot settings in reaction prediction comparison context",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-125bbce98ffd",
+      "S-d9ec85cd32e4",
+      "S-2c493a646c8d"
+    ]
+  },
+  {
+    "evidence_id": "E-84361db3f8a0",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-688a20feaa23",
+      "S-acc7de48486a",
+      "S-511fbbdc6013",
+      "S-33ac4a20e245"
+    ]
+  },
+  {
+    "evidence_id": "E-84e8ebe3b3bc",
+    "stage": "classified",
+    "reason": "The second sentence describes the outcome of the target's training as a functional capability statement, serving as background description without endorsement. The citing paper describes the target's training configuration as a factual adoption of the method.",
+    "overlap": "存在机构重合线索，待核验",
+    "missing": "",
+    "unclassified": [
+      "S-8674d1cc5976"
+    ]
+  },
+  {
+    "evidence_id": "E-857a0bc4aa5a",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-bc3796f363c2"
+    ]
+  },
+  {
+    "evidence_id": "E-85dedf2111cd",
+    "stage": "reference_unresolved",
+    "reason": "参考文献列表未解析，正文中未找到目标工作的引用，无法核实引用类型。",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-86ee7bf63ba6",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-02487b7f575d",
+      "S-18cf5c8d67cd",
+      "S-50afcb7d34b6",
+      "S-f1acfdb942a8",
+      "S-ff962188dbb9",
+      "S-fe7a8bfea7be",
+      "S-f4915fca2ac1",
+      "S-7f21c001bd44",
+      "S-1c56bad346fa",
+      "S-7303de4c7ca0",
+      "S-c19b09695766",
+      "S-1cd825fcd9ea",
+      "S-98821a729bce",
+      "S-9aef741db30e",
+      "S-e71461c2b75b",
+      "S-9b0d66170b1c",
+      "S-2ad32c5e01a4",
+      "S-901066350273",
+      "S-355dd522ba39",
+      "S-1dc6bbb10111",
+      "S-2db440199709",
+      "S-ce9699bf52f3",
+      "S-843052117860",
+      "S-2d6a2c65a139",
+      "S-b29b81622fd8",
+      "S-ae65045e9b05",
+      "S-44afdc916ef5",
+      "S-1b9ac1d0df0a"
+    ]
+  },
+  {
+    "evidence_id": "E-871164a2a7c9",
+    "stage": "classified",
+    "reason": "The sentence groups F5-TTS with many other systems and does not provide specific evaluation or endorsement.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-bb89df5f7645"
+    ]
+  },
+  {
+    "evidence_id": "E-871426ca467d",
+    "stage": "classified",
+    "reason": "The evidence is a table cell naming 'F5-TTS(32 NFE) [31]' under Section 5.1.6 User Experience Evaluation, which indicates an experimental comparison.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-878e1536abc4",
+    "stage": "classified",
+    "reason": "The passage lists LGESQL among RATSQL, SDSQL, S2SQL, and Proton without isolating LGESQL's contribution or providing detailed discussion. The citation (Cao et al., 2021) appears in a list of prior works with no specific claims or evaluation of LGESQL.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-87aa6e381be9",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF text is available and the only available tool is 'alternate', which requires html_options that are empty. The current document has no bound passages, no body fragments, no accessible sections or pages, and no alternate public versions are listed. Core evidence-gathering tools (search_document, read_section, read_page) are unavailable, so the citing paper's use of the target HIS-POMDP work cannot be inspected. There is no viable path to proceed, and further attempts would produce no progre",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-88dc30da5dc8",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-9ee56dbf276c"
+    ]
+  },
+  {
+    "evidence_id": "E-89185e6542bc",
+    "stage": "reference_unresolved",
+    "reason": "Search for 'F5-TTS' in the citing paper returned no hits, and the Related Work section (as evidenced by paragraph 638) mentions F5-TTS [18] in a background enumeration of prior TTS approaches. The Zero-Shot TTS Performance section (7.2.2) discusses Kodama-TTS evaluation but does not mention F5-TTS as a benchmark. No passages indicate active use, extension, retraining, or evaluation of F5-TTS beyond a background mention. Further search is unlikely to yield additional substantive evidence; the amb",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-89f217c91e88",
+    "stage": "fulltext_unavailable",
+    "reason": "The citing paper has no accessible PDF, no extracted sections, pages, or bound evidence, and the only available tools are stop and alternate. alternate requires public-version selection options that are currently unavailable (html_options is empty, available_parameters is empty). Therefore, there is no way to access the citing paper's text to corroborate any behavior toward the target work. Further work cannot yield evidence under current constraints.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-89f6078dfa7d",
+    "stage": "reference_unresolved",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-8a806a8f70c3",
+    "stage": "classified",
+    "reason": "The results table lists F5-TTS baseline and its fine-tuned versions, and the surrounding text reports improvements from fine-tuning on SynParaSpeech compared to NVS.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-a6f7b27fac9a",
+      "S-0b7cb412359f",
+      "S-0fde713b547a",
+      "S-89c1583e3b61",
+      "S-ce51d34a9961"
+    ]
+  },
+  {
+    "evidence_id": "E-8b892f75cdb6",
+    "stage": "classified",
+    "reason": "The citation appears in a table listing F5-TTS results alongside other systems, indicating a benchmark comparison.",
+    "overlap": "存在同名作者，待核验",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-8bbf6645f174",
+    "stage": "reference_unresolved",
+    "reason": "The cited target (Hidden Information State model) is not present in the local bibliography (0 references bound). No citation marker or matching passage was found in the available sections. The document is an emotion dataset paper and the target is a dialogue management method; without a bibliographic entry or citation string, further reading has little value. Record access is open, but no evidence can be located in the provided document.",
+    "overlap": "标识符确认作者重合",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-8bca6dc1052f",
+    "stage": "classified",
+    "reason": "The paper states 'we choose LGESQL (Cao et al., 2021) as our base model given its superior performance.' The related work section groups LGESQL with RAT-SQL, S2SQL, and PICARD, jointly crediting them with achieving 'the impressive performance on SPIDER'.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-b793f98db23e"
+    ]
+  },
+  {
+    "evidence_id": "E-8c78b7189955",
+    "stage": "fulltext_unavailable",
+    "reason": "The record contains no references, pages, body fragments, or bound passages (flags: 'empty or scanned', 'no_bound_passage'), and PDF claims are unavailable because problem='no_pdf'. The only read_html attempt timed out and is not among available tools; available tools are only stop and alternate. alternate requires html_options or search options, but none are present, so no further productive reads are possible. The posed question (does the citing paper adopt, extend, or evaluate F5-TTS) remains",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-8ca03dae3877",
+    "stage": "fulltext_unavailable",
+    "reason": "The likely referencing text for the target HIS paper is the large multi-work citation in the Introduction: \"(Young et al., 2013; Ritter et al., 2011; Banchs and Li, 2013; Ameixa et al., 2014)\". That passage only glosses dialogue systems generally and does not individually discuss the HIS POMDP-based model. No other paragraph in the citing HTML locates the target, so the target is used only as background/prior work at most. Only a generalized background mention can be claimed; there is no evidenc",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-8d2b3fc6befb",
+    "stage": "fulltext_unavailable",
+    "reason": "The current document has no PDF, no bound passages, no readable sections, and no HTML options. Only the 'stop' and 'alternate' tools are available, but the problem indicates 'no_pdf'. There are no accessible research behaviors to verify against the target work. Further investigation is impossible without alternate material, which is not offered. Ceasing work as no additional value can be derived.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-8f42dac360c5",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "标识符确认作者重合",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-9af3b58d64e7"
+    ]
+  },
+  {
+    "evidence_id": "E-8fdd9a1bb06f",
+    "stage": "fulltext_unavailable",
+    "reason": "The citing document has no accessible content. Diagnostics report zero references, pages, body fragments, and bound passages, with flags indicating an empty or scanned document and no bound passage. No PDF, HTML alternatives, or search/read tools are available; only 'stop' and 'alternate' are provided, and alternate returned no new options. Therefore, it is impossible to verify any research behavior toward LGESQL, including method adoption, extension, evaluation, comparison, or even background m",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-906bda449fe4",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-23f2cdde24db",
+      "S-867bfb08541d",
+      "S-b15d253108b1"
+    ]
+  },
+  {
+    "evidence_id": "E-923620dd24ea",
+    "stage": "reference_only",
+    "reason": "The document search for LGESQL returned no hits, and the baselines section shows only BiLSTM, TreeLSTM, GCN/GAT, and transformer variants, with no mention of LGESQL. Given limited remaining steps, further section scans are unlikely to yield a direct citation. The available evidence is insufficient to confirm any research behavior toward LGESQL.",
+    "overlap": "标识符确认作者重合",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-929678b46c0d",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF is available for ECNU-ChemGPT, and the only alternate public HTML (arXiv 2507.01444) returned 404 and was reported as scrambled/unavailable. No bound passages, references, or body fragments are present in the current record. Without any usable document version, it is impossible to verify whether the citing paper adopts, extends, evaluates, or retrains ChemDFM. The remaining 6 steps would not yield evidence without a readable source.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-934af4fff9c7",
+    "stage": "classified",
+    "reason": "The evidence shows F5-TTS included in a general taxonomy of zero-shot TTS systems; no further specifics.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-b03fc8cc79e8",
+      "S-7602b6d91007",
+      "S-0d3eda9db00f",
+      "S-26822dbff075",
+      "S-04d82bfa13ef",
+      "S-807f17e5458e",
+      "S-4740d311e170",
+      "S-ef082b6ca8a7"
+    ]
+  },
+  {
+    "evidence_id": "E-93703a3e9a43",
+    "stage": "classified",
+    "reason": "The sentence groups LGESQL (Cao et al., 2021) with other state-of-the-art models (Chen et al., 2021), indicating a background mention without detailed evaluation. The sentence directs readers to Wang et al. (2020) and Cao et al. (2021) for a detailed decoder description, indicating that LGESQL is not the sole source and the mention is procedural. The table comparison directly contrasts LGESQL's performance with S2SQL, indicating a benchmark comparison with mixed outcomes.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-f2d147a28f71",
+      "S-0bdb4a17c5a1",
+      "S-67e5453ab6f7"
+    ]
+  },
+  {
+    "evidence_id": "E-948a68f75797",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-cbe91ea3611e",
+      "S-9607c2fd1ffc"
+    ]
+  },
+  {
+    "evidence_id": "E-953c729ba6c4",
+    "stage": "reference_unresolved",
+    "reason": "The contribution text provides only a derived contribution snippet, not a verbatim citing-sentence extract. No bound passage is available and the reference is unresolved. The claim is plausible but the proof supplied is not verbatim from the actual paper section. Further inspection of the Introduction or Related Work sections could yield a verbatim citation marker, but the available fragments and unresolved bibliography limit confidence. Additional reading is unlikely to fully resolve without a ",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-95e214923434",
+    "stage": "fulltext_unavailable",
+    "reason": "The current document is flagged 'empty or scanned' with no bound passages, no available sections/pages, no evidence IDs, and the problem is 'no_pdf'. The only available tool is 'alternate', which searches alternate public versions but the tool requires html_options or available_parameters that are empty and no exact URL was provided. No further progress is possible with the current binding. The goal of verifying the current paper's reported research behavior toward the target work cannot be met ",
+    "overlap": "标识符确认作者重合",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-9648b196e8e8",
+    "stage": "reference_only",
+    "reason": "ChemDFM is mentioned in the Introduction as background, but no direct evaluation or comparison in Results was found.",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-969a867ce8bf",
+    "stage": "classified",
+    "reason": "The excerpt directly cites Cao et al. 2021 alongside other works in the context of table relationship encoding for text-to-SQL, which is a background mention without evaluation or adoption.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-96e20e64be3d",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-d5cc1316ec1d",
+      "S-1b10af7deeba",
+      "S-82c7c2303670",
+      "S-00684f34f4a4",
+      "S-21df4f15180a"
+    ]
+  },
+  {
+    "evidence_id": "E-973f5749c9bd",
+    "stage": "reference_unresolved",
+    "reason": "The only confirmed reference to LGESQL is a background mention in Related Work (S-58c2f5aaf): \"SADGA (Cai et al., 2021) and LGESQL (Cao et al., 2021) utilized graph neural network to encode the relational structure between the database schema and a given question.\" This indicates a background/discussion citation, not a baseline comparison, extension, or evaluation. The Baselines section (4.2) lists only in-context learning methods (GPT-4, DIN-SQL) and does not include LGESQL. No evidence of LGES",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-97a6427f1acf",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "存在机构重合线索，待核验",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-4a9d5c4a27f9",
+      "S-5ef45718efb5"
+    ]
+  },
+  {
+    "evidence_id": "E-989dfd015a02",
+    "stage": "classified",
+    "reason": "The introduction explicitly lists F5-TTS among other models as recent research on simpler text-speech alignment, providing background context to motivate the current work.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-a417bd467205"
+    ]
+  },
+  {
+    "evidence_id": "E-98d25e4d0081",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF is available for the citing paper, and no document sections, bound passages, or HTML options are accessible. The alternate tool is the only remaining option but cannot be used without a public URL (html_options is empty). Further evidence gathering is impossible with current resources.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-9933730f4d40",
+    "stage": "classified",
+    "reason": "The introduction groups F5-TTS (Chen et al. 2024b) with diffusion-based TTS works (Shen et al. 2023; Chen et al. 2024b; Yang et al. 2024; Vyas et al. 2023; Wang et al. 2023b) that use diffusion models to generate internal continuous features, with no evidence of evaluation or adoption.",
+    "overlap": "存在机构重合线索，待核验",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-9b121e5179c9",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "存在同名作者，待核验",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-d41bbc4fcf52",
+      "S-38c8921f7fdc",
+      "S-24d6ec2fc1f9",
+      "S-8a69e9d607ae",
+      "S-83e31fc698da",
+      "S-1746b19871a5",
+      "S-ab5fd120c089",
+      "S-47ad025dfd26"
+    ]
+  },
+  {
+    "evidence_id": "E-9b40b6fc0a89",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF available and no alternate public version is accessible through the current tool set (only stop and alternate are available, but alternate produced no usable HTML or document content). No bound passages, sections, or reference data exist to inspect, so no research behavior can be verified. Further progress is impossible without a readable document.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-9b4d6d0e778a",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF, sections, or HTML options are available; the only tools are stop and alternate, and alternate has no public versions to try. There is no bound passage or evidence to verify any behavior. Further progress is impossible.",
+    "overlap": "标识符确认作者重合",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-9b5cb3558c0d",
+    "stage": "classified",
+    "reason": "The citing sentence groups Young et al. (2010) with Sun et al. (2014) as examples of dialogue state tracking for belief measurement, indicating a background mention rather than a specific adoption or evaluation. The sentence explicitly states that RNN-based approaches 'shown to outperform Bayesian networks (Thomson and Young, 2010)', which constitutes a positive characterization of the cited work only insofar as it is part of a comparison baseline.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-9b6e0e02b92e",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-c3970058dbf8",
+      "S-75df83866045",
+      "S-1fee384e02e9",
+      "S-75e3dcb53b97",
+      "S-3dc037b568ed"
+    ]
+  },
+  {
+    "evidence_id": "E-9b9532de4e96",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-643001dfc2f9",
+      "S-75f84ce09a4d",
+      "S-41e3ad20454f",
+      "S-709d9c1bce70",
+      "S-1e7edd3bfe44"
+    ]
+  },
+  {
+    "evidence_id": "E-9d4820081cf0",
+    "stage": "reference_unresolved",
+    "reason": "The document's references are unresolved; no citation to the target was located in the inspected sections. Search for 'ChemDFM' and related terms was not yet performed due to tool initiation failure. Further targeted searches are needed, but progress is limited until references are resolved.",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-9db362a80b6b",
+    "stage": "reference_only",
+    "reason": "Exhausted all available search and reading tools: search for 'ChemDFM' returned no hits, Related Work section revealed only generic citations with no mention of ChemDFM, and page 5 experimental descriptions refer only to MiniCPM. The citing paper does not appear to mention ChemDFM in available sections. Further tool attempts would yield little value given the exhaustive searches and current tool availability.",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-9e39574d889a",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "标识符确认作者重合",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-24268e79db1d",
+      "S-848c8dbae427"
+    ]
+  },
+  {
+    "evidence_id": "E-9ee94bfe1f6e",
+    "stage": "classified",
+    "reason": "The table in section 2 W REAL lists F5-TTS with MOS and other scores, indicating the current paper actively evaluated or at least presented F5-TTS in its benchmark comparison.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-0b06fbc73147",
+      "S-b5d359a26f52",
+      "S-f1f0e297c984"
+    ]
+  },
+  {
+    "evidence_id": "E-9f333361abf9",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-53cb59e085c7"
+    ]
+  },
+  {
+    "evidence_id": "E-9f53e454892e",
+    "stage": "classified",
+    "reason": "The sentence 'While vocoders are an important component of many speech generative models (Eskimez et al., 2024; Chen et al., 2024), it is unlikely that watermarked generated audio will be transformed via additional vocoding unless an adversary specifically uses a vocoder to attempt to remove watermarks' frames F5-TTS as an example in a general discussion, not as an experimental subject. The sentence 'Recent generative models of audio have made the creation of realistic synthetic voices increasingly accessible (Eskimez et al., 2024; Chen et al., 2024)' lists F5-TTS as an example, and the only other mention in the vocoder section similarly reframes F5-TTS as part of the speech generative model landscape without experimental use. No evidence of testing, comparison, or reuse exists.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-a1e870d2a540",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-efae2bb0df51"
+    ]
+  },
+  {
+    "evidence_id": "E-a217bacffce0",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF is available and no bound passages or reference records exist. The only accessible tool is read_html for the citing paper's HTML, but without section/passage data or a search tool I cannot retrieve specific content mentioning F5-TTS. Further tool calls would not yield evidence for the target behaviors.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-a36168929250",
+    "stage": "reference_only",
+    "reason": "The document has no bound passages, so the citation anchor for the target work was not found. No evidence indicates the current survey adopts, evaluates, extends, or otherwise engages with ChemDFM. It may be cited only in passing or not at all. Further inspection without anchors would require exhaustive searching across unbound page content, unlikely to yield reliable attribution evidence. The goal cannot be verified from available evidence.",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-a414c1d276ec",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-d51dcd9623a6",
+      "S-406515aa86e0",
+      "S-b6798bc6ac8b",
+      "S-a8aca0ad1cda",
+      "S-5e12246105fd"
+    ]
+  },
+  {
+    "evidence_id": "E-a4d06b8bf27d",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF content is available for the citing paper 'Enabling Robots to Understand Indirect Speech Acts in Task-Based Interactions' (no_pdf, no bound passages, no sections/pages, no reference list), and no public HTML versions are offered by html_options. Without any accessible text or citation-bearing passage, it is impossible to verify whether the target work 'The Hidden Information State model' is adopted, extended, evaluated, retrained, or merely mentioned. Further tool use has no value until a",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-a537df8c7d64",
+    "stage": "fulltext_unavailable",
+    "reason": "The citing paper is available as an HTML version on arXiv, but the no_pdf problem indicates no full-text access to the citing paper. No sections or pages are provided, and no PDF evidence is available. The only available tool, read_html, could potentially retrieve the HTML, but no exact URL was supplied and the available_parameters are empty. Without access to the citing paper's full text, it is impossible to verify the current authors' behavior toward the target work. Further work is blocked by",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-a57d0e1c46eb",
+    "stage": "reference_unresolved",
+    "reason": "The available search and section reads did not locate any mention of the Hidden Information State model in the citing paper. The contribution summary indicates the paper treats POMDP-based dialogue management generally, suggesting the target may be referenced only in a general citation, but the bibliography is unresolved and no bound evidence exists. With 3 remaining steps and no reference found, further targeted searches are unlikely to yield new evidence; the claim of a specific citation or ev",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-a581d1de0089",
+    "stage": "classified",
+    "reason": "The evidence explicitly lists F5-TTS in cascaded pipelines compared in the benchmark, indicating a baseline comparison.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-93753708944e"
+    ]
+  },
+  {
+    "evidence_id": "E-a6c21cfa8b66",
+    "stage": "reference_only",
+    "reason": "No bound anchor was found for the citing paper's reference to the target LGESQL. The initial search phase (anchoring) has not yet run; without an anchor, no claims can be formed. Further work is required to locate the citation passage in the discovered document.",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-a7710146917f",
+    "stage": "classified",
+    "reason": "The extracted sentence in Section 1 Introduction describes LGESQL's mechanism but no other evidence indicates further use such as comparison, baseline retraining, or adoption.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-b7a0179035d3"
+    ]
+  },
+  {
+    "evidence_id": "E-a797714033ac",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "存在机构重合线索，待核验",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-41aeac79f98e",
+      "S-6f3c9e418d35",
+      "S-50f504fc0536",
+      "S-7f84b79f0a9b",
+      "S-7b0525dbab17",
+      "S-889eac892abf",
+      "S-9c08f87464a2",
+      "S-e4af5e084f5d",
+      "S-d82da4bf7765",
+      "S-6d8c8c95fc00",
+      "S-f6e973de9848",
+      "S-c15fcf9024ae",
+      "S-8b1311f7fd96"
+    ]
+  },
+  {
+    "evidence_id": "E-a7d37ec6a2fa",
+    "stage": "classified",
+    "reason": "The citation [1–7] in the introduction bundles F5-TTS with other works, providing no dedicated method description, comparison, or evaluation of F5-TTS in the cited extract.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-a84b6db3d1f4",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF is available and no bound passages or section structure could be retrieved from the citing paper. The only tools offered are stop and alternate, with no alternate or HTML options provided. Further verification of how the current paper actually uses the target Hidden Information State model is therefore not possible in this session.",
+    "overlap": "标识符确认作者重合",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-a897d1d5ad10",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF, no bound passages, no sections, no pages, and only the 'alternate' tool is available. The 'alternate' tool searches public versions but no HTML options or URLs are provided, so no further document access is possible. The current document has zero usable evidence and the remaining step budget is insufficient to reconstruct the citation behavior without any text.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-a8a6ea29643e",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-d9e5c8ecec5f"
+    ]
+  },
+  {
+    "evidence_id": "E-a8e771b83fa2",
+    "stage": "reference_only",
+    "reason": "The search for 'ChemDFM' returned no hits, and no bound passages exist in the current document. Given the remaining steps are limited and no evidence links the citing paper to ChemDFM, further searching is unlikely to yield the required anchor or behavior. The citation is absent or unextractable from this version.",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-a9095293adb9",
+    "stage": "classified",
+    "reason": "The evidence (S-30433007136f) is a background mention without specific details or evaluation.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-a982c17dc6af",
+    "stage": "fulltext_unavailable",
+    "reason": "The citing paper cannot be accessed. The only available tools are stop and alternate, and the targeted HTML URL was attempted but resulted in a PARSE_ERROR due to HTML work identity mismatch. There is no PDF, no body fragments, and no bound evidence available for the citing paper. The alternate tool is available, but without being able to read the current selected document or obtain any text from it, searching alternate public versions is unlikely to resolve the question of whether ChemDFM is me",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-aaa5696dbead",
+    "stage": "reference_only",
+    "reason": "No bound passage or anchor found for the target citation. The previous submit used an unavailable tool. Further progress is blocked until a valid tool call retrieves sections or pages to locate the LGESQL reference.",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-abd03337c049",
+    "stage": "classified",
+    "reason": "The sentence is descriptive and lacks evaluative or comparative language, indicating a background mention rather than positive evaluation or method adoption.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-abd3b7445d5d",
+    "stage": "classified",
+    "reason": "The citation appears in a related work survey sentence that groups LGESQL with other custom ML models for text-to-SQL; no experimental or evaluative context is provided elsewhere in the paper.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-ac1ca72fc69a",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF available, no sections, no bound evidence, no HTML options, and only 'stop' and 'alternate' tools remain. Alternate search may not be meaningful without a public version URL or further context. No further progress is possible with current resources.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-acdd0c567f8a",
+    "stage": "classified",
+    "reason": "The table on page 6 includes ChemDFM-v1.5-8B in the baseline list, indicating the current paper evaluates it as part of the benchmark.",
+    "overlap": "存在机构重合线索，待核验",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-ade4e31960bb",
+    "stage": "classified",
+    "reason": "The sentence explicitly cites [Chen et al. 2025a] for the masking strategy, indicating direct adoption of the target method.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-4a4f4160bc38",
+      "S-3e46bfddbba9"
+    ]
+  },
+  {
+    "evidence_id": "E-ae46bbaf0f42",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-625e8497fb96",
+      "S-94f09ea1ebb8",
+      "S-4013edf2b789",
+      "S-0f573117e555",
+      "S-66a01e5d888c",
+      "S-2f532b542558",
+      "S-2a8a2be0d8d7",
+      "S-926bf67b6b5b",
+      "S-ad94f18dbfa3",
+      "S-9ff2012866c5",
+      "S-fa69ba9397de",
+      "S-cf4b440d61ed",
+      "S-ffa1f26e9c39",
+      "S-50572a12d5b7"
+    ]
+  },
+  {
+    "evidence_id": "E-ae96a2728d92",
+    "stage": "classified",
+    "reason": "The sentence in the Introduction groups several citations to illustrate the standard machine-learning-based training of modular components; no detailed discussion of HIS appears in the near context.",
+    "overlap": "标识符确认作者重合",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-ae9c1df9f200",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF, no bound passage, no references, and no HTML options are available for the current citing document. The available tools are limited to stop and alternate, but no public versions were reachable or listed. Therefore, the cited behavior of the current paper with respect to the target work cannot be observed or verified.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-af44e17a7878",
+    "stage": "classified",
+    "reason": "The provided sentence describes LGESQL's method at a high level, matching the target's known contribution. The statement is neutral, serving as background mention.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-b0adefa3823a",
+    "stage": "classified",
+    "reason": "The sentence 'LGESQL [4] is a graph attention network based sequence-to-sequence model with relational GAT and the line graph, which is the previous state-of-the-art Text-to-SQL model' and the three result rows provide benchmark comparisons.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-346667a9f718",
+      "S-015bdefeeac3",
+      "S-884845eab9ba",
+      "S-13b804c74163",
+      "S-593bc1d13a63",
+      "S-4adaa117fea2",
+      "S-68ea062dd913"
+    ]
+  },
+  {
+    "evidence_id": "E-b131fca0d7c0",
+    "stage": "classified",
+    "reason": "Section 3.2 contains a row labeled 'F5-TTS' with numeric EER values, indicating direct evaluation of F5-TTS data. The EER values for F5-TTS around 40 are likely higher than for bona fide speech, suggesting detection difficulty and a challenge to anti-spoofing systems.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-18bfef43e3a2",
+      "S-37f6368ee9ed",
+      "S-81c6e6e0f015",
+      "S-2f4ff6d9eb88"
+    ]
+  },
+  {
+    "evidence_id": "E-b3273f6238e6",
+    "stage": "classified",
+    "reason": "The sentence groups LGESQL (as Cao et al., 2021) among well-designed deep neural networks without specifying any particular method or evaluation.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-b40d38e56d93",
+    "stage": "reference_unresolved",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-b4d7b6ef4c2a",
+    "stage": "fulltext_unavailable",
+    "reason": "The current document has no PDF, no accessible sections, pages, or HTML options, and only the 'stop' and 'alternate' tools are available. Since no search, read, or table tools are provided and there is no bound passage or evidence, it is impossible to access the citing paper's content to verify any research behavior toward the target work. Further progress is blocked.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-b4fce54c96e8",
+    "stage": "classified",
+    "reason": "The related work sentence explicitly references Cao et al. (2021) for encoding-side inductive bias improvements, matching LGESQL's focus on heterogeneous graph encoding, but the phrasing is contextual and lacks performance claims.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-18386fa8ad74"
+    ]
+  },
+  {
+    "evidence_id": "E-b51f94b9108d",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-bbb30ea14fb2",
+      "S-dca31ff48195",
+      "S-0eba78219c82",
+      "S-7959b9c45183",
+      "S-d3ce5002a0c7"
+    ]
+  },
+  {
+    "evidence_id": "E-b53acacf4726",
+    "stage": "classified",
+    "reason": "The sentence 'subsequent works introduced fine-tuning based models (Bogin et al., 2019; Wang et al., 2020; Cao et al., 2021; Hui et al., 2022; Li et al., 2023a; Liu et al., 2021; Shi et al., 2021)' explicitly lists LGESQL among fine-tuning based models, but provides no additional analysis or evaluation.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-b5ee319a6ca3",
+    "stage": "fulltext_unavailable",
+    "reason": "The current document has no PDF, no bound passages, zero references, and no body fragments; the only available tools are stop and alternate, but no public HTML versions are listed. There is no text to inspect for the citing paper's use or evaluation of the target HIS framework, and the available diagnostics flag the document as empty or scanned with no bound passage. Further work cannot progress without content access, so the claim cannot be verified.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-b7736278e1db",
+    "stage": "classified",
+    "reason": "The citing sentence explicitly cites LGESQL in a background overview of pre-LLM methods. The text focuses on the general category, not on LGESQL's specific graph-based approach, and provides no positive or negative evaluation of LGESQL.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-ba5459571409",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-5b5fa25418aa"
+    ]
+  },
+  {
+    "evidence_id": "E-ba878df96616",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-d6eb437a144d"
+    ]
+  },
+  {
+    "evidence_id": "E-bae106b9c9d5",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-a2e4bbf17a56"
+    ]
+  },
+  {
+    "evidence_id": "E-bb6bca4f16f1",
+    "stage": "reference_unresolved",
+    "reason": "The bibliography is unresolved (references: 0) and no bound passages exist. The available sections and pages are accessible, but the target citation 'Developing ChemDFM as a large language foundation model for chemistry' was not found in any inspected content. The remaining search budget (8 steps) may still uncover the reference if it appears in later pages or in an unparsed reference list, but without any initial evidence of the citation, further scanning has limited expected value.",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-bc81b5f4c2a1",
+    "stage": "fulltext_unavailable",
+    "reason": "The target document has no PDF, the pages and bound passages are all empty, and the only available tool is stop. The earlier alternate search for the citing paper AnewDDE returned no_pdf, and there are no html_options or readable sections to inspect. Further work has no value because no accessible document content exists to verify whether ChemDFM is studied, used, or evaluated.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-bc9e2f3ad90c",
+    "stage": "classified",
+    "reason": "The excerpt explicitly states 'We adopt DiT blocks following the F5-TTS design [16]', indicating a direct adoption of the target's method.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-bd06e8a446fb",
+    "stage": "classified",
+    "reason": "The sentence lists LGESQL with other works as introducing novel encoder architectures without further elaboration",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-bdc9bf76c71a",
+    "stage": "classified",
+    "reason": "The table lists F5-TTS (Chen et al., 2024) with Sim-O and Sim-R scores, directly comparing its performance with the current model.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-5b0a2f956f5d"
+    ]
+  },
+  {
+    "evidence_id": "E-be73f15ac7b5",
+    "stage": "fulltext_unavailable",
+    "reason": "Unable to access the full text of the Artificial Intelligence Index Report 2026. The arxiv HTML URL returned a 404, and the abstract page, while retrieved, provides no ChemDFM-specific content beyond the citation. No other reading tools are available in this session, and further exploration is exhausted without additional access. The verification request remains unresolved.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-bedc5cd988ff",
+    "stage": "classified",
+    "reason": "The evidence S-527f41122c62 directly includes ChemDFM in a grouped list without further analysis or evaluation, consistent with a background mention.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-dfdd32347136",
+      "S-331c462d0190"
+    ]
+  },
+  {
+    "evidence_id": "E-bf9552ac6b0e",
+    "stage": "classified",
+    "reason": "The sentence in Related Work explicitly groups LGESQL among classic works with excellent results on Spider.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-ccbc563900d2"
+    ]
+  },
+  {
+    "evidence_id": "E-c00f3f2f4f89",
+    "stage": "reference_unresolved",
+    "reason": "LGESQL is mentioned in the related work section as an example of graph neural network methods used to represent relational structures between database schema and queries. However, no evidence was found that LGESQL is used as an experimental baseline or retrained in the citing paper's experiments. The available tools did not provide further sections or pages to inspect for additional usage, and the bibliography remains unresolved. Given the remaining steps and current evidence, further search wou",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-c062d2d5e068",
+    "stage": "fulltext_unavailable",
+    "reason": "PDF is unavailable and the current interface exposes no text sections, pages, or HTML versions. There is no bound passage or reference segment to inspect, and no search/read tools are available beyond stop and alternate. The remaining tool options cannot recover content, so further work has no value until alternate public versions or a readable PDF are supplied.",
+    "overlap": "标识符确认作者重合",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-c08bb122c90a",
+    "stage": "classified",
+    "reason": "The evidence directly states that ChemDFM is a foundational LLM and performs worse than LlaSMol. The evidence states ChemDFM performs worse than LlaSMol.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-c1ba4f6e5dc1",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF or document sections are available. The problem is flagged as no_pdf with empty sections and pages. available_tools only includes stop and alternate, with no html_options. We cannot access any text, references, or bound passages to verify how CatSQL uses or evaluates LGESQL. Further progress is impossible without document access.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-c1bcedc95059",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-d6175015c344"
+    ]
+  },
+  {
+    "evidence_id": "E-c1e854f1632b",
+    "stage": "classified",
+    "reason": "The citation groups LGESQL with other works (Bogin et al., 2019; Wang et al., 2020) as users of schema linking, a commonly used algorithm in the field. The text does not single out LGESQL's specific approach or evaluate its contributions. The evidence explicitly states 'RATSQL model (Wang et al., 2020) and LGESQL model (Cao et al., 2021) are AST-based approaches, where AST is the abbreviation of the abstract syntax tree.' This is a passing background reference, not an evaluation or adoption.",
+    "overlap": "标识符确认作者重合",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-c279f0640791",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-dbe57a8b4a39"
+    ]
+  },
+  {
+    "evidence_id": "E-c339fc5463b8",
+    "stage": "fulltext_unavailable",
+    "reason": "The citing document image is empty or scanned with no bound passages and no PDF or HTML source is available; none of the requested verification behaviors can be assessed. Further progress is impossible with the current tools, and the problem identifier is no_pdf.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-c37e3a530c4d",
+    "stage": "fulltext_unavailable",
+    "reason": "The current document has no bound passages (references=0, body_fragments=0), the PDF is unavailable (problem=no_pdf), no searchable sections or pages exist, and no HTML or alternate public versions are exposed for independent verification. Available tools are limited to stop and alternate; alternate cannot proceed without target URLs or visible public sources. Therefore, it is impossible to verify any specific citing behavior (method adoption, evaluation, dataset reuse, baseline retraining, etc.",
+    "overlap": "存在同名作者，待核验",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-c3db4f2173f6",
+    "stage": "located_unknown",
+    "reason": "Only one grouped citation was located; no further detail about the target's method, evaluation, or comparison is provided in the available text. The single remaining search was insufficient to resolve whether the target is specifically discussed. Further searching is unlikely to yield additional evidence within the remaining budget.",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-7834f490bfc3"
+    ]
+  },
+  {
+    "evidence_id": "E-c41e5f59066f",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF available and document has no bound passages; only html_options lists the arXiv HTML URL but read_html is available with no exact URL parameter supplied, so I cannot inspect the citing paper's treatment of LGESQL.",
+    "overlap": "标识符确认作者重合",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-c61a61b3e6d1",
+    "stage": "classified",
+    "reason": "The sentence 'similar to prior works [7, 55, 56, 57]' groups F5-TTS with four other works, indicating background context rather than a unique use.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-3c4a43d4c1a5",
+      "S-fd41fbbbd724",
+      "S-fc3c584c6084",
+      "S-250163a03918"
+    ]
+  },
+  {
+    "evidence_id": "E-c624e4c64171",
+    "stage": "fulltext_unavailable",
+    "reason": "The PDF content is empty or scanned and no bound passages are available. Only 'stop' and 'alternate' tools are offered, with no HTML options. The target work (Hidden Information State model) is only cited in the contribution summary as background context on POMDPs, but no evidence exists to verify the current paper's actual research behavior (e.g., adoption, extension, comparison, retraining). Further progress is impossible with the currently selected version, and alternate tools may yield a dif",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-c65115898999",
+    "stage": "classified",
+    "reason": "The citing paper lists ChemDFM (Zhao et al., 2025b) in the set of chemistry-focused models evaluated on their benchmark.",
+    "overlap": "存在机构重合线索，待核验",
+    "missing": "",
+    "unclassified": [
+      "S-03ccfbfceb4d",
+      "S-de934d53e599"
+    ]
+  },
+  {
+    "evidence_id": "E-c655b3760e2b",
+    "stage": "fulltext_unavailable",
+    "reason": "The citing paper has no PDF and no bound passages or extracted sections available, making it impossible to locate any citation-bearing text that connects it to the target work. The only available fallback is 'alternate', which searches public versions, but the current record indicates no PDF and no html options are exposed. Further attempts are blocked because the document body cannot be accessed through any available tool in this session.",
+    "overlap": "标识符确认作者重合",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-c6f7f069a337",
+    "stage": "reference_only",
+    "reason": "No bound anchor passages were found for the citation to LGESQL in the current document, and the available sections and tools have not yet uncovered any direct reference or evaluation of the target work. The evidence list is empty and bound=0, so no verifiable claims can be extracted at this stage. Further exploration may be futile without a successfully located citation marker or bound passage; however, attempting a targeted search for 'LGESQL' or 'line graph' in the full text could still yield ",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-c7ca379fb42a",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "存在机构重合线索，待核验",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-36515bfa7f93"
+    ]
+  },
+  {
+    "evidence_id": "E-c8d7b1fb138f",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-86755361d1bf",
+      "S-3d36b48eb428",
+      "S-809b3c96bdbb",
+      "S-ff29a74c1701"
+    ]
+  },
+  {
+    "evidence_id": "E-c94bfd5b294c",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-f4a63e3c3bf0"
+    ]
+  },
+  {
+    "evidence_id": "E-c9d2400600b4",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-acaa4c794cdc",
+      "S-fbebdcfa74d0",
+      "S-d6feae373701",
+      "S-ece9cf3f5ead",
+      "S-2d835d271407"
+    ]
+  },
+  {
+    "evidence_id": "E-c9d57f31eb69",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-e4ba8649fc0c"
+    ]
+  },
+  {
+    "evidence_id": "E-ca35de436565",
+    "stage": "fulltext_unavailable",
+    "reason": "The current document has no PDF, no extractable body fragments, no bound passages, and no readable sections/pages. The only available tools are stop and alternate, but no HTML options are provided and no alternate public versions are accessible through available_parameters. There is also no evidence list to inspect. Since the document content is effectively inaccessible and no search/read tools are available, further progress on verifying claims against this citation is impossible at this step.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-cb6c87b9d202",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-833fe3f59567",
+      "S-bc173c5a5d44",
+      "S-61e2750b95dc",
+      "S-ca014fa62a12",
+      "S-68f38f50ebc4",
+      "S-bc0942888d9d",
+      "S-05d5a28a3e7d",
+      "S-23f9b8470e88",
+      "S-23cc6834d207",
+      "S-1ae603e857d0",
+      "S-206371debb0a",
+      "S-bb33a1a640af",
+      "S-7a86c7311c63",
+      "S-af2eee7d7992",
+      "S-73f1ba4289af",
+      "S-77e11629020a",
+      "S-fae032fa9ac2",
+      "S-db1993f770ac",
+      "S-256d5feb2b6a"
+    ]
+  },
+  {
+    "evidence_id": "E-cc1b74576166",
+    "stage": "reference_unresolved",
+    "reason": "The survey uses LGESQL as a background mention and benchmark comparison in the text-to-SQL neural network stage, citing it as a method with line graph encoding for message passing and reporting its 75.1 accuracy on the Spider benchmark. No positive evaluation beyond factual description, nor evidence of adoption, extension, or retraining. Further search is unnecessary.",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-ce6e83b7552d",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "标识符确认作者重合",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-62dee254adaf"
+    ]
+  },
+  {
+    "evidence_id": "E-cf655b458995",
+    "stage": "fulltext_unavailable",
+    "reason": "No usable document content is available for the citing paper 'The Dialog State Tracking Challenge' (no PDF, empty/scanned scan, no bound passages, no accessible HTML sections). Tool access is limited to stop and alternate. I cannot verify the citing paper's actual research behavior toward the target work without examining its text. Further tool alternates may not resolve this access problem, so I stop with insufficient evidence.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-d00caa3e1362",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-cf246af52e0b",
+      "S-7bec51403074"
+    ]
+  },
+  {
+    "evidence_id": "E-d01429fa7837",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-7dad49a065b2"
+    ]
+  },
+  {
+    "evidence_id": "E-d0389e049afd",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-f7b31c4ee3ab"
+    ]
+  },
+  {
+    "evidence_id": "E-d0ddd3bc4e5f",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-cb5e47645188",
+      "S-021573585bb4"
+    ]
+  },
+  {
+    "evidence_id": "E-d117ac8e1d8b",
+    "stage": "classified",
+    "reason": "The evidence shows F5-TTS appearing in a citation list and as an example for control strategies, providing no evaluative or descriptive content beyond its inclusion. The research trend section makes a general statement about flow-based models, citing F5-TTS as an example without specific performance data; the claim applies jointly to multiple models. The evidence groups F5-TTS with other systems in a general trend statement; it does not offer a detailed or evaluative assessment of F5-TTS itself. This evidence places F5-TTS in a category without any individual analysis or evaluation.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-82cc27afed98"
+    ]
+  },
+  {
+    "evidence_id": "E-d205588cbe85",
+    "stage": "located_unknown",
+    "reason": "Confirmed that the MIGA paper cites 'Cao et al. 2021' as an encoder advance, which plausibly corresponds to LGESQL. Search for 'LGESQL' elsewhere in the paper yielded no additional experimental comparison or other mentions. Remaining uncertainty is whether the Cao et al. 2021 citation refers strictly to LGESQL; further document access or external verification would be needed to fully resolve the binding.",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-e5cfed08ca4c"
+    ]
+  },
+  {
+    "evidence_id": "E-d36ea5a88278",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF content is accessible (problem: no_pdf). The available tools are limited to stop and alternate, and there are no accessible sections, pages, html_options, or bound passages to inspect. No evidence can be gathered from the current document to verify the citing paper's actual research behavior toward ChemDFM. The goal cannot be pursued further with the provided tools and resources.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-d4e99071a5c6",
+    "stage": "reference_unresolved",
+    "reason": "ChemDFM is referenced in the related work and method sections, but the bibliography entry is unresolved and no verbatim citation marker appears in the located text. The available evidence indicates ChemDFM is mentioned as background related work and as a baseline in a list of LLMs, but no experimental comparison or direct evaluation is observed. Further searching is limited by the remaining problem state and the unavailable submit tool, and the documentation state shows only a few baseline citat",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-d518ff609abb",
+    "stage": "classified",
+    "reason": "The evidence in the Introduction (S-006d6fc3e451) and Related Work (S-e4139a70c120) lists LGESQL among a group of cited works describing pre-LLM SFT encoder-decoder methods, but does not single out LGESQL for any comparison, adaptation, or evaluation.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-e4139a70c120"
+    ]
+  },
+  {
+    "evidence_id": "E-d6227e6c3f64",
+    "stage": "classified",
+    "reason": "In the benchmark tables, ChemDFM's scores are lower than those of all other listed models on every shown task. The table on page 5 lists ChemDFM in the same benchmark table as other well-known models, with scores across multiple tasks, indicating a direct benchmark comparison. In both benchmark tables on page 5, ChemDFM has the lowest or near-lowest scores for all listed tasks compared with the other listed models. This indicates a negative performance outcome for ChemDFM in the current evaluation.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-d73c9d66eb94",
+    "stage": "located_unknown",
+    "reason": "Verified a joint positive evaluation of the target work in the Limitations section. No additional behaviors were found in the available evidence, and further searching has limited value.",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-3a880426b734"
+    ]
+  },
+  {
+    "evidence_id": "E-d76878c380df",
+    "stage": "reference_unresolved",
+    "reason": "The target reference 'ChemDFM' could not be located in the citing paper's text, bibliography, or HTML version. Search for 'ChemDFM' and related terms returned no matches, and the unresolved bibliography prevented identification of the citation. The available sections and pages do not mention the target work. Further searching is unlikely to yield evidence given the comprehensive coverage attempted within the tool limits.",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-d77ba9adc5d9",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF is available for the citing paper SpeakerVid-5M, and the accessible HTML (arxiv.org/html/2507.09862) was not actually reachable/read in this session. The target F5-TTS is mentioned in the contribution text, but no bound passages or section data could be inspected. Since no additional tools are available and the problem is 'no_pdf', further work cannot produce verified claims without risking unsupported inferences. Stopping with insufficient evidence.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-d80a0f4f9d65",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-02d02651b7c1",
+      "S-d0397fa84ba3",
+      "S-691bc573e936",
+      "S-a205c508e739"
+    ]
+  },
+  {
+    "evidence_id": "E-d85558dcdcaf",
+    "stage": "fulltext_unavailable",
+    "reason": "The PDF is unavailable and no bound passages or sections could be extracted. The available tools are limited to stop and alternate, and no alternate public versions or HTML options are accessible. Without the citing paper's content or citation context, it is impossible to verify how the target work (Hidden Information State model) is used or evaluated. Further work has no value under current access constraints.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-d89e668c7a57",
+    "stage": "reference_only",
+    "reason": "No textual evidence found that the citing paper mentions, uses, or evaluates the Hidden Information State model. The target work appears unrelated to the cited paper's focus on multimodal child-robot interaction and social bonding. Multiple document-wide searches for 'Hidden Information State' and related terms returned no hits. Further searching of individual sections is unlikely to reveal a relevant connection given the absence of any matching content across the full document. The available ev",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-d9660251853c",
+    "stage": "reference_only",
+    "reason": "The target citation anchor was not found in the current PDF document. The document appears to be a survey on evaluation methods for dialogue systems, but the specific reference to the target work on POMDP-based spoken dialogue management could not be located. The available sections and pages did not yield the citation. Further attempts without a clear anchor are unlikely to produce new evidence, and the remaining budget is limited.",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-d968a97a3366",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF content is available, no sections or pages are bound, and the only available tool is 'alternate' which searches public versions but no HTML options were provided. There is no bound passage or evidence to inspect, and the diagnostics flag 'empty or scanned' and 'no_bound_passage' confirm there is no extractable document content to verify the citing paper's actual research behavior toward the target LGESQL work. Further work has no value without document access.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-d9a8818c016b",
+    "stage": "classified",
+    "reason": "The table in Section 6.4 lists F5-TTS (32 NFE) as a baseline, and the text states Spark-TTS ranks second only to F5-TTS for English WER, indicating a direct comparison. The introduction mentions F5-TTS alongside other systems as evidence that synthetic speech can be indistinguishable from human speech, a general background citation. Section 6.4 explicitly states that Spark-TTS ranks second only to F5-TTS for English WER and the results table lists F5-TTS (32 NFE) as a baseline, indicating a direct benchmark comparison.",
+    "overlap": "标识符确认作者重合",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-da4210853e50",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-5b28731cc9d0"
+    ]
+  },
+  {
+    "evidence_id": "E-da67c1b72d47",
+    "stage": "classified",
+    "reason": "The citation appears in a grouped reference list in the introduction without specific evaluation of the target's contribution, indicating a background mention. The citation is part of a group citation and does not attribute a specific result to the target, indicating a background mention. The target is listed in a group of references for a general approach; no specific evaluation or detailed discussion of the target is provided. The sentence attributes the result to a collective set of references, not specifically to the target, indicating a background mention.",
+    "overlap": "存在机构重合线索，待核验",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-dc0736b9cf91",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF or bound passages are available for the citing paper, no tools other than stop and alternate exist, and no HTML options were provided. The document appears empty or scanned with no extractable content, so the citation context cannot be inspected.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-dc09304c5064",
+    "stage": "fulltext_unavailable",
+    "reason": "The current document has no PDF or accessible HTML, and all sections/pages are empty. Diagnostics indicate the document is empty or scanned with no bound passages, references, or evidence IDs. The only available tools were stop and alternate, but no alternate public sources were provided in html_options. Further tool use cannot yield progress toward verifying the target work's research behavior in the citing paper.",
+    "overlap": "标识符确认作者重合",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-dd2f6eb67ddc",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-d247c6e0d600"
+    ]
+  },
+  {
+    "evidence_id": "E-dd465023c982",
+    "stage": "fulltext_unavailable",
+    "reason": "The working document has no PDF, no bound passages, no body fragments, and no section or page records. The only available tools are stop and alternate, but no alternate public version options were returned and no HTML options exist. Further progress is blocked because the citing text cannot be inspected. Tool failures and lack of access mean no evidence could be gathered to verify any target research behavior.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-de343b332ef0",
+    "stage": "fulltext_unavailable",
+    "reason": "No accessible content: document has no PDF, no bound passages, no sections, and HTML attempt failed with work identity mismatch. Only alternate and stop tools available. The investigated HTML URL returned PARSE_ERROR and no other alternate public versions were available in html_options, which is empty. There are no further tools to access evidence about how ChemEval treats ChemDFM. Given 6 remaining steps but no content channels available, further work has no value.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-defb31be489d",
+    "stage": "fulltext_unavailable",
+    "reason": "PDF is unavailable, no sections, pages, or bound passages are accessible, and available tools are limited to stop and alternate. No target-citing text or evidence is accessible to verify research behavior; further progress is impossible.",
+    "overlap": "标识符确认作者重合",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-df2979cfb98a",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF is available and no sections, pages, evidence, or HTML options were retrieved. The document appears empty or scanned, and only the stop and alternate tools are available, with no alternate versions provided. Since the current document cannot be accessed, it is impossible to verify any research behavior toward LGESQL. Further work has no value without accessible document content or alternate sources.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-dfe6a9b3a8e9",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-950e111da7aa",
+      "S-9f4b786b1a71"
+    ]
+  },
+  {
+    "evidence_id": "E-e06106c8440a",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF access and no HTML alternatives are available for the citing paper. The current document has no bound passages, no body fragments, and no usable evidence IDs. The only available tool is 'alternate', which offers no HTML options. Without access to the citing paper's content, it is impossible to verify any research behavior (method adoption, extension, evaluation, dataset reuse, comparison, retraining, etc.) regarding the target Hidden Information State model. Further attempts would yield n",
+    "overlap": "标识符确认作者重合",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-e0b508a04383",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-11a7ceea0c56",
+      "S-140003c9b7db"
+    ]
+  },
+  {
+    "evidence_id": "E-e13eea1d12dc",
+    "stage": "classified",
+    "reason": "The only occurrence of the target citation is a brief, contextual background mention without elaboration on the HIS model's POMDP details.",
+    "overlap": "标识符确认作者重合",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-e181c5877f17",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-5f9dcba0325d",
+      "S-168fadf0b487"
+    ]
+  },
+  {
+    "evidence_id": "E-e271fb36bae2",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-83ba4f3c523f",
+      "S-2be40dc94a80",
+      "S-d4bd6f5dda75",
+      "S-3b8b646f146a",
+      "S-b5b8241493b9",
+      "S-b918f9785e95",
+      "S-0a4e460f5ad6"
+    ]
+  },
+  {
+    "evidence_id": "E-e2b2a2c39388",
+    "stage": "fulltext_unavailable",
+    "reason": "All reading tools are unavailable; PDF parsing failed with work identity mismatch and no alternate HTML sources are provided. The remaining evidence budget (6) cannot be used without functional read tools. No textual evidence about ChemDFM could be retrieved from the citing paper, and the submitted action was also rejected as an unavailable tool.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-e4d979c2ef90",
+    "stage": "classified",
+    "reason": "The introduction explicitly names F5-TTS alongside CosyVoice and MaskGCT, describing its capability without evaluation or comparison, purely as context. The introduction sentence explicitly names F5-TTS [3] alongside CosyVoice and MaskGCT, describing the capability of synthesizing realistic cloned audio without training using only a few seconds of prompt. This is purely contextual framing with no evaluation or comparison.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-b54f780301ae"
+    ]
+  },
+  {
+    "evidence_id": "E-e4e4a750afcd",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF is available and the document appears to be empty or scanned with no bound passages or sections. The only remaining tool is 'alternate', but without an accessible target citation or text, further verification of the citing paper's actual research behavior cannot proceed. No claims can be made, and continued tool use would yield no additional evidence.",
+    "overlap": "标识符确认作者重合",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-e50d94ab9cc3",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-7f1804f4fe26",
+      "S-a2c94e2dd7fd"
+    ]
+  },
+  {
+    "evidence_id": "E-e53203228440",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF or HTML content is available for the citing paper; the document is flagged as empty or scanned with no bound passages. The alternate tool is available but no public versions were offered in html_options, and with no accessible content, further claim verification is impossible. Remaining steps have little value.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-e7198420935f",
+    "stage": "fulltext_unavailable",
+    "reason": "The document has no PDF, references, bound passages, or usable sections; the only alternate source returned HTTP 404, and no acceptable tool is available to inspect the citing paper's content. The available tools are limited to 'stop' and 'alternate', and 'alternate' would fetch a different version but cannot recover HTML because the version is not public. Further investigation is blocked, so the research behavior (e.g., dataset reuse, benchmark comparison, or positive evaluation) cannot be veri",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-e8b2a7d991be",
+    "stage": "located_unknown",
+    "reason": "The cited evidence (S-92428affc6f6) shows F5-TTS listed in Table 13 with numerical WER and SIM scores among multiple TTS baselines in the Generation section, confirming a benchmark comparison. No additional behavior (adoption, extension, evaluation, retraining, reuse) is evidenced by the current evidence, and remaining budget is insufficient to investigate other sections.",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-92428affc6f6"
+    ]
+  },
+  {
+    "evidence_id": "E-e8cf264a9c05",
+    "stage": "reference_unresolved",
+    "reason": "Located ChemDFM via initial reference search and in Related Work; no bound passage found. Sections 5.2/5.3 remain unread; further reading needed to verify experimental use of ChemDFM.",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-e90df5632ea6",
+    "stage": "reference_only",
+    "reason": "Anchor citation to LGESQL not found; no bound passages or evidence located. Further work has limited value without search success.",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-e90ecaa33b55",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-766fdb27184b"
+    ]
+  },
+  {
+    "evidence_id": "E-eb05aba79b15",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-e47f80ecb259"
+    ]
+  },
+  {
+    "evidence_id": "E-ecd36b952b82",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "标识符确认作者重合",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-170e5555d6a8"
+    ]
+  },
+  {
+    "evidence_id": "E-ed09bcd97a96",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-db47c5409b7b"
+    ]
+  },
+  {
+    "evidence_id": "E-edab3f3e6e5d",
+    "stage": "reference_unresolved",
+    "reason": "达到调查步数上限",
+    "overlap": "存在机构重合线索，待核验",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-ee6bf1b883a1",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF sections, pages, or bound passages are available for the citing paper; only the stop and alternate tools are accessible. There is no way to inspect the citing paper's text to verify any research behavior toward ChemDFM. Further progress requires a readable document version.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-eeded59dee7e",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-373dad32076b",
+      "S-c4256ad92400"
+    ]
+  },
+  {
+    "evidence_id": "E-f0d0964ddcfb",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-17a05317437c",
+      "S-6c0b4e742ee4",
+      "S-e3a4af4d0b26",
+      "S-eb58eb326824",
+      "S-13789cc6ae41"
+    ]
+  },
+  {
+    "evidence_id": "E-f1730ec3bae8",
+    "stage": "fulltext_unavailable",
+    "reason": "The current document has no PDF, no bound passages, no searchable sections or HTML options. The only available tool is alternate, which searches public versions of the target, not the citing paper. Thus we cannot access the citing paper's text to verify any research behavior (adoption, extension, evaluation, etc.). Further work with the provided tools cannot obtain the citing paper's content.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-f239464463ef",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-e59d126d0256",
+      "S-2d1c51d81db2"
+    ]
+  },
+  {
+    "evidence_id": "E-f2441fb79522",
+    "stage": "classified",
+    "reason": "The only occurrence, on page 18, says: 'To make reinforcement learning tractable, it is desired to carefully handle the state and action space [124, 125], which in the end may restrict expressive power and learning capacity of the model.' This is a generic discussion sentence and does not describe any method adoption, evaluation, or extension of the target.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-f252cb234078",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-df14d29f9cd5"
+    ]
+  },
+  {
+    "evidence_id": "E-f2f1dcaa223e",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-07d7562b4d9e",
+      "S-e04d24c66c23",
+      "S-106e09759e63"
+    ]
+  },
+  {
+    "evidence_id": "E-f3be8a32c2e7",
+    "stage": "reference_unresolved",
+    "reason": "The citation marker could not be located in the current document; the bibliography remains unresolved and no bound passage was found. The paper is likely in the audio/TTS space but the specific reference to F5-TTS is not yet verified.",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-f4c7e3a38ccd",
+    "stage": "reference_unresolved",
+    "reason": "Evidence shows the citing paper describes the original HIS dialogues collected over the phone during a task-based evaluation, and cites the target work as the source. However, no bound passage was found and the body discussion is limited to data source and context; no claims of adoption, extension, or evaluation of the HIS model itself were observed. Further search is unlikely to yield additional substantive discussion.",
+    "overlap": "标识符确认作者重合",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-f4ddf7b795d1",
+    "stage": "classified",
+    "reason": "The sentence lists ChemDFM in a review of recent work and does not adopt, evaluate, or extend the model; it serves as background. The sentence explicitly lists ChemDFM as one of the recent related works, and no other mentions or uses appear in the available sections. The sentence categorizes ChemDFM among generalist/science foundation LLMs in a related-work survey, without adopting, evaluating, or extending it.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-f5937867d1c9",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-386852770463"
+    ]
+  },
+  {
+    "evidence_id": "E-f5d79a290793",
+    "stage": "fulltext_unavailable",
+    "reason": "PDF not available and no HTML options exist. The document is flagged as empty/scanned with zero bound passages. There are no sections, pages, or extractable evidence to inspect. Alternate search is listed but without any public version URL or search utility configured, no further evidence-gathering action is possible. Per instructions, failed search does not prove absence; the claim remains unverified.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-f671eb15b18c",
+    "stage": "reference_only",
+    "reason": "Search for 'ChemDFM' and 'Chem' returned no hits in the citing paper, and the introduction read produced only an unrelated fragment. The target work is not found in the current document text; further searching would require alternate versions or HTML inspection and is unlikely to resolve user intent within the remaining budget.",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-f6cd08a3c84b",
+    "stage": "reference_unresolved",
+    "reason": "The current paper (Paper2Video) does not cite or reference F5-TTS anywhere in its text. All available sections lack any mention of F5-TTS, its method, or its associated aspects. Therefore, no research behavior (adoption, extension, evaluation, comparison, etc.) related to F5-TTS can be verified or recorded.",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-f7c0040398bd",
+    "stage": "classified",
+    "reason": "The citation appears in a sentence stating that statistical approaches compute posterior distributions and 'have been shown to be superior', but no specific evaluation or detailed description of the target is given. The sentence explicitly categorizes the target under 'most early work' with a generative framework, but does not provide further details or evaluations. The sentence explicitly categorizes the target under 'most early work' with a generative framework, but provides no specifics about the target's components or behavior.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-f7f90fef13a2",
+    "stage": "classified",
+    "reason": "The citation appears in a generic list of prior work on molecule representation and does not describe any specific method, evaluation, or comparison involving ChemDFM.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-3a78ae3a084f"
+    ]
+  },
+  {
+    "evidence_id": "E-f80a2b841430",
+    "stage": "reference_only",
+    "reason": "No bound passages were found in the citing document; the diagnostics report zero bound spans and 'no_bound_passage' flag. Despite scanning the available sections, no explicit reference to F5-TTS was identified. Further work is unlikely to yield verifiable attribution without additional document versions or full-text access.",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-f81b492770dc",
+    "stage": "classified",
+    "reason": "The section on Molecule Representation Transformation says 'ChemLLMBench [34] encompasses 4 dual translation tasks...', directly linking the citation to the benchmark description.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-5c4206c3bd61",
+      "S-a6ba932b6dfb",
+      "S-bbbacdd43e5b"
+    ]
+  },
+  {
+    "evidence_id": "E-f8525355ad8d",
+    "stage": "fulltext_unavailable",
+    "reason": "The target document 'The Hidden Information State model' is not available as PDF and no bound passages or references could be located in the citing paper's metadata. The only available HTML option is 'https://arxiv.org/html/1905.11259', whose relationship to the target is unknown; its title/abstract is not provided, and the citing paper appears to be missing from the provided metadata (references: 0, body fragments: 0, bound: 0). No reliable evidence about the current paper's treatment of the ta",
+    "overlap": "标识符确认作者重合",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-f8a70bb21df8",
+    "stage": "classified",
+    "reason": "The single sentence lists LGESQL alongside seven other systems and provides no detailed discussion, comparison, or evaluation.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-f995a74286dc",
+    "stage": "fulltext_unavailable",
+    "reason": "The citing paper has no accessible PDF and no working document sections, pages, references, or bound passages are available (diagnostics: no_pdf, empty/scanned, no_bound_passage). Only alternate is available, with no html_options provided, so no further meaningful evidence can be gathered. Further work has little value until a readable version or new tool access is available.",
+    "overlap": "标识符确认作者重合",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-fa61469418bf",
+    "stage": "fulltext_unavailable",
+    "reason": "No PDF is available and the only HTML option could not be used to verify the claiming paper's actual research behavior toward the target work F5-TTS. The evidence base contains no bound passages, no reference list, and no body fragments, leaving no reliable source to confirm METHOD_ADOPTION or other behaviors. Further tool use would not yield verifiable evidence.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-fad56cb252c6",
+    "stage": "reference_only",
+    "reason": "Searches for 'ChemDFM' in the citing document returned no hits, and no bound passages were recovered. The target work does not appear to be mentioned in the current paper's available text, and there is no evidence of research behavior (adoption, comparison, evaluation, or even background mention) toward it. Given the reference count of 104 and the absence of the target term, further targeted searching within this document has little value. The contribution text supplied belongs to the target pap",
+    "overlap": "存在同名作者，待核验",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-fb0ce13dc59b",
+    "stage": "classified",
+    "reason": "The sentence is a general background statement about specialized chemistry models; ChemDFM is one of five co-cited works, and no specific evaluation or method adoption is described.",
+    "overlap": "存在机构重合线索，待核验",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-fb91da3f9303",
+    "stage": "classified",
+    "reason": "The only occurrence in the available abstract evidence is 'surpassing 86% on Spider (Cao et al. 2021)', which attaches the citation to the Spider dataset, not to LGESQL's model method or results.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-fc1e199eb972",
+    "stage": "reference_unresolved",
+    "reason": "Evidence shows the citing paper follows ChemDFM's test set (dataset reuse) and compares against it as a baseline on Mol-Instruction (benchmark comparison), but the exact bibliographic reference and detailed discussion in text remain unresolved due to a broken reference list and no bound passage. Further document reads could clarify but value is limited given remaining steps and access issues.",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-fc62e4572553",
+    "stage": "fulltext_unavailable",
+    "reason": "The citing paper (PMC12794337), verified via its HTML full text, contains no mention of ChemDFM or its contributions. The provided target contribution is specific to ChemDFM and does not appear in the citing paper's headings, paragraphs, or available content. No further tools beyond 'stop' and 'alternate' are available, and 'alternate' did not yield additional evidence. Further investigation is unlikely to change the assessment without a PDF or additional accessible evidence.",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-fc63d727dae2",
+    "stage": "classified",
+    "reason": "Section 4.3.1 explicitly states that after training, the performance of DiffRO-MTR is compared against CosyVoice 2.0, GPT-SoVITS, and F5-TTS to evaluate their emotional expression capabilities. Table 3 provides the quantitative values. Table 3 includes F5-TTS with accuracy values (e.g., HAPPY zh: 0.92), demonstrating its inclusion in the evaluation comparison.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-fc8ff04dcc1e",
+    "stage": "located_unknown",
+    "reason": "达到调查步数上限",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-919eb7ab8335"
+    ]
+  },
+  {
+    "evidence_id": "E-fcc83008318b",
+    "stage": "classified",
+    "reason": "The evidence states the mechanism in a purely descriptive manner, without evaluation or adoption of the method. The text in S-af05e303a347 is descriptive without evaluative language.",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-1c3e528036c9",
+      "S-2ebf65838fad",
+      "S-5d2be7517a4f",
+      "S-41d65d466516",
+      "S-33b3f94d108d",
+      "S-c4571266be9c",
+      "S-73f153de5932",
+      "S-46e24b467af6",
+      "S-28a11601c1b1",
+      "S-561275e99f0b",
+      "S-570524bab423",
+      "S-0b46d8a30591"
+    ]
+  },
+  {
+    "evidence_id": "E-fcca78c7501a",
+    "stage": "located_unknown",
+    "reason": "完成性复审未完成",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-a2f5e29d7867"
+    ]
+  },
+  {
+    "evidence_id": "E-fde099a1a290",
+    "stage": "reference_unresolved",
+    "reason": "The target work 'The Hidden Information State model' appears only as a bare reference in the bibliography (page 7, line 35) with no corresponding in-text citation or contextual use found in the available sections. Searches for 'POMDP Hidden Information State' returned no hits, and the Introduction section contains no mention of the target work. The citing paper focuses on NLG (sequence-to-sequence generation for spoken dialogue), which is a different component of the dialogue system pipeline fro",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-ff08ea3a4bdc",
+    "stage": "fulltext_unavailable",
+    "reason": "The document has no PDF, no parsed sections, no bound passages, and no usable HTML alternatives (html_options is empty). The only available tools are stop and alternate, but alternate has no public versions to try. Therefore, there is no text to inspect for how the target work is cited or evaluated. Further work has no value without additional document access.",
+    "overlap": "标识符确认作者重合",
+    "missing": "公开全文",
+    "unclassified": []
+  }
+]

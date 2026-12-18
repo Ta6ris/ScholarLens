@@ -1,0 +1,312 @@
+[
+  {
+    "paper": {
+      "title": "The Hidden Information State model: A practical framework for POMDP-based spoken dialogue management",
+      "year": 2009,
+      "published": "2009-04-17",
+      "doi": "10.1016/j.csl.2009.04.001",
+      "openalex_id": "https://openalex.org/W2115101920",
+      "semantic_id": "",
+      "arxiv_id": "",
+      "authors": [
+        {
+          "name": "S.J. Young",
+          "affiliations": [
+            "University of Cambridge"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5109547422",
+          "semantic_id": ""
+        },
+        {
+          "name": "Milica Gašić",
+          "affiliations": [
+            "University of Cambridge"
+          ],
+          "orcid": "https://orcid.org/0000-0003-0318-9147",
+          "openalex_id": "https://openalex.org/A5051889115",
+          "semantic_id": ""
+        },
+        {
+          "name": "Simon Keizer",
+          "affiliations": [
+            "University of Cambridge"
+          ],
+          "orcid": "https://orcid.org/0000-0003-0173-8966",
+          "openalex_id": "https://openalex.org/A5062392738",
+          "semantic_id": ""
+        },
+        {
+          "name": "François Mairesse",
+          "affiliations": [
+            "University of Cambridge"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5145776143",
+          "semantic_id": ""
+        },
+        {
+          "name": "Jost Schatzmann",
+          "affiliations": [
+            "University of Cambridge"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5016494692",
+          "semantic_id": ""
+        },
+        {
+          "name": "Blaise Thomson",
+          "affiliations": [
+            "University of Cambridge"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5109222468",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [
+            "University of Cambridge"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "openalex_id": "https://openalex.org/A5043098653",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 567,
+      "count_source": "OpenAlex",
+      "venue": "Computer Speech & Language",
+      "landing": [
+        "https://doi.org/10.1016/j.csl.2009.04.001",
+        "https://hal.science/hal-00598186",
+        "http://publications.eng.cam.ac.uk/333211/",
+        "http://hdl.handle.net/2262/56391",
+        "https://biblio.vub.ac.be/vubir/the-hidden-information-state-model-a-practical-framework-for-pomdpbased-spoken-dialogue-management(f1d5926f-d006-4119-a224-f4e7ef7c9f64).html",
+        "http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.163.7344"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://hal.science/hal-00598186v1/file/PEER_stage2_10.1016%252Fj.csl.2009.04.001.pdf",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W2115101920"
+      ],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2026": 11,
+        "2025": 13,
+        "2024": 18,
+        "2023": 26,
+        "2022": 21,
+        "2021": 33,
+        "2020": 53,
+        "2019": 31,
+        "2018": 52,
+        "2017": 27,
+        "2016": 37,
+        "2015": 37,
+        "2014": 48,
+        "2013": 43,
+        "2012": 44
+      },
+      "citation_percentile": 0.99821347,
+      "fwci": 30.7461,
+      "work_type": "article",
+      "metrics_retrieved_at": "2026-12-13T08:15:27+00:00",
+      "abstract": ""
+    },
+    "reason": "对话系统，2009 年，OpenAlex 被引 567 次，调查优先级 0.851。已有公开全文入口线索。试调查综合分 0.410，关联资源 0 项，评测隔离 1 条试查关系。",
+    "attribution": "OpenAlex 作者 ID https://openalex.org/A5043098653 已与机构及主页论文或用户 ORCID 交叉核验。",
+    "contribution": "Résumé en This paper explains how Partially Observable Markov Decision Processes (POMDPs) can provide a principled mathematical framework for modelling the inherent uncertainty in spoken dialogue systems. It briefly summarises the basic mathematics and explains why exact optimisation is intractable.",
+    "contribution_source": "https://hal.science/hal-00598186",
+    "selection_basis": {
+      "rank": 12,
+      "components": {
+        "homepage_and_work_type": {
+          "weight": 12,
+          "value": 0.88
+        },
+        "public_access": {
+          "weight": 10,
+          "value": 1.0
+        },
+        "total_citations": {
+          "weight": 25,
+          "value": 0.954594
+        },
+        "annualized_citations": {
+          "weight": 15,
+          "value": 0.87031
+        },
+        "recent_activity": {
+          "weight": 10,
+          "value": 0.748933
+        },
+        "recent_growth": {
+          "weight": 10,
+          "value": 0.333333
+        },
+        "normalized_percentile": {
+          "weight": 10,
+          "value": 0.998213
+        }
+      },
+      "manual_reason": ""
+    }
+  },
+  {
+    "paper": {
+      "title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+      "year": 2025,
+      "published": "2025-01-01",
+      "doi": "10.18653/v1/2025.acl-long.313",
+      "openalex_id": "https://openalex.org/W4412945617",
+      "semantic_id": "",
+      "arxiv_id": "2410.06885",
+      "authors": [
+        {
+          "name": "Yushen Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5079946802",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zhikang Niu",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "https://orcid.org/0009-0007-1880-7434",
+          "openalex_id": "https://openalex.org/A5108896784",
+          "semantic_id": ""
+        },
+        {
+          "name": "Ziyang Ma",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-8195-3262",
+          "openalex_id": "https://openalex.org/A5100438492",
+          "semantic_id": ""
+        },
+        {
+          "name": "Keqi Deng",
+          "affiliations": [
+            "University of Cambridge"
+          ],
+          "orcid": "https://orcid.org/0000-0003-1490-963X",
+          "openalex_id": "https://openalex.org/A5068367173",
+          "semantic_id": ""
+        },
+        {
+          "name": "Chunhui Wang",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0009-0009-7178-5742",
+          "openalex_id": "https://openalex.org/A5115695439",
+          "semantic_id": ""
+        },
+        {
+          "name": "JianZhao JianZhao",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5119204549",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "openalex_id": "https://openalex.org/A5043098653",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xie Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "https://orcid.org/0000-0001-7423-617X",
+          "openalex_id": "https://openalex.org/A5100329117",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 767,
+      "count_source": "OpenAlex",
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "landing": [
+        "https://doi.org/10.18653/v1/2025.acl-long.313",
+        "http://arxiv.org/abs/2410.06885"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://aclanthology.org/2025.acl-long.313.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2410.06885",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4412945617"
+      ],
+      "topic": "Speech Recognition and Synthesis",
+      "citation_history": {
+        "2026": 564,
+        "2025": 192,
+        "2024": 11
+      },
+      "citation_percentile": 0.99961349,
+      "fwci": 102.6546,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "2026-12-13T08:15:27+00:00",
+      "abstract": "This paper introduces F5-TTS, a fully non-autoregressive text-to-speech system based on flow matching with Diffusion Transformer (DiT). Without requiring complex designs such as duration model, text encoder, and phoneme alignment, the text input is simply padded with filler tokens to the same length as input speech, and then the denoising is performed for speech generation, which was originally proved feasible by E2 TTS. However, the original design of E2 TTS makes it hard to follow due to its slow convergence and low robustness. To address these issues, we first model the input with ConvNeXt to refine the text representation, making it easy to align with the speech. We further propose an inference-time Sway Sampling strategy, which significantly improves our model’s performance and efficiency. This sampling strategy for flow step can be easily applied to existing flow matching based models without retraining. Our design allows faster training and achieves an inference RTF of 0.15, which is greatly improved compared to state-of-the-art diffusion-based TTS models. Trained on a public 100K hours multilingual dataset, our F5-TTS exhibits highly natural and expressive zero-shot ability, seamless code-switching capability, and speed control efficiency. We have released all codes and checkpoints to promote community development, at https://SWivid.github.io/F5-TTS/ ."
+    },
+    "reason": "语音与音频，2025 年，OpenAlex 被引 767 次，调查优先级 0.984。已有公开全文入口线索。试调查综合分 0.319，关联资源 1 项，评测隔离 1 条试查关系。",
+    "attribution": "OpenAlex 作者 ID https://openalex.org/A5043098653 已与机构及主页论文或用户 ORCID 交叉核验。",
+    "contribution": "This paper introduces F5-TTS, a fully non-autoregressive text-to-speech system based on flow matching with Diffusion Transformer (DiT). Without requiring complex designs such as duration model, text encoder, and phoneme alignment, the text input is simply padded with filler tokens to the same length as input speech, and then the denoising is performed for speech generation, which was originally proved feasible by E2 TTS.",
+    "contribution_source": "https://openalex.org/W4412945617",
+    "selection_basis": {
+      "rank": 1,
+      "components": {
+        "homepage_and_work_type": {
+          "weight": 12,
+          "value": 0.88
+        },
+        "public_access": {
+          "weight": 10,
+          "value": 1.0
+        },
+        "explicit_abstract_contribution": {
+          "weight": 8,
+          "value": 1.0
+        },
+        "total_citations": {
+          "weight": 25,
+          "value": 1.0
+        },
+        "annualized_citations": {
+          "weight": 15,
+          "value": 1.0
+        },
+        "recent_activity": {
+          "weight": 10,
+          "value": 1.0
+        },
+        "normalized_percentile": {
+          "weight": 10,
+          "value": 0.999613
+        }
+      },
+      "manual_reason": ""
+    }
+  }
+]

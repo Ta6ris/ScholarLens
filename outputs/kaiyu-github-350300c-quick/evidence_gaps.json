@@ -1,0 +1,48 @@
+[
+  {
+    "evidence_id": "E-01e63f7a212f",
+    "stage": "located_unknown",
+    "reason": "已匹配参考文献，暂未定位对应正文章节或表格。",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-ce37661a9cbc"
+    ]
+  },
+  {
+    "evidence_id": "E-408da6c7b5b8",
+    "stage": "fulltext_unavailable",
+    "reason": "公开 PDF 获取或版本校验失败。",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-6119ab36b4b2",
+    "stage": "located_unknown",
+    "reason": "引用用途未达到可归属及可复查的判定阈值。",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-7eeb3baa1cbf"
+    ]
+  },
+  {
+    "evidence_id": "E-d0770edd4680",
+    "stage": "fulltext_unavailable",
+    "reason": "公开 PDF 获取或版本校验失败。",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-e13eea1d12dc",
+    "stage": "located_unknown",
+    "reason": "引用用途未达到可归属及可复查的判定阈值。",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-278aa613d1b0"
+    ]
+  }
+]

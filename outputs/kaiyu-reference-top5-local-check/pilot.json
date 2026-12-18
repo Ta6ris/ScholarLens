@@ -1,0 +1,1662 @@
+[
+  {
+    "axes": {
+      "academic": 0.983957,
+      "ecosystem": 1,
+      "evidence": 0.2
+    },
+    "key": "10.18653/v1/2025.acl-long.313",
+    "score": 0.983957,
+    "investigation": 0.42885,
+    "multidimensional": 0.70856,
+    "signals": {
+      "academic": 0.983957,
+      "ecosystem": 1,
+      "use_signal": 0.0,
+      "author_lead": 0.0,
+      "contribution": 0.5,
+      "access": 1.0
+    },
+    "probes": [
+      {
+        "paper": "Qwen2.5-Omni Technical Report",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2503.20215",
+          "sha256": "95906505512440a3a32c37b10a6aeeef092c44d60fcfaebfb309950685b7cbf1",
+          "file": "blobs/95/95906505512440a3a32c37b10a6aeeef092c44d60fcfaebfb309950685b7cbf1"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "Qwen3-Omni Technical Report",
+        "located": true,
+        "technical": false,
+        "overlap": "存在同名作者，待核验",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2509.17765",
+          "sha256": "24486e19a59015a1ae450ba35a75e80054916561f66feba75e3932130e9e711b",
+          "file": "blobs/24/24486e19a59015a1ae450ba35a75e80054916561f66feba75e3932130e9e711b"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "CosyVoice 2: Scalable Streaming Speech Synthesis with Large Language Models",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2412.10117",
+          "sha256": "b407f3e132f6ca73adb44f94b8d14963e005d6d61e80b47bc79615b7dddc3e74",
+          "file": "blobs/b4/b407f3e132f6ca73adb44f94b8d14963e005d6d61e80b47bc79615b7dddc3e74"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "Qwen3.5-Omni Technical Report",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2604.15804",
+          "sha256": "ddd68086e90fa908d65731effdc345a1ac2d9a0c8ef8a15fb73463de95bcf364",
+          "file": "blobs/dd/ddd68086e90fa908d65731effdc345a1ac2d9a0c8ef8a15fb73463de95bcf364"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "CosyVoice 3: Towards In-the-wild Speech Generation via Scaling-up and Post-training",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2505.17589",
+          "sha256": "fa563716e7f3035749e23da3f842b6f9950bf59de7a43ed60805fb283dc03a2a",
+          "file": "blobs/fa/fa563716e7f3035749e23da3f842b6f9950bf59de7a43ed60805fb283dc03a2a"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "Qwen3-TTS Technical Report",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2601.15621",
+          "sha256": "4a857188ba3478a410faacc0045cf00b40a00ecb0499617b4e9d70e7cf4b87c8",
+          "file": "blobs/4a/4a857188ba3478a410faacc0045cf00b40a00ecb0499617b4e9d70e7cf4b87c8"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "MaskGCT: Zero-Shot Text-to-Speech with Masked Generative Codec Transformer",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/74a31a3b862eb7f01defbbed8e5f0c69-Paper-Conference.pdf",
+          "sha256": "9f7c96383434e6c4d730df53342af5f3cf102039a02b459a87e727cb5d20025b",
+          "file": "blobs/9f/9f7c96383434e6c4d730df53342af5f3cf102039a02b459a87e727cb5d20025b"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "VoiceSculptor: Your Voice, Designed By You",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2601.10629",
+          "sha256": "8f54d901331dac215b4da5e8a62631db1b3d87fad1549ccbda32d9d498539831",
+          "file": "blobs/8f/8f54d901331dac215b4da5e8a62631db1b3d87fad1549ccbda32d9d498539831"
+        },
+        "quote": "",
+        "page": null
+      }
+    ],
+    "selected": true,
+    "held_out": 8
+  },
+  {
+    "axes": {
+      "academic": 0.943762,
+      "ecosystem": 0.564433125615671,
+      "evidence": 0.2
+    },
+    "key": "10.1016/j.xcrp.2025.102523",
+    "score": 0.943762,
+    "investigation": 0.44674,
+    "multidimensional": 0.74832,
+    "signals": {
+      "academic": 0.943762,
+      "ecosystem": 0.564433125615671,
+      "use_signal": 0.0,
+      "author_lead": 0.5,
+      "contribution": 1.0,
+      "access": 0.625
+    },
+    "probes": [
+      {
+        "paper": "A Survey on the Memory Mechanism of Large Language Model-based Agents",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2404.13501",
+          "sha256": "aae2f9537f748f30f0ca59fd66c499b7df7bdb199d24ce43cab0a6170f7dceef",
+          "file": "blobs/aa/aae2f9537f748f30f0ca59fd66c499b7df7bdb199d24ce43cab0a6170f7dceef"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "When LLMs meet cybersecurity: a systematic literature review",
+        "located": false,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://link.springer.com/content/pdf/10.1186/s42400-025-00361-w.pdf",
+          "sha256": "9db8fee0d1994b4d0ccfefbfe19d63f74754f7bf80028fd95e1f680780e634b5",
+          "file": "blobs/9d/9db8fee0d1994b4d0ccfefbfe19d63f74754f7bf80028fd95e1f680780e634b5"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "Scientific Large Language Models: A Survey on Biological & Chemical Domains",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2401.14656",
+          "sha256": "86de1dd9b2db2fd87f2a29b56f2b3d59724acb14a3626540a1754bb6f846ea2d",
+          "file": "blobs/86/86de1dd9b2db2fd87f2a29b56f2b3d59724acb14a3626540a1754bb6f846ea2d"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "An automatic end-to-end chemical synthesis development platform powered by large language models",
+        "located": false,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://www.nature.com/articles/s41467-024-54457-x.pdf",
+          "sha256": "978a89d42009585cfbe5736dd70ae2159ad1741443f1d38c9a7e4f282d6a5d28",
+          "file": "blobs/97/978a89d42009585cfbe5736dd70ae2159ad1741443f1d38c9a7e4f282d6a5d28"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "From AI for Science to Agentic Science: A Survey on Autonomous Scientific Discovery",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2508.14111",
+          "sha256": "7666be876173348560a8329e55098571d9e6716a7f8423d214038faedf157f9c",
+          "file": "blobs/76/7666be876173348560a8329e55098571d9e6716a7f8423d214038faedf157f9c"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "A Comprehensive Survey of Scientific Large Language Models and Their Applications in Scientific Discovery",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://aclanthology.org/2024.emnlp-main.498.pdf",
+          "sha256": "89a7a021d78427b0df997df21d8d92d2e1e19637e9bb20c63e70d9b4aee2b602",
+          "file": "blobs/89/89a7a021d78427b0df997df21d8d92d2e1e19637e9bb20c63e70d9b4aee2b602"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "Towards Scientific Intelligence: A Survey of LLM-based Scientific Agents",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2503.24047",
+          "sha256": "0091c33932764e85c269746f813dd78582bc524f48d8a890ee1bbb1fea06865f",
+          "file": "blobs/00/0091c33932764e85c269746f813dd78582bc524f48d8a890ee1bbb1fea06865f"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "Chemical Language Model Linker: Blending Text and Molecules with Modular Adapters",
+        "located": false,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2410.20182",
+          "sha256": "c922e1042e6721a8490132116b982df16fa036fecbe38fed2244f366586da2e7",
+          "file": "blobs/c9/c922e1042e6721a8490132116b982df16fa036fecbe38fed2244f366586da2e7"
+        },
+        "quote": "",
+        "page": null
+      }
+    ],
+    "selected": false,
+    "held_out": 9
+  },
+  {
+    "axes": {
+      "academic": 0.935482,
+      "ecosystem": null,
+      "evidence": 0.15000000000000002
+    },
+    "key": "10.63317/48d359hjdvog",
+    "score": 0.935482,
+    "investigation": 0.33798,
+    "multidimensional": 0.56774,
+    "signals": {
+      "academic": 0.935482,
+      "ecosystem": null,
+      "use_signal": 0.0,
+      "author_lead": 0.0,
+      "contribution": 0.5,
+      "access": 0.75
+    },
+    "probes": [
+      {
+        "paper": "From Generation to Judgment: Opportunities and Challenges of LLM-as-a-judge",
+        "located": false,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://aclanthology.org/2025.emnlp-main.138.pdf",
+          "sha256": "026d203f5f4b155890905f1ac2c7d560134b07596eff6e5d23b447a82887834f",
+          "file": "blobs/02/026d203f5f4b155890905f1ac2c7d560134b07596eff6e5d23b447a82887834f"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "LLMs-as-Judges: A Comprehensive Survey on LLM-based Evaluation Methods",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2412.05579",
+          "sha256": "f13b74d272ca194a75df8f43f0074126be36a206959502913c6d8fc91befa9eb",
+          "file": "blobs/f1/f13b74d272ca194a75df8f43f0074126be36a206959502913c6d8fc91befa9eb"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "From Automation to Autonomy: A Survey on Large Language Models in Scientific Discovery",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://aclanthology.org/2025.emnlp-main.895.pdf",
+          "sha256": "3e4884356f122f50efea10956fa1a2ec4683ad727e1ec6647f47bc403f202b24",
+          "file": "blobs/3e/3e4884356f122f50efea10956fa1a2ec4683ad727e1ec6647f47bc403f202b24"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "DeepReview: Improving LLM-based Paper Review with Human-like Deep Thinking Process",
+        "located": false,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://aclanthology.org/2025.acl-long.1420.pdf",
+          "sha256": "5285d1ef5137cc018e8f437a4adf5a45502bd37ce45d72fb078f66553c78d8f6",
+          "file": "blobs/52/5285d1ef5137cc018e8f437a4adf5a45502bd37ce45d72fb078f66553c78d8f6"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "LLMs Assist NLP Researchers: Critique Paper (Meta-)Reviewing",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://livrepository.liverpool.ac.uk/3202460/1/814178.pdf",
+          "sha256": "27f86b88fc74d3f8fed8e37e52ca54a2ef2b69531bdcade79eec3102bf86d51d",
+          "file": "blobs/27/27f86b88fc74d3f8fed8e37e52ca54a2ef2b69531bdcade79eec3102bf86d51d"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "LLM4SR: A Survey on Large Language Models for Scientific Research",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2501.04306",
+          "sha256": "7048988b87a238cbbf05ad8bf46395238cd1b671f245edccc6e18308fbc3bf89",
+          "file": "blobs/70/7048988b87a238cbbf05ad8bf46395238cd1b671f245edccc6e18308fbc3bf89"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "Large language models for automated scholarly paper review: A survey",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2501.10326",
+          "sha256": "42e3f3ea835c2d422f0d25bd86af255078d93f186bf4cc84a223045ef4133988",
+          "file": "blobs/42/42e3f3ea835c2d422f0d25bd86af255078d93f186bf4cc84a223045ef4133988"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "Preacher: Paper-to-Video Agentic System",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2508.09632",
+          "sha256": "2dd2b19bfb21d82e58eef92a3fa9021cdf026a7e282e254cf1f7f177b5a0b996",
+          "file": "blobs/2d/2dd2b19bfb21d82e58eef92a3fa9021cdf026a7e282e254cf1f7f177b5a0b996"
+        },
+        "quote": "",
+        "page": null
+      }
+    ],
+    "selected": false,
+    "held_out": 8
+  },
+  {
+    "axes": {
+      "academic": 0.92102,
+      "ecosystem": null,
+      "evidence": 0.17500000000000002
+    },
+    "key": "10.52202/085713-2252",
+    "score": 0.92102,
+    "investigation": 0.34848,
+    "multidimensional": 0.56051,
+    "signals": {
+      "academic": 0.92102,
+      "ecosystem": null,
+      "use_signal": 0.0,
+      "author_lead": 0.0,
+      "contribution": 0.5,
+      "access": 0.875
+    },
+    "probes": [
+      {
+        "paper": "Qwen3.5-Omni Technical Report",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2604.15804",
+          "sha256": "ddd68086e90fa908d65731effdc345a1ac2d9a0c8ef8a15fb73463de95bcf364",
+          "file": "blobs/dd/ddd68086e90fa908d65731effdc345a1ac2d9a0c8ef8a15fb73463de95bcf364"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "MiMo-Audio: Audio Language Models are Few-Shot Learners",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2512.23808",
+          "sha256": "505d27dfbc1461c30b72a806c18775d2482191adc8beb115115d87f0b5e609c9",
+          "file": "blobs/50/505d27dfbc1461c30b72a806c18775d2482191adc8beb115115d87f0b5e609c9"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "Audio-Reasoner: Improving Reasoning Capability in Large Audio Language Models",
+        "located": false,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://aclanthology.org/2025.emnlp-main.1216.pdf",
+          "sha256": "e29580860311cbc71699be70d4295e5b31e92c635cbd4bb833d703a6c70c1b65",
+          "file": "blobs/e2/e29580860311cbc71699be70d4295e5b31e92c635cbd4bb833d703a6c70c1b65"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "A Survey on Speech Large Language Models for Understanding",
+        "located": true,
+        "technical": false,
+        "overlap": "标识符确认作者重合",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2410.18908",
+          "sha256": "042e1f605bca4d6f13f189f80f11e25db0d1092fe81b61406549f1784ff0fc4a",
+          "file": "blobs/04/042e1f605bca4d6f13f189f80f11e25db0d1092fe81b61406549f1784ff0fc4a"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "MMAU-Pro: A Challenging and Comprehensive Benchmark for Holistic Evaluation of Audio General Intelligence",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://ojs.aaai.org/index.php/AAAI/article/download/39430/43391",
+          "sha256": "d1a5f0aedf4f98676b02ce1c6fc18969a3ae3b0e081bcfc554cf26e1e65dded8",
+          "file": "blobs/d1/d1a5f0aedf4f98676b02ce1c6fc18969a3ae3b0e081bcfc554cf26e1e65dded8"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "Omni-R1: Do You Really Need Audio to Fine-Tune Your Audio LLM?",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2505.09439",
+          "sha256": "21914449571408e24e6992b997dba9b5b467e1d34e554682d325e9faa6dd1a0e",
+          "file": "blobs/21/21914449571408e24e6992b997dba9b5b467e1d34e554682d325e9faa6dd1a0e"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "Audio Flamingo Next: Next-Generation Open Audio-Language Models for Speech, Sound, and Music",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2604.10905",
+          "sha256": "f59c4ed1ce72b1ab4dc97dc1a3d97e7c273bb67151bc3a5e408dffd85687c7c8",
+          "file": "blobs/f5/f59c4ed1ce72b1ab4dc97dc1a3d97e7c273bb67151bc3a5e408dffd85687c7c8"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "Unified Audio Intelligence Without Regressing on Text Intelligence",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2607.05196",
+          "sha256": "e64df489f62fc07aaace2a4f7d941c75eaa6f598e0ff37dc995fd6fb8840dbe6",
+          "file": "blobs/e6/e64df489f62fc07aaace2a4f7d941c75eaa6f598e0ff37dc995fd6fb8840dbe6"
+        },
+        "quote": "",
+        "page": null
+      }
+    ],
+    "selected": false,
+    "held_out": 8
+  },
+  {
+    "axes": {
+      "academic": 0.90932,
+      "ecosystem": null,
+      "evidence": 0.225
+    },
+    "key": "10.1609/aaai.v38i17.29872",
+    "score": 0.90932,
+    "investigation": 0.50835,
+    "multidimensional": 0.85466,
+    "signals": {
+      "academic": 0.90932,
+      "ecosystem": null,
+      "use_signal": 0.0,
+      "author_lead": 1,
+      "contribution": 0.5,
+      "access": 0.375
+    },
+    "probes": [
+      {
+        "paper": "MathVista: Evaluating Mathematical Reasoning of Foundation Models in Visual Contexts",
+        "located": false,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": null,
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "s1: Simple test-time scaling",
+        "located": false,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://aclanthology.org/2025.emnlp-main.1025.pdf",
+          "sha256": "f525f217ff747abfa966f674f43f978b3a36aa7ca25cc9f5343d96ba3b9eabbb",
+          "file": "blobs/f5/f525f217ff747abfa966f674f43f978b3a36aa7ca25cc9f5343d96ba3b9eabbb"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "OlympiadBench: A Challenging Benchmark for Promoting AGI with Olympiad-Level Bilingual Multimodal Scientific Problems",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://aclanthology.org/2024.acl-long.211.pdf",
+          "sha256": "456a4165ba3202ef49c96dbc8a61ed7d381b94999c4f596a23a3b924eb1dd04c",
+          "file": "blobs/45/456a4165ba3202ef49c96dbc8a61ed7d381b94999c4f596a23a3b924eb1dd04c"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "Chameleon: Plug-and-Play Compositional Reasoning with Large Language Models",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/871ed095b734818cfba48db6aeb25a62-Paper-Conference.pdf",
+          "sha256": "b9ee5aca6c48dd8a6ef25a14a0c812a3bcda9b2958c58388a65615baf2b7ceb2",
+          "file": "blobs/b9/b9ee5aca6c48dd8a6ef25a14a0c812a3bcda9b2958c58388a65615baf2b7ceb2"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "The Virtual Lab of AI agents designs new SARS-CoV-2 nanobodies",
+        "located": false,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": null,
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "ReST-MCTS*: LLM Self-Training via Process Reward Guided Tree Search",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/76ec4dc30e9faaf0e4b6093eaa377218-Paper-Conference.pdf",
+          "sha256": "bfb62481f13685af2a30b88b14b3f2a5cf5218d87f25e5397b4c476e55a209e2",
+          "file": "blobs/bf/bfb62481f13685af2a30b88b14b3f2a5cf5218d87f25e5397b4c476e55a209e2"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "A survey of GPT-3 family large language models including ChatGPT and GPT-4",
+        "located": false,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": null,
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "ChemEval: A Comprehensive Multi-Level Chemical Evaluation for Large Language Models",
+        "located": false,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": null,
+        "quote": "",
+        "page": null
+      }
+    ],
+    "selected": true,
+    "held_out": 10
+  },
+  {
+    "axes": {
+      "academic": 0.888925,
+      "ecosystem": null,
+      "evidence": 0.0
+    },
+    "key": "10.18653/v1/2021.acl-long.198",
+    "score": 0.888925,
+    "investigation": 0.24501,
+    "multidimensional": 0.54446,
+    "signals": {
+      "academic": 0.888925,
+      "ecosystem": null,
+      "use_signal": 0.0,
+      "author_lead": 0.0,
+      "contribution": 0.5,
+      "access": 0.0
+    },
+    "probes": [],
+    "selected": true,
+    "held_out": 0
+  },
+  {
+    "axes": {
+      "academic": 0.884819,
+      "ecosystem": null,
+      "evidence": 0.0
+    },
+    "key": "10.1109/jstsp.2025.3640535",
+    "score": 0.884819,
+    "investigation": 0.28908,
+    "multidimensional": 0.64241,
+    "signals": {
+      "academic": 0.884819,
+      "ecosystem": null,
+      "use_signal": 0.0,
+      "author_lead": 0.0,
+      "contribution": 1.0,
+      "access": 0.0
+    },
+    "probes": [],
+    "selected": false,
+    "held_out": 0
+  },
+  {
+    "axes": {
+      "academic": 0.874885,
+      "ecosystem": null,
+      "evidence": 0.0
+    },
+    "key": "10.18653/v1/2025.findings-acl.115",
+    "score": 0.874885,
+    "investigation": 0.24185,
+    "multidimensional": 0.53744,
+    "signals": {
+      "academic": 0.874885,
+      "ecosystem": null,
+      "use_signal": 0.0,
+      "author_lead": 0.0,
+      "contribution": 0.5,
+      "access": 0.0
+    },
+    "probes": [],
+    "selected": false,
+    "held_out": 0
+  },
+  {
+    "axes": {
+      "academic": 0.872848,
+      "ecosystem": null,
+      "evidence": 0.0
+    },
+    "key": "10.52202/079017-3421",
+    "score": 0.872848,
+    "investigation": 0.24139,
+    "multidimensional": 0.53642,
+    "signals": {
+      "academic": 0.872848,
+      "ecosystem": null,
+      "use_signal": 0.0,
+      "author_lead": 0.0,
+      "contribution": 0.5,
+      "access": 0.0
+    },
+    "probes": [],
+    "selected": false,
+    "held_out": 0
+  },
+  {
+    "axes": {
+      "academic": 0.869583,
+      "ecosystem": null,
+      "evidence": 0.0
+    },
+    "key": "10.18653/v1/2022.emnlp-main.449",
+    "score": 0.869583,
+    "investigation": 0.24066,
+    "multidimensional": 0.53479,
+    "signals": {
+      "academic": 0.869583,
+      "ecosystem": null,
+      "use_signal": 0.0,
+      "author_lead": 0.0,
+      "contribution": 0.5,
+      "access": 0.0
+    },
+    "probes": [],
+    "selected": true,
+    "held_out": 0
+  },
+  {
+    "axes": {
+      "academic": 0.850916,
+      "ecosystem": null,
+      "evidence": 0.325
+    },
+    "key": "10.1016/j.csl.2009.04.001",
+    "score": 0.850916,
+    "investigation": 0.50521,
+    "multidimensional": 0.72546,
+    "signals": {
+      "academic": 0.850916,
+      "ecosystem": null,
+      "use_signal": 0.0,
+      "author_lead": 1,
+      "contribution": 0.0,
+      "access": 0.875
+    },
+    "probes": [
+      {
+        "paper": "Recent Trends in Deep Learning Based Natural Language Processing [Review Article]",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/1708.02709",
+          "sha256": "034196ac49c23e1a79af646cc615572a84c82e1de9ba6cd34b0abe9e36746102",
+          "file": "blobs/03/034196ac49c23e1a79af646cc615572a84c82e1de9ba6cd34b0abe9e36746102"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "A Diversity-Promoting Objective Function for Neural Conversation Models",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://aclanthology.org/N16-1014.pdf",
+          "sha256": "af17acc315d3d5e3ed417c04b420ab826d967ee3ca561a929140295dfcfcc570",
+          "file": "blobs/af/af17acc315d3d5e3ed417c04b420ab826d967ee3ca561a929140295dfcfcc570"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "Deep Reinforcement Learning for Dialogue Generation",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://aclanthology.org/D16-1127.pdf",
+          "sha256": "61c3841a975c3787e09b7087f944d9963e563d1a1ddc535f79927e68bebf488c",
+          "file": "blobs/61/61c3841a975c3787e09b7087f944d9963e563d1a1ddc535f79927e68bebf488c"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "A Persona-Based Neural Conversation Model",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://aclanthology.org/P16-1094.pdf",
+          "sha256": "3f017ae099feff6181f73cefd16226c5a93222a9027a3242bfc6331884484879",
+          "file": "blobs/3f/3f017ae099feff6181f73cefd16226c5a93222a9027a3242bfc6331884484879"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "A Survey on Dialogue Systems: Recent Advances and New Frontiers",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/1711.01731",
+          "sha256": "a514a3da23334ece899cf6965517664f1aa5e1229cdfcdc8a2dbbc97e9aa226d",
+          "file": "blobs/a5/a514a3da23334ece899cf6965517664f1aa5e1229cdfcdc8a2dbbc97e9aa226d"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "A Neural Network Approach to Context-Sensitive Generation of Conversational Responses",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://aclanthology.org/N15-1020.pdf",
+          "sha256": "8fe13fd1bde4eebfea1b6380ca606dbab7e3239573679d9c8fd9a9ca02e8a1e4",
+          "file": "blobs/8f/8fe13fd1bde4eebfea1b6380ca606dbab7e3239573679d9c8fd9a9ca02e8a1e4"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "Neural Belief Tracker: Data-Driven Dialogue State Tracking",
+        "located": true,
+        "technical": false,
+        "overlap": "标识符确认作者重合",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://aclanthology.org/P17-1163.pdf",
+          "sha256": "57e5cc2fbb9d58a4c22423c299b6bd08846b9aec770216869dfa95718daf6012",
+          "file": "blobs/57/57e5cc2fbb9d58a4c22423c299b6bd08846b9aec770216869dfa95718daf6012"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "Phrase-Based Statistical Language Generation Using Graphical Models and Active Learning",
+        "located": false,
+        "technical": false,
+        "overlap": "标识符确认作者重合",
+        "positive": false,
+        "semantic": [],
+        "pdf": null,
+        "quote": "",
+        "page": null
+      }
+    ],
+    "selected": false,
+    "held_out": 11
+  },
+  {
+    "axes": {
+      "academic": 0.840912,
+      "ecosystem": null,
+      "evidence": 0.025
+    },
+    "key": "10.1038/s42256-020-0183-4",
+    "score": 0.840912,
+    "investigation": 0.20296,
+    "multidimensional": 0.42046,
+    "signals": {
+      "academic": 0.840912,
+      "ecosystem": null,
+      "use_signal": 0.0,
+      "author_lead": 0.0,
+      "contribution": 0.0,
+      "access": 0.125
+    },
+    "probes": [
+      {
+        "paper": "Artificial intelligence (AI) applications for marketing: A literature-based study",
+        "located": false,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": null,
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "Using digital story writing as a pedagogy to develop AI literacy among primary students",
+        "located": false,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": null,
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "Interfacial Polarization Loss Improvement Induced by the Hollow Engineering of Necklace‐like PAN/Carbon Nanofibers for Boosted Microwave Absorption",
+        "located": false,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": null,
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "When Internet of Things Meets Metaverse: Convergence of Physical and Cyber Worlds",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2208.13501",
+          "sha256": "4b98912dd83f5718f6c11c20589ffdb7368a86f81ff8ac953cd126c4485c1d55",
+          "file": "blobs/4b/4b98912dd83f5718f6c11c20589ffdb7368a86f81ff8ac953cd126c4485c1d55"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "From Unmanned Systems to Autonomous Intelligent Systems",
+        "located": false,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": null,
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "Acceptance and Fear of Artificial Intelligence: associations with personality in a German and a Chinese sample",
+        "located": false,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://link.springer.com/content/pdf/10.1007/s44202-022-00020-y.pdf",
+          "sha256": "0561615f982a470e348de15cea080776fd485df725b017f07d125a21e8fe9eba",
+          "file": "blobs/05/0561615f982a470e348de15cea080776fd485df725b017f07d125a21e8fe9eba"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "Artificial intelligence in local governments: perceptions of city managers on prospects, constraints and choices",
+        "located": false,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://link.springer.com/content/pdf/10.1007/s00146-022-01450-x.pdf",
+          "sha256": "19a9eaab213d86d5c413175763f3f0f97242567c132255d2dcfaa442362020a3",
+          "file": "blobs/19/19a9eaab213d86d5c413175763f3f0f97242567c132255d2dcfaa442362020a3"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "Innovations and Challenges of AI in Film: A Methodological Framework for Future Exploration",
+        "located": false,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": null,
+        "quote": "",
+        "page": null
+      }
+    ],
+    "selected": false,
+    "held_out": 8
+  },
+  {
+    "axes": {
+      "academic": 0.791244,
+      "ecosystem": null,
+      "evidence": 0.34875
+    },
+    "key": "10.18653/v1/d18-1299",
+    "score": 0.791244,
+    "investigation": 0.54984,
+    "multidimensional": 0.79562,
+    "signals": {
+      "academic": 0.791244,
+      "ecosystem": null,
+      "use_signal": 0.075,
+      "author_lead": 1,
+      "contribution": 0.5,
+      "access": 0.75
+    },
+    "probes": [
+      {
+        "paper": "Towards Scalable Multi-Domain Conversational Agents: The Schema-Guided Dialogue Dataset",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://ojs.aaai.org/index.php/AAAI/article/download/6394/6250",
+          "sha256": "55ca4d6eb164cf426689df48a00f0f2cf1e9334e8b0df846b5994e8210036ea0",
+          "file": "blobs/55/55ca4d6eb164cf426689df48a00f0f2cf1e9334e8b0df846b5994e8210036ea0"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "Transferable Multi-Domain State Generator for Task-Oriented Dialogue Systems",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://aclanthology.org/P19-1078.pdf",
+          "sha256": "b3611e91ba81c14412b34017e9387ba7e08a560bc60d98241d6a0c0aecbad0fe",
+          "file": "blobs/b3/b3611e91ba81c14412b34017e9387ba7e08a560bc60d98241d6a0c0aecbad0fe"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "Neural Approaches to Conversational AI",
+        "located": true,
+        "technical": true,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/1809.08267",
+          "sha256": "315dfbb56839d898a958d239f73acde9c7aba38ae3bac915240b2c99c5cccc7d",
+          "file": "blobs/31/315dfbb56839d898a958d239f73acde9c7aba38ae3bac915240b2c99c5cccc7d"
+        },
+        "quote": "the StateNet tracker of Ren et al. (2018b) that is more scalable with the domain size (number of slots and number of slot values).",
+        "page": 43
+      },
+      {
+        "paper": "Recent advances in deep learning based dialogue systems: a systematic survey",
+        "located": false,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2105.04387",
+          "sha256": "fb53d97dd2ba5d69fcac7254f6a5d2c5c4a3bf543d3ebef3183b1bb57c7f0d16",
+          "file": "blobs/fb/fb53d97dd2ba5d69fcac7254f6a5d2c5c4a3bf543d3ebef3183b1bb57c7f0d16"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "MultiWOZ 2.2 : A Dialogue Dataset with Additional Annotation Corrections and State Tracking Baselines",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://aclanthology.org/2020.nlp4convai-1.13.pdf",
+          "sha256": "712b6993832b6f6ad21be62cda5cfd2d9990a87391d401fc8dba961ba96f93bf",
+          "file": "blobs/71/712b6993832b6f6ad21be62cda5cfd2d9990a87391d401fc8dba961ba96f93bf"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "Recent advances and challenges in task-oriented dialog systems",
+        "located": false,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2003.07490",
+          "sha256": "8427de6d498b9cdd00dcea0d076a10b84b12a4bf1987f8af239d57f381fbe1aa",
+          "file": "blobs/84/8427de6d498b9cdd00dcea0d076a10b84b12a4bf1987f8af239d57f381fbe1aa"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "TripPy: A Triple Copy Strategy for Value Independent Neural Dialog State Tracking",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://aclanthology.org/2020.sigdial-1.4.pdf",
+          "sha256": "fd86f352832d4c8b3cb2b1e69897f550195b4131bf602c0f71bf87103641315b",
+          "file": "blobs/fd/fd86f352832d4c8b3cb2b1e69897f550195b4131bf602c0f71bf87103641315b"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "Parallel Interactive Networks for Multi-Domain Dialogue State Generation",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://aclanthology.org/2020.emnlp-main.151.pdf",
+          "sha256": "b9527b128257254dbe384a50bcc5693f3c47e528f192d027432ef5c7f426fdff",
+          "file": "blobs/b9/b9527b128257254dbe384a50bcc5693f3c47e528f192d027432ef5c7f426fdff"
+        },
+        "quote": "",
+        "page": null
+      }
+    ],
+    "selected": true,
+    "held_out": 8
+  },
+  {
+    "axes": {
+      "academic": 0.739426,
+      "ecosystem": null,
+      "evidence": 0.05
+    },
+    "key": "10.1109/taslp.2016.2602884",
+    "score": 0.739426,
+    "investigation": 0.19387,
+    "multidimensional": 0.36971,
+    "signals": {
+      "academic": 0.739426,
+      "ecosystem": null,
+      "use_signal": 0.0,
+      "author_lead": 0.0,
+      "contribution": 0.0,
+      "access": 0.25
+    },
+    "probes": [
+      {
+        "paper": "Deep Residual Learning for Image Recognition: A Survey",
+        "located": false,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://mdpi-res.com/d_attachment/applsci/applsci-12-08972/article_deploy/applsci-12-08972.pdf?version=1662547655",
+          "sha256": "cb5cce57f491a25327f325687634d524559fe340c1515c02c9bcb40ac889bdbc",
+          "file": "blobs/cb/cb5cce57f491a25327f325687634d524559fe340c1515c02c9bcb40ac889bdbc"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "Automated diagnosis of arrhythmia using combination of CNN and LSTM techniques with variable length heart beats",
+        "located": false,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://cf002.cdn.4science.cloud/4s-assetstore-dspacecrisntu/11/67/63/116763038273997281251081612043977316285?response-content-type=application%2Fpdf&response-content-disposition=attachment%3B+filename%3D%22Automated+diagnosis+of+arrhythmia.pdf%22&Expires=1797511035&Signature=Tb9pun70K3YOFa-o1-A-sP2vioDKiOZnuee~P296~BapjjeGkldPKaE6Su9PRpdZE-xD6fxIPaReq6nuNxcuPSjSyFV1~GUeL~x8vPJoeYUaq39WMxVmt-lz1IQDEBHn3iaXXOeG0UqGOTPZSDub2RIzaJCvLipxcJ98sP-7-8w7CW53URM0oItNevhXg4riw8hH6PduQUpa~~4RtwOS8MA7~1753ncPd1mVMjUe7Ksp9HuPEPhhvNnoVuuOWw6Ufae5G~IxjKftiWnVGO~T860kab6mHDzcheAOfHqyZgH3VENt1xelRTD1cgZPHyq3Wsi1LIDaxUHQAHCVigpyGw__&Key-Pair-Id=K20AKEP5FKG3TS",
+          "sha256": "6b398d061c996a7185b6757ef61f8db5e73dceacb3483386fe7a2bded59354ee",
+          "file": "blobs/6b/6b398d061c996a7185b6757ef61f8db5e73dceacb3483386fe7a2bded59354ee"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "Toward Human Parity in Conversational Speech Recognition",
+        "located": false,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": null,
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "The Microsoft 2017 Conversational Speech Recognition System",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/1708.06073",
+          "sha256": "fcd561264af8603d1cb1a6599a3f7144859d92eaca660322b4dfa03aba266d06",
+          "file": "blobs/fc/fcd561264af8603d1cb1a6599a3f7144859d92eaca660322b4dfa03aba266d06"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "Very deep convolutional networks for end-to-end speech recognition",
+        "located": false,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/1610.03022",
+          "sha256": "6777bf2f5ad342a3a331be2f714682b8d303f17f81dd14e47ed360688de5a323",
+          "file": "blobs/67/6777bf2f5ad342a3a331be2f714682b8d303f17f81dd14e47ed360688de5a323"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "Multi-head CNN–RNN for multi-time series anomaly detection: An industrial case study",
+        "located": false,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": null,
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "Deep Learning for Environmentally Robust Speech Recognition: An Overview of Recent Developments",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/1705.10874",
+          "sha256": "91a2e826eb654b227a1f82fa438ed21b5da4c09b13f5e143da99f1ac654b9c30",
+          "file": "blobs/91/91a2e826eb654b227a1f82fa438ed21b5da4c09b13f5e143da99f1ac654b9c30"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "MsmcNet: A Modular Few-Shot Learning Framework for Signal Modulation Classification",
+        "located": false,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": null,
+        "quote": "",
+        "page": null
+      }
+    ],
+    "selected": false,
+    "held_out": 8
+  },
+  {
+    "axes": {
+      "academic": 0.730704,
+      "ecosystem": null,
+      "evidence": 0.15000000000000002
+    },
+    "key": "10.1109/icassp.2017.7953080",
+    "score": 0.730704,
+    "investigation": 0.29191,
+    "multidimensional": 0.46535,
+    "signals": {
+      "academic": 0.730704,
+      "ecosystem": null,
+      "use_signal": 0.0,
+      "author_lead": 0.0,
+      "contribution": 0.5,
+      "access": 0.75
+    },
+    "probes": [
+      {
+        "paper": "Speaker Recognition from Raw Waveform with SincNet",
+        "located": false,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/1808.00158",
+          "sha256": "47e791c94cb84ba5c0eee6041a5457767d59c0768e7f70c18885f6fb5bd145a0",
+          "file": "blobs/47/47e791c94cb84ba5c0eee6041a5457767d59c0768e7f70c18885f6fb5bd145a0"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "Rawboost: A Raw Data Boosting and Augmentation Method Applied to Automatic Speaker Verification Anti-Spoofing",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2111.04433",
+          "sha256": "c58bfcb0433243c56e4bf76c2ea8c1c024267570eb1aa94262ddc944ab5766dc",
+          "file": "blobs/c5/c58bfcb0433243c56e4bf76c2ea8c1c024267570eb1aa94262ddc944ab5766dc"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "Audio Deepfake Detection: A Survey",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2308.14970",
+          "sha256": "8edfcf0988d61e8759c0f6b7db18d8164731349a2db0f7f996d242ce6bcf8506",
+          "file": "blobs/8e/8edfcf0988d61e8759c0f6b7db18d8164731349a2db0f7f996d242ce6bcf8506"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "A Comparative Study on Recent Neural Spoofing Countermeasures for Synthetic Speech Detection",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/2103.11326",
+          "sha256": "41e941117becfcc3fbe33baa185711593f070fd7e7ed754836bc6b2d8d7eaef3",
+          "file": "blobs/41/41e941117becfcc3fbe33baa185711593f070fd7e7ed754836bc6b2d8d7eaef3"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "RawNet: Advanced End-to-End Deep Neural Network Using Raw Waveforms for Text-Independent Speaker Verification",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/1904.08104",
+          "sha256": "c66f483a42d269371bcf63f9dac27c4f9dea242ba2d14157edc9cb1195845be6",
+          "file": "blobs/c6/c66f483a42d269371bcf63f9dac27c4f9dea242ba2d14157edc9cb1195845be6"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "Interpretable Convolutional Filters with SincNet",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "arXiv",
+          "url": "https://arxiv.org/pdf/1811.09725",
+          "sha256": "fd4c20551f05c4b820b44571faa55a751bd66bf6a648b0d0671fed403ee48607",
+          "file": "blobs/fd/fd4c20551f05c4b820b44571faa55a751bd66bf6a648b0d0671fed403ee48607"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "Towards Directly Modeling Raw Speech Signal for Speaker Verification Using CNNS",
+        "located": true,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": {
+          "source": "OpenAlex OA",
+          "url": "https://cf002.cdn.4science.cloud/4s-assetstore-epfl-prod/85/71/84/85718424976812857840428610598452277864?response-content-type=application%2Fpdf&response-content-disposition=attachment%3B+filename%3D%22Muckenhirn_Idiap-RR-30-2017.pdf%22%3B+filename%2A%3DUTF-8%27%27Muckenhirn_Idiap-RR-30-2017.pdf&Expires=1797511095&Signature=WchBQj8Qug-zj~DW1nisrWH7Ex0wpG~DJibiw93KGMTe9Meh0TiAF1w0mRfmSi-fndtrEItiG-zwEv08BytTv8NWnVVo8kkOVBxiDTvo6jqEsjtg9rjD70Hi5G4BnLcIlbV9CzuBXH-4UA1LQpB~~cV7f8BNFAMcRZfpJwU5lFABHYKQ0seSvCYmyxkMHubI8ZepQJyMkF-lC6DKe-0GVj5qO6gUUTgHxChhlkM4ZN-BEie~vdObxKda8ifVXVKa~u-p9ibqb~wXrtvDwrBhGHReQG2owLh-NkqRK8ZZeXbAzjJ4jRkoRnHR72h6VbsXrX~EKvHdae0VQvP1TXNVVw__&Key-Pair-Id=K20AKEP5FKG3TS",
+          "sha256": "2610c83b7e8e8ea5e557480afe9241f3e8e17ba077a7e05ccf2428e51cdba70d",
+          "file": "blobs/26/2610c83b7e8e8ea5e557480afe9241f3e8e17ba077a7e05ccf2428e51cdba70d"
+        },
+        "quote": "",
+        "page": null
+      },
+      {
+        "paper": "Voice Presentation Attack Detection Using Convolutional Neural Networks",
+        "located": false,
+        "technical": false,
+        "overlap": "未发现作者重合线索",
+        "positive": false,
+        "semantic": [],
+        "pdf": null,
+        "quote": "",
+        "page": null
+      }
+    ],
+    "selected": false,
+    "held_out": 8
+  },
+  {
+    "axes": {
+      "academic": 0.703867,
+      "ecosystem": null,
+      "evidence": 0.0
+    },
+    "key": "10.21437/interspeech.2018-1545",
+    "score": 0.703867,
+    "investigation": 0.15837,
+    "multidimensional": 0.35193,
+    "signals": {
+      "academic": 0.703867,
+      "ecosystem": null,
+      "use_signal": 0.0,
+      "author_lead": 0.0,
+      "contribution": 0.0,
+      "access": 0.0
+    },
+    "probes": [],
+    "selected": false,
+    "held_out": 0
+  },
+  {
+    "axes": {
+      "academic": 0.689376,
+      "ecosystem": null,
+      "evidence": 0.0
+    },
+    "key": "10.21437/interspeech.2015-81",
+    "score": 0.689376,
+    "investigation": 0.15511,
+    "multidimensional": 0.34469,
+    "signals": {
+      "academic": 0.689376,
+      "ecosystem": null,
+      "use_signal": 0.0,
+      "author_lead": 0.0,
+      "contribution": 0.0,
+      "access": 0.0
+    },
+    "probes": [],
+    "selected": false,
+    "held_out": 0
+  },
+  {
+    "axes": {
+      "academic": 0.682321,
+      "ecosystem": null,
+      "evidence": 0.0
+    },
+    "key": "10.1016/j.specom.2015.07.003",
+    "score": 0.682321,
+    "investigation": 0.15352,
+    "multidimensional": 0.34116,
+    "signals": {
+      "academic": 0.682321,
+      "ecosystem": null,
+      "use_signal": 0.0,
+      "author_lead": 0.0,
+      "contribution": 0.0,
+      "access": 0.0
+    },
+    "probes": [],
+    "selected": false,
+    "held_out": 0
+  },
+  {
+    "axes": {
+      "academic": 0.677358,
+      "ecosystem": null,
+      "evidence": 0.0
+    },
+    "key": "10.21437/interspeech.2011-766",
+    "score": 0.677358,
+    "investigation": 0.15241,
+    "multidimensional": 0.33868,
+    "signals": {
+      "academic": 0.677358,
+      "ecosystem": null,
+      "use_signal": 0.0,
+      "author_lead": 0.0,
+      "contribution": 0.0,
+      "access": 0.0
+    },
+    "probes": [],
+    "selected": false,
+    "held_out": 0
+  },
+  {
+    "axes": {
+      "academic": 0.662724,
+      "ecosystem": null,
+      "evidence": 0.0
+    },
+    "key": "phrase based statistical language generation using graphical models and active learning",
+    "score": 0.662724,
+    "investigation": 0.19411,
+    "multidimensional": 0.43136,
+    "signals": {
+      "academic": 0.662724,
+      "ecosystem": null,
+      "use_signal": 0.0,
+      "author_lead": 0.0,
+      "contribution": 0.5,
+      "access": 0.0
+    },
+    "probes": [],
+    "selected": false,
+    "held_out": 0
+  }
+]

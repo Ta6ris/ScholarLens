@@ -34,6 +34,11 @@ def validation(store: Store, evidence: dict[str, Evidence], report: str, counts:
             errors.append(f"{prefix} 目标或引用论文与冻结清单身份不一致")
         if item.status == Status.VERIFIED and not (item.document and item.labels and item.findings):
             errors.append(f"{prefix} 已核验条目缺少全文或分类")
+        if item.relations == ["research_search_unverified"] and (store.get("research_config") or {}).get("harness") not in {
+            None, "legacy", "V0"
+        } and not (item.document and item.reference and (item.excerpts or
+                   item.reference.method.split(":")[-1] in {"doi", "arxiv_id", "title_author"})):
+            errors.append(f"{prefix} 主动检索线索缺少引用核验")
         if item.status != Status.VERIFIED and (item.labels or item.findings or item.kind != Kind.UNKNOWN):
             errors.append(f"{prefix} 待核查条目包含确定分类")
         if item.stage:
@@ -74,13 +79,14 @@ def validation(store: Store, evidence: dict[str, Evidence], report: str, counts:
         if not item.stage:
             # Historical snapshots used a different block numbering scheme.
             continue
+        saved = store.get("research:" + prefix) or {}
         try:
             archived_blocks = store.get(f"document_text_v2:{item.document.sha256}") if legacy else None
             if archived_blocks:
                 blocks = [Block(**row) for row in archived_blocks["blocks"]]
                 pages = archived_blocks["pages"]
             else:
-                blocks, pages = pdf_blocks(data)
+                blocks, pages = pdf_blocks(data, order="geometric" if saved.get("reading_order") == "reorder" else "columns")
         except (RuntimeError, ValueError):
             errors.append(f"{prefix} 原始 PDF 无法重读")
             continue
@@ -88,9 +94,10 @@ def validation(store: Store, evidence: dict[str, Evidence], report: str, counts:
             errors.append(f"{prefix} PDF 标题或标识符不支持文献身份")
         strict = locate_detail(blocks, item.target, expanded=False)
         broader = locate_detail(blocks, item.target, expanded=True, relaxed=True)
-        if item.reference and item.reference.method.split(":")[0] in {"reparse", "compare"}:
+        recovery_method = item.reference.method.split(":")[0] if item.reference else ""
+        if recovery_method in {"reparse", "compare"}:
             from .binding import recover
-            broader = recover(blocks, item.target, item.reference.method.split(":")[0])
+            broader = recover(blocks, item.target, recovery_method)
         if item.reference and item.reference not in [strict.reference, broader.reference]:
             errors.append(f"{prefix} 归档 PDF 无法复现匹配的参考条目")
         reproducible = {span.span_id: span for span in strict.excerpts + broader.excerpts}
@@ -103,6 +110,21 @@ def validation(store: Store, evidence: dict[str, Evidence], report: str, counts:
                     or span.reference_id != (item.reference.reference_id if item.reference else "")
                     or not any(clean(anchor) in clean(span.quote) for anchor in span.anchor.split("; "))):
                 errors.append(f"{prefix}/{span.span_id} 原文、页码、章节或锚点无法从 PDF 复现")
+        if any(row.get("verification_status") == "VERIFIED" for row in saved.get("claims", [])):
+            from .research_state import DocumentIndex
+            selected = broader if broader.reference == item.reference else strict
+            index = DocumentIndex(item.document, blocks, selected)
+            for identity in index.bound:
+                index.read("read_context", identity, set())
+            for claim in saved["claims"]:
+                if claim.get("verification_status") != "VERIFIED":
+                    continue
+                fragments = {row["evidence_id"]: row for row in claim["evidence_fragments"]}
+                ids = set(claim["supporting_evidence_ids"] + claim["counter_evidence_ids"])
+                if (claim["target_work_id"] != item.target.key or claim["citing_work_id"] != item.citing.key
+                        or ids != set(fragments) or claim["anchor_id"] not in index.bound
+                        or any(index.fragments.get(k) != fragments[k] for k in ids)):
+                    errors.append(f"{prefix}/{claim['claim_id']} 结构化主张的来源位置无法复现")
     linked = set(re.findall(r"\]\(#(E-[0-9a-f]{12})\)", report))
     if linked - set(evidence):
         errors.append("报告引用了未知证据编号")
@@ -129,7 +151,9 @@ def validation(store: Store, evidence: dict[str, Evidence], report: str, counts:
         expected_cases = collect_high_value(evidence, profiles)
         if cases != expected_cases or len({case.case_id for case in cases}) != len(cases):
             errors.append("高价值证据与关系、正文判定或身份索引不一致")
-        if counts is not None and counts.get("high_value") != case_counts(expected_cases, evidence):
+        config = store.get("research_config") or {}
+        unified = config.get("harness") == "V5" and "entities" not in config.get("disabled", [])
+        if counts is not None and counts.get("high_value") != case_counts(expected_cases, evidence, unified=unified):
             errors.append("高价值证据的独立论文计数不一致")
         for case in expected_cases:
             if f'id="{case.case_id}"' not in report or case.evidence_id not in linked:

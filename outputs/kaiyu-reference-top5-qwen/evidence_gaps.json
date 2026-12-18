@@ -1,0 +1,2279 @@
+[
+  {
+    "evidence_id": "E-0191dccb8cf5",
+    "stage": "classified",
+    "reason": "引文将目标论文提出的 StateNet 方法标记为 'StateNetPSI' 并列入性能对比表，给出了具体的准确率数值。这直接表明引用者将 StateNet 作为竞争基线进行性能评估和对比，而非仅仅介绍背景或采纳其方法。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-394bd596f816"
+    ]
+  },
+  {
+    "evidence_id": "E-03b24dd40993",
+    "stage": "classified",
+    "reason": "引文 [33] 位于一组列举评估 LLM 推理能力的基准的引用中，用于介绍研究背景，未表明作者采用或扩展了该方法。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-043309e246e8",
+    "stage": "reference_only",
+    "reason": "已匹配参考文献，暂未定位对应正文章节或表格。",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-04a6c98722e0",
+    "stage": "located_unknown",
+    "reason": "模型请求扩读或复核部分语义。 S-476a361028a2 校验未通过：model_abstention_or_confidence。",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-021751a042d8",
+      "S-410ccea17548",
+      "S-79d1368a1542",
+      "S-476a361028a2",
+      "S-a53274b042eb"
+    ]
+  },
+  {
+    "evidence_id": "E-06777cd13643",
+    "stage": "classified",
+    "reason": "目标贡献为StateNet通用对话状态跟踪器，但引用句仅指出对话系统在NLP社区已被研究，将Ren et al., 2018与Gupta et al., 2022并列作为背景示例，未提及采用StateNet架构、参数共享机制或对其进行性能验证，因此归为背景提及。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-06c86e82aec8",
+    "stage": "classified",
+    "reason": "该段落列举了多种在小规模数据集上估计对话状态分布的方法，并引用了Ren et al. 2018（目标论文StateNet）。这是典型的相关工作背景介绍，将目标贡献归类为一种“小尺度数据集上的流行方法”，并未表明本文作者采用、扩展或验证了该方法，因此属于背景提及。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-081e4b6dee2e",
+    "stage": "classified",
+    "reason": "目标贡献提出StateNet以解决DST中的通用性挑战。引用句子直接陈述了DST的挑战（对话无限性、服务/模式变化），并将这些挑战的论述归因于Ren et al. (2018)。这是引用目标工作所定义的问题背景，而非直接描述StateNet的具体架构或实验结果，因此属于背景提及。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-08c1c396c59e",
+    "stage": "reference_unresolved",
+    "reason": "未可靠匹配目标参考文献。",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-08cb1f67b101",
+    "stage": "reference_unresolved",
+    "reason": "未可靠匹配目标参考文献。",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-0ce78ee7007a",
+    "stage": "classified",
+    "reason": "目标论文LGESQL的核心贡献是引入线图增强以处理图关系信息，该引用将其与[6, 7, 75]并列，作为早期通过融入图关系信息来增强编码器的研究之一。这是对该领域早期技术路线的背景性总结，并非特指对LGESQL方法的采用、扩展或具体评价。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-0fdbc36ad0ff",
+    "stage": "classified",
+    "reason": "正文的实验比较语境明确列出该模型。 文中明确列举 F5-TTS 作为“Two-stage Generation”类别的代表方法进行对比，描述其为音频生成步骤使用的组件。 引用 F5-TTS 以说明采样率设置属于文本转语音领域的通用做法，并非特指该模型的独特贡献。 该引用作为背景介绍，列举TTS模型用于合成音频。引用是分组引用[2, 3, 13, 23, 33]，并未单独针对F5-TTS进行方法采用、扩展或评价，故为背景提及。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-1081ebf108f7",
+    "stage": "located_unknown",
+    "reason": "模型请求扩读或复核部分语义。 S-54f0c1ea60be 校验未通过：unknown_span_or_kind, model_abstention_or_confidence。",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-54f0c1ea60be",
+      "S-b0c09ad8c834",
+      "S-0bb44dbfdfbb",
+      "S-be49499f3f4d",
+      "S-1bc68923829e",
+      "S-5856897cc59c",
+      "S-ecb3c9130758",
+      "S-3083bef8d629"
+    ]
+  },
+  {
+    "evidence_id": "E-1435e477bff4",
+    "stage": "classified",
+    "reason": "引用[57]出现在关于文本领域知识驱动基准的综述句中，将SciEval与其他基准并列，仅用于描述已有工作现状，未表达对该基准的具体方法采纳或评价。 表格中列出SciEval的数据规模、类型等统计信息，用于与VRBench及其他基准进行横向对比，体现为基准层面的比较而非方法采纳。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-15152ade8049",
+    "stage": "classified",
+    "reason": "该引用句在描述既有研究时提及目标论文。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-1607cb20e490",
+    "stage": "classified",
+    "reason": "正文的实验比较语境明确列出该模型。 引用作者将 F5-TTS 作为骨干（backbone）进行具体的技术修正（modifications），即把确定性输出重述为概率序列，这是在 F5-TTS 原有方法基础上的具体技术改进和扩展。 在实验设置部分，引用作者将原始的（vanilla）F5-TTS 选作基线（baseline）与新提出的 F5R-TTS 进行对比，属于标准的性能评估与基线对比。 正向片段未通过独立复核，详见轨迹。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-f14b2b591582",
+      "S-fe75624f4a83",
+      "S-b4f12610e1b7",
+      "S-8410340c6a70"
+    ]
+  },
+  {
+    "evidence_id": "E-16fc0ac035f5",
+    "stage": "classified",
+    "reason": "文中将目标论文 [4] 列为早期文本转SQL方法中使用GNN的代表，仅作为领域背景介绍，未表明本文采用了该方法或对其进行扩展。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-19d664cd4147",
+    "stage": "classified",
+    "reason": "该段落位于基线介绍部分，明确引用了 Ren et al., 2018 的 StateNet 模型。引用仅用于描述该模型作为对比基线（Baseline）的工作原理，属于对该先前工作的背景介绍，没有直接声称作者采用了该方法或对其进行了扩展。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-1a4f8aab1362",
+    "stage": "reference_unresolved",
+    "reason": "未可靠匹配目标参考文献。",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-1ba7bcc73529",
+    "stage": "classified",
+    "reason": "正文的实验比较语境明确列出该模型。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-4e20202c27ea",
+      "S-c4278f3af6a0",
+      "S-124114d07605",
+      "S-2da8ee1abb60"
+    ]
+  },
+  {
+    "evidence_id": "E-1bdbabeb5148",
+    "stage": "reference_only",
+    "reason": "已匹配参考文献，暂未定位对应正文章节或表格。",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-1cb47a105982",
+    "stage": "classified",
+    "reason": "该句将Cao et al., 2021（即LGESQL）与Wang et al., 2020并列，作为利用GNN处理数据库结构的先前工作提及，属于背景综述，未涉及具体方法复用或性能验证。",
+    "overlap": "存在同名作者，待核验",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-1e07611a5bef",
+    "stage": "reference_unresolved",
+    "reason": "未可靠匹配目标参考文献。",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-1e358805c2bf",
+    "stage": "classified",
+    "reason": "正文的实验比较语境明确列出该模型。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-1e3ec7208583",
+    "stage": "classified",
+    "reason": "引用方在综述科学大模型评估趋势时，将 SciEval 列为“broad suites”（广泛套件）之一，指出其通过聚合多种任务族和指标来反映科学输出的多样性。这是对目标基准（SciEval）的功能性描述和定位，用于支撑“评估方法论向更具体化、可验证设计转变”的论点，属于典型的背景综述，而非引用方自身采纳该方法或验证其性能。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-24ffc69683b4"
+    ]
+  },
+  {
+    "evidence_id": "E-1f146a757a98",
+    "stage": "classified",
+    "reason": "正文的实验比较语境明确列出该模型。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-720a2650b81f",
+      "S-31cbf59b19a4",
+      "S-9ccc2b56587a",
+      "S-6d8b9b66d2f9",
+      "S-d9f2c08faa6d",
+      "S-1ccb9f7e51bb",
+      "S-8fef8f05e3de",
+      "S-e05d57bd1e0c"
+    ]
+  },
+  {
+    "evidence_id": "E-1f7e897594d4",
+    "stage": "located_unknown",
+    "reason": "引用用途未达到可归属及可复查的判定阈值。",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-d1d7c220ea3d"
+    ]
+  },
+  {
+    "evidence_id": "E-1fe7c837f0d7",
+    "stage": "classified",
+    "reason": "正文的实验比较语境明确列出该模型。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-1feeeaf37c0d",
+    "stage": "classified",
+    "reason": "正文的实验比较语境明确列出该模型。 该表格片段直接列出了F5-TTS的具体性能指标（参数、WER、CER、Speaker Similarity等），用于与CALM/Pocket TTS及其他基线模型进行量化对比，符合BENCHMARK_COMPARISON定义。 引用者明确将 Pocket TTS 的性能指标（WER、音质、说话人相似度）与 F5-TTS 进行对比，指出 F5-TTS 在音质和相似度上优于或等于基线模型。这是将 F5-TTS 用作比较基线，而非方法采纳。 该段落来自表格数据，展示了 F5-TTS 的具体性能指标（参数量、WER、Elo 分数等），直接作为比较对象呈现。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-2034d6e5fbb8",
+    "stage": "classified",
+    "reason": "目标论文 SciEval 被包含在“AI for Science research”的联合引用列表中。引文仅用于概括领域进展背景，未描述引用作者如何具体使用 SciEval 基准，也未对其结果进行独立验证或对比，因此属于背景提及。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-20ec1e5e1f40",
+    "stage": "reference_unresolved",
+    "reason": "未可靠匹配目标参考文献。",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-22073454cdd7",
+    "stage": "classified",
+    "reason": "引用方将 LGESQL 标记为“closest competitor”（最接近的竞争者），并比较其准确率和执行准确率，表明目标方法被用作评估基准。 表格中明确列出了 LGESQL + ELECTRA 的精确匹配准确率和执行准确率数值，用于与其他模型进行量化对比。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-237a78b49a05",
+    "stage": "classified",
+    "reason": "该引用句在描述既有研究时提及目标论文。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-258ae00cde60",
+    "stage": "classified",
+    "reason": "正文的实验比较语境明确列出该模型。 引用文本明确指出实验是在 F5-TTS 提供的 LibriSpeech-PC test-clean 数据集上进行的，这构成了对该工作数据集资源的重用 (DATASET_REUSE)。 引用作者在实验设置部分声明遵循 F5-TTS 的基准进行测试，并在 Table 2 中列出了 F5-TTS 的指标作为对比。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-02c36a0ebcc1",
+      "S-ff043ef5da4a",
+      "S-35668eea565e"
+    ]
+  },
+  {
+    "evidence_id": "E-2604f9cf1f63",
+    "stage": "classified",
+    "reason": "该句将[26]与其他多篇文献并列，作为训练多模态模型解析用户指令与动作关系的背景综述。由于是联合引用且缺乏针对META-GUI的独立描述，仅能确定为背景提及。 该句将[26]列为利用大规模数据集训练视觉语言模型进行界面理解的研究之一。后续文本单独描述了Li et al. [33]和Li et al. [26]，但[26]在此处的首次出现是在联合引用中，作为领域背景介绍。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-ab51b20a4650"
+    ]
+  },
+  {
+    "evidence_id": "E-2697a818ad02",
+    "stage": "classified",
+    "reason": "引用出现在Related Work中，将目标论文作为“在slot间共享参数”这一技术路线的代表进行列举，并未表明作者采用了该具体方法，也未对其进行独立性能验证或批评，符合背景提及的定义。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-27685dbb4a16",
+    "stage": "classified",
+    "reason": "文中直接介绍 SciEval 作为自然科学领域的基准，属于背景介绍，并未表明本文作者对其进行了实验或方法应用。 目标贡献是 SciEval 基准。引用文献中的“作者”（指本文作者）在化学领域使用该基准对 GPT-4、LLaMa 等模型进行了实验评估。这是对基准的使用和结果报告，而非方法论的采纳或扩展。 文中直接称 SciEval 为“essential”（不可或缺的）基准工具，属于明确的目标特定积极评价。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-9a4ea16aa25e",
+      "S-13df1340755a",
+      "S-9789771a760b",
+      "S-ece903ac1dd8"
+    ]
+  },
+  {
+    "evidence_id": "E-276ccee269d2",
+    "stage": "classified",
+    "reason": "引文在“2 What to Scale”章节的列表中明确引用了 SciEval (Sun et al., 2024)，将其作为用于评估大模型科学/数学推理能力的现有基准之一。这是对该基准存在的陈述性引用，属于背景提及或用于界定评估维度的对比列表，未涉及方法采纳或性能验证。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-136f9f49a21f"
+    ]
+  },
+  {
+    "evidence_id": "E-277c9a8c83b9",
+    "stage": "fulltext_unavailable",
+    "reason": "公开 PDF 获取或版本校验失败。",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-2a8bdcc48867",
+    "stage": "reference_only",
+    "reason": "已匹配参考文献，暂未定位对应正文章节或表格。",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-2cea38db575f",
+    "stage": "classified",
+    "reason": "段落明确指出“graph pruning task”是由[12]提出的，这直接关联到LGESQL在异构图编码中处理局部与非局部关系的方法细节。引文在此处作为背景综述，列举该模型提出的辅助任务，而非声称采用了该模型的整体方法或验证其性能。 引用中明确写道“The graph pruning task, proposed by [12]”，直接归属了图剪枝辅助任务这一具体贡献。这是对该论文作为背景技术的一种客观陈述，而非方法采用或评价。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-a9e474e4af36"
+    ]
+  },
+  {
+    "evidence_id": "E-2d827fad625b",
+    "stage": "classified",
+    "reason": "作者将F5-TTS与E3-TTS等一起列为基于flow-matching的非自回归范式代表，用于综述当前SOTA系统的架构分类，属于背景介绍。 在表格中列出了F5-TTS的具体性能指标（如CER、SIM等），作为GLM-TTS性能对比的基准数据。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-2d8d608670b3",
+    "stage": "classified",
+    "reason": "该引用句在描述既有研究时提及目标论文。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-7f49ebbfc2e1"
+    ]
+  },
+  {
+    "evidence_id": "E-2df3674c052a",
+    "stage": "classified",
+    "reason": "引用组[18, 25, 26, 37]中的[26]对应META-GUI。文本将META-GUI归类为“基于学习的代理”，并陈述了其使用深度学习技术从交互轨迹中学习这一技术事实，同时指出了其受限于训练数据。这是对该领域工作现状的客观综述，未涉及方法采纳、扩展或具体的性能对比评价，符合背景引用的定义。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-3c398a53b75c",
+      "S-fdff9a7d692b",
+      "S-5b19f1b88f4e",
+      "S-b2a3f3a3160b",
+      "S-6e6be492aeb5",
+      "S-14d7b68455ab"
+    ]
+  },
+  {
+    "evidence_id": "E-2e8e0108db15",
+    "stage": "classified",
+    "reason": "引用将目标论文 (Ren et al., 2018) 与其他工作一起列为“对话状态跟踪模型”的例子，用于描述 POMDP 中状态估计的背景。这是联合引用，仅表明该领域存在此类工作，并未表达采用 StateNet 具体方法或对其进行特定性能验证。",
+    "overlap": "标识符确认作者重合",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-2f160b486d8b",
+    "stage": "classified",
+    "reason": "该片段位于“Related Work”部分，准确概括了LGESQL提出的线图增强隐藏模块及其对局部/非局部关系的处理，属于对先前工作的背景介绍，未表明作者采用了该方法或进行对比实验。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-aced75f2e24c",
+      "S-9cfc5bb5dca4",
+      "S-49748e6c57ce"
+    ]
+  },
+  {
+    "evidence_id": "E-300c942a5448",
+    "stage": "reference_only",
+    "reason": "已匹配参考文献，暂未定位对应正文章节或表格。",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-3221be0556e9",
+    "stage": "reference_unresolved",
+    "reason": "未可靠匹配目标参考文献。",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-322eadbbd23a",
+    "stage": "located_unknown",
+    "reason": "S-c4d9d4337da1 校验未通过：model_abstention_or_confidence。",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-c4d9d4337da1"
+    ]
+  },
+  {
+    "evidence_id": "E-33917956631c",
+    "stage": "classified",
+    "reason": "该句将目标论文（Chen et al., 2024c）与其他工作并列，指出非因果注意力扩散是单阶段TTS的主要方法。这是一种对现有研究现状的描述（背景），并未表明DiTAR论文采用了F5-TTS的方法，也未对其性能进行验证或对比，因此归类为背景提及。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-33d6c4f79c34",
+    "stage": "classified",
+    "reason": "引用主体为Cao et al. (2021)，即LGESQL。文中描述其通过结合模式链接图及其行图来整合局部和非局部特征，这是对目标论文方法论贡献的客观复述，用于梳理研究脉络，未体现采用或扩展。 Cao et al., 2021（目标LGESQL）与Hui et al., 2021及Yu et al., 2021b作为一组引用共同出现，用于修饰“context-independent text-to-SQL task”这一研究领域的背景陈述。引文并未单独指向LGESQL的特定方法采纳或扩展，也无法从该片段中区分出针对目标文献的独立动作。因此，将其归类为背景提及。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-644ffdc5720b"
+    ]
+  },
+  {
+    "evidence_id": "E-3422c259e156",
+    "stage": "reference_only",
+    "reason": "已匹配参考文献，暂未定位对应正文章节或表格。",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-348a96362e35",
+    "stage": "classified",
+    "reason": "引用方在实验设置部分明确将LGESQL列为主要对比的基线模型之一，用于在不同数据集和设置下评估自身模型性能，符合基准比较的定义。 在相关工作章节中，目标文献与多个其他模型一起被列举，用于说明图编码器在文本到 SQL 任务中的有效性以及通过建模关系来改进结构推理这一通用趋势，属于背景综述而非特定的方法采纳或对比。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-a2a5c563e50b",
+      "S-9c451baeb7e4",
+      "S-b1e11b85b91e"
+    ]
+  },
+  {
+    "evidence_id": "E-3cda63af26d5",
+    "stage": "classified",
+    "reason": "引用者明确列举了 SciEval 的数据量（18,000 题）和覆盖领域（化学、物理、生物），并在上下文最后指出 OlympiadBench 在这些方面超越了 SciEval，这是为了突出新基准的优势而进行的直接对比，而非方法采纳或正面评价。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-40db887a3827"
+    ]
+  },
+  {
+    "evidence_id": "E-3d4f06c90fae",
+    "stage": "fulltext_unavailable",
+    "reason": "公开 PDF 获取或版本校验失败。",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-3dd00f7ba352",
+    "stage": "classified",
+    "reason": "该句独立于其他引用，具体指出了F5-TTS（目标论文）通过引入文本编码器（text encoder）来优化文本表征这一特定技术细节，属于对既有工作贡献的客观背景陈述，而非方法采纳或扩展。 引文[12]对应F5-TTS，此处仅将其与[10, 11]并列作为流匹配在语音合成中取得SOTA结果的背景证据，并未涉及对该具体方法的评估、采用或扩展，符合背景提及的定义。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-3f2595121dab",
+    "stage": "located_unknown",
+    "reason": "模型输出未通过结构校验。",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-3208db492f7f"
+    ]
+  },
+  {
+    "evidence_id": "E-41426246a7a8",
+    "stage": "classified",
+    "reason": "目标贡献是提出SciEval基准，引用文献在Table 2中列出了SciEval的适用范围（College）、样本量（18000）和学科分布，仅用于展示相关基准的现状，未采用其方法或进行扩展。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-02c3183753de",
+      "S-55651ee9a662"
+    ]
+  },
+  {
+    "evidence_id": "E-432cd44654c2",
+    "stage": "classified",
+    "reason": "该片段将SciEval与MMMU-Pro、CMMMU并列，指出它们共同具备“广泛的领域覆盖”这一特征。这是对SciEval benchmark属性（基于Bloom分类法的四维度覆盖）的事实性陈述和背景总结，引用者并未声称自己采用了SciEval的方法或在SciEval上进行了新的实验验证，而是将其作为现有基准的一个代表进行描述。 目标贡献为多领域科学推理评测基准。引用作者在背景综述中将其作为提供广泛评估的现有资源进行介绍，属于背景提及。 目标贡献为SciEval基准。引用作者在表格中将其与其他基准进行对比，列出其覆盖领域和特征，属于基准对比。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-4378760c0683",
+    "stage": "classified",
+    "reason": "正文的实验比较语境明确列出该模型。 引用论文在实验表格中将F5-TTS（32 NFE）列为与其他TTS模型（如Seed-TTS, CosyVoice）并列的基线，并提供了具体的CER和sim-o数值。结合背景段落“F5-TTS (32 NFE) (Chen et al., 2024b)”及“results are taken from the original papers”，确认这是针对F5-TTS模型性能的直接基准对比，而非方法采用。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-b935c17faa9f"
+    ]
+  },
+  {
+    "evidence_id": "E-4539655259bc",
+    "stage": "classified",
+    "reason": "提供的摘录 S-f127f8c41075 引用的是 AutoEval (Sun et al. 2025b)，而非目标论文 Meta-GUI。尽管该引用标记在元数据中被错误映射或作为干扰项出现，但在“1 Introduction”部分的列表（关联章节 page 4）中，明确包含了 \"Meta-GUI Sun et al. (2022)\"，且位于 \"e.g. ...\" 引导的相关工作列举中。这表明目标论文仅作为背景知识被提及，没有证据显示引用方采用了其 GUI-TOD 架构。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-27e439ad4418",
+      "S-44daf844eda5"
+    ]
+  },
+  {
+    "evidence_id": "E-4594f562f2e9",
+    "stage": "reference_unresolved",
+    "reason": "未可靠匹配目标参考文献。",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-459d0010d77b",
+    "stage": "classified",
+    "reason": "该句指出传统固定本体方法在复杂数据集上的局限，并将此观点归于包括目标论文在内的多个文献。目标论文提出StateNet以解决此类问题，此处仅作为背景引用，未提及具体方法细节或性能验证。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-4838f22a4841",
+    "stage": "classified",
+    "reason": "该引用句在描述既有研究时提及目标论文。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-48e1b19ed6d0",
+    "stage": "reference_only",
+    "reason": "已匹配参考文献，暂未定位对应正文章节或表格。",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-4902daa8d548",
+    "stage": "located_unknown",
+    "reason": " 正向片段未通过独立复核，详见轨迹。",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-212553c8e7a5",
+      "S-597add3c19d5"
+    ]
+  },
+  {
+    "evidence_id": "E-492cb3ea51e3",
+    "stage": "classified",
+    "reason": "引用标记 [1] 出现在描述 non-seq2seq 方法的句子中，该句概括了此类方法使用关系感知自注意力进行编码，并列举了不同的解码器类型。目标论文 LGESQL 作为其中的一个代表被列出，属于对既往工作的背景综述，没有体现当前研究对目标方法的采用、扩展或特定评价。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-4981efc75ae2",
+    "stage": "classified",
+    "reason": "正文的实验比较语境明确列出该模型。 该表格行明确列出了目标论文 F5-TTS 的 CER, WER, SSIM 等具体数值，作为与 Koel-TTS 及其他模型进行零样本 TTS 性能对比的基准，属于标准的 BENCHMARK_COMPARISON。 该引用出现在联合引用列表中，用于陈述 CFG 在扩散和基于流的语音生成模型中已被成功使用的背景事实，并未对 F5-TTS 提出特定的独立评价或方法改进。 该片段明确指出Koel-TTS与F5-TTS进行比较（VS），表明引用方将F5-TTS作为竞品或基准模型进行了评估对比，而非采用其方法或数据集。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-387ed5974d92"
+    ]
+  },
+  {
+    "evidence_id": "E-4c5538d45703",
+    "stage": "classified",
+    "reason": "在引言中列举近年来提出的独立训练的belief tracking模型，将Ren et al., 2018（StateNet）作为背景引用。 引用明确指出在CamRest676数据集上将提出的模型与StateNet进行对比，StateNet是目标论文提出的对话状态追踪器，属于典型的基准对比。 引用Ren et al., 2018对应的StateNet作为DST基线，在表格中报告其性能指标（88.9），表明将其作为对比对象进行评估，而非方法采纳或扩展。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-4c80d48b1c22",
+    "stage": "classified",
+    "reason": "引用[56]对应目标论文，被用作生成模型能够合成语音以进行音频伪造的广泛背景说明，未涉及具体方法采用、性能验证或针对该论文的具体评价，属于背景提及。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-4de7e315f0eb",
+    "stage": "classified",
+    "reason": "引用 Cao et al., 2021 (LGESQL) 仅用于支持 schema matching 任务定义的陈述，属于背景介绍，未涉及方法采用、扩展或具体性能评价。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-4dec0e27a7b9",
+    "stage": "located_unknown",
+    "reason": "S-64078e95b79e 校验未通过：non_verbatim。",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-6bf9dce08a7e",
+      "S-64078e95b79e"
+    ]
+  },
+  {
+    "evidence_id": "E-4ffdc50a1b55",
+    "stage": "classified",
+    "reason": "引用文献在“Baseline Models and Evaluation Metrics”部分描述LGESQL，指出其通过线图整合关系特征，这是对目标工作核心方法的客观陈述，用于介绍对比基线，而非直接采用或扩展该方法。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-51d89126bc31",
+    "stage": "classified",
+    "reason": "引文 [11] 对应 LGESQL 模型，此处被引用以说明其 beam search 输出存在近重复、多样性差的问题，属于对目标模型性能表现的描述性引用，用于支撑引文作者提出 generate-then-rank 框架的动机。 图 1 的标题或说明文字明确标注了这些 beam search 输出来自 LGESQL 模型 [11]，这是对目标模型输出数据的直接引用和展示。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-2a70025fc03d",
+      "S-0394e8c6e1d9"
+    ]
+  },
+  {
+    "evidence_id": "E-51fe2d799eb7",
+    "stage": "reference_unresolved",
+    "reason": "未可靠匹配目标参考文献。",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-534f12f8c4a1",
+    "stage": "classified",
+    "reason": "此处仅为指引读者查阅原文细节的引用，属于背景提及。 引用方明确声明将 LGESQL 作为“base models”（基线模型）之一，目的是基于其 SOTA 性能进行对比研究。这符合 BENCHMARK_COMPARISON 的定义，即目标工作被评估或作为对比项报告，而非引用方直接继承其核心的“线图增强”技术作为自身新方法的一部分。 引用方在引言中举例说明 LGESQL 在处理同义词替换导致的模式链接任务时失败，以此论证现有方法（包括目标工作）在域泛化方面的局限性。这是对目标工作性能的负面评价或局限性指出。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-1b9dfec51688",
+      "S-eaf95fabf143"
+    ]
+  },
+  {
+    "evidence_id": "E-536647a3762b",
+    "stage": "located_unknown",
+    "reason": "模型请求扩读或复核部分语义。 模型输出未通过结构校验。",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-fd5f0a30c185"
+    ]
+  },
+  {
+    "evidence_id": "E-543a1ac12355",
+    "stage": "classified",
+    "reason": "引用用于描述现有工作中 schema item classification 与 Text-to-SQL 结合的多任务学习方式，作为提出独立交叉编码器之前的背景铺垫，非方法采纳或正向评价。 在 Spider 数据集的结果表格中，将 LGESQL (Cao et al. 2021) 作为基线列出，展示了其 EM 和 EX 分数，用于与 RESDSQL 进行性能对比。 在 Table 3 中，引用作者将 LGESQL (Cao et al. 2021) 作为比较对象，列出了其在 Spider 数据集上的 EM/EX 等性能指标，属于基准测试对比。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-e328de33e4f4",
+      "S-4cdef7acd8ca"
+    ]
+  },
+  {
+    "evidence_id": "E-5537a00f98e6",
+    "stage": "reference_unresolved",
+    "reason": "未可靠匹配目标参考文献。",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-55a17aad5c9c",
+    "stage": "fulltext_unavailable",
+    "reason": "公开 PDF 获取或版本校验失败。",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-5677489f2c54",
+    "stage": "fulltext_unavailable",
+    "reason": "公开 PDF 获取或版本校验失败。",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-59aa60c2e194",
+    "stage": "classified",
+    "reason": "引用(Ren et al., 2018)被用来解释对话状态跟踪（DST）任务通常采用键值对形式，以及槽位（slots）的定义。这是对DST领域通用定义的陈述，属于背景介绍，并未表明引用作者采用了StateNet的具体方法或对其性能进行了验证。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-5a31b0f81055",
+    "stage": "classified",
+    "reason": "目标为 SciEval 基准。引用处在联合引文中，仅列举多个新基准，没有将“benchmark”或“capabilities”的断言单独归属于 Sun et al., 2024，也未显示 HoneyComb 采用其方法。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-5a942b55dc03",
+    "stage": "reference_only",
+    "reason": "已匹配参考文献，暂未定位对应正文章节或表格。",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-5acd0bf06744",
+    "stage": "fulltext_unavailable",
+    "reason": "公开 PDF 获取或版本校验失败。",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-5d2145d86208",
+    "stage": "classified",
+    "reason": "在介绍现有DST模型缺陷时，将StateNet（Ren et al., 2018）列为“缺乏槽位与历史直接交互”的模型之一。这是基于多篇文献的联合引用，用于背景综述，非针对目标论文的具体方法采用或评价。 明确声明遵循Ren et al. (2018)采用L2范数计算距离。StateNet论文中确实使用L2距离计算输出向量与值向量之间的相似度。此句为独立引用（非联合），直接归因于目标论文，表明方法采用。 在相关工作部分，将StateNet与Lee et al. (2019)并列，指出它们使用RNN编码且无法直接注意力机制关注过去轮次。这是对现有方法的描述性总结，用于对比本文提出的层次注意力网络，属于背景提及。 该引用为联合引文（与 Lee et al. 2019 并列），用于说明任务定义（将 DST 分解为非参数化的多标签分类问题）。虽然提及了“Similar to”，但主要作用是介绍该领域通用的问题建模方式，而非明确采用 StateNet 的具体架构（如 StateNet 特有的参数共享或预训练词向量替换语义字典等核心贡献）。根据规则，背景摘要或联合引文不确立针对单一目标的方法采纳或评价，故归类为背景提及。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-5d7496a61c9c",
+    "stage": "classified",
+    "reason": "目标贡献为GUI-TOD架构，但引用处将其与Rico、UGIF等并列，仅用于在表5中展示其规模、语义层级和任务类型，未涉及目标提出的具体方法实现或结果复现。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-5e80a98720eb",
+    "stage": "reference_unresolved",
+    "reason": "未可靠匹配目标参考文献。",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-5eb1b9e6c865",
+    "stage": "classified",
+    "reason": "原文在介绍领域特定SLM时，列举了一系列用于科学问题求解的基准测试。SciEval [319] 在此处与其他已知基准并列，仅作为领域内现有的评测工具被提及，未表明引用作者复现、修改或特别赞扬该方法，符合背景提及的定义。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-5ff477aa1743",
+    "stage": "reference_only",
+    "reason": "已匹配参考文献，暂未定位对应正文章节或表格。",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-61d6789e817d",
+    "stage": "reference_unresolved",
+    "reason": "参考文献归属存在歧义。",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-6510c699ef39",
+    "stage": "classified",
+    "reason": "引用锚点 [39, 53, 66] 指向包括 SciEval 在内的多个基准。文本指出这些基准混淆了推理、知识回忆和数值计算，属于对目标论文作为现有工作状态的背景描述和批评，而非方法采用或性能验证。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-e9e2a348ca27"
+    ]
+  },
+  {
+    "evidence_id": "E-66da62983a42",
+    "stage": "classified",
+    "reason": "该引用句在描述既有研究时提及目标论文。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-66f94974f753",
+    "stage": "located_unknown",
+    "reason": "引用用途未达到可归属及可复查的判定阈值。",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-c61e11c81d1c"
+    ]
+  },
+  {
+    "evidence_id": "E-67a915854fc7",
+    "stage": "classified",
+    "reason": "在“5 RELATED WORK”章节中，引用者将目标工作与其他几篇论文并列引用，用于说明“研究已经广泛覆盖了移动GUI环境”。这是典型的对先前相关工作的背景性综述和归类，并未针对目标工作提出具体的评价或采用其特定方法。 在介绍部分的表格中，目标工作被作为现有的 GUI 数据集/基准之一列出，与 Rico、MiniWoB++ 等进行对比，列出了其数据规模（1,125）、难度（Low）以及支持的任务类型（如 Mobile Navigation）。这属于典型的基准/数据集对比。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-785052a99b34",
+      "S-99ef1569a34b"
+    ]
+  },
+  {
+    "evidence_id": "E-696863fe1ba8",
+    "stage": "classified",
+    "reason": "引用文段旨在说明引入词汇约束对下游任务（包括对话状态追踪）的提升作用，将目标文献 Ren et al., 2018 作为该现象的一个例证列出。这是典型的背景综述，并未表明引用方采用了 StateNet 方法。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-6a5c0799dddc",
+    "stage": "fulltext_unavailable",
+    "reason": "公开 PDF 获取或版本校验失败。",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-6d9ad7bf8689",
+    "stage": "fulltext_unavailable",
+    "reason": "公开 PDF 获取或版本校验失败。",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-6fe5585a9af8",
+    "stage": "classified",
+    "reason": "该句直接列出 SciEval 作为物理推理评估所用数据集，动作主体为 SciHorizon 作者，明确复用 SciEval 数据，未涉及方法扩展或评价。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-89dec704296e",
+      "S-9661d570f10d",
+      "S-daaed5d5386e",
+      "S-cbe2079d6c77"
+    ]
+  },
+  {
+    "evidence_id": "E-705cd277a7f9",
+    "stage": "fulltext_unavailable",
+    "reason": "公开 PDF 获取或版本校验失败。",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-7099bade4e9a",
+    "stage": "located_unknown",
+    "reason": "模型请求扩读或复核部分语义。 模型输出未通过结构校验。",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-c13fb5b91623"
+    ]
+  },
+  {
+    "evidence_id": "E-70b5ee931e9e",
+    "stage": "reference_unresolved",
+    "reason": "未可靠匹配目标参考文献。",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-70ed30cc7033",
+    "stage": "reference_unresolved",
+    "reason": "未可靠匹配目标参考文献。",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-714254c9d266",
+    "stage": "classified",
+    "reason": "正文的实验比较语境明确列出该模型。 引用文献在Related Work部分的表格中列出META-GUI，并通过勾选其环境、指令类型等属性，将其作为相关数据集进行对比，以突显本文数据集WebVLN-v1的特点。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-71f526e7546f",
+    "stage": "classified",
+    "reason": "论文在 Audio Turing Test 部分列出 F5-TTS (Chen et al., 2025) 的具体 WER 和 Win 率数据，将其作为对比基线模型进行性能评估，未涉及方法采纳或扩展。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-72f57778aca3",
+    "stage": "classified",
+    "reason": "目标论文 [97] 与 [4] 和 [94] 共同被引用以说明 UI 任务执行领域使用完成率的通用事实，属于背景列举，无针对该方法的特定操作或评价。 目标论文 [97] 包含在一长串引用列表中，用于佐证“后期工作引入了高难度多步任务”这一趋势，属于对研究进展的背景性总结，非具体方法采用。 目标论文 [97] 与 [98]、[38] 一起被引用以概括“早期研究集中于训练多模态 Transformer 以将用户命令定位到 UI 元素”的技术路线，属于方法论背景综述。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-ce6299e14a79"
+    ]
+  },
+  {
+    "evidence_id": "E-72f7ec878121",
+    "stage": "classified",
+    "reason": "目标论文（ID 42）被列在LSTM网络神经DST方法的引用组[34, 40–42, 59]中。该语句旨在总结基于LSTM的DST方法的发展，属于背景提及，未明确表明引用作者采用了StateNet的具体方法（如共享参数或预训练词向量），也未进行具体性能验证或延伸。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-75f74ba90296",
+    "stage": "classified",
+    "reason": "目标文献被包含在Android非交互环境的联合引用组中，仅作为背景综述的一部分，没有单独的方法采纳或性能验证动作。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-771f3f0eeb69",
+    "stage": "classified",
+    "reason": "该片段将LGESQL与RAT-SQL、S2SQL并列，指出它们使用图神经网络捕获对齐关系。这是对该类传统Text-to-SQL模型架构的背景性总结，引用方（FinSQL作者）并未声称采用LGESQL的具体算法，也未进行直接的性能对比，仅作为现有技术的列举。 论文在3.1节介绍问题定义时，将LGESQL [1]作为传统基于编码器的Text-to-SQL方法之一列举，属于背景介绍，未体现对方法的采用或扩展。",
+    "overlap": "存在同名作者，待核验",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-7751c326349d",
+    "stage": "classified",
+    "reason": "正文的实验比较语境明确列出该模型。 引用方在4.2节的主结果表格中列出了F5-TTS的客观指标（如WER等），将其作为SOTA系统之一进行性能对比，属于典型的基准比较。 在2.2节介绍连续表示TTS的发展脉络时，引用F5-TTS作为推进flow-matching技术的先例，用于建立研究背景。 引言部分将 F5-TTS (Chen et al., 2024) 列为非自回归范式中使用去噪过程替代回归目标的近期创新之一。此处引用旨在综述技术流派，未体现方法采用或单独评价，属于背景提及。 实验结果表中明确列出 F5-TTS 的模型规模及在各项指标上的数值。引用行为是将目标工作作为对比基线，报告其性能数据以展示 VoxCPM 的相对优势。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-775af6c88860",
+    "stage": "located_unknown",
+    "reason": "模型请求扩读或复核部分语义。 S-1f01f8697b6e 校验未通过：model_abstention_or_confidence。",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-1f01f8697b6e"
+    ]
+  },
+  {
+    "evidence_id": "E-77f21ee4189c",
+    "stage": "classified",
+    "reason": "作者在介绍神经方法进展时，将 StateNet 作为基于 RNN 的方法之一进行列举，用于展示研究现状，未体现具体方法采纳或扩展。 引文段落讨论“参数共享”这一特定技术趋势，并明确引用(Ren et al., 2018)作为提出该方向模型的文献，这与目标论文StateNet“在所有槽位间共享参数”的贡献直接对应，属于对特定方法的背景描述。 作者在表格中列出了 StateNet 在特定任务上的性能数值，将其与其他模型进行横向对比。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-782b66a590c6",
+    "stage": "located_unknown",
+    "reason": "引用用途未达到可归属及可复查的判定阈值。",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-39bef6610fdb"
+    ]
+  },
+  {
+    "evidence_id": "E-7a15133481ff",
+    "stage": "fulltext_unavailable",
+    "reason": "公开 PDF 获取或版本校验失败。",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-7b6b227ba69d",
+    "stage": "fulltext_unavailable",
+    "reason": "公开 PDF 获取或版本校验失败。",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-7d02f39f6220",
+    "stage": "classified",
+    "reason": "该句将目标作为近期 schema linking 进展的代表性引用之一，仅用于陈述该阶段是研究重点，并未描述引用作者使用、扩展或评估 LGESQL 的特定贡献。 该句将目标归入 grammar-based decoder 的历史方法类别，用于梳理 Text-to-SQL 方法发展脉络，并非表明引用作者采用或改进 LGESQL 的行图增强/混合关系方法。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-7dd40887a2c6",
+    "stage": "classified",
+    "reason": "该引用句在描述既有研究时提及目标论文。 引用方在“5 Related Work”章节中单独列出LGESQL，具体描述了其使用线图（line graph）来更新异构图边特征的方法，并准确概括了其针对局部/非局部及动态/静态边特征的特性。这是对该特定工作的客观技术描述，用于介绍研究背景并引出本文SADGA的不同点（双图框架），没有涉及方法采纳或性能对比，因此归类为背景提及。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-a01cb5831ad5",
+      "S-8fa712e8bc5e"
+    ]
+  },
+  {
+    "evidence_id": "E-8330455c9d17",
+    "stage": "classified",
+    "reason": "引文在 Spider 榜单对比表中引用 LGESQL (Cao et al., 2021) 的性能数据，将其作为现有 SOTA 或竞争方法进行对比，未表明采用其方法或进行扩展。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-84630aa2043b",
+    "stage": "fulltext_unavailable",
+    "reason": "公开 PDF 获取或版本校验失败。",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-848a55a0d306",
+    "stage": "fulltext_unavailable",
+    "reason": "公开 PDF 获取或版本校验失败。",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-84d498e35be4",
+    "stage": "fulltext_unavailable",
+    "reason": "公开 PDF 获取或版本校验失败。",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-857a0bc4aa5a",
+    "stage": "located_unknown",
+    "reason": "模型请求扩读或复核部分语义。 S-bc3796f363c2 校验未通过：invalid_attribution。",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-bc3796f363c2"
+    ]
+  },
+  {
+    "evidence_id": "E-85fa5c0c2ec7",
+    "stage": "reference_only",
+    "reason": "已匹配参考文献，暂未定位对应正文章节或表格。",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-871164a2a7c9",
+    "stage": "classified",
+    "reason": "该引文出现在列举近期先进语音合成系统的背景段落中，仅将F5-TTS作为示例提及，未涉及具体方法采用或性能验证。 引用用于说明将文本填充以匹配语音时长（从而隐式学习对齐）这种句子级时间对齐方法也被近期的语音合成工作（指代F5-TTS）所利用。这是一种背景性的方法归属陈述，而非引用作者对该方法的独立采用或扩展。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-87551f9a39ba",
+    "stage": "fulltext_unavailable",
+    "reason": "公开 PDF 获取或版本校验失败。",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-878e1536abc4",
+    "stage": "classified",
+    "reason": "引用方在“相关工作”章节中列举了包括 LGESQL 在内的多个模型，指出它们均使用关系图神经网络（R-GNN）来推进自然语言问题和数据库模式的表示学习。这是对现有技术路线的概括性回顾，旨在说明该领域的技术演进背景，并未提及 LGESQL 特有的线图增强机制或局部/非局部关系区分，也未表示引用方采用了该方法或对其性能进行专门评价。 目标工作 LGESQL 被包含在一个列举多项研究的联合引文组中，用于支撑 Text-to-SQL 任务受到关注的背景陈述。引用并未指定目标工作的特定贡献（如行图增强模型），也未表明引用者采用了该方法，属于典型的背景提及。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-882f17b4c348",
+    "stage": "classified",
+    "reason": "引用作者将 SciEval 与 MMMU 等并列，指出它们仅包含有限的物理子集且侧重多选题，以此论证现有基准在深度物理推理上的不足，属于背景提及。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-cdba328ec396"
+    ]
+  },
+  {
+    "evidence_id": "E-89070be6ab6d",
+    "stage": "classified",
+    "reason": "引用“Ren et al. 2018”出现在列举多个使用深度神经网络进行对话状态跟踪（DST）工作的括号内。这是典型的背景综述，将目标论文与其他工作并列，用以说明该领域的一般趋势，而非针对StateNet方法的具体采用、扩展或性能验证。",
+    "overlap": "标识符确认作者重合",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-8b892f75cdb6",
+    "stage": "classified",
+    "reason": "该论文在模型性能对照表中列出目标模型及对应测量值。",
+    "overlap": "存在同名作者，待核验",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-8bca6dc1052f",
+    "stage": "classified",
+    "reason": "第8页相关工作中将 LGESQL 与其他工作并列提及，作为背景信息，未进行具体评价或采用。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-b3efdf5708d6",
+      "S-b793f98db23e"
+    ]
+  },
+  {
+    "evidence_id": "E-8c78b7189955",
+    "stage": "fulltext_unavailable",
+    "reason": "公开 PDF 获取或版本校验失败。",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-8cdb5ad5c15d",
+    "stage": "classified",
+    "reason": "引用文献在第 12 页的列表中，将 SciEval 与其他多个科学领域基准（如 MMLU, ScienceQA 等）并列列出，明确将其定位为一种用于评估科学 LLM 的基准。这是典型的基准对比或列举，表明引用者视其为同类的评测资源。 在第 18 页的数据部分，引用文献详细描述了 SciEval 的内容（18,000 个问题）和评测维度（基础知识、应用、计算、研究能力）。这是对目标论文贡献的背景性描述，用于说明现有评测资源的情况，而非实施该方法。 施引文献准确复述了目标贡献的核心定义（四个维度），用于介绍该基准的方法论框架，属于对目标工作的背景性描述。 正向片段未通过独立复核，详见轨迹。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-4e9f5f5c17e9",
+      "S-017d25dff7dc",
+      "S-71b045e92390",
+      "S-401570e54aee",
+      "S-3ee5f9eed593",
+      "S-50043b838015",
+      "S-ae3f522d2d94",
+      "S-3babf4961bfc"
+    ]
+  },
+  {
+    "evidence_id": "E-8d74e491b2b0",
+    "stage": "classified",
+    "reason": "引用标记直接支持“Sun et al., 2022”被视为采用了多模态架构处理不同模态输入的研究，并伴随对其依赖细粒度解析的客观描述，符合背景提及特征。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-21cff18d18f9"
+    ]
+  },
+  {
+    "evidence_id": "E-8e73206f0a0b",
+    "stage": "classified",
+    "reason": "引用位于“Related Work”章节，与多篇其他文献共同列出，用于概括近年来DST研究利用深度神经网络进行上下文编码和值预测的总体趋势。目标论文“Towards Universal Dialogue State Tracking”被引用以作为该趋势的代表性工作之一，未涉及具体方法采纳或扩展。 引用位于“Related Work”章节，与其他多篇文章并列，指出基于预定义本体（predefined ontology）的DST可以简化为值分类任务。目标论文被引用作为支持这一分类方式存在的例子，属于背景性陈述。",
+    "overlap": "标识符确认作者重合",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-8ec85a880e8e",
+    "stage": "classified",
+    "reason": "引用Ren et al., 2018（即目标论文）作为'领域适应性受限'这一局限性问题的来源之一，与其他文献并列，用于引出研究动机，未体现对StateNet方法的实际采用或评价。 目标论文（Ren et al., 2018）被引用以支持对话系统在域适应性方面的局限性这一观点，这是引言部分的背景综述，并未涉及其StateNet方法的具体采用或扩展。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-e67abd23822e"
+    ]
+  },
+  {
+    "evidence_id": "E-8fdd9a1bb06f",
+    "stage": "fulltext_unavailable",
+    "reason": "公开 PDF 获取或版本校验失败。",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-90dc4c6d7d5e",
+    "stage": "reference_only",
+    "reason": "已匹配参考文献，暂未定位对应正文章节或表格。",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-90e1c76d4ad2",
+    "stage": "fulltext_unavailable",
+    "reason": "公开 PDF 获取或版本校验失败。",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-92d7188011b6",
+    "stage": "reference_unresolved",
+    "reason": "未可靠匹配目标参考文献。",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-934af4fff9c7",
+    "stage": "classified",
+    "reason": "正文的实验比较语境明确列出该模型。 引用方在多语言语音克隆结果表中列出了F5-TTS的CER/WER数据，表明将其作为性能比较的基线，而非采纳其技术方法。 在SEED-TTS-Eval评估表格中，F5-TTS [25] 被明确列为基线模型，展示了具体的CER和SIM数值。这是典型的基线对比（Benchmark Comparison），用于衡量CosyVoice 3的性能，而非方法采纳或扩展。 在引言部分，F5-TTS被包含在[18-26]的引文组中，用于概括基于扩散模型的零样本TTS技术类别。这是对该技术领域的背景性综述，属于Background Mention，未针对F5-TTS的具体贡献进行单独评价或采纳。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-b03fc8cc79e8",
+      "S-4740d311e170",
+      "S-ef082b6ca8a7"
+    ]
+  },
+  {
+    "evidence_id": "E-93703a3e9a43",
+    "stage": "classified",
+    "reason": "目标论文 LGESQL 被列出并标注了其具体的执行指标（75.1/72.0），随后与 S2SQL 模型的结果进行并列对比，旨在展示本文模型在 Spider 等基准上的性能优势，符合 BENCHMARK_COMPARISON 定义。 引用作为分组引用的一部分，用于引出当前图谱模型的局限性，属于背景综述。 将目标工作归类为RGAT类模型，属于背景提及或对比，未显示对目标特定方法（线图）的采纳。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-9a35e572762e",
+      "S-0bdb4a17c5a1",
+      "S-67e5453ab6f7"
+    ]
+  },
+  {
+    "evidence_id": "E-94a07d7c817b",
+    "stage": "classified",
+    "reason": "该片段明确将“学习表示并比较距离”这一技术特征归属于 Ren et al. 2018 (StateNet)，是对目标方法工作原理的客观描述，用于介绍现有神经状态跟踪器的背景，而非直接采纳其代码或特定扩展。 这是典型的背景罗列，将 StateNet 与其他 SOTA 模型并列提及，旨在确立研究背景，无具体方法采纳或评价。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-643005c3f326"
+    ]
+  },
+  {
+    "evidence_id": "E-954642fc5433",
+    "stage": "classified",
+    "reason": "引用标记“Sun et al., 2022”指向目标文献，该段落属于背景总结，将目标工作归为基于人类示范训练的智能体类别，无对GUI-TOD架构的具体评价或采用描述，因此属于背景提及。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-95483b047e49",
+    "stage": "classified",
+    "reason": "文中将 Sun et al., 2022 (即目标论文 META-GUI) 与 Redmon et al. (2016) 并列，归类为 'one line of work' 中处理 GUI 多模态视觉信息的模型结构。这是对相关领域先前工作的背景综述，并未表明引用作者采用了该方法、扩展了该方法或对其进行了具体评价。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-969a867ce8bf",
+    "stage": "classified",
+    "reason": "目标文献 LGESQL 的核心贡献之一是利用线图和混合关系增强文本到 SQL 模型，其中涉及对表格关系/注意力的处理。引用文中将 Cao et al., 2021 与 Wang 和 Li 并列，描述为“used as a guide for attention mechanism”（用作注意力机制的指导）。这是对相关领域先前工作的概括性总结，并未表明引用作者采用了 LGESQL 的具体方法或对其性能进行独立验证，因此归类为背景提及。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-9716007f1968",
+    "stage": "located_unknown",
+    "reason": "S-c0271020f908 校验未通过：invalid_attribution。",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-c0271020f908"
+    ]
+  },
+  {
+    "evidence_id": "E-973f5749c9bd",
+    "stage": "reference_unresolved",
+    "reason": "未可靠匹配目标参考文献。",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-97e989cb446f",
+    "stage": "reference_unresolved",
+    "reason": "未可靠匹配目标参考文献。",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-989dfd015a02",
+    "stage": "classified",
+    "reason": "引用文本将F5-TTS与E2 TTS、Seed-TTS并列为提出更简单对齐方法的代表，旨在介绍非自回归TTS中对齐机制演进的背景，未表明CosyVoice 2采用了F5-TTS的具体方法或对其性能进行了独立验证。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-a417bd467205"
+    ]
+  },
+  {
+    "evidence_id": "E-98a31e0d1d9c",
+    "stage": "classified",
+    "reason": "目标贡献是 GUI-TOD 架构。引用方在预研部分列举处理 HTML 状态的代表性工作，仅作为分类背景。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-e2ba123497cf"
+    ]
+  },
+  {
+    "evidence_id": "E-98ea290695e1",
+    "stage": "classified",
+    "reason": "被引用文献贡献了 SciEval 基准，其核心为多层次科学能力评估。引用方在综述中将 SciEval 作为示例，指出其评估模型的科学知识和研究能力。这属于对先前工作的总结性介绍，符合背景提及。 引用出现在第6页的跨学科基准分类列表中，仅作为示例列出，未涉及方法采纳、扩展或具体性能评价，符合背景提及的定义。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-62779540936d"
+    ]
+  },
+  {
+    "evidence_id": "E-9b9532de4e96",
+    "stage": "classified",
+    "reason": "正文的实验比较语境明确列出该模型。 引用者在实验数据表中列出F5-TTS（Chen et al., 2025b）作为对比系统，并给出了具体的WER和SIM等性能数值，表明将其作为基准进行性能对比。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-643001dfc2f9",
+      "S-75f84ce09a4d",
+      "S-41e3ad20454f"
+    ]
+  },
+  {
+    "evidence_id": "E-9dbc46cbf5b7",
+    "stage": "located_unknown",
+    "reason": "S-a069b6845384 校验未通过：invalid_attribution。",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-a069b6845384",
+      "S-5a93594090d3",
+      "S-2e15bba50d01"
+    ]
+  },
+  {
+    "evidence_id": "E-9ee94bfe1f6e",
+    "stage": "classified",
+    "reason": "该片段来自表格，列出了F5-TTS在TTSDS2基准测试中的具体得分，属于对目标系统的性能对比。 该片段来自附录表格，显示F5-TTS在TTSDS2评估中与地面真实语音的对比结果（Parity > GT）。 引用用于陈述TTS系统达到人类水平质量的背景事实，属于文献综述部分的一般性提及，未涉及F5-TTS的具体方法或结果评价。 引用用于说明部分系统报告的主观评分超过真实语音的情况，属于对已有系统评估结果的背景总结，非针对F5-TTS的独立验证或对比。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-9f0d87a6b3fa",
+    "stage": "reference_unresolved",
+    "reason": "未可靠匹配目标参考文献。",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-9f333361abf9",
+    "stage": "classified",
+    "reason": "该段落引用[25]（即F5-TTS）与[22][23][24]作为一组引用，用于支持扩散Transformer的上下文学习能力在零样本TTS中提升说话人相似度的普遍性陈述。文中未声明采用了F5-TTS的具体架构或方法，也未进行直接的性能对比，属于背景知识综述。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-9f53e454892e",
+    "stage": "classified",
+    "reason": "目标论文F5-TTS是一种文本转语音生成模型。引用方在引言中将Chen et al., 2024与Eskimez et al., 2024并列，作为近期让合成语音逼真度大幅提升的生成模型背景，未使用其方法或数据。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-618ac37ba316"
+    ]
+  },
+  {
+    "evidence_id": "E-a0068b170f45",
+    "stage": "reference_unresolved",
+    "reason": "未可靠匹配目标参考文献。",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-a181e474d6ab",
+    "stage": "classified",
+    "reason": "目标贡献为 SciEval 基准；该句将 Sun et al., 2024a 与其他多篇文献并列，作为“existing benchmarks”背景综述，没有单独描述 SciEval 的采用、扩展或数值比较，因此只能归为背景提及。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-a1e870d2a540",
+    "stage": "located_unknown",
+    "reason": "模型请求扩读或复核部分语义。 S-efae2bb0df51 校验未通过：unknown_span_or_kind, model_abstention_or_confidence。",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-efae2bb0df51"
+    ]
+  },
+  {
+    "evidence_id": "E-a27e4c200800",
+    "stage": "reference_only",
+    "reason": "已匹配参考文献，暂未定位对应正文章节或表格。",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-a4e7181aed1f",
+    "stage": "classified",
+    "reason": "引用方在7.3节中明确说明META-GUI提供了一个独特的数据集，用于移动任务导向对话系统，这直接对应了目标论文的数据贡献，属于数据集的复用或引用介绍。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-2ffb67719f91",
+      "S-780f421c216e"
+    ]
+  },
+  {
+    "evidence_id": "E-a744f6c09bd9",
+    "stage": "classified",
+    "reason": "目标论文贡献了GUI-TOD架构及相应数据集。引用作者在2.2节“Computer Control Environment & Dataset”中，将META-GUI作为现有移动GUI数据集进行列举和背景综述，未表示采用其方法或在其上进行实验，符合BACKGROUND_MENTION定义。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-a7d26b228d76",
+    "stage": "classified",
+    "reason": "该引文将StateNet（Ren et al., 2018）与其他模型（NBT, GLAD等）并列，明确指出这些模型采用了表示学习方法和神经网络来提取特征并追踪对话状态，旨在介绍背景和相关工作。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-994a09785ca2",
+      "S-b49533dbfe7a",
+      "S-d2e48374e9d9"
+    ]
+  },
+  {
+    "evidence_id": "E-a7f40b6125a9",
+    "stage": "classified",
+    "reason": "目标论文提出的SciEval在此处被列为评估工具增强语言模型（TALM）的近期基准之一。引用仅用于说明领域内存在此类评估手段，属于对先前工作的背景总结，未体现引用方对SciEval方法的具体采用、扩展或对其性能的特定验证。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-a85bb62a8530",
+    "stage": "classified",
+    "reason": "引用标记 [9] 指向目标 SciEval。该句属于背景章节，列举 LLM 在不同基准上的评估情况，仅将 SciEval 作为 QA 基准的例子提及，未涉及方法采纳、扩展或具体性能验证，符合背景提及特征。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-a8a6ea29643e",
+    "stage": "located_unknown",
+    "reason": "引用用途未达到可归属及可复查的判定阈值。",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-d9e5c8ecec5f"
+    ]
+  },
+  {
+    "evidence_id": "E-a9095293adb9",
+    "stage": "classified",
+    "reason": "引用文献[23]对应LGESQL，文中将其与RATSQL等并列为“refining structural reasoning by explicitly modeling relationships”的代表工作，这是对现有研究趋势的概括性背景描述，并未表明引用方采用了该方法或对其进行了具体性能验证。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-aaa5696dbead",
+    "stage": "reference_only",
+    "reason": "已匹配参考文献，暂未定位对应正文章节或表格。",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-ad9968d91fbc",
+    "stage": "located_unknown",
+    "reason": "S-60c6aa2bf1cf 校验未通过：invalid_attribution。",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-60c6aa2bf1cf"
+    ]
+  },
+  {
+    "evidence_id": "E-ae2447b05c30",
+    "stage": "classified",
+    "reason": "引文将 Ren et al., 2018 与其他多项工作并列，共同归类为假设槽值预定义在本体中的传统 DST 方法。这是典型的背景介绍，未提及目标论文的具体贡献（如 StateNet 或开放词汇处理），也未表示引用方采用了该方法。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-ae46bbaf0f42",
+    "stage": "classified",
+    "reason": "该引用句在描述既有研究时提及目标论文。 正文的实验比较语境明确列出该模型。 引用方在描述实验设置时，明确选择 F5-TTS 作为对比模型（For comparison），用于评估不同预训练数据分布对 Vevo2 的影响，属于典型的基准对比。 Vevo2 声明使用了 SeedTTS 测试集，并引用 F5-TTS 等文献来说明该测试集在 TTS 领域被广泛采用。这属于在 F5-TTS 曾使用的标准测试集上进行评估。 引用 [34] 对应 F5-TTS，表格数据展示了 Vevo2 与 F5-TTS 在 TTS 任务上的性能对比。 正向片段未通过独立复核，详见轨迹。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-94f09ea1ebb8",
+      "S-2f532b542558",
+      "S-ad94f18dbfa3",
+      "S-9ff2012866c5",
+      "S-fa69ba9397de",
+      "S-ffa1f26e9c39",
+      "S-50572a12d5b7",
+      "S-66a01e5d888c",
+      "S-cf4b440d61ed"
+    ]
+  },
+  {
+    "evidence_id": "E-aeff4ff75c04",
+    "stage": "fulltext_unavailable",
+    "reason": "公开 PDF 获取或版本校验失败。",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-af44e17a7878",
+    "stage": "classified",
+    "reason": "目标贡献是解决Text-to-SQL中的异构图编码问题，利用混合局部和非局部关系的线图增强模型。施引文献明确指出LGESQL使用图表示学习进行模式链接，这与目标方法的实际功能（利用图结构改善schema understanding）一致。此引用属于对传统方法的背景介绍，无独立的方法采纳、扩展或性能对比。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-b038e92ba34f",
+    "stage": "classified",
+    "reason": "表格行将 META-GUI 作为已有移动 GUI 数据集进行统计对比，体现的是将其用作比较对象，而非引用其方法或数据本身。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-b0adefa3823a",
+    "stage": "classified",
+    "reason": "该引用句在描述既有研究时提及目标论文。 引用方在 3.1.2 Baselines 部分将 LGESQL [4] 列为对比基线，并描述其为之前的最先进（previous state-of-the-art）模型。这表明引用方将该工作作为性能比较的参照对象，而非直接采用其具体算法架构作为自身方法的核心组成部分（尽管可能复现了结果，但文本强调其为 baseline）。 在实验结果表格中，引用作者报告了LGESQL（[4]）在GloVe设置下的执行准确率等指标，将其作为对比基线，用于评估其提出的模型相对于该状态-of-the-art方法的性能。 正向片段未通过独立复核，详见轨迹。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-015bdefeeac3",
+      "S-13b804c74163",
+      "S-593bc1d13a63",
+      "S-68ea062dd913"
+    ]
+  },
+  {
+    "evidence_id": "E-b0f51ffc0202",
+    "stage": "reference_unresolved",
+    "reason": "未可靠匹配目标参考文献。",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-b1b814230e87",
+    "stage": "fulltext_unavailable",
+    "reason": "公开 PDF 获取或版本校验失败。",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-b3273f6238e6",
+    "stage": "classified",
+    "reason": "目标文献（Cao et al., 2021）与多个文献一同被引用，以概述早期text-to-SQL领域主要关注构建深度神经网络这一背景，并未涉及对其具体方法的采用、扩展或对比评估。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-b3322e8a4764",
+    "stage": "located_unknown",
+    "reason": "模型请求扩读或复核部分语义。 S-0562ae823fc2 校验未通过：model_abstention_or_confidence。",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-0562ae823fc2"
+    ]
+  },
+  {
+    "evidence_id": "E-b3e1b5948879",
+    "stage": "classified",
+    "reason": "引用段落将 StateNet 作为多种替代方案之一进行列举，并描述其可扩展性特点，并未说明采用了该方法，因此判定为背景性提及。 正向片段未通过独立复核，详见轨迹。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-8e19aae61419"
+    ]
+  },
+  {
+    "evidence_id": "E-b53acacf4726",
+    "stage": "classified",
+    "reason": "该引用句在描述既有研究时提及目标论文。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-b7736278e1db",
+    "stage": "classified",
+    "reason": "引用标记 [13] 对应目标文献 LGESQL。该句将 LGESQL 与其他几篇文献一起列为 LLM 出现前依赖于 seq2seq 训练的 NL2SQL 方法，旨在交代技术演进背景，未表达对目标具体方法的评价、采用或扩展。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-b80b24f9d8a1",
+    "stage": "classified",
+    "reason": "该引用句在描述既有研究时提及目标论文。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-ba4d6ef33530",
+    "stage": "classified",
+    "reason": "引用锚点[48]明确指向目标文献，称其“provides tasks for multi-round dialogues”，即提供了多轮对话任务数据，符合数据集或基准资源的描述，而非方法采纳或性能验证。 目标论文META-GUI提出了一种基于GUI的对话系统，其贡献之一是生成或提供了多轮对话任务数据。引用者在介绍移动Agent基准测试的历史时，明确指出META-GUI提供了此类任务，这是对目标论文特定数据/任务贡献的背景性陈述，未表明引用者采用了其方法或进行了扩展。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-ba878df96616",
+    "stage": "classified",
+    "reason": "该引用出现在介绍“近期涌现的众多杰出TTS系统”的句末列表中，Chen et al., 2024（对应F5-TTS）与其他工作共同被列为背景知识，用于确立研究领域现状，未体现对F5-TTS特定方法的采用、扩展或具体评价。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-badf269ab0fd",
+    "stage": "classified",
+    "reason": "目标贡献为SciEval基准。引用作者在“13 Disciplines”章节的表格中列出SciEval，标注其覆盖化学、物理、生物学科，不支持多模态（✗），题型为MCQ和EM。这是为了与其他基准（如HLE）进行属性对比，属于介绍已有基准特征的后台提及，未表明作者采用了该方法或数据集进行实验，也未对结果进行验证。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-bb2132f623c6",
+    "stage": "classified",
+    "reason": "引用锚点[29]指向META-GUI。该句将目标方法与[27, 30, 40]并列，作为背景事实指出它们依赖模拟器（emulators）以实现成本效益。这是典型的前人工作背景综述，而非方法采纳或特定性能验证。结合表格中META-GUI标记为Emulators，确认了引用所描述的特征属实。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-5e866228168d"
+    ]
+  },
+  {
+    "evidence_id": "E-bd06e8a446fb",
+    "stage": "classified",
+    "reason": "该引用句在描述既有研究时提及目标论文。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-bdc9bf76c71a",
+    "stage": "classified",
+    "reason": "该论文在模型性能对照表中列出目标模型及对应测量值。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-5b0a2f956f5d"
+    ]
+  },
+  {
+    "evidence_id": "E-be4f3e66825b",
+    "stage": "classified",
+    "reason": "引用出现在定义“Input operations”的句子中，与另外两篇文献共同作为支持该分类概念的文献列表。文中未表明引用作者采用了Meta-GUI的具体方法（如GUI-TOD架构），也未对其性能或数据进行具体评价，仅是将其列为该领域早期或相关工作的示例。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-bf9552ac6b0e",
+    "stage": "classified",
+    "reason": "引用者提到LGESQL是因为该模型仅生成SQL骨架而不生成值，与他们采用执行准确率作为评估指标不匹配，因此未被用作基线。这是对该模型特性的客观描述和排除原因，属于背景提及，没有采用其方法或对其进行性能验证。 在相关工作中，LGESQL与RatSQL等并列，被描述为在经典Spider数据集上取得了“excellent results”（优异结果）的经典工作。这是一种对已有工作的总结性背景介绍，属于共享引用组中的一部分，但明确指出“classic works”并概括其结果良好，构成了对该特定领域的背景提及和正面描述，而非引用者自身进行验证或采用。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-c00f3f2f4f89",
+    "stage": "reference_unresolved",
+    "reason": "未可靠匹配目标参考文献。",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-c1bcedc95059",
+    "stage": "classified",
+    "reason": "该论文在模型性能对照表中列出目标模型及对应测量值。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-c1ccbfc50a05",
+    "stage": "classified",
+    "reason": "在 Table 1 中，BERT-DST 的结果与 StateNet 的数值并列展示。StateNet [4] 在此处作为对比基准（comparator），用于展示 BERT-DST 的性能优势。这是典型的基准对比，而非方法采纳或赞扬。 在引言中，作者将 StateNet [4] 与其他工作 [2, 3] 合并引用，用以描述“基于固定本体进行分类”这一类传统方法的局限性。这是一个分组引用，用于构建背景叙述，说明为什么需要新的可扩展 DST 方法，而非针对 StateNet 单独进行评价或采纳。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-c26196ba1a4a",
+    "stage": "classified",
+    "reason": "引用 Ren et al., 2018 用于指代对话状态追踪（DST）这一技术背景，作为解释游戏中对话理解方式的一般性陈述，未具体说明使用了 StateNet 方法或对其结果进行验证。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-c40437c55dfb",
+    "stage": "classified",
+    "reason": "文中在介绍 Lai et al. (2020) 的新模型时，将目标论文 (Ren et al., 2018) 与其他几篇文献并列为“previous methods”（先前方法），以此作为性能对比的基准组。由于引用是分组引用且仅用于陈述新模型优于这些基线，并未单独评价或采用该具体方法，因此归类为背景提及或一般性对比。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-c7d0e98feee0",
+    "stage": "classified",
+    "reason": "在描述各模型特征的列表中，引用者简要复述了 StateNet 的核心特性（独立于值数量、跨槽共享参数、使用预训练词向量），这是对目标论文贡献点的客观背景描述，未涉及引用者自身的操作。 引文在4.2节明确指出在WOZ2.0和DSTC2数据集上将Seq2SeqDU与StateNet等最先进方法进行对比，目标贡献为StateNet模型，施事为引用方。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-e720c12ea22e",
+      "S-0754563daa1e"
+    ]
+  },
+  {
+    "evidence_id": "E-c94bfd5b294c",
+    "stage": "classified",
+    "reason": "目标贡献为LGESQL模型，引用处将其与另外两篇文献并列，作为说明文本转SQL任务复杂性的背景支持。引用锚点明确指向Cao et al., 2021，且处于多引用分组中，无单一针对该模型的方法改进或特定性能评价，符合背景提及特征。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-c9f06019050e",
+    "stage": "classified",
+    "reason": "引用者列举了多个用于衡量LLM性能（特别是问答能力）的基准数据集，其中引用[234]即SciEval。此处引用旨在综述当前评估现状，将SciEval作为已存在的基准工具之一进行背景性陈述，并未涉及具体方法的采用、扩展或特定的性能复现。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-45841e3db1b3",
+      "S-1d6defe6535b",
+      "S-2efc4a782324"
+    ]
+  },
+  {
+    "evidence_id": "E-ca35de436565",
+    "stage": "fulltext_unavailable",
+    "reason": "公开 PDF 获取或版本校验失败。",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-cb149d1b95bb",
+    "stage": "classified",
+    "reason": "引用位于Table 1中，旨在对比现有数学推理基准（如TheoremQA, MathBench等）与本文提出的ErrorRadar在模态、学生答案包含情况及错误检测任务上的差异。这是对已有工作的列举和背景介绍，并未表明采用其方法或数据集，也无明确评价。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-cb6c87b9d202",
+    "stage": "classified",
+    "reason": "正文的实验比较语境明确列出该模型。 在表格中直接列出F5-TTS的具体性能数据（RTF和WER/CER等指标）与自身模型进行量化对比，属于典型的基准测试对比。 引用[4]指向F5-TTS，明确指出将其作为NAR模型基准进行对比，属于典型的基准比较。 表格中列出了 F5-TTS 的具体性能指标，作者将其作为基准模型与 ZipVoice 进行对比，属于标准的基准比较。 在引言中将[4]作为flow-matching在TTS领域广泛应用的代表性工作之一提及，属于背景综述。 指出[4]等模型省略了专门的文本编码器，以此作为引入本文Zipformer文本编码器设计动机的背景。 正向片段未通过独立复核，详见轨迹。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-bc173c5a5d44",
+      "S-61e2750b95dc",
+      "S-bc0942888d9d",
+      "S-23cc6834d207",
+      "S-256d5feb2b6a",
+      "S-68f38f50ebc4",
+      "S-1ae603e857d0",
+      "S-7a86c7311c63",
+      "S-73f1ba4289af",
+      "S-fae032fa9ac2",
+      "S-db1993f770ac"
+    ]
+  },
+  {
+    "evidence_id": "E-cc1b74576166",
+    "stage": "reference_unresolved",
+    "reason": "未可靠匹配目标参考文献。",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-cf4acbf444ec",
+    "stage": "classified",
+    "reason": "引用明确说明META-GUI提供了“任务执行轨迹和关联的对话数据”，这是对该工作作为数据资源的具体描述。在综述语境下，这属于对数据集/资源的提及或潜在复用，而非方法采纳或性能验证。 引用处明确将META-GUI描述为早期工作，并具体指出了其使用的多模态特征提取方法（Faster R-CNN和BERT），这与目标论文提出的GUI-TOD架构及多模态处理贡献一致。这是对该工作技术细节的事实性陈述，属于背景介绍。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-46337663b662",
+      "S-a1a7b3a4b575"
+    ]
+  },
+  {
+    "evidence_id": "E-d0142596e077",
+    "stage": "classified",
+    "reason": "该引用句在描述既有研究时提及目标论文。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-d117ac8e1d8b",
+    "stage": "classified",
+    "reason": "目标论文贡献了基于Flow Matching的F5-TTS系统。引用方在综述中将其作为Flow-based方法的典型案例进行介绍，描述其利用ConvNeXt v2改进文本-语音对齐机制，属于对既有工作的背景综述与架构说明。 引用将F5-TTS作为Flow-based模型的例子，描述其非自回归和并行合成的一般特性，属于背景综述而非具体方法采用。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-c42560d33581",
+      "S-bc1091fd70d4"
+    ]
+  },
+  {
+    "evidence_id": "E-d56c1f3e043a",
+    "stage": "located_unknown",
+    "reason": "模型请求扩读或复核部分语义。 S-756726709a86 校验未通过：non_verbatim。",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-756726709a86"
+    ]
+  },
+  {
+    "evidence_id": "E-d5dbcccd03f6",
+    "stage": "classified",
+    "reason": "目标论文提出了StateNet，一种通用的对话状态跟踪器（属于槽填充任务）。引用方在相关工作部分列举对话系统中的槽填充研究时引用了该工作，将其作为解决类似任务（schema linking）的参考背景。由于是联合引用且未提及StateNet具体算法细节或方法采用，判定为背景提及。 在讨论schema linking错误来源时，引用了包括目标工作在内的多篇文献，指出类似问题（领域自适应槽填充）在对话系统中已有广泛研究。同样作为背景知识引用，未涉及方法复用或性能验证。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-d632d0b9cdf2",
+    "stage": "classified",
+    "reason": "引用[17, 210]作为“scientific research”领域的例子，表明LLM在该领域有应用。这属于列举既有工作以确立研究背景或现状，并未针对SciEval benchmark进行特定评价、方法复用或性能验证。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-d6712d06f633",
+    "stage": "fulltext_unavailable",
+    "reason": "公开 PDF 获取或版本校验失败。",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-d77ba9adc5d9",
+    "stage": "fulltext_unavailable",
+    "reason": "公开 PDF 获取或版本校验失败。",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-d80ac2cd78c9",
+    "stage": "reference_only",
+    "reason": "已匹配参考文献，暂未定位对应正文章节或表格。",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-d95d633ebc6a",
+    "stage": "classified",
+    "reason": "引用[46]在“Related Work”部分独立出现，明确陈述META-GUI引入了一个移动应用对话操作数据集。这是对目标论文核心贡献（GUI-TOD及数据集）的客观描述，用于梳理研究背景，未体现方法采纳或性能对比，属于典型的背景提及。 引用[46]即META-GUI，处于[7, 29, 46]联合引用组中。句子描述的是“一些研究探索利用LLM交互能力促进多轮交互”，属于对已有工作方向的概括性背景介绍，未单独指明引用META-GUI的特定方法（如GUI-TOD架构）被采用或修改，符合背景提及的特征。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-8e3bf43a7970"
+    ]
+  },
+  {
+    "evidence_id": "E-da222129eb9d",
+    "stage": "reference_only",
+    "reason": "已匹配参考文献，暂未定位对应正文章节或表格。",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-da4210853e50",
+    "stage": "located_unknown",
+    "reason": "模型输出未通过结构校验。",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-5b28731cc9d0"
+    ]
+  },
+  {
+    "evidence_id": "E-dd2f6eb67ddc",
+    "stage": "located_unknown",
+    "reason": "引用用途未达到可归属及可复查的判定阈值。",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-d247c6e0d600"
+    ]
+  },
+  {
+    "evidence_id": "E-deb681eeadf2",
+    "stage": "classified",
+    "reason": "引用片段直接命名了 Ren et al. (2018b) 的 StateNet，并将其作为文献中的一种替代方案（alternatives）列出，用于描述其扩展性特征，未显示当前工作采用该方法或进行实验对比。 目标贡献是提出 StateNet 追踪器。引用文献在综述对话状态追踪（DST）的替代方案时，提到了 Ren et al. (2018b) 提出的 StateNet，并指出其在域规模上的可扩展性。这是对该方法特性的一种客观描述/正面评价，但未显示引用文献实际使用了该方法或基于其进行扩展，因此归类为背景提及（包含正面特性描述）。 正向片段未通过独立复核，详见轨迹。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-e12a6dcf2131",
+    "stage": "classified",
+    "reason": "目标论文META-GUI提出了一种基于GUI的任务导向对话系统架构，涉及在真实APP上执行GUI操作。引用文献在“Agents can Operate GUIs”章节中，将目标论文与Rawles et al. (2023)并列引用，作为“小模型在动作选择方面取得早期成功”的背景证据。这是一种典型的背景综述引用，旨在梳理领域发展脉络，并未声明引用作者本身采用了该架构或对其进行了性能验证/扩展。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-e17a04eae70c",
+    "stage": "classified",
+    "reason": "引用Ren et al., 2018作为近期数据驱动技术取得SOTA性能的多个工作之一，未特指StateNet方法，也未描述作者对其方法的采用、扩展或对比，属于典型的背景综述性提及。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-e181c5877f17",
+    "stage": "classified",
+    "reason": "目标贡献为F5-TTS文本转语音系统；引文作者直接使用该工具生成TTS数据，属于对目标方法的实际采用。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-5f9dcba0325d"
+    ]
+  },
+  {
+    "evidence_id": "E-e34cffdaaa58",
+    "stage": "classified",
+    "reason": "引用标记 [2] 指向目标 Meta-GUI，与多个其他文献共同出现在一个列举性语句中。该语句概括地指出这些研究引入了用于评估智能体的基准。没有证据表明作者采纳了 Meta-GUI 的具体方法、复现了其性能或对其进行了独立评价，因此属于背景提及。 目标论文 META-GUI 专注于移动 GUI，引用文献将其与 [23, 32] 并列，作为探索移动端领域的先前工作进行背景介绍，指出其动作空间较简单，未表示采用其方法或复现其结果。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-e361565007e2",
+    "stage": "classified",
+    "reason": "目标论文贡献是StateNet，旨在解决固定本体带来的问题。引用文献将Ren et al., 2018与Nouri和Hosseini-Asl, 2018并列，共同支撑“传统追踪器在复杂场景有局限”这一陈述，属于背景介绍，未体现对目标方法的具体采用或扩展。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-e53aeda3bb9f",
+    "stage": "classified",
+    "reason": "目标论文 (META-GUI) 被包含在引用组 [6, 27, 30, 46] 中，该组引用用于说明“大多数现有移动任务自动化数据集”这一背景事实，属于对已有工作的概括性提及，未体现引用方对目标论文特定贡献（如 GUI-TOD 架构）的采纳或扩展。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-e67c7ac331ba",
+    "stage": "reference_unresolved",
+    "reason": "未可靠匹配目标参考文献。",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-e680ee08884a",
+    "stage": "fulltext_unavailable",
+    "reason": "公开 PDF 获取或版本校验失败。",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-e6c8b2e8dcb9",
+    "stage": "classified",
+    "reason": "引用标记 [18, 22, 26, 63, 44, 62] 为联合引用，将 SciEval 与其他基准并列描述为使用多学科考试题目评估 LLM，指出其偏重知识密集且易于当前模型，属于对现有工作的背景总结，而非针对 SciEval 的具体评价或方法采用。 在 Related Work 的 Table 1 中，SciEval 作为与其他基准并列的条目出现，用于对比不同基准的规模、语言和评估方式，属于背景介绍，未涉及具体方法采用或性能验证。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-e8b2a7d991be",
+    "stage": "classified",
+    "reason": "引用锚点Chen et al. (2024)直接对应目标论文F5-TTS。在表13中，F5-TTS与Ming-UniAudio及其他模型并列，列出了WER、SIM等指标数值，表明这是性能基准对比，而非方法采用或扩展。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-e90ecaa33b55",
+    "stage": "classified",
+    "reason": "引用片段仅提及LGESQL使用了图神经网络来处理模式与查询之间的关系，将其作为早期或相关工作的背景进行列举，未涉及对该具体贡献的采纳、扩展或详细评价。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-e93e606f9748",
+    "stage": "fulltext_unavailable",
+    "reason": "公开 PDF 获取或版本校验失败。",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-ebc941d5cc35",
+    "stage": "classified",
+    "reason": "目标文献META-GUI属于引用列表中的学习类方法之一，文中仅将其作为背景综述，指出此类方法依赖大规模标注数据，未涉及具体方法继承、扩展或性能验证，归因为背景提及。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-eeded59dee7e",
+    "stage": "classified",
+    "reason": "该论文在模型性能对照表中列出目标模型及对应测量值。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-f0b6210c5047",
+    "stage": "fulltext_unavailable",
+    "reason": "公开 PDF 获取或版本校验失败。",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-f0d0964ddcfb",
+    "stage": "classified",
+    "reason": "引用方明确执行了动作“We performed direct zeroshot testing”，对象是“F5-TTS”，并报告其结果。这表明 F5-TTS 是被评估的对比模型（baseline/comparator），而非引用方提出的新方法。 该句子将 F5-TTS 与其他三个 TTS 模型并列，明确指出它们“were used in MovieBench for evaluation”。这是将 F5-TTS 纳入评估框架的直接证据，支持基准对比的分类。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-17a05317437c",
+      "S-6c0b4e742ee4",
+      "S-eb58eb326824"
+    ]
+  },
+  {
+    "evidence_id": "E-f239464463ef",
+    "stage": "classified",
+    "reason": "被引论文（LGESQL, Cao et al. 2021）的贡献在于引入线图增强的编码器以处理文本到SQL任务中的异构图编码。引用文本将其作为使用图关系神经网络增强编码器表征能力的一系列先前工作（[5, 67]）中的一员进行提及，属于背景综述。引用文本未声称采纳LGESQL的方法，未对其性能进行独立验证，也未提出基于LGESQL的改进，因此归类为 BACKGROUND_MENTION 是准确且唯一的。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-2d1c51d81db2"
+    ]
+  },
+  {
+    "evidence_id": "E-f252cb234078",
+    "stage": "located_unknown",
+    "reason": "S-df14d29f9cd5 校验未通过：invalid_attribution。",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-df14d29f9cd5"
+    ]
+  },
+  {
+    "evidence_id": "E-f2f1dcaa223e",
+    "stage": "classified",
+    "reason": "引用作者在表格中列出了 F5-TTS 的具体性能数据（WER, SIM, Latency, RTF, Throughput），并将其与提出的 DSM-TTS 模型进行直接数值对比，表明 F5-TTS 被用作比较基线。 文本明确说明在表7和8中与F5-TTS进行比较，属于基准对比，未涉及方法采用或扩展。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-106e09759e63"
+    ]
+  },
+  {
+    "evidence_id": "E-f3e1eefb4522",
+    "stage": "classified",
+    "reason": "在结果表中，StateNet PSI被列出作为基线模型（Baseline），与Cramer等模型进行Joint Goal Accuracy和MultiWOZ准确率对比。这是典型的性能对比，用于展示COMER相对于StateNet的优势。 在相关工作部分，引用StateNet以介绍其作为当时SOTA模型的特点（参数独立于槽值数量），用于铺垫COMER提出的背景。这是对已有工作的描述性引用。 该引文出现在介绍部分列举不同DST模型推理时间复杂度的列表中，仅用于说明StateNet的复杂度为O(n)作为背景知识，未显示本文作者采用了其方法或进行了扩展。",
+    "overlap": "标识符确认作者重合",
+    "missing": "",
+    "unclassified": [
+      "S-c988da9a0296"
+    ]
+  },
+  {
+    "evidence_id": "E-f5937867d1c9",
+    "stage": "located_unknown",
+    "reason": "模型请求扩读或复核部分语义。 S-386852770463 校验未通过：unknown_span_or_kind, model_abstention_or_confidence。",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-386852770463"
+    ]
+  },
+  {
+    "evidence_id": "E-f6a6962e2f8f",
+    "stage": "fulltext_unavailable",
+    "reason": "公开 PDF 获取或版本校验失败。",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-f6cd08a3c84b",
+    "stage": "reference_unresolved",
+    "reason": "参考文献归属存在歧义。",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-f7132b1ce5e2",
+    "stage": "classified",
+    "reason": "引文将目标文献与其他工作一同列为依赖静态数据集的基准，作为背景综述，未表达具体方法采用或性能验证。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-bb68cda05fc9",
+      "S-3cfff4fad830",
+      "S-673ee92da95a"
+    ]
+  },
+  {
+    "evidence_id": "E-f82221772fca",
+    "stage": "classified",
+    "reason": "引用出现在引言部分，与Wen et al. (2019)等文献并列，用于概括性说明深度学习推动了对话领域研究的发展，未针对StateNet方法本身进行具体讨论、采用或评价。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-f8a70bb21df8",
+    "stage": "classified",
+    "reason": "目标论文 LGESQL [21] 出现在一个包含多个引用 [1,5,21,22,23,24,25] 的列举中。文本描述的是这一类方法“进一步改进了结构推理”，这是一个集体性陈述。引用者并未单独描述 LGESQL 的具体机制（如线图增强或混合局部/非局部关系），也未表示采用了该模型，仅是在回顾相关工作时将其作为背景提及。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-f8e62525017c",
+    "stage": "reference_only",
+    "reason": "已匹配参考文献，暂未定位对应正文章节或表格。",
+    "overlap": "未发现作者重合线索",
+    "missing": "正文锚点",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-faab69d9d80e",
+    "stage": "reference_unresolved",
+    "reason": "未可靠匹配目标参考文献。",
+    "overlap": "未发现作者重合线索",
+    "missing": "参考条目匹配",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-fab603e98b26",
+    "stage": "classified",
+    "reason": "引用者明确使用“Following”和“we adopt”表示继承了Ren et al. (2018)中使用L2范数计算距离的具体方法，且该贡献在目标论文中属于StateNet的核心组件之一，归属清晰。 该引用出现在相关工作中，用于将DST方法分类为分类式或生成式，Ren et al. (2018)被列举为分类式方法的代表之一，属于文献综述背景提及。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-fc1c591050c3",
+    "stage": "classified",
+    "reason": "引用位于“Related Work”部分，作者列举了多个科学基准，其中对 SciEval 的描述是对其数据集内容和评估维度的客观陈述，用于铺垫本文提出的 SciBench 的必要性，属于典型的背景提及。 该引用位于基准对比表格中，列出了SciEval包含的科目，旨在展示现有基准的覆盖范围，属于背景介绍，未体现方法采用或具体评价。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-fc63d727dae2",
+    "stage": "classified",
+    "reason": "正文的实验比较语境明确列出该模型。 引用者在表3中直接列出了F5-TTS在不同情感类别下的WER或准确率数据，作为CosyVoice2.0 + DiffRO-MTR的对比对象，表明F5-TTS是被评估的基准系统之一。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-fc8ff04dcc1e",
+    "stage": "located_unknown",
+    "reason": "模型请求扩读或复核部分语义。 S-919eb7ab8335 校验未通过：model_abstention_or_confidence。",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-919eb7ab8335"
+    ]
+  },
+  {
+    "evidence_id": "E-fcc83008318b",
+    "stage": "classified",
+    "reason": "正文的实验比较语境明确列出该模型。 该引用位于实验部分，引用者将F5-TTS作为基线模型，在test-en测试集上对WER等指标进行了直接对比，并指出了IndexTTS2相对于F5-TTS的性能表现。 该引用出自表格，引用者列出了F5-TTS在特定基准测试（包含SS、WER及MOS指标）上的具体数值，将其与IndexTTS2及其他模型进行量化对比。 引用作者明确报告了IndexTTS2在test-zh数据集上相对于F5-TTS的性能提升数值（0.5 pp），这是典型的基准测试对比行为。该引用专门针对F5-TTS的性能表现进行比较，而非背景介绍。 在介绍非自回归模型处理时长机制的上下文中，引用F5-TTS作为通过文本-语音长度比例估计时长的例子。这是为了引出本文方法而进行的背景描述和技术分类。 在实验对比表格中，F5-TTS与IndexTTS2等模型并列展示在多个标准测试集上的SS、WER及主观评分指标，属于典型的基准模型性能对比，引用F5-TTS是为了提供其作为对比对象的量化结果。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": [
+      "S-af05e303a347",
+      "S-1c3e528036c9",
+      "S-c4571266be9c",
+      "S-73f153de5932",
+      "S-46e24b467af6",
+      "S-28a11601c1b1",
+      "S-561275e99f0b"
+    ]
+  }
+]

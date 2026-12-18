@@ -1,0 +1,264 @@
+{
+  "protocol": {
+    "level": 5,
+    "model": "deepseek-chat",
+    "steps": 8,
+    "harness": "V5",
+    "disabled": [],
+    "layer": "A",
+    "git_commit": "91ed65c1e7100266da0aec826ff2044b4773ddc0",
+    "source_sha256": "5ad6965fab4ae1cea997b93fcf15879e9020c0189437e180c9f0596ae0cb6e0f",
+    "prompt_sha256": {
+      "attribution.md": "c3856a2f83902f57f99fb88cc1692a9f848c651c7c64bba432c94900df1cd149",
+      "citation_analysis.md": "ac06b8603f72cc98f06fe3e2125507d5c97cd8140fe4bb04645a746832121fb4",
+      "claim_review.md": "0369f527fb460178ebf0b06338ba3766b3dd1152170f33b36fffbea892a70ad2",
+      "inquiry.md": "24ccaa788ff7d3944958b4f6a86ff5b0ddb4a5c39504f536daaf7ea560d92f04",
+      "person_research.md": "47e05127ff18611a908edf8b93d8420b96cc726085a5400a1113181a59e94524",
+      "portfolio_review.md": "14cb36df33536379f45cce06f079fd032e2181b7ab735eeeffc0532fb968058f",
+      "relation_research.md": "dbcc1c6bcf4fda465c5f06f0879918df139b2bc8f1e05d03b5472cf5cbe85d6f",
+      "representative_selection.md": "dce5fbd7858d269e8af00a21ae74dbca85a194226278a215e71398145fe8d22c",
+      "research.md": "717498e068aaaa5ff5b435a7a224399e06d857a9d20d754abe774b1dc72d55e3",
+      "research_review.md": "3500b03f94019dc7c23c6787f52ff250e28308321a2b93c08fd417b9480a2488",
+      "retrieval_research.md": "136799ba719f89d6969d64f7b219c8990775ff851933f6f6251d86f4af24e255",
+      "stop_review.md": "dc110ae728dac11762a1f395645bb82ab22f86e8161eab77e07201fe82bc6060"
+    },
+    "tool_version": "5ad6965fab4ae1cea997b93fcf15879e9020c0189437e180c9f0596ae0cb6e0f",
+    "input_sha256": "",
+    "model_parameters": {
+      "disable_thinking": false,
+      "timeout": 120,
+      "retries": 2,
+      "rpm": 10,
+      "endpoint": "https://models.sjtu.edu.cn/api/v1"
+    },
+    "source_parameters": {
+      "openalex_rpm": 60,
+      "retry_wait": 5.0
+    },
+    "workers": 2,
+    "mixed_models": false,
+    "scope_sha256": "8f8f19aeec29bb6931d7edffa687bb9944d75bc569ed90ffc2dae77b7d26efdd"
+  },
+  "retrieval": {
+    "queries_proposed": 5,
+    "query_success": {
+      "numerator": 5,
+      "denominator": 5,
+      "rate": 1.0
+    },
+    "executions": {
+      "SUCCESS": 5
+    },
+    "source_contribution": {
+      "crossref": 30
+    },
+    "qualified_leads": 30,
+    "graph_overlap": {
+      "numerator": 0,
+      "denominator": 30,
+      "rate": 0.0
+    },
+    "new_unverified_candidates": 30,
+    "new_confirmed_relations": 0,
+    "incremental_share_of_confirmed": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "new_high_value_works": 0
+  },
+  "documents": {
+    "pdf": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "candidate_relations": 5,
+    "scheduled_relations": 4,
+    "bibliography": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "body_located": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "end_to_end": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "legacy_label_resolution": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "resolved_of_located": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    }
+  },
+  "agent": {
+    "valid_tool_actions": {
+      "numerator": 0,
+      "denominator": 32,
+      "rate": 0.0
+    },
+    "duplicate_actions": {
+      "numerator": 0,
+      "denominator": 32,
+      "rate": 0.0
+    },
+    "no_progress": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "retrieval_recovery": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "local_recovery": {
+      "numerator": 0,
+      "denominator": 4,
+      "rate": 0.0
+    },
+    "stop_review_returns": {
+      "numerator": 0,
+      "denominator": 0,
+      "rate": null
+    },
+    "new_claims_after_review_return": 0,
+    "new_high_value_claims_after_review_return": 0,
+    "step_limit": {
+      "numerator": 4,
+      "denominator": 4,
+      "rate": 1.0
+    },
+    "claim_revisions": 0,
+    "unintentional_overwrites": 0,
+    "stop_reasons": {
+      "LIMIT_REACHED": 4
+    }
+  },
+  "outcomes": {
+    "raw_confirmed_relations": 0,
+    "unique_citing_works": 0,
+    "evidence_fragments": 0,
+    "positive_works": 0,
+    "positive_without_overlap_signals": 0,
+    "independent_positive_works": 0,
+    "distinguished_positive_works": 0,
+    "independence_relations": {},
+    "verified_claims": 0,
+    "high_value_per_target": {},
+    "method_adoption_or_extension": 0
+  },
+  "runtime": {
+    "http": {
+      "cache_hit": 51,
+      "http_429": 1,
+      "http_404": 1,
+      "source_cooldown": 2,
+      "http_400": 1,
+      "downloaded": 6
+    },
+    "model_requests": 43,
+    "model_outcomes": {
+      "parsed": 43
+    },
+    "model_retries": 0,
+    "model_cache_hits": 0,
+    "model_names": [
+      "deepseek-chat"
+    ],
+    "mixed_models": false
+  },
+  "human_quality": {
+    "claim_precision": {
+      "status": "PENDING_HUMAN_REVIEW",
+      "value": null
+    },
+    "reference_evidence_recall": {
+      "status": "PENDING_HUMAN_REVIEW",
+      "value": null
+    },
+    "citation_attribution_accuracy": {
+      "status": "PENDING_HUMAN_REVIEW",
+      "value": null
+    },
+    "evidence_faithfulness": {
+      "status": "PENDING_HUMAN_REVIEW",
+      "value": null
+    },
+    "false_stop_rate": {
+      "status": "PENDING_HUMAN_REVIEW",
+      "value": null
+    },
+    "false_positive_attribution_rate": {
+      "status": "PENDING_HUMAN_REVIEW",
+      "value": null
+    },
+    "adoption_extension_accuracy": {
+      "status": "PENDING_HUMAN_REVIEW",
+      "value": null
+    },
+    "identity_disambiguation_accuracy": {
+      "status": "PENDING_HUMAN_REVIEW",
+      "value": null
+    }
+  },
+  "work_index": {},
+  "works": [],
+  "independence": {},
+  "active_lead_outcomes": [
+    {
+      "event_id": 10159,
+      "at": "2026-12-17T14:56:21+00:00",
+      "event": "active_lead_outcome",
+      "evidence_id": "E-1662354c0ef1",
+      "target": "10.18653/v1/2025.acl-long.313",
+      "paper": "10.21437/interspeech.2025-554",
+      "confirmed": false,
+      "stop": "LIMIT_REACHED",
+      "stage": "fulltext_unavailable"
+    },
+    {
+      "event_id": 10169,
+      "at": "2026-12-17T14:57:03+00:00",
+      "event": "active_lead_outcome",
+      "evidence_id": "E-0ad18585e3d5",
+      "target": "10.18653/v1/2025.acl-long.313",
+      "paper": "10.21437/interspeech.2026-1043",
+      "confirmed": false,
+      "stop": "LIMIT_REACHED",
+      "stage": "fulltext_unavailable"
+    },
+    {
+      "event_id": 10204,
+      "at": "2026-12-17T14:59:03+00:00",
+      "event": "active_lead_outcome",
+      "evidence_id": "E-7e5510f1e6b5",
+      "target": "10.18653/v1/2025.acl-long.313",
+      "paper": "10.1109/icassp55912.2026.11463508",
+      "confirmed": false,
+      "stop": "LIMIT_REACHED",
+      "stage": "fulltext_unavailable"
+    },
+    {
+      "event_id": 10215,
+      "at": "2026-12-17T15:00:55+00:00",
+      "event": "active_lead_outcome",
+      "evidence_id": "E-d860ab122929",
+      "target": "10.18653/v1/2025.acl-long.313",
+      "paper": "10.1109/icassp55912.2026.11463968",
+      "confirmed": false,
+      "stop": "LIMIT_REACHED",
+      "stage": "fulltext_unavailable"
+    }
+  ]
+}

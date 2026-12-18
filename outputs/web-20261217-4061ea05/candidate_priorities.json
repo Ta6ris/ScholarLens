@@ -1,0 +1,114 @@
+{
+  "E-23d6dc05bf10": {
+    "citing_paper": "Cognitive User Interfaces",
+    "score": 0.0,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-9d10e4352eab": {
+    "citing_paper": "Deep Learning for Dialogue Systems: Chit-Chat and Beyond",
+    "score": 0.35,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-67fecc397883": {
+    "citing_paper": "Incremental partition recombination for efficient tracking of multiple dialog states",
+    "score": 0.35,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-e13eea1d12dc": {
+    "citing_paper": "ChatGPT for Zero-shot Dialogue State Tracking: A Solution or an Opportunity?",
+    "score": 2.35,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-961914b69c02": {
+    "citing_paper": "Affective Dialogue Management Using Factored POMDPs",
+    "score": 0.35,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-6119ab36b4b2": {
+    "citing_paper": "A Context-aware Convolutional Natural Language Generation model for Dialogue Systems",
+    "score": 2.35,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-408da6c7b5b8": {
+    "citing_paper": "Prototype of Czech Spoken Dialog System with Mixed Initiative for Railway Information Service",
+    "score": 0.35,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-38603db33e61": {
+    "citing_paper": "Tutorial on User Simulation for Evaluating Information Access Systems",
+    "score": 0.0,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-d66313afdb65": {
+    "citing_paper": "StreamMel: Real-Time Zero-Shot Text-to-Speech Via Interleaved Continuous Autoregressive Modeling",
+    "score": 0.35,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-79c69e5c322c": {
+    "citing_paper": "SCDF: A Speaker Characteristics DeepFake Speech Dataset for Bias Analysis",
+    "score": 0.35,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-5c789bf2c5c7": {
+    "citing_paper": "DRASP: A Dual-Resolution Attentive Statistics Pooling Framework for Automatic MOS Prediction",
+    "score": 0.0,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-dfb9062ce267": {
+    "citing_paper": "Assessing the Naturalness of Text-to-Speech Models for Brazilian Portuguese NPC Dialogue",
+    "score": 0.35,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-01e63f7a212f": {
+    "citing_paper": "Dialospeech: Dual-Speaker Dialogue Generation with LLM and Flow Matching",
+    "score": 0.35,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-f97bd4738d9c": {
+    "citing_paper": "Emotional Style Transfer With Intensity Control in Zero-Shot TTS",
+    "score": 0.0,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-d0770edd4680": {
+    "citing_paper": "Adaptive Elderly Health Management via Joint Optimization of Voice Cloning and Domain-Specific Large Language Models",
+    "score": 1.0,
+    "signals": "入口=False，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-cc0788a3636b": {
+    "citing_paper": "Teochew-Wild: The First In-the-wild Teochew Dataset with Orthographic Annotations",
+    "score": 0.0,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  }
+}

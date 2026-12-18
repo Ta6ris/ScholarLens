@@ -1,0 +1,92 @@
+{
+  "candidates": 2,
+  "scheduled": 2,
+  "attempted": 2,
+  "pdf_obtained": 2,
+  "body_located": 2,
+  "prose_located": 2,
+  "table_located": 1,
+  "stages": {
+    "fulltext_unavailable": 0,
+    "reference_unresolved": 0,
+    "reference_only": 0,
+    "located_unknown": 2,
+    "classified": 0
+  },
+  "status": {
+    "VERIFIED": 0,
+    "NEEDS_REVIEW": 2,
+    "UNVERIFIABLE": 0
+  },
+  "verified_labels": {},
+  "classification_sources": {},
+  "sample_citing_years": {
+    "2025": 1,
+    "2026": 1
+  },
+  "substantive": 0,
+  "recognition": 0,
+  "positive_evidence": 0,
+  "resolved_nonpositive": 0,
+  "high_value": {
+    "a_papers": 0,
+    "b_papers": 0,
+    "overlap_papers": 0,
+    "distinct_papers": 0,
+    "a_relations": 0,
+    "b_relations": 0
+  },
+  "important_people_verified": 0,
+  "important_teams_verified": 0,
+  "important_identity_pending": 0,
+  "pdf_coverage_of_candidates": 1.0,
+  "pdf_coverage_of_attempts": 1.0,
+  "candidate_fill_rate": 0.4,
+  "location_rate_of_pdfs": 1.0,
+  "classification_rate_of_located": 0.0,
+  "model_request_outcomes": {},
+  "identity_records": 19,
+  "verified_identity_records": 0,
+  "verified_public_role_records": 0,
+  "decisions": 5,
+  "distinct_pdf_hashes": 2,
+  "per_work": [
+    {
+      "title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+      "doi": "10.18653/v1/2025.acl-long.313",
+      "observed_before_sampling": 2,
+      "source_counts": {
+        "fixed_input": 2
+      },
+      "candidates": 2,
+      "scheduled": 2,
+      "attempted": 2,
+      "pdf_obtained": 2,
+      "body_located": 2,
+      "prose_located": 2,
+      "table_located": 1,
+      "stages": {
+        "fulltext_unavailable": 0,
+        "reference_unresolved": 0,
+        "reference_only": 0,
+        "located_unknown": 2,
+        "classified": 0
+      },
+      "status": {
+        "VERIFIED": 0,
+        "NEEDS_REVIEW": 2,
+        "UNVERIFIABLE": 0
+      },
+      "verified_labels": {},
+      "classification_sources": {},
+      "sample_citing_years": {
+        "2025": 1,
+        "2026": 1
+      },
+      "substantive": 0,
+      "recognition": 0,
+      "positive_evidence": 0,
+      "resolved_nonpositive": 0
+    }
+  ]
+}

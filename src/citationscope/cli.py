@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from contextlib import nullcontext
 import json
 import re
 from importlib.metadata import version
@@ -29,33 +30,68 @@ def options(
     reuse_from: Annotated[str | None, typer.Option(help="读取既有运行的学者、代表作、候选与缓存")] = None,
     same_sample: Annotated[bool, typer.Option(help="按既有运行的全文样本复算")] = False,
     cache_only: Annotated[bool, typer.Option(help="学术来源只读本地缓存")] = False,
+    research_input: Annotated[Path | None, typer.Option(help="B 层固定代表作或 C 层固定文档输入")] = None,
 ) -> None:
     if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]{0,63}", run_id):
         raise typer.BadParameter("仅允许字母、数字、下划线及连字符", param_hint="--run-id")
     try:
         settings = Settings()
-        scope = Scope.model_validate_json(config.read_bytes()) if config else None
-    except (ValidationError, OSError) as error:
+        raw = json.loads(config.read_bytes()) if config else None
+        if isinstance(raw, dict) and settings.harness_version not in {"legacy", "V0"}:
+            if not raw.get("scholar"):
+                raise typer.BadParameter("新版调研配置须明确指定学者")
+            raw = {"scholar_zh": "", "institution": "", "institution_zh": "", "homepage": None, **raw}
+        scope = Scope.model_validate(raw) if config else None
+    except (ValidationError, OSError, ValueError) as error:
         raise typer.BadParameter(f"配置读取失败 ({type(error).__name__})") from error
     if same_sample and not reuse_from:
         raise typer.BadParameter("--same-sample 需要 --reuse-from")
     if reuse_from == run_id:
         raise typer.BadParameter("--reuse-from 应使用不同运行编号")
-    ctx.obj = (settings, scope, run_id, data_dir, output_dir / run_id, reuse_from, same_sample, cache_only)
+    ctx.obj = (settings, scope, run_id, data_dir, output_dir / run_id, reuse_from, same_sample, cache_only, research_input)
 
 
 def execute(ctx: typer.Context, phase: str) -> None:
-    settings, scope, run_id, data_dir, output_dir, reuse_from, same_sample, cache_only = ctx.obj
+    settings, _, run_id, data_dir, *_ = ctx.obj
     store = Store(data_dir, run_id)
+    managed = settings.harness_version not in {"legacy", "V0"} and phase in {"run", "discover", "analyze"}
+    lock = store.lease("run:" + run_id, ttl=45, wait=False, renew=True) if managed else nullcontext(True)
+    try:
+        with lock as acquired:
+            if not acquired:
+                raise typer.BadParameter("此运行编号已在执行，使用同一编号恢复前请等待当前进程结束")
+            execute_run(ctx, phase, store)
+    finally:
+        store.close()
+
+
+def execute_run(ctx: typer.Context, phase: str, store: Store) -> None:
+    settings, scope, run_id, data_dir, output_dir, reuse_from, same_sample, cache_only, research_input = ctx.obj
     web, source = None, None
     try:
         config = {"level":settings.research_level, "model":settings.openai_model, "steps":settings.research_steps}
+        managed = settings.harness_version not in {"legacy", "V0"}
+        fixture = None
+        if research_input:
+            if reuse_from or settings.harness_version == "legacy":
+                raise typer.BadParameter("--research-input 需要 V0–V5，且不能与 --reuse-from 组合")
+            from .research_experiments import LabInput
+            try:
+                fixture = LabInput.model_validate_json(research_input.read_bytes())
+            except (ValidationError, OSError) as error:
+                raise typer.BadParameter(f"固定实验输入无法读取或校验 ({type(error).__name__})") from error
+            cache_only = cache_only or fixture.layer == "C"
+        if settings.harness_version != "legacy":
+            from .research_experiments import signature
+            config.update(signature(settings, fixture))
         if settings.research_level and phase in {"run","discover","analyze"}:
             if not settings.llm_enabled:
                 raise typer.BadParameter("自主调查需要配置模型")
-            if store.get("manifest") and store.get("research_config") != config:
+            saved = store.get("research_config") or {}
+            if saved.get("input_sha256") and not fixture:
+                config.update({key: saved[key] for key in ("input_sha256", "layer")})
+            if store.get("manifest") and {k: v for k, v in saved.items() if k != "scope_sha256"} != config:
                 raise typer.BadParameter("请使用新的运行编号，避免不同研究配置混用")
-            store.put("research_config",config)
         elif phase in {"run","discover","analyze"} and store.get("research_config"):
             raise typer.BadParameter("请使用原自主调查配置或新的运行编号")
         prior = store.get("manifest")
@@ -72,6 +108,8 @@ def execute(ctx: typer.Context, phase: str) -> None:
             raise typer.Exit(2)
         else:
             if reuse_from:
+                if managed:
+                    raise typer.BadParameter("新版固定样本实验请使用 --research-input")
                 source = Store(data_dir, reuse_from)
                 if not source.get("representatives"):
                     raise typer.BadParameter("来源运行没有代表作")
@@ -81,9 +119,21 @@ def execute(ctx: typer.Context, phase: str) -> None:
                 if scope != Scope.model_validate(source.get("manifest")["scope"]):
                     raise typer.BadParameter("复算配置须沿用原始调研范围")
             scope = scope or Scope()
+            if managed and config["layer"] == "A" and not ctx.obj[1]:
+                raise typer.BadParameter("新版 A 层研究请显式提供学者范围配置")
+            if managed and config["layer"] == "A" and (scope.representative_overrides or scope.representative_exclusions):
+                raise typer.BadParameter("A 层固定代表作请使用 B 层输入")
+            if fixture and not ctx.obj[1]:
+                scope = Scope(scholar="Fixed study", scholar_zh="", institution="", institution_zh="", homepage=None,
+                              representatives=len(fixture.works))
             store.put("manifest", {"run_id": run_id, "scope": scope.model_dump(mode="json"),
                                    "started_at": timestamp(), "engine_version": version("citationscope"),
                                    "reuse_from": reuse_from, "same_sample": same_sample, "cache_only": cache_only})
+        if settings.research_level and phase in {"run", "discover", "analyze"}:
+            if settings.harness_version != "legacy":
+                import hashlib
+                config["scope_sha256"] = hashlib.sha256(scope.model_dump_json().encode()).hexdigest()
+            store.put("research_config", config)
         if reuse_from:
             source = source or Store(data_dir, reuse_from)
             store.discovery_snapshot(source)
@@ -95,24 +145,32 @@ def execute(ctx: typer.Context, phase: str) -> None:
                        "llm_endpoint": public_url(str(settings.openai_base_url)) if settings.llm_enabled else "",
                        "openalex_key_present": bool(settings.openalex_api_key and settings.openalex_api_key.get_secret_value()),
                        "semantic_scholar_key_present": bool(settings.semantic_scholar_api_key and settings.semantic_scholar_api_key.get_secret_value()),
+                       "brave_key_present": bool(settings.brave_search_api_key and settings.brave_search_api_key.get_secret_value()),
                        "unpaywall_enabled": bool(settings.scholarly_email)}
             store.event("phase_start", {"phase": phase, **runtime})
-            web = Web(store, scope.http_budget, settings.scholarly_email, cache_only=cache_only)
+            web = Web(store, scope.http_budget, settings.scholarly_email, cache_only=cache_only,
+                      health_rpm=settings.openalex_requests_per_minute if settings.mechanism("retrieval") else None)
             scholarly = Scholarly(web, settings)
             model = Model(settings, store, scope.llm_budget)
+            if fixture:
+                fixture.install(store, research_input.parent)
+                if store.get("scholar") is None:
+                    store.put("scholar", {"scholar": scope.scholar, "scholar_zh": scope.scholar_zh,
+                                          "configured_orcid": scope.orcid, "institution": scope.institution})
             if source:
                 from .discovery import enrich_snapshot
                 enrich_snapshot(store, source, scope)
             if phase == "preflight":
                 from .reporting import preflight
                 preflight(store, scholarly, scope, output_dir)
-            if phase in {"discover", "run"}:
-                discover(store, scholarly, model, scope)
+            if phase in {"discover", "run"} and config.get("layer") != "C":
+                if not managed or not model.blocked:
+                    discover(store, scholarly, model, scope)
                 works, _, edges = load_discovery(store)
                 typer.echo(f"已登记 {len(works)} 篇代表作、{len(edges)} 条后续引用候选。")
             if phase in {"analyze", "run"}:
                 from .analysis import analyze
-                analyze(store, scholarly, model, scope, source=source, fixed=same_sample)
+                analyze(store, scholarly, model, scope, source=source, fixed=same_sample or config.get("layer") == "C")
             store.event("phase_end", {"phase": phase, "http_calls": web.calls, "llm_calls": model.calls})
         if phase == "stats":
             from .reporting import statistics
@@ -126,7 +184,6 @@ def execute(ctx: typer.Context, phase: str) -> None:
             web.client.close()
         if source:
             source.close()
-        store.close()
 
 
 @app.command("run")

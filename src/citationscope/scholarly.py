@@ -191,9 +191,11 @@ class Scholarly:
         return (reply or {}).get("message") or {}
 
     def homepage(self, scope: Scope) -> tuple[dict, list[Paper]]:
-        primary = str(scope.homepage)
+        primary = str(scope.homepage) if scope.homepage else ""
+        if not primary:
+            return {"url": "", "homepage_available": False, "research_interests": []}, []
         urls = [primary]
-        if primary.rstrip("/") == "https://x-lance.sjtu.edu.cn/~kaiyu":
+        if self.settings.harness_version in {"legacy", "V0"} and primary.rstrip("/") == "https://x-lance.sjtu.edu.cn/~kaiyu":
             urls.append("https://x-lance.github.io/kaiyu/")
         for url in urls:
             response = self.web.get(url, "学者主页")
@@ -284,9 +286,8 @@ class Scholarly:
         return [(paper, reason) for paper, reason in results
                 if paper.year and scope.from_year <= paper.year <= scope.to_year]
 
-    @staticmethod
-    def eligible_citing(paper: Paper, target: Paper, scope: Scope) -> bool:
-        if not paper.title or not paper.year or same_paper(paper, target):
+    def eligible_citing(self, paper: Paper, target: Paper, scope: Scope) -> bool:
+        if not paper.title or not paper.year or self.matches_work(paper, target):
             return False
         # A verified preprint can precede its formal publication by a year.
         if not max(scope.from_year, first_public_year(target)) <= paper.year <= scope.to_year:
@@ -302,15 +303,20 @@ class Scholarly:
         def append(paper: Paper, link: str) -> None:
             if not self.eligible_citing(paper, target, scope):
                 return
+            if self.settings.mechanism("entities"):
+                from .entities import identify_record
+                paper = identify_record(paper)
             for index, (seen, relations) in enumerate(found):
-                if same_paper(seen, paper):
+                if self.matches_work(seen, paper):
                     found[index] = (merge_papers(seen, paper), list(dict.fromkeys(relations + [link])))
                     return
             found.append((paper, [link]))
 
         identifier = target.openalex_id
+        self.citation_gap = ""
         if not identifier and target.doi:
             item = self.oa(f"/works/https://doi.org/{quote(target.doi, safe='/')}")
+            self.citation_gap = self.web.last_error
             if item and same_paper(open_alex_paper(item), target):
                 identifier = item.get("id") or ""
         if identifier:
@@ -319,10 +325,19 @@ class Scholarly:
                 f"cites:{work_id},from_publication_date:{max(scope.from_year, first_public_year(target))}-01-01,"
                 f"to_publication_date:{scope.to_year}-12-31", maximum=cap + 4, sort="cited_by_count:desc",
             )
+            self.citation_gap = self.web.last_error
             source_counts["OpenAlex"] = len(rows)
             for paper in rows:
                 if paper.openalex_id:
                     append(paper, f"{OA}/works?filter=cites:{work_id} · {paper.openalex_id}")
+            if self.settings.mechanism("retrieval") and len(found) < cap:
+                before = len(found)
+                for paper, source in self.cached_citation_pages(work_id):
+                    append(paper, source)
+                    if len(found) >= cap + 4:
+                        break
+                if len(found) > before:
+                    source_counts["OpenAlex cached metadata supplement"] = len(found) - before
         s2_id = target.semantic_id or (f"DOI:{target.doi}" if target.doi else
                                       f"ARXIV:{target.arxiv_id}" if target.arxiv_id else "")
         if s2_id:
@@ -372,6 +387,52 @@ class Scholarly:
                     if len(found) >= cap + 3 or attempts >= cap + 8:
                         break
         return found, source_counts
+
+    def cached_citation_pages(self, work_id):
+        """Reuse original cite-filter responses whose query parameters differ from this run."""
+        import hashlib
+        import json
+        from urllib.parse import parse_qs, urlsplit
+
+        if not re.fullmatch(r"W\d+", work_id):
+            return
+        store = self.web.store
+        prefix = f"{OA}/works?filter=cites"
+        cached = list(store.db.execute("""SELECT final_url, body, fetched_at FROM cache
+            WHERE final_url LIKE ? OR final_url LIKE ? ORDER BY fetched_at DESC""",
+            (f"{prefix}%3A{work_id}%2C%", f"{prefix}:{work_id},%")))
+        for url, body, fetched in cached:
+            value = parse_qs(urlsplit(url).query).get("filter", [""])[0]
+            if value.split(",")[0] != f"cites:{work_id}":
+                continue
+            path = (store.directory / body).resolve()
+            if not path.is_relative_to(store.directory.resolve()) or not path.is_file():
+                continue
+            content = path.read_bytes()
+            if hashlib.sha256(content).hexdigest() != path.name:
+                continue
+            try:
+                payload = json.loads(content)
+            except ValueError:
+                continue
+            if not isinstance(payload, dict) or not isinstance(payload.get("results"), list):
+                continue
+            store.event("citation_graph_snapshot", {"work_id": work_id, "url": url,
+                        "sha256": path.name, "file": body, "fetched_at": fetched})
+            for raw in payload["results"]:
+                if not isinstance(raw, dict) or not raw.get("id"):
+                    continue
+                paper = open_alex_paper(raw).model_copy(update={"metrics_retrieved_at": fetched})
+                yield paper, f"{url} · {paper.openalex_id}"
+
+    def matches_work(self, first: Paper, second: Paper) -> bool:
+        if self.settings.mechanism("entities"):
+            from .entities import work_binding
+            if work_binding(first, second):
+                return True
+            # Keep title-only matches separate until document or identifier evidence exists.
+            return first == second
+        return same_paper(first, second)
 
     def lookup_doi(self, doi: str) -> Paper | None:
         item = self.cr(doi)

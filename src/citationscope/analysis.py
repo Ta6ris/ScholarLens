@@ -267,7 +267,13 @@ def inspect(edge: Citation, scholarly: Scholarly, model: Model, previous: Eviden
     while state != State.STOP:
         store.event("task_state", {"evidence_id": edge.evidence_id, "state": state.value})
         if state == State.FETCH:
-            if previous and previous.document:
+            if fixed := store.get("fixed_document:" + edge.evidence_id):
+                from .models import Document
+                document = Document.model_validate(fixed)
+                blocks = read_document(document, edge.paper, store)
+                if not blocks:
+                    raise ValueError("Fixed document fails identity or parsing validation")
+            if not document and previous and previous.document:
                 blocks = read_document(previous.document, edge.paper, store)
                 if blocks:
                     document = previous.document
@@ -276,7 +282,10 @@ def inspect(edge: Citation, scholarly: Scholarly, model: Model, previous: Eviden
             if not document:
                 document, blocks = try_links(edge.paper, known_links(edge.paper), scholarly, tried)
             if getattr(model.settings, "research_level", 0) and model.settings.llm_enabled:
-                from .research import investigate
+                if model.settings.mechanism("progress") or model.settings.mechanism("claims"):
+                    from .research_runtime import investigate
+                else:
+                    from .research import investigate
                 document, spans, reference, findings, reason = investigate(
                     edge, scholarly, model, document, blocks, tried, contribution)
                 classifier = "llm"
@@ -431,16 +440,16 @@ def priority(edge, archived=False, profile=None):
     return score, f"入口={has_pdf}，身份={identity_signal}，技术={technique}，名称={contribution_link}"
 
 
-def freeze(edges, initial, limit, prior):
+def freeze(edges, initial, limit, prior, *, matches=same_paper):
     plan = list(prior)
     papers = []
     for edge in edges:
-        if edge.evidence_id in plan and not any(same_paper(edge.paper,p) for p in papers):
+        if edge.evidence_id in plan and not any(matches(edge.paper,p) for p in papers):
             papers.append(edge.paper)
     for edge in sorted(edges, key=lambda e: (-initial[e.evidence_id]["score"],e.evidence_id)):
         if edge.evidence_id in plan:
             continue
-        if not any(same_paper(edge.paper,p) for p in papers):
+        if not any(matches(edge.paper,p) for p in papers):
             if len(papers)>=limit:
                 continue
             papers.append(edge.paper)
@@ -464,21 +473,61 @@ def inspect_worker(directory, run, edge, contribution):
         db.close()
 
 
+def inspect_research_worker(directory, run, edge, contribution, previous, parent_model, parent_web):
+    from .http import Web
+
+    db = Store(directory, run)
+    settings = parent_model.settings
+    web = Web(db, parent_web.budget, settings.scholarly_email, transport=parent_web.transport,
+              cache_only=parent_web.cache_only, shared=parent_web.shared, health_rpm=parent_web.health_rpm)
+    model = Model(settings, db, parent_model.budget, transport=parent_model.transport, shared=parent_model.shared)
+    try:
+        if model.blocked or model.calls >= model.budget:
+            return None
+        return inspect(edge, Scholarly(web, settings), model, previous, contribution)
+    finally:
+        web.client.close()
+        db.close()
+
+
 def analyze(store: Store, scholarly: Scholarly, model: Model, scope: Scope,
             *, source: Store | None = None, fixed=False) -> None:
     representatives, _, edges = load_discovery(store)
-    enrich_contributions(scholarly, representatives)
+    if (store.get("research_config") or {}).get("layer") != "C":
+        enrich_contributions(scholarly, representatives)
     index = {edge.evidence_id: edge for edge in edges}
     completed, _ = store.read_evidence()
+    managed = model.settings.harness_version not in {"legacy", "V0"}
+    if managed:
+        from .discovery import unresolved_scope
+        if unresolved_scope(store):
+            return
+    if managed:
+        completed = {key: value for key, value in completed.items() if not store.get("pending_research:" + key)}
+        if model.blocked:
+            store.event("budget_stop", {"reason": "model_blocked"})
+            return
     archived, archived_people = source.read_evidence() if source else ({}, [])
+    if managed:
+        archived_people = []
     old_people: dict[str, list] = {}
     for person in archived_people:
         old_people.setdefault(person.evidence_id, []).append(person)
     identity = Identities(scholarly, scope.author_followups)
     hints_path = Path(scope.research_sources or "configs/kaiyu_public_sources.json")
+    old_defaults = model.settings.harness_version in {"legacy", "V0"}
     hints = (json.loads(hints_path.read_text(encoding="utf-8"))
-             if (scope.research_sources or scope.scholar == "Kai Yu") and hints_path.is_file() else {})
-    profiles = ResearchProfiles(scholarly, source).scan(edges, identity, hints, model=model)
+             if (scope.research_sources or old_defaults and scope.scholar == "Kai Yu") and hints_path.is_file() else {})
+    profiles = ResearchProfiles(scholarly, None if managed else source).scan(edges, identity, hints, model=model)
+    if managed:
+        for key, evidence in completed.items():
+            if not store.get("pending_identity:" + key):
+                continue
+            try:
+                store.save_evidence(evidence, identity.verify(evidence))
+                store.put("pending_identity:" + key, False)
+            except (ValueError, RuntimeError, OSError) as error:
+                store.event("identity_interrupted", {"evidence_id": key, "reason": type(error).__name__})
     priorities = profiles["priorities"]
     initial = {}
     for edge in edges:
@@ -488,15 +537,28 @@ def analyze(store: Store, scholarly: Scholarly, model: Model, scope: Scope,
                                      "signals": reason, **signals}
     store.put("initial_candidate_priorities", initial)
     plan = store.get("analysis_plan") or []
+    matches = scholarly.matches_work if managed else same_paper
+    limit = len(edges) if scope.all_candidates else scope.fulltext_limit
     if not fixed and not store.get("frozen_order"):
-        plan = freeze(edges, initial, scope.fulltext_limit, plan)
+        plan = freeze(edges, initial, limit, plan, matches=matches)
         store.put("analysis_plan", plan)
         store.put("frozen_order", True)
         store.event("fixed_plan", {"relations":len(plan)})
+    elif managed and not fixed and len(plan) < limit:
+        additions = [key for key in freeze(edges, initial, limit, plan, matches=matches) if key not in plan]
+        if additions:
+            plan = plan + additions[:limit - len(plan)]
+            store.put("analysis_plan", plan)
+            store.event("plan_supplement", {"relations": len(additions)})
     workers = int(os.getenv("SCHOLAR_WORKERS","1")) if not source and not scholarly.web.cache_only and os.getenv("SCHOLAR_BATCH") else 1
-    if model.settings.research_level:
+    if managed:
+        workers = model.settings.research_workers
+        if scholarly.web.shared is None:
+            from .run_budget import RunBudget
+            scholarly.web.shared = RunBudget(scholarly.web.budget, scholarly.web.calls)
+    elif model.settings.research_level:
         workers = 1  # share one model and one request budget across investigations
-    if workers == 1 and scope.pilot_works and not source and not store.get("prefetched"):
+    if not managed and workers == 1 and scope.pilot_works and not source and not store.get("prefetched"):
         from .prefetch import prefetch
         prefetch(scholarly.web, [index[k].paper for k in plan if k in index])
         store.put("prefetched", True)
@@ -507,6 +569,22 @@ def analyze(store: Store, scholarly: Scholarly, model: Model, scope: Scope,
             attempted.append(index[key].paper)
 
     futures = {}
+    contribution_by_work = {r.paper.key: r.contribution for r in representatives}
+    if managed and workers > 1:
+        from concurrent.futures import ThreadPoolExecutor
+        with ThreadPoolExecutor(max_workers=workers) as executor:
+            for key in plan:
+                if key in remaining and not store.get("lead_finished:" + key):
+                    edge = remaining[key]
+                    futures[key] = executor.submit(inspect_research_worker, store.directory, store.run, edge,
+                        contribution_by_work.get(edge.target.key, ""), archived.get(key), model, scholarly.web)
+            persist_research(store, scholarly, model, identity, plan, remaining, completed, archived,
+                             contribution_by_work, futures)
+        return
+    if managed:
+        persist_research(store, scholarly, model, identity, plan, remaining, completed, archived,
+                         contribution_by_work, {})
+        return
     if workers>1:
         from concurrent.futures import ProcessPoolExecutor
         executor = ProcessPoolExecutor(workers)
@@ -561,3 +639,85 @@ def analyze(store: Store, scholarly: Scholarly, model: Model, scope: Scope,
     store.event("analysis_stop", {"reason": "frozen_comparison_complete" if fixed else
                                  "fulltext_limit" if remaining else "candidate_pool_exhausted",
                                  "unattempted_relations": len(remaining), "distinct_attempted": len(attempted)})
+
+
+def persist_research(store, scholarly, model, identity, plan, remaining, completed, archived, contributions, futures):
+    from .entities import independence
+    from .fulltext import clean
+
+    teams_by_work = {}
+    if model.settings.mechanism("entities"):
+        teams = (store.get("research_profiles") or {}).get("teams", [])
+        for row in teams:
+            if row.get("status") == Status.VERIFIED and row.get("snapshot") and row.get("team_id"):
+                for title in row.get("outputs", []):
+                    teams_by_work.setdefault(title, set()).add(row["team_id"])
+    for key in plan:
+        if key not in remaining or store.get("lead_finished:" + key):
+            continue
+        edge = remaining[key]
+        try:
+            if key in futures:
+                evidence = futures[key].result()
+            else:
+                if model.blocked or model.calls >= model.budget:
+                    store.event("budget_stop", {"evidence_id": key, "reason": "model_blocked_or_exhausted"})
+                    break
+                previous = archived.get(key) or next((item for item in completed.values()
+                                if item.document and scholarly.matches_work(item.citing, edge.paper)), None)
+                if scholarly.web.calls >= scholarly.web.budget and not (previous or scholarly.web.cache_only):
+                    store.event("budget_stop", {"evidence_id": key, "reason": "http_budget_exhausted"})
+                    break
+                evidence = inspect(edge, scholarly, model, previous, contributions.get(edge.target.key, ""))
+        except (ValueError, RuntimeError, OSError) as error:
+            store.event("research_interrupted", {"evidence_id": key, "reason": type(error).__name__})
+            continue
+        if evidence is None:
+            continue
+        trace = store.get("research:" + key) or {}
+        stop = trace.get("stop")
+        pending = stop == "TOOL_FAILURE" or (stop == "LIMIT_REACHED" and model.calls >= model.budget)
+        lead = edge.active_lead
+        confirmed = bool(evidence.document and evidence.reference and (evidence.excerpts or
+                         evidence.reference.method.split(":")[-1] in {"doi", "arxiv_id", "title_author"}))
+        if lead:
+            store.put("lead_finished:" + key, not pending)
+            store.event("active_lead_outcome", {"evidence_id": key, "target": edge.target.key, "paper": edge.paper.key,
+                                               "confirmed": confirmed, "stop": stop, "stage": evidence.stage})
+            if not confirmed:
+                continue
+        if model.settings.mechanism("entities"):
+            blocks = read_document(evidence.document, evidence.citing, store) if evidence.document else []
+            first_page = clean(" ".join(b.text for b in blocks if b.page == 1 and not b.reference))[:2600]
+            relation = independence(edge, store.get("scholar") or {}, first_page,
+                                    teams_by_work.get(edge.target.title, ()), teams_by_work.get(edge.paper.title, ()))
+            store.put("independence:" + key, relation)
+            overlap = {"TARGET_SELF_CITATION": "标识符确认目标学者自引", "COAUTHOR": "标识符确认作者重合",
+                       "POSSIBLE_OVERLAP": "存在同名作者，待核验",
+                       "TEAM_CONTINUATION": "官方来源确认同团队研究"}.get(relation["status"], evidence.author_overlap)
+            if relation.get("limitation", "").startswith("Shared"):
+                overlap = "存在机构重合线索，待核验"
+            evidence = evidence.model_copy(update={"author_overlap": overlap})
+            if trace:
+                trace.update(independence=relation["status"], independence_basis=relation)
+                for claim in trace["claims"]:
+                    claim["research_independence"] = relation["status"]
+                store.put("research:" + key, trace)
+                store.event("research_independence", {"evidence_id": key, **relation})
+        store.put("pending_research:" + key, pending)
+        if evidence.document or not pending:
+            # The evidence write must survive a later author lookup failure.
+            existing = store.read_identities(key)
+            store.save_evidence(evidence, existing)
+            store.put("pending_identity:" + key, bool(evidence.citing.authors))
+            if not model.blocked:
+                try:
+                    store.save_evidence(evidence, identity.verify(evidence))
+                    store.put("pending_identity:" + key, False)
+                except (ValueError, RuntimeError, OSError) as error:
+                    store.event("identity_interrupted", {"evidence_id": key, "reason": type(error).__name__})
+            completed[key] = evidence
+        store.event("analysis", {"evidence_id": key, "status": evidence.status, "labels": evidence.labels,
+                                 "stage": evidence.stage, "citing": edge.paper.title, "pending": pending})
+    store.event("analysis_stop", {"reason": "model_blocked" if model.blocked else "pass_finished",
+                                 "unattempted_relations": len(set(remaining) - set(completed))})

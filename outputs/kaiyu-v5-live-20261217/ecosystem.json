@@ -1,0 +1,99 @@
+[
+  {
+    "target": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+    "selected": true,
+    "platform": "GitHub",
+    "name": "SWivid/F5-TTS",
+    "url": "https://github.com/SWivid/F5-TTS",
+    "at": "2026-12-17T08:43:51+00:00",
+    "basis": "2410.06885",
+    "stars": 15771,
+    "forks": 2315,
+    "updated": "2026-12-08T07:35:00Z",
+    "source": "https://api.github.com/repos/SWivid/F5-TTS/readme"
+  },
+  {
+    "target": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+    "selected": true,
+    "platform": "models",
+    "name": "SWivid/F5-TTS",
+    "at": "2026-12-17T12:33:35+00:00",
+    "url": "https://huggingface.co/SWivid/F5-TTS",
+    "basis": "2410.06885",
+    "downloads": 1050182,
+    "likes": 1232,
+    "source": "https://huggingface.co/api/models/SWivid/F5-TTS"
+  },
+  {
+    "target": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+    "selected": true,
+    "platform": "models",
+    "name": "lucasnewman/f5-tts-mlx",
+    "at": "2026-12-17T12:33:35+00:00",
+    "url": "https://huggingface.co/lucasnewman/f5-tts-mlx",
+    "basis": "2410.06885",
+    "downloads": 0,
+    "likes": 56,
+    "source": "https://huggingface.co/api/models/lucasnewman/f5-tts-mlx"
+  },
+  {
+    "target": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+    "selected": true,
+    "platform": "models",
+    "name": "mp3pintyo/F5-TTS-Hun",
+    "at": "2026-12-17T12:33:35+00:00",
+    "url": "https://huggingface.co/mp3pintyo/F5-TTS-Hun",
+    "basis": "2410.06885",
+    "downloads": 0,
+    "likes": 2,
+    "source": "https://huggingface.co/api/models/mp3pintyo/F5-TTS-Hun"
+  },
+  {
+    "target": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+    "selected": true,
+    "platform": "models",
+    "name": "jellybox/f5tts",
+    "at": "2026-12-17T12:33:35+00:00",
+    "url": "https://huggingface.co/jellybox/f5tts",
+    "basis": "2410.06885",
+    "downloads": 0,
+    "likes": 1,
+    "source": "https://huggingface.co/api/models/jellybox/f5tts"
+  },
+  {
+    "target": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+    "selected": true,
+    "platform": "models",
+    "name": "PetrosStav/F5-TTS-Greek",
+    "at": "2026-12-17T12:33:35+00:00",
+    "url": "https://huggingface.co/PetrosStav/F5-TTS-Greek",
+    "basis": "2410.06885",
+    "downloads": 0,
+    "likes": 11,
+    "source": "https://huggingface.co/api/models/PetrosStav/F5-TTS-Greek"
+  },
+  {
+    "target": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+    "selected": true,
+    "platform": "models",
+    "name": "marduk-ra/F5-TTS-German",
+    "at": "2026-12-17T12:33:35+00:00",
+    "url": "https://huggingface.co/marduk-ra/F5-TTS-German",
+    "basis": "2410.06885",
+    "downloads": 658,
+    "likes": 28,
+    "source": "https://huggingface.co/api/models/marduk-ra/F5-TTS-German"
+  },
+  {
+    "target": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+    "selected": true,
+    "platform": "models",
+    "name": "marduk-ra/F5-TTS-Turkish",
+    "at": "2026-12-17T12:33:35+00:00",
+    "url": "https://huggingface.co/marduk-ra/F5-TTS-Turkish",
+    "basis": "2410.06885",
+    "downloads": 0,
+    "likes": 28,
+    "source": "https://huggingface.co/api/models/marduk-ra/F5-TTS-Turkish"
+  }
+]

@@ -1,0 +1,1268 @@
+[
+  {
+    "person_id": "P-25465ce609b8",
+    "name": "Steve Young",
+    "identifiers": {},
+    "affiliations": [],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-23d6dc05bf10",
+        "author_position": 1,
+        "title": "Cognitive User Interfaces"
+      }
+    ]
+  },
+  {
+    "person_id": "P-43638da1a670",
+    "name": "Rui Yan",
+    "identifiers": {},
+    "affiliations": [
+      "Gaoling School of Artificial Intelligence, Renmin University of China ,"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-9d10e4352eab",
+        "author_position": 1,
+        "title": "Deep Learning for Dialogue Systems: Chit-Chat and Beyond"
+      }
+    ]
+  },
+  {
+    "person_id": "P-f1d8f4c90dcb",
+    "name": "Juntao Li",
+    "identifiers": {},
+    "affiliations": [
+      "School of Computer Science and Technology, Soochow University ,"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-9d10e4352eab",
+        "author_position": 2,
+        "title": "Deep Learning for Dialogue Systems: Chit-Chat and Beyond"
+      }
+    ]
+  },
+  {
+    "person_id": "P-ad8f4d29cf04",
+    "name": "Zhou Yu",
+    "identifiers": {},
+    "affiliations": [
+      "Computer Science Department, Columbia University ,"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-9d10e4352eab",
+        "author_position": 3,
+        "title": "Deep Learning for Dialogue Systems: Chit-Chat and Beyond"
+      }
+    ]
+  },
+  {
+    "person_id": "P-8067a07327df",
+    "name": "Jason D. Williams",
+    "identifiers": {},
+    "affiliations": [],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-67fecc397883",
+        "author_position": 1,
+        "title": "Incremental partition recombination for efficient tracking of multiple dialog states"
+      }
+    ]
+  },
+  {
+    "person_id": "P-cc270965a2e2",
+    "name": "Michael Heck",
+    "identifiers": {},
+    "affiliations": [],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-e13eea1d12dc",
+        "author_position": 1,
+        "title": "ChatGPT for Zero-shot Dialogue State Tracking: A Solution or an Opportunity?"
+      }
+    ]
+  },
+  {
+    "person_id": "P-43a82e69c6df",
+    "name": "Nurul Lubis",
+    "identifiers": {},
+    "affiliations": [],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-e13eea1d12dc",
+        "author_position": 2,
+        "title": "ChatGPT for Zero-shot Dialogue State Tracking: A Solution or an Opportunity?"
+      }
+    ]
+  },
+  {
+    "person_id": "P-89ef955b7f22",
+    "name": "Benjamin Ruppik",
+    "identifiers": {},
+    "affiliations": [],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-e13eea1d12dc",
+        "author_position": 3,
+        "title": "ChatGPT for Zero-shot Dialogue State Tracking: A Solution or an Opportunity?"
+      }
+    ]
+  },
+  {
+    "person_id": "P-bf063f3fe461",
+    "name": "Renato Vukovic",
+    "identifiers": {},
+    "affiliations": [],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-e13eea1d12dc",
+        "author_position": 4,
+        "title": "ChatGPT for Zero-shot Dialogue State Tracking: A Solution or an Opportunity?"
+      }
+    ]
+  },
+  {
+    "person_id": "P-976a6e091206",
+    "name": "Shutong Feng",
+    "identifiers": {},
+    "affiliations": [],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-e13eea1d12dc",
+        "author_position": 5,
+        "title": "ChatGPT for Zero-shot Dialogue State Tracking: A Solution or an Opportunity?"
+      }
+    ]
+  },
+  {
+    "person_id": "P-a3ae084b200e",
+    "name": "Christian Geishauser",
+    "identifiers": {},
+    "affiliations": [],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-e13eea1d12dc",
+        "author_position": 6,
+        "title": "ChatGPT for Zero-shot Dialogue State Tracking: A Solution or an Opportunity?"
+      }
+    ]
+  },
+  {
+    "person_id": "P-453cb4b8cdcc",
+    "name": "Hsien-chin Lin",
+    "identifiers": {},
+    "affiliations": [],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-e13eea1d12dc",
+        "author_position": 7,
+        "title": "ChatGPT for Zero-shot Dialogue State Tracking: A Solution or an Opportunity?"
+      }
+    ]
+  },
+  {
+    "person_id": "P-188145fd1056",
+    "name": "Carel van Niekerk",
+    "identifiers": {},
+    "affiliations": [],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-e13eea1d12dc",
+        "author_position": 8,
+        "title": "ChatGPT for Zero-shot Dialogue State Tracking: A Solution or an Opportunity?"
+      }
+    ]
+  },
+  {
+    "person_id": "P-34e268f5b19f",
+    "name": "Milica Gasic",
+    "identifiers": {},
+    "affiliations": [],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-e13eea1d12dc",
+        "author_position": 9,
+        "title": "ChatGPT for Zero-shot Dialogue State Tracking: A Solution or an Opportunity?"
+      }
+    ]
+  },
+  {
+    "person_id": "P-3a2444edf3db",
+    "name": "Trung H. Bui",
+    "identifiers": {},
+    "affiliations": [],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-961914b69c02",
+        "author_position": 1,
+        "title": "Affective Dialogue Management Using Factored POMDPs"
+      }
+    ]
+  },
+  {
+    "person_id": "P-40dde54cbdfc",
+    "name": "Job Zwiers",
+    "identifiers": {},
+    "affiliations": [],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-961914b69c02",
+        "author_position": 2,
+        "title": "Affective Dialogue Management Using Factored POMDPs"
+      }
+    ]
+  },
+  {
+    "person_id": "P-324fd04fec80",
+    "name": "Mannes Poel",
+    "identifiers": {},
+    "affiliations": [],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-961914b69c02",
+        "author_position": 3,
+        "title": "Affective Dialogue Management Using Factored POMDPs"
+      }
+    ]
+  },
+  {
+    "person_id": "P-1ec9ab791751",
+    "name": "Anton Nijholt",
+    "identifiers": {},
+    "affiliations": [],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-961914b69c02",
+        "author_position": 4,
+        "title": "Affective Dialogue Management Using Factored POMDPs"
+      }
+    ]
+  },
+  {
+    "person_id": "P-dc2f9e8f1540",
+    "name": "Sourab Mangrulkar",
+    "identifiers": {},
+    "affiliations": [],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-6119ab36b4b2",
+        "author_position": 1,
+        "title": "A Context-aware Convolutional Natural Language Generation model for Dialogue Systems"
+      }
+    ]
+  },
+  {
+    "person_id": "P-01c522a2cd0f",
+    "name": "Suhani Shrivastava",
+    "identifiers": {},
+    "affiliations": [],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-6119ab36b4b2",
+        "author_position": 2,
+        "title": "A Context-aware Convolutional Natural Language Generation model for Dialogue Systems"
+      }
+    ]
+  },
+  {
+    "person_id": "P-1d15144484d8",
+    "name": "Veena Thenkanidiyoor",
+    "identifiers": {},
+    "affiliations": [],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-6119ab36b4b2",
+        "author_position": 3,
+        "title": "A Context-aware Convolutional Natural Language Generation model for Dialogue Systems"
+      }
+    ]
+  },
+  {
+    "person_id": "P-e776afdf11ea",
+    "name": "Dileep Aroor Dinesh",
+    "identifiers": {},
+    "affiliations": [],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-6119ab36b4b2",
+        "author_position": 4,
+        "title": "A Context-aware Convolutional Natural Language Generation model for Dialogue Systems"
+      }
+    ]
+  },
+  {
+    "person_id": "P-2c4ad0d2314f",
+    "name": "Jan Švec",
+    "identifiers": {},
+    "affiliations": [],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-408da6c7b5b8",
+        "author_position": 1,
+        "title": "Prototype of Czech Spoken Dialog System with Mixed Initiative for Railway Information Service"
+      }
+    ]
+  },
+  {
+    "person_id": "P-efa4f0b96672",
+    "name": "Luboš Šmídl",
+    "identifiers": {},
+    "affiliations": [],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-408da6c7b5b8",
+        "author_position": 2,
+        "title": "Prototype of Czech Spoken Dialog System with Mixed Initiative for Railway Information Service"
+      }
+    ]
+  },
+  {
+    "person_id": "P-ee01dafe1a71",
+    "name": "Krisztian Balog",
+    "identifiers": {
+      "orcid": "https://orcid.org/0000-0003-2762-721X"
+    },
+    "affiliations": [
+      "University of Stavanger, Stavanger, Norway"
+    ],
+    "public_profiles": [
+      "https://orcid.org/0000-0003-2762-721X"
+    ],
+    "papers": [
+      {
+        "evidence_id": "E-38603db33e61",
+        "author_position": 1,
+        "title": "Tutorial on User Simulation for Evaluating Information Access Systems"
+      }
+    ]
+  },
+  {
+    "person_id": "P-8f41ba72a9a5",
+    "name": "ChengXiang Zhai",
+    "identifiers": {
+      "orcid": "https://orcid.org/0000-0002-6434-3702"
+    },
+    "affiliations": [
+      "University of Illinois at Urbana-Champaign, Urbana, IL, USA"
+    ],
+    "public_profiles": [
+      "https://orcid.org/0000-0002-6434-3702"
+    ],
+    "papers": [
+      {
+        "evidence_id": "E-38603db33e61",
+        "author_position": 2,
+        "title": "Tutorial on User Simulation for Evaluating Information Access Systems"
+      }
+    ]
+  },
+  {
+    "person_id": "P-a47a67e6fe48",
+    "name": "Hui Wang",
+    "identifiers": {
+      "orcid": "https://orcid.org/0009-0003-8057-4644"
+    },
+    "affiliations": [
+      "College of Computer Science, Nankai University, Tianjin, China"
+    ],
+    "public_profiles": [
+      "https://orcid.org/0009-0003-8057-4644"
+    ],
+    "papers": [
+      {
+        "evidence_id": "E-d66313afdb65",
+        "author_position": 1,
+        "title": "StreamMel: Real-Time Zero-Shot Text-to-Speech Via Interleaved Continuous Autoregressive Modeling"
+      }
+    ]
+  },
+  {
+    "person_id": "P-b75f08a74906",
+    "name": "Yifan Yang",
+    "identifiers": {
+      "orcid": "https://orcid.org/0009-0003-0588-1812"
+    },
+    "affiliations": [
+      "Microsoft Corporation, Redmond, WA, USA"
+    ],
+    "public_profiles": [
+      "https://orcid.org/0009-0003-0588-1812"
+    ],
+    "papers": [
+      {
+        "evidence_id": "E-d66313afdb65",
+        "author_position": 2,
+        "title": "StreamMel: Real-Time Zero-Shot Text-to-Speech Via Interleaved Continuous Autoregressive Modeling"
+      }
+    ]
+  },
+  {
+    "person_id": "P-791277ae8630",
+    "name": "Shujie Liu",
+    "identifiers": {
+      "orcid": "https://orcid.org/0009-0008-2599-6752"
+    },
+    "affiliations": [
+      "Microsoft Corporation, Redmond, WA, USA"
+    ],
+    "public_profiles": [
+      "https://orcid.org/0009-0008-2599-6752"
+    ],
+    "papers": [
+      {
+        "evidence_id": "E-d66313afdb65",
+        "author_position": 3,
+        "title": "StreamMel: Real-Time Zero-Shot Text-to-Speech Via Interleaved Continuous Autoregressive Modeling"
+      }
+    ]
+  },
+  {
+    "person_id": "P-8b3484b26b39",
+    "name": "Jinyu Li",
+    "identifiers": {
+      "orcid": "https://orcid.org/0000-0002-1089-9748"
+    },
+    "affiliations": [
+      "Microsoft Corporation, Redmond, WA, USA"
+    ],
+    "public_profiles": [
+      "https://orcid.org/0000-0002-1089-9748"
+    ],
+    "papers": [
+      {
+        "evidence_id": "E-d66313afdb65",
+        "author_position": 4,
+        "title": "StreamMel: Real-Time Zero-Shot Text-to-Speech Via Interleaved Continuous Autoregressive Modeling"
+      }
+    ]
+  },
+  {
+    "person_id": "P-7eb9aeb8766a",
+    "name": "Lingwei Meng",
+    "identifiers": {},
+    "affiliations": [
+      "Microsoft Corporation, Redmond, WA, USA"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-d66313afdb65",
+        "author_position": 5,
+        "title": "StreamMel: Real-Time Zero-Shot Text-to-Speech Via Interleaved Continuous Autoregressive Modeling"
+      }
+    ]
+  },
+  {
+    "person_id": "P-d8d5b9a93f9a",
+    "name": "Yanqing Liu",
+    "identifiers": {
+      "orcid": "https://orcid.org/0000-0002-0476-8020"
+    },
+    "affiliations": [
+      "Microsoft Corporation, Redmond, WA, USA"
+    ],
+    "public_profiles": [
+      "https://orcid.org/0000-0002-0476-8020"
+    ],
+    "papers": [
+      {
+        "evidence_id": "E-d66313afdb65",
+        "author_position": 6,
+        "title": "StreamMel: Real-Time Zero-Shot Text-to-Speech Via Interleaved Continuous Autoregressive Modeling"
+      }
+    ]
+  },
+  {
+    "person_id": "P-b0bc61015012",
+    "name": "Jiaming Zhou",
+    "identifiers": {
+      "orcid": "https://orcid.org/0009-0002-4819-4572"
+    },
+    "affiliations": [
+      "College of Computer Science, Nankai University, Tianjin, China"
+    ],
+    "public_profiles": [
+      "https://orcid.org/0009-0002-4819-4572"
+    ],
+    "papers": [
+      {
+        "evidence_id": "E-d66313afdb65",
+        "author_position": 7,
+        "title": "StreamMel: Real-Time Zero-Shot Text-to-Speech Via Interleaved Continuous Autoregressive Modeling"
+      }
+    ]
+  },
+  {
+    "person_id": "P-a67db3f5b019",
+    "name": "Haoqin Sun",
+    "identifiers": {},
+    "affiliations": [
+      "College of Computer Science, Nankai University, Tianjin, China"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-d66313afdb65",
+        "author_position": 8,
+        "title": "StreamMel: Real-Time Zero-Shot Text-to-Speech Via Interleaved Continuous Autoregressive Modeling"
+      }
+    ]
+  },
+  {
+    "person_id": "P-2b035eae7b44",
+    "name": "Yan Lu",
+    "identifiers": {
+      "orcid": "https://orcid.org/0000-0001-5383-6424"
+    },
+    "affiliations": [
+      "Microsoft Corporation, Redmond, WA, USA"
+    ],
+    "public_profiles": [
+      "https://orcid.org/0000-0001-5383-6424"
+    ],
+    "papers": [
+      {
+        "evidence_id": "E-d66313afdb65",
+        "author_position": 9,
+        "title": "StreamMel: Real-Time Zero-Shot Text-to-Speech Via Interleaved Continuous Autoregressive Modeling"
+      }
+    ]
+  },
+  {
+    "person_id": "P-c774c6f9671f",
+    "name": "Yong Qin",
+    "identifiers": {
+      "orcid": "https://orcid.org/0009-0000-2748-3020"
+    },
+    "affiliations": [
+      "College of Computer Science, Nankai University, Tianjin, China"
+    ],
+    "public_profiles": [
+      "https://orcid.org/0009-0000-2748-3020"
+    ],
+    "papers": [
+      {
+        "evidence_id": "E-d66313afdb65",
+        "author_position": 10,
+        "title": "StreamMel: Real-Time Zero-Shot Text-to-Speech Via Interleaved Continuous Autoregressive Modeling"
+      }
+    ]
+  },
+  {
+    "person_id": "P-a7a5e01a913d",
+    "name": "Vojtěch Staněk",
+    "identifiers": {},
+    "affiliations": [
+      "Brno University of Technology,Faculty of Information Technology,Brno,Czech Republic"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-79c69e5c322c",
+        "author_position": 1,
+        "title": "SCDF: A Speaker Characteristics DeepFake Speech Dataset for Bias Analysis"
+      }
+    ]
+  },
+  {
+    "person_id": "P-01b0dff0ebba",
+    "name": "Karel Srna",
+    "identifiers": {},
+    "affiliations": [
+      "Brno University of Technology,Faculty of Information Technology,Brno,Czech Republic"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-79c69e5c322c",
+        "author_position": 2,
+        "title": "SCDF: A Speaker Characteristics DeepFake Speech Dataset for Bias Analysis"
+      }
+    ]
+  },
+  {
+    "person_id": "P-eaa5eebd18e9",
+    "name": "Anton Firc",
+    "identifiers": {},
+    "affiliations": [
+      "Brno University of Technology,Faculty of Information Technology,Brno,Czech Republic"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-79c69e5c322c",
+        "author_position": 3,
+        "title": "SCDF: A Speaker Characteristics DeepFake Speech Dataset for Bias Analysis"
+      }
+    ]
+  },
+  {
+    "person_id": "P-b77e1240d399",
+    "name": "Kamil Malinka",
+    "identifiers": {},
+    "affiliations": [
+      "Brno University of Technology,Faculty of Information Technology,Brno,Czech Republic"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-79c69e5c322c",
+        "author_position": 4,
+        "title": "SCDF: A Speaker Characteristics DeepFake Speech Dataset for Bias Analysis"
+      }
+    ]
+  },
+  {
+    "person_id": "P-274d393dcc53",
+    "name": "Cheng-Yeh Yang",
+    "identifiers": {},
+    "affiliations": [
+      "National Taiwan Normal University,* Dept. of Computer Science and Information Engineering,Taiwan"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-5c789bf2c5c7",
+        "author_position": 1,
+        "title": "DRASP: A Dual-Resolution Attentive Statistics Pooling Framework for Automatic MOS Prediction"
+      }
+    ]
+  },
+  {
+    "person_id": "P-c4e41e4854a0",
+    "name": "Kuan-Tang Huang",
+    "identifiers": {},
+    "affiliations": [
+      "National Taiwan Normal University,* Dept. of Computer Science and Information Engineering,Taiwan"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-5c789bf2c5c7",
+        "author_position": 2,
+        "title": "DRASP: A Dual-Resolution Attentive Statistics Pooling Framework for Automatic MOS Prediction"
+      }
+    ]
+  },
+  {
+    "person_id": "P-f8151ac9ea46",
+    "name": "Chien-Chun Wang",
+    "identifiers": {},
+    "affiliations": [
+      "National Taiwan Normal University,* Dept. of Computer Science and Information Engineering,Taiwan"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-5c789bf2c5c7",
+        "author_position": 3,
+        "title": "DRASP: A Dual-Resolution Attentive Statistics Pooling Framework for Automatic MOS Prediction"
+      }
+    ]
+  },
+  {
+    "person_id": "P-cbf01cc9b55b",
+    "name": "Hung-Shin Lee",
+    "identifiers": {},
+    "affiliations": [
+      "United Link Co., Ltd.,Taiwan"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-5c789bf2c5c7",
+        "author_position": 4,
+        "title": "DRASP: A Dual-Resolution Attentive Statistics Pooling Framework for Automatic MOS Prediction"
+      }
+    ]
+  },
+  {
+    "person_id": "P-b913ff9dce50",
+    "name": "Hsin-Min Wang",
+    "identifiers": {},
+    "affiliations": [
+      "Institute of Information Science, Academia Sinica,Taiwan"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-5c789bf2c5c7",
+        "author_position": 5,
+        "title": "DRASP: A Dual-Resolution Attentive Statistics Pooling Framework for Automatic MOS Prediction"
+      }
+    ]
+  },
+  {
+    "person_id": "P-512cc63b3370",
+    "name": "Berlin Chen",
+    "identifiers": {},
+    "affiliations": [
+      "National Taiwan Normal University,* Dept. of Computer Science and Information Engineering,Taiwan"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-5c789bf2c5c7",
+        "author_position": 6,
+        "title": "DRASP: A Dual-Resolution Attentive Statistics Pooling Framework for Automatic MOS Prediction"
+      }
+    ]
+  },
+  {
+    "person_id": "P-4f9273fe0a95",
+    "name": "Alexandre Costa Ferro Filho",
+    "identifiers": {},
+    "affiliations": [
+      "Federal University of Goi&#x00E1;s,AKCIT,Goi&#x00E2;nia,Goiás,Brazil"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-dfb9062ce267",
+        "author_position": 1,
+        "title": "Assessing the Naturalness of Text-to-Speech Models for Brazilian Portuguese NPC Dialogue"
+      }
+    ]
+  },
+  {
+    "person_id": "P-689e6f055c6d",
+    "name": "Rafael Teixeira Sousa",
+    "identifiers": {},
+    "affiliations": [
+      "Federal University of Mato Grosso,AKCIT,Barrra do Gar&#x00E7;as,Mato Grosso,Brazil"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-dfb9062ce267",
+        "author_position": 2,
+        "title": "Assessing the Naturalness of Text-to-Speech Models for Brazilian Portuguese NPC Dialogue"
+      }
+    ]
+  },
+  {
+    "person_id": "P-f87e564146e1",
+    "name": "Augusto Seben da Rosa",
+    "identifiers": {},
+    "affiliations": [
+      "S&#x00E3;o Paulo State University,AKCIT,Cascavel,Paraná,Brazil"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-dfb9062ce267",
+        "author_position": 3,
+        "title": "Assessing the Naturalness of Text-to-Speech Models for Brazilian Portuguese NPC Dialogue"
+      }
+    ]
+  },
+  {
+    "person_id": "P-91884f513875",
+    "name": "Leticia Lima Mendes",
+    "identifiers": {},
+    "affiliations": [
+      "Federal University of Goi&#x00E1;s,AKCIT,Goi&#x00E2;nia,Goiás,Brazil"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-dfb9062ce267",
+        "author_position": 4,
+        "title": "Assessing the Naturalness of Text-to-Speech Models for Brazilian Portuguese NPC Dialogue"
+      }
+    ]
+  },
+  {
+    "person_id": "P-f82a9a07f2e9",
+    "name": "Paula Leandra Loeblein Pinto",
+    "identifiers": {},
+    "affiliations": [
+      "Federal University of Goi&#x00E1;s,AKCIT,Goi&#x00E2;nia,Goiás,Brazil"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-dfb9062ce267",
+        "author_position": 5,
+        "title": "Assessing the Naturalness of Text-to-Speech Models for Brazilian Portuguese NPC Dialogue"
+      }
+    ]
+  },
+  {
+    "person_id": "P-cb2f86268437",
+    "name": "Arlindo Rodrigues Galvão Filho",
+    "identifiers": {},
+    "affiliations": [
+      "Federal University of Goi&#x00E1;s,AKCIT,Goi&#x00E2;nia,Goiás,Brazil"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-dfb9062ce267",
+        "author_position": 6,
+        "title": "Assessing the Naturalness of Text-to-Speech Models for Brazilian Portuguese NPC Dialogue"
+      }
+    ]
+  },
+  {
+    "person_id": "P-30b197c98493",
+    "name": "Hanke Xie",
+    "identifiers": {},
+    "affiliations": [
+      "ASLP, Northwestern Polytechnical University,Xi&#x0027;an,China"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-01e63f7a212f",
+        "author_position": 1,
+        "title": "Dialospeech: Dual-Speaker Dialogue Generation with LLM and Flow Matching"
+      }
+    ]
+  },
+  {
+    "person_id": "P-0e838b7d752f",
+    "name": "Dake Guo",
+    "identifiers": {},
+    "affiliations": [
+      "ASLP, Northwestern Polytechnical University,Xi&#x0027;an,China"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-01e63f7a212f",
+        "author_position": 2,
+        "title": "Dialospeech: Dual-Speaker Dialogue Generation with LLM and Flow Matching"
+      }
+    ]
+  },
+  {
+    "person_id": "P-3485c973384e",
+    "name": "Chengyou Wang",
+    "identifiers": {},
+    "affiliations": [
+      "ASLP, Northwestern Polytechnical University,Xi&#x0027;an,China"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-01e63f7a212f",
+        "author_position": 3,
+        "title": "Dialospeech: Dual-Speaker Dialogue Generation with LLM and Flow Matching"
+      }
+    ]
+  },
+  {
+    "person_id": "P-8016ffee9845",
+    "name": "Yue Li",
+    "identifiers": {},
+    "affiliations": [
+      "ASLP, Northwestern Polytechnical University,Xi&#x0027;an,China"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-01e63f7a212f",
+        "author_position": 4,
+        "title": "Dialospeech: Dual-Speaker Dialogue Generation with LLM and Flow Matching"
+      }
+    ]
+  },
+  {
+    "person_id": "P-2f8793c99d5f",
+    "name": "Wenjie Tian",
+    "identifiers": {},
+    "affiliations": [
+      "ASLP, Northwestern Polytechnical University,Xi&#x0027;an,China"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-01e63f7a212f",
+        "author_position": 5,
+        "title": "Dialospeech: Dual-Speaker Dialogue Generation with LLM and Flow Matching"
+      }
+    ]
+  },
+  {
+    "person_id": "P-3f244d281cab",
+    "name": "Xinfa Zhu",
+    "identifiers": {},
+    "affiliations": [
+      "ASLP, Northwestern Polytechnical University,Xi&#x0027;an,China"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-01e63f7a212f",
+        "author_position": 6,
+        "title": "Dialospeech: Dual-Speaker Dialogue Generation with LLM and Flow Matching"
+      }
+    ]
+  },
+  {
+    "person_id": "P-bc331920c125",
+    "name": "Xinsheng Wang",
+    "identifiers": {},
+    "affiliations": [
+      "ASLP, Northwestern Polytechnical University,Xi&#x0027;an,China"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-01e63f7a212f",
+        "author_position": 7,
+        "title": "Dialospeech: Dual-Speaker Dialogue Generation with LLM and Flow Matching"
+      }
+    ]
+  },
+  {
+    "person_id": "P-18aca473ffe3",
+    "name": "Xiulin Li",
+    "identifiers": {},
+    "affiliations": [
+      "DataBaker (Qingdao) Technology"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-01e63f7a212f",
+        "author_position": 8,
+        "title": "Dialospeech: Dual-Speaker Dialogue Generation with LLM and Flow Matching"
+      }
+    ]
+  },
+  {
+    "person_id": "P-6c6ce66dd912",
+    "name": "Guanqiong Miao",
+    "identifiers": {},
+    "affiliations": [
+      "DataBaker (Qingdao) Technology"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-01e63f7a212f",
+        "author_position": 9,
+        "title": "Dialospeech: Dual-Speaker Dialogue Generation with LLM and Flow Matching"
+      }
+    ]
+  },
+  {
+    "person_id": "P-897e10e9e0d5",
+    "name": "Bo Liu",
+    "identifiers": {},
+    "affiliations": [
+      "DataBaker (Qingdao) Technology"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-01e63f7a212f",
+        "author_position": 10,
+        "title": "Dialospeech: Dual-Speaker Dialogue Generation with LLM and Flow Matching"
+      }
+    ]
+  },
+  {
+    "person_id": "P-a78b8287a8a7",
+    "name": "Lei Xie",
+    "identifiers": {},
+    "affiliations": [
+      "ASLP, Northwestern Polytechnical University,Xi&#x0027;an,China"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-01e63f7a212f",
+        "author_position": 11,
+        "title": "Dialospeech: Dual-Speaker Dialogue Generation with LLM and Flow Matching"
+      }
+    ]
+  },
+  {
+    "person_id": "P-ee508eab88f3",
+    "name": "Haoyu Wang",
+    "identifiers": {
+      "orcid": "https://orcid.org/0009-0009-2393-8679"
+    },
+    "affiliations": [
+      "Tianjin Key Laboratory of Cognitive Computing and Application, College of Intelligence and Computing, Tianjin University, Tianjin, China"
+    ],
+    "public_profiles": [
+      "https://orcid.org/0009-0009-2393-8679"
+    ],
+    "papers": [
+      {
+        "evidence_id": "E-f97bd4738d9c",
+        "author_position": 1,
+        "title": "Emotional Style Transfer With Intensity Control in Zero-Shot TTS"
+      }
+    ]
+  },
+  {
+    "person_id": "P-5075f5b2fdd8",
+    "name": "Chunyu Qiang",
+    "identifiers": {
+      "orcid": "https://orcid.org/0009-0007-2290-3074"
+    },
+    "affiliations": [
+      "School of New Media and Communication, Tianjin University, Tianjin, China"
+    ],
+    "public_profiles": [
+      "https://orcid.org/0009-0007-2290-3074"
+    ],
+    "papers": [
+      {
+        "evidence_id": "E-f97bd4738d9c",
+        "author_position": 2,
+        "title": "Emotional Style Transfer With Intensity Control in Zero-Shot TTS"
+      }
+    ]
+  },
+  {
+    "person_id": "P-301513a76461",
+    "name": "Tianrui Wang",
+    "identifiers": {},
+    "affiliations": [
+      "Tianjin Key Laboratory of Cognitive Computing and Application, College of Intelligence and Computing, Tianjin University, Tianjin, China"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-f97bd4738d9c",
+        "author_position": 3,
+        "title": "Emotional Style Transfer With Intensity Control in Zero-Shot TTS"
+      }
+    ]
+  },
+  {
+    "person_id": "P-c8dca1fc5d33",
+    "name": "Cheng Gong",
+    "identifiers": {
+      "orcid": "https://orcid.org/0009-0004-0272-3541"
+    },
+    "affiliations": [
+      "Institute of Artificial Intelligence (TeleAI), China Telecom, Beijing, China"
+    ],
+    "public_profiles": [
+      "https://orcid.org/0009-0004-0272-3541"
+    ],
+    "papers": [
+      {
+        "evidence_id": "E-f97bd4738d9c",
+        "author_position": 4,
+        "title": "Emotional Style Transfer With Intensity Control in Zero-Shot TTS"
+      }
+    ]
+  },
+  {
+    "person_id": "P-583a35251faf",
+    "name": "Longbiao Wang",
+    "identifiers": {
+      "orcid": "https://orcid.org/0000-0002-8094-6861"
+    },
+    "affiliations": [
+      "Tianjin Key Laboratory of Cognitive Computing and Application, College of Intelligence and Computing, Tianjin University, Tianjin, China"
+    ],
+    "public_profiles": [
+      "https://orcid.org/0000-0002-8094-6861"
+    ],
+    "papers": [
+      {
+        "evidence_id": "E-f97bd4738d9c",
+        "author_position": 5,
+        "title": "Emotional Style Transfer With Intensity Control in Zero-Shot TTS"
+      }
+    ]
+  },
+  {
+    "person_id": "P-b6b8726a356b",
+    "name": "Jiahui Chen",
+    "identifiers": {
+      "orcid": "https://orcid.org/0009-0001-6607-3611"
+    },
+    "affiliations": [
+      "Shenzhen University, School of Artificial Intelligence, Shenzhen, Guangdong, China"
+    ],
+    "public_profiles": [
+      "https://orcid.org/0009-0001-6607-3611"
+    ],
+    "papers": [
+      {
+        "evidence_id": "E-d0770edd4680",
+        "author_position": 1,
+        "title": "Adaptive Elderly Health Management via Joint Optimization of Voice Cloning and Domain-Specific Large Language Models"
+      }
+    ]
+  },
+  {
+    "person_id": "P-054cb31a62f1",
+    "name": "Xiaoling Feng",
+    "identifiers": {
+      "orcid": "https://orcid.org/0009-0006-9166-3759"
+    },
+    "affiliations": [
+      "Guangzhou Nanfang College, Guangzhou, Guangdong, China"
+    ],
+    "public_profiles": [
+      "https://orcid.org/0009-0006-9166-3759"
+    ],
+    "papers": [
+      {
+        "evidence_id": "E-d0770edd4680",
+        "author_position": 2,
+        "title": "Adaptive Elderly Health Management via Joint Optimization of Voice Cloning and Domain-Specific Large Language Models"
+      }
+    ]
+  },
+  {
+    "person_id": "P-9f727919be6f",
+    "name": "Xiaofei Wang",
+    "identifiers": {
+      "orcid": "https://orcid.org/0009-0009-6482-7609"
+    },
+    "affiliations": [
+      "Medical Health Intelligent (Shenzhen) Co., Ltd., Shenzhen, Guangdong, China"
+    ],
+    "public_profiles": [
+      "https://orcid.org/0009-0009-6482-7609"
+    ],
+    "papers": [
+      {
+        "evidence_id": "E-d0770edd4680",
+        "author_position": 3,
+        "title": "Adaptive Elderly Health Management via Joint Optimization of Voice Cloning and Domain-Specific Large Language Models"
+      }
+    ]
+  },
+  {
+    "person_id": "P-ec99bfae2f98",
+    "name": "Li Wang",
+    "identifiers": {
+      "orcid": "https://orcid.org/0000-0001-8707-3269"
+    },
+    "affiliations": [
+      "Shenzhen University, School of Artificial Intelligence, Shenzhen, Guangdong, China"
+    ],
+    "public_profiles": [
+      "https://orcid.org/0000-0001-8707-3269"
+    ],
+    "papers": [
+      {
+        "evidence_id": "E-d0770edd4680",
+        "author_position": 4,
+        "title": "Adaptive Elderly Health Management via Joint Optimization of Voice Cloning and Domain-Specific Large Language Models"
+      }
+    ]
+  },
+  {
+    "person_id": "P-6f50e81e285e",
+    "name": "Chen Xu",
+    "identifiers": {
+      "orcid": "https://orcid.org/0009-0000-4254-6253"
+    },
+    "affiliations": [
+      "Guangzhou Nanfang College, Guangzhou, Guangdong, China"
+    ],
+    "public_profiles": [
+      "https://orcid.org/0009-0000-4254-6253"
+    ],
+    "papers": [
+      {
+        "evidence_id": "E-d0770edd4680",
+        "author_position": 5,
+        "title": "Adaptive Elderly Health Management via Joint Optimization of Voice Cloning and Domain-Specific Large Language Models"
+      }
+    ]
+  },
+  {
+    "person_id": "P-87014309946c",
+    "name": "Linrong Pan",
+    "identifiers": {},
+    "affiliations": [
+      "South China University of Technology,School of Computer Science and Engineering,Guangzhou,China"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-cc0788a3636b",
+        "author_position": 1,
+        "title": "Teochew-Wild: The First In-the-wild Teochew Dataset with Orthographic Annotations"
+      }
+    ]
+  },
+  {
+    "person_id": "P-4af5427f6d41",
+    "name": "Chenglong Jiang",
+    "identifiers": {},
+    "affiliations": [
+      "South China University of Technology,School of Computer Science and Engineering,Guangzhou,China"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-cc0788a3636b",
+        "author_position": 2,
+        "title": "Teochew-Wild: The First In-the-wild Teochew Dataset with Orthographic Annotations"
+      }
+    ]
+  },
+  {
+    "person_id": "P-187adf1252a9",
+    "name": "Gaoze Hou",
+    "identifiers": {},
+    "affiliations": [
+      "Guangzhou No.6 Middle School,Guangzhou,China"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-cc0788a3636b",
+        "author_position": 3,
+        "title": "Teochew-Wild: The First In-the-wild Teochew Dataset with Orthographic Annotations"
+      }
+    ]
+  },
+  {
+    "person_id": "P-e510181af44c",
+    "name": "Ying Gao",
+    "identifiers": {},
+    "affiliations": [
+      "South China University of Technology,School of Computer Science and Engineering,Guangzhou,China"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-cc0788a3636b",
+        "author_position": 4,
+        "title": "Teochew-Wild: The First In-the-wild Teochew Dataset with Orthographic Annotations"
+      }
+    ]
+  }
+]

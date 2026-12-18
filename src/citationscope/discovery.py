@@ -5,6 +5,7 @@ import json
 import math
 import random
 import re
+import time
 
 from .llm import Model
 from .models import Citation, Decision, Paper, Representative, Scope, normalized, same_paper
@@ -81,7 +82,15 @@ def representative_shortlist(works: list[tuple[Paper, str]], scope: Scope) -> li
 
 
 def select_representatives(works: list[tuple[Paper, str]], scope: Scope, model: Model, scholarly=None) -> tuple[list[Representative], list[dict]]:
+    adaptive = model.settings.mechanism("progress")
     ranked = representative_shortlist(works, scope)
+    if adaptive:
+        for row in ranked:
+            components = {k: v for k, v in row["components"].items() if k != "public_access"}
+            row["score"] = round(sum(v["weight"] * v["value"] for v in components.values()) /
+                                 sum(v["weight"] for v in components.values()), 6)
+            row["observability"] = {"public_link": row["public_link_signal"]}
+        ranked.sort(key=lambda row: row["score"], reverse=True)
     exclusions = set(scope.representative_exclusions)
     eligible = [row for row in ranked if not exclusions.intersection(
         row["paper"].get(field, "") for field in ("doi", "arxiv_id", "openalex_id", "semantic_id")
@@ -127,6 +136,9 @@ def select_representatives(works: list[tuple[Paper, str]], scope: Scope, model: 
             raise ValueError("代表作人工调整须指定候选标识、理由及有效名额")
         selected = ([choices[key] for key in overrides] + [row for row in selected + eligible if row["key"] not in overrides])
         selected = list({row["key"]: row for row in selected}.values())[:scope.representatives]
+    if adaptive and selected and scholarly and model.settings.llm_enabled:
+        from .portfolio import review
+        selected = review(model, scope, scholarly, selected, eligible)
     output = []
     for row in selected:
         paper = Paper.model_validate(row["paper"])
@@ -159,6 +171,11 @@ def select_representatives(works: list[tuple[Paper, str]], scope: Scope, model: 
             row["selection_reason"] = "按配置排除已调查作品及其已知版本。"
         else:
             row["selection_reason"] = "本轮名额由优先级和方向覆盖更合适的候选占用。"
+        if adaptive:
+            row.setdefault("portfolio_status", "UNRESOLVED")
+            row.setdefault("evidence_gap", "尚未取得充分试查材料")
+            if row["selected"]:
+                row["portfolio_status"] = "SELECTED"
     return output, ranked
 
 
@@ -173,7 +190,7 @@ def author_overlap(first: Paper, second: Paper) -> str:
 
 
 def sample_citations(target: Paper, pool: list[tuple[Paper, list[str]]], scope: Scope, *, leads=None) -> list[Citation]:
-    budget = scope.candidates_per_work
+    budget = len(pool) if scope.all_candidates else scope.candidates_per_work
     remaining = list(pool)
     output = []
 
@@ -239,6 +256,38 @@ def discover(store: Store, scholarly: Scholarly, model: Model, scope: Scope) -> 
         state_key = f"candidate:{target.key}"
         from . import inquiry
         existing = store.get(state_key)
+        if model.settings.mechanism("retrieval"):
+            frozen = set(store.get("analysis_plan") or []) if store.get("frozen_order") else set()
+            protected = [row for row in (existing or {}).get("sample", [])
+                         if Citation.model_validate(row).evidence_id in frozen]
+            refresh = (existing and existing.get("openalex_retry")
+                       and (not scholarly.web.health or scholarly.web.health.snapshot("api.openalex.org")["available"])
+                       and scholarly.web.calls < scholarly.web.budget)
+            if not existing or refresh:
+                pool, counts = scholarly.citations(target, scope)
+                graph = sample_citations(target, pool, scope)
+                existing = {**(existing or {}), "source_counts": counts, "deduplicated_pool": len(pool),
+                            "pool": [{"paper": p.model_dump(mode="json"), "relations": r} for p, r in pool],
+                            "sample": [e.model_dump(mode="json") for e in graph],
+                            "citation_graph_candidates": [e.model_dump(mode="json") for e in graph],
+                            "openalex_retry": scholarly.citation_gap in {"http_429", "http_503", "source_cooldown"},
+                            "openalex_status": scholarly.citation_gap}
+            state = store.get("retrieval:" + target.key) or {}
+            ready = any(r.get("ready_at") is not None and r["ready_at"] <= time.time() for r in state.get("queries", []))
+            if inquiry.enabled(model) and (not frozen or ready or refresh):
+                from .active_search import expand
+                existing = expand(model, scholarly, scope, target, existing)
+            if protected:
+                selected_rows = {Citation.model_validate(row).evidence_id: row for row in protected}
+                for row in existing["sample"]:
+                    selected_rows.setdefault(Citation.model_validate(row).evidence_id, row)
+                rows = list(selected_rows.values())
+                existing["sample"] = rows if scope.all_candidates else rows[:max(len(protected), scope.candidates_per_work)]
+            store.put(state_key, existing)
+            if not existing["sample"]:
+                store.event("representative_coverage_gap", {"target": target.key, "openalex": existing.get("openalex_status"),
+                                                            "sources": existing["source_counts"]})
+            continue
         if existing:
             if inquiry.enabled(model) and "research_queries" not in existing:
                 store.put(state_key,inquiry.expand(model,scholarly,scope,target,existing))
@@ -262,6 +311,26 @@ def discover(store: Store, scholarly: Scholarly, model: Model, scope: Scope) -> 
                 evidence_ids=[edge.evidence_id for edge in sample],
             ))
         store.event("discovery", {"target": target.title, "pool": len(pool), "sample": len(sample), "sources": counts})
+
+    if model.settings.mechanism("retrieval") and not store.get("frozen_order"):
+        # Retry only ready requests here. Long cooldowns remain persisted for the next launch.
+        for raw in store.get("representatives") or []:
+            target = Paper.model_validate(raw["paper"])
+            key = f"candidate:{target.key}"
+            cohort = store.get(key)
+            state = store.get("retrieval:" + target.key) or {}
+            if cohort and any(r.get("ready_at") is not None and r["ready_at"] <= time.time()
+                              for r in state.get("queries", [])):
+                from .active_search import expand
+                store.put(key, expand(model, scholarly, scope, target, cohort))
+
+
+def unresolved_scope(store):
+    """Keep an unresolved discovery run open for recovery on the same run ID."""
+    if store.get("representatives"):
+        return False
+    store.event("discovery_inconclusive", {"reason": "No attributed representative works were obtained"})
+    return True
 
 
 def load_discovery(store: Store) -> tuple[list[Representative], dict[str, dict], list[Citation]]:

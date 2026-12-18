@@ -1,0 +1,14 @@
+[
+  {
+    "evidence_id": "E-04a6c98722e0",
+    "stage": "classified",
+    "reason": "The sentence 'current research primarily adheres to two paradigms: autoregressive ... and non-autoregressive (NAR) models [12, 13, 14]' includes F5-TTS among the NAR citations, but does not elaborate on its specific merits. The sentence 'NAR models offer advantages in both inference speed (via parallel decoding) and robustness (owing to bidirectional context) [12, 14, 15]' applies to NAR models generally, not uniquely to F5-TTS.",
+    "overlap": "",
+    "missing": "",
+    "unclassified": [
+      "S-79d1368a1542",
+      "S-476a361028a2",
+      "S-a53274b042eb"
+    ]
+  }
+]

@@ -9,6 +9,7 @@ from urllib.parse import urlsplit
 import httpx
 
 from .store import Store, timestamp
+from .source_health import SourceHealth, retry_seconds
 
 SECRET_PARAMS = {"api_key", "apikey", "key", "email", "mailto", "token", "access_token"}
 ORDER_INTERVAL = {"api.semanticscholar.org": 1.1, "export.arxiv.org": 3, "api.opencitations.net": .6}
@@ -31,28 +32,52 @@ class Download:
 
 
 class Web:
-    def __init__(self, store: Store, budget: int, email: str = "", transport=None, *, cache_only=False) -> None:
+    def __init__(self, store: Store, budget: int, email: str = "", transport=None, *, cache_only=False,
+                 health_rpm=None, shared=None) -> None:
         self.store, self.budget = store, budget
         self.client = httpx.Client(
             follow_redirects=True, timeout=httpx.Timeout(18, connect=5), transport=transport,
             headers={"User-Agent": "CitationScope/0.1" + (f" (mailto:{email})" if email else "")},
         )
-        self.calls = 0
+        self.shared = shared
+        self._calls = 0
         self.recent: dict[str, float] = {}
         self.cooldowns: dict[str, float] = {}
         self.last_error = ""
         self.cache_only = cache_only
         self.last_fetched_at = ""
         self.transfer_timeout = TRANSFER_TIMEOUT
+        self.transport = transport
+        self.health_rpm = health_rpm
+        self.health = SourceHealth(store, health_rpm) if health_rpm else None
+        self.last_retry_after = None
+
+    @property
+    def calls(self):
+        return self.shared.calls if self.shared else self._calls
+
+    @calls.setter
+    def calls(self, value):
+        self._calls = value
 
     @staticmethod
     def supported(url: str) -> bool:
         parsed = urlsplit(url)
         return parsed.scheme in {"https", "http"} and bool(parsed.hostname) and parsed.username is None
 
-    def get(self, url: str, source: str, *, params=None, headers=None, pdf=False) -> Download | None:
+    def get(self, url: str, source: str, *, params=None, headers=None, pdf=False, validate=None, redirects=True) -> Download | None:
+        if (self.health or self.shared) and self.supported(url):
+            canonical = public_url(self.client.build_request("GET", "https:" + url[5:] if url.startswith("http:") else url,
+                                                            params=params).url)
+            key = "http:" + hashlib.sha256((canonical + ("#pdf" if pdf else "")).encode()).hexdigest()
+            with self.store.lease(key, ttl=180):
+                return self._get(url, source, params=params, headers=headers, pdf=pdf, validate=validate, redirects=redirects)
+        return self._get(url, source, params=params, headers=headers, pdf=pdf, validate=validate, redirects=redirects)
+
+    def _get(self, url: str, source: str, *, params=None, headers=None, pdf=False, validate=None, redirects=True) -> Download | None:
         self.last_error = ""
         self.last_fetched_at = ""
+        self.last_retry_after = None
         if not self.supported(url):
             self.last_error = "unsupported_url"
             return None
@@ -61,11 +86,25 @@ class Web:
         request = self.client.build_request("GET", url, params=params, headers=headers)
         shown = public_url(request.url)
         key = hashlib.sha256((shown + ("#pdf" if pdf else "")).encode()).hexdigest()
-        cached = self.store.db.execute("SELECT * FROM cache WHERE key=?", (key,)).fetchone()
+        config = self.store.get("research_config") if self.cache_only else None
+        if config and config.get("layer") == "C":
+            cached = self.store.db.execute("SELECT * FROM fixed_cache WHERE run=? AND key=?", (self.store.run, key)).fetchone()
+        else:
+            cached = self.store.db.execute("SELECT * FROM cache WHERE key=?", (key,)).fetchone()
         if cached:
             path = self.store.directory / cached["body"]
             if path.is_file():
                 data = path.read_bytes()
+                try:
+                    if self.health and pdf and hashlib.sha256(data).hexdigest() != path.name:
+                        raise ValueError("corrupt_cache")
+                    if validate:
+                        validate(data)
+                except (ValueError, UnicodeError):
+                    data = None
+            else:
+                data = None
+            if data is not None and (redirects or cached["final_url"] == shown):
                 self.last_fetched_at = cached["fetched_at"]
                 self.store.event("http", {"source": source, "url": shown, "result": "cache_hit",
                                            "final_url": cached["final_url"], "file": cached["body"],
@@ -93,16 +132,33 @@ class Web:
                 self.last_error = "http_budget_exhausted"
                 self.store.event("http", {"source": source, "url": shown, "result": self.last_error})
                 return None
-            delay = ORDER_INTERVAL.get(host, .25) - (time.monotonic() - self.recent.get(host, 0))
-            if delay > 0:
-                time.sleep(delay)
+            if self.health:
+                self.last_error, self.last_retry_after = self.health.acquire(host)
+                if self.last_error:
+                    self.store.event("http", {"source": source, "url": shown, "result": "source_cooldown",
+                                               "error": self.last_error, "retry_after": self.last_retry_after})
+                    return None
+            else:
+                delay = ORDER_INTERVAL.get(host, .25) - (time.monotonic() - self.recent.get(host, 0))
+                if delay > 0:
+                    time.sleep(delay)
             self.recent[host] = time.monotonic()
-            self.calls += 1
+            if self.shared:
+                if self.shared.take() is None:
+                    self.last_error = "http_budget_exhausted"
+                    return None
+            else:
+                self.calls += 1
             record = {"source": source, "url": shown, "attempt": attempt + 1}
             try:
                 started = time.monotonic()
-                with self.client.stream("GET", url, params=params, headers=headers) as response:
+                with self.client.stream("GET", url, params=params, headers=headers, follow_redirects=redirects) as response:
                     record["status"] = response.status_code
+                    if validate and response.status_code == 202 and "text/html" in response.headers.get("content-type", ""):
+                        raise ValueError("access_challenge")
+                    if self.health:
+                        record["quota"] = {key: response.headers[key] for key in (
+                            "x-ratelimit-remaining", "x-ratelimit-limit", "x-ratelimit-reset") if key in response.headers}
                     response.raise_for_status()
                     body = bytearray()
                     limit = MAX_PDF_BYTES if pdf else 10 * 1024 * 1024
@@ -121,20 +177,33 @@ class Web:
                         raise ValueError("not_pdf")
                     data = bytes(body)
                     final = public_url(response.url)
+                if validate:
+                    try:
+                        validate(data)
+                    except (ValueError, UnicodeError) as error:
+                        raise ValueError("parse_error") from error
             except httpx.HTTPStatusError as error:
                 status = error.response.status_code
                 self.last_error = f"http_{status}"
+                if self.health:
+                    header = error.response.headers.get("retry-after", "")
+                    self.health.record(host, self.last_error, header)
+                    self.last_retry_after = self.health.snapshot(host)["retry_after"] or retry_seconds(header, time.time())
                 self.store.event("http", {**record, "result": self.last_error})
                 if status in {429, 503}:
                     retry_after = error.response.headers.get("retry-after", "")
                     wait = int(retry_after) if retry_after.isdigit() else 60
                     if status == 429 or wait > 3 and retry_after:
-                        self.cooldowns[host] = time.monotonic() + max(wait, 15)
+                        if not self.health:
+                            self.cooldowns[host] = time.monotonic() + max(wait, 15)
                         break
                 if status not in {408, 500, 502, 503, 504}:
                     break
             except (httpx.HTTPError, ValueError) as error:
                 self.last_error = str(error) if isinstance(error, ValueError) else type(error).__name__
+                if self.health:
+                    self.health.record(host, self.last_error)
+                    self.last_retry_after = self.health.snapshot(host)["retry_after"] or None
                 self.store.event("http", {**record, "result": self.last_error})
                 if pdf and self.last_error in {"body_transfer_timeout", "body_size_limit", "ReadTimeout"}:
                     self.store.put("transfer_failure:" + key, {"at": time.time(), "error": self.last_error})
@@ -142,6 +211,9 @@ class Web:
                 if isinstance(error, ValueError):
                     break
             else:
+                if self.health:
+                    self.health.record(host)
+                self.last_error = ""
                 digest, file = self.store.blob(data)
                 fetched = timestamp()
                 self.last_fetched_at = fetched
@@ -156,10 +228,13 @@ class Web:
         return None
 
     def json(self, url: str, source: str, **kwargs):
+        if self.health:
+            kwargs.setdefault("validate", json.loads)
         reply = self.get(url, source, **kwargs)
         if reply:
             try:
                 return json.loads(reply.data)
             except (ValueError, UnicodeError):
+                self.last_error = "parse_error"
                 self.store.event("parse_error", {"source": source, "url": reply.url, "file": reply.file})
         return None

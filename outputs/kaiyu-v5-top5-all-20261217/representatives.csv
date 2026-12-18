@@ -1,0 +1,6 @@
+﻿title,year,doi,cited_by_count,count_source,venue,reason,attribution,sources
+F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching,2025,10.18653/v1/2025.acl-long.313,767,OpenAlex,Proceedings of the conference - Association for Computational Linguistics. Meeting,固定代表作实验输入,experiment_input,"[""https://openalex.org/W4412945617""]"
+The Hidden Information State model: A practical framework for POMDP-based spoken dialogue management,2009,10.1016/j.csl.2009.04.001,567,OpenAlex,Computer Speech & Language,固定代表作实验输入,experiment_input,"[""https://openalex.org/W2115101920""]"
+Developing ChemDFM as a large language foundation model for chemistry,2025,10.1016/j.xcrp.2025.102523,200,OpenAlex,Cell Reports Physical Science,固定代表作实验输入,experiment_input,"[""https://x-lance.sjtu.edu.cn/~kaiyu/"", ""https://openalex.org/W4409485028""]"
+Towards Multi-modal Conversational Agents on Mobile GUI,2022,,,,,固定代表作实验输入,experiment_input,"[""https://x-lance.sjtu.edu.cn/~kaiyu/""]"
+LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations,2021,10.18653/v1/2021.acl-long.198,276,OpenAlex,,固定代表作实验输入,experiment_input,"[""https://openalex.org/W3175488485""]"

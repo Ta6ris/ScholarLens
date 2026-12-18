@@ -1,0 +1,2998 @@
+{
+  "E-0ad18585e3d5": {
+    "citing_paper": "DiFlow-TTS: Compact and Low-Latency Zero-Shot Text-to-Speech with Discrete Flow Matching",
+    "score": 2.35,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-7e5510f1e6b5": {
+    "citing_paper": "NCF-TTS: Enhancing Flow Matching Based Text-To-Speech with Neighborhood Consistency Flow",
+    "score": 0.35,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-1662354c0ef1": {
+    "citing_paper": "RapFlow-TTS: Rapid and High-Fidelity Text-to-Speech with Improved Consistency Flow Matching",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-d860ab122929": {
+    "citing_paper": "ARCHI-TTS: A Flow-Matching-Based Text-to-Speech Model with Self-Supervised Semantic Aligner and Accelerated Inference",
+    "score": 0.35,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-eeded59dee7e": {
+    "citing_paper": "Qwen2.5-Omni Technical Report",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-8b892f75cdb6": {
+    "citing_paper": "Qwen3-Omni Technical Report",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-989dfd015a02": {
+    "citing_paper": "CosyVoice 2: Scalable Streaming Speech Synthesis with Large Language Models",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-c1bcedc95059": {
+    "citing_paper": "Qwen3.5-Omni Technical Report",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-934af4fff9c7": {
+    "citing_paper": "CosyVoice 3: Towards In-the-wild Speech Generation via Scaling-up and Post-training",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-bdc9bf76c71a": {
+    "citing_paper": "Qwen3-TTS Technical Report",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-a8a6ea29643e": {
+    "citing_paper": "MaskGCT: Zero-Shot Text-to-Speech with Masked Generative Codec Transformer",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-d9a8818c016b": {
+    "citing_paper": "Spark-TTS: An Efficient LLM-Based Text-to-Speech Model with Single-Stream Decoupled Speech Tokens",
+    "score": 0.85,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-4378760c0683": {
+    "citing_paper": "Llasa: Scaling Train-Time and Inference-Time Compute for Llama-based Speech Synthesis",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-4902daa8d548": {
+    "citing_paper": "Fanar: An Arabic-Centric Multimodal Generative AI Platform",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-871164a2a7c9": {
+    "citing_paper": "WavChat: A Survey of Spoken Dialogue Models",
+    "score": 2.0,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-9f333361abf9": {
+    "citing_paper": "Zero-shot Voice Conversion with Diffusion Transformers",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-1e358805c2bf": {
+    "citing_paper": "Ovi: Twin Backbone Cross-Modal Fusion for Audio-Video Generation",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-33917956631c": {
+    "citing_paper": "DiTAR: Diffusion Transformer Autoregressive Modeling for Speech Generation",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-d117ac8e1d8b": {
+    "citing_paper": "Towards Controllable Speech Synthesis in the Era of Large Language Models: A Systematic Survey",
+    "score": 2.35,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-40ca45cddaa4": {
+    "citing_paper": "Recent Advances in Discrete Speech Tokens: A Review",
+    "score": 1.85,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-7751c326349d": {
+    "citing_paper": "VoxCPM: Tokenizer-Free TTS for Context-Aware Speech Generation and True-to-Life Voice Cloning",
+    "score": 2.35,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-258ae00cde60": {
+    "citing_paper": "MegaTTS 3: Sparse Alignment Enhanced Latent Diffusion Transformer for Zero-Shot Speech Synthesis",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-04a6c98722e0": {
+    "citing_paper": "OmniVoice: Towards Omnilingual Zero-Shot Text-to-Speech with Diffusion Language Models",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-9b9532de4e96": {
+    "citing_paper": "VoxCPM2 Technical Report",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-0a881629af5b": {
+    "citing_paper": "URO-Bench: Towards Comprehensive Evaluation for End-to-End Spoken Dialogue Models",
+    "score": 1.5,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-857a0bc4aa5a": {
+    "citing_paper": "InternLM-XComposer2.5-OmniLive: A Comprehensive Multimodal System for Long-term Streaming Video and Audio Interactions",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-fcc83008318b": {
+    "citing_paper": "IndexTTS2: A Breakthrough in Emotionally Expressive and Duration-Controlled Auto-Regressive Zero-Shot Text-to-Speech",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-cb6c87b9d202": {
+    "citing_paper": "ZipVoice: Fast and High-Quality Zero-Shot Text-to-Speech with Flow Matching",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-f0d0964ddcfb": {
+    "citing_paper": "MovieBench: A Hierarchical Movie Level Dataset for Long Video Generation",
+    "score": 2.0,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-4c80d48b1c22": {
+    "citing_paper": "Celeb-DF++: A Large-scale Challenging Video DeepFake Benchmark for Generalizable Forensics",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-ba878df96616": {
+    "citing_paper": "InstructTTSEval: Benchmarking Complex Natural-Language Instruction Following in Text-to-Speech Systems",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-0fdbc36ad0ff": {
+    "citing_paper": "UniAVGen: Unified Audio and Video Generation with Asymmetric Cross-Modal Interactions",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-66f94974f753": {
+    "citing_paper": "Audio-Language Models for Audio-Centric Tasks: A Systematic Survey",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-e8b2a7d991be": {
+    "citing_paper": "Ming-UniAudio: Speech LLM for Joint Understanding, Generation and Editing with Unified Representation",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-f6cd08a3c84b": {
+    "citing_paper": "Paper2Video: Automatic Video Generation from Scientific Papers",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-71f526e7546f": {
+    "citing_paper": "Fish Audio S2 Technical Report",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-f252cb234078": {
+    "citing_paper": "FD-Bench: A Full-Duplex Benchmarking Pipeline Designed for Full Duplex Spoken Dialogue Systems",
+    "score": 2.0,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-3dd00f7ba352": {
+    "citing_paper": "FlowSE: Efficient and High-Quality Speech Enhancement via Flow Matching",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-4981efc75ae2": {
+    "citing_paper": "Koel-TTS: Enhancing LLM based Speech Generation with Preference Alignment and Classifier Free Guidance",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-f2f1dcaa223e": {
+    "citing_paper": "Streaming Sequence-to-Sequence Learning with Delayed Streams Modeling",
+    "score": 2.35,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-1607cb20e490": {
+    "citing_paper": "F5R-TTS: Improving Flow-Matching based Text-to-Speech with Group Relative Policy Optimization",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-4dec0e27a7b9": {
+    "citing_paper": "QualiSpeech: A Speech Quality Assessment Dataset with Natural Language Reasoning and Descriptions",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-1081ebf108f7": {
+    "citing_paper": "SpeechJudge: Towards Human-Level Judgment for Speech Naturalness",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-d77ba9adc5d9": {
+    "citing_paper": "SpeakerVid-5M: A Large-Scale High-Quality Dataset for Audio-Visual Dyadic Interactive Human Generation",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-ae46bbaf0f42": {
+    "citing_paper": "Vevo2: A Unified and Controllable Framework for Speech and Singing Voice Generation",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-536647a3762b": {
+    "citing_paper": "SpeechLLM-as-Judges: Towards General and Interpretable Speech Quality Evaluation",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-2d827fad625b": {
+    "citing_paper": "GLM-TTS Technical Report",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-2a8bdcc48867": {
+    "citing_paper": "Step-Audio-EditX Technical Report",
+    "score": 2.35,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-e181c5877f17": {
+    "citing_paper": "Listening Between the Frames: Bridging Temporal Gaps in Large Audio-Language Models",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-9f53e454892e": {
+    "citing_paper": "Deep Audio Watermarks are Shallow: Limitations of Post-Hoc Watermarking Techniques for Speech",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-8c78b7189955": {
+    "citing_paper": "FlexiVoice: Enabling Flexible Style Control in Zero-Shot TTS with Natural Language Instructions",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-1fe7c837f0d7": {
+    "citing_paper": "VoiceSculptor: Your Voice, Designed By You",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-6ead0d6528a2": {
+    "citing_paper": "dots.tts Technical Report",
+    "score": 1.85,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-a1e870d2a540": {
+    "citing_paper": "Harmony: Harmonizing Audio and Video Generation through Cross-Task Synergy",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-1feeeaf37c0d": {
+    "citing_paper": "Continuous Audio Language Models",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-fc63d727dae2": {
+    "citing_paper": "Differentiable Reward Optimization for LLM based TTS system",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-5a942b55dc03": {
+    "citing_paper": "S2S-Arena: Evaluating Paralinguistic Instruction Following in Speech-to-Speech Models",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-c61a61b3e6d1": {
+    "citing_paper": "TaDiCodec: Text-aware Diffusion Speech Tokenizer for Speech Language Modeling",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-9ee94bfe1f6e": {
+    "citing_paper": "TTSDS2: Resources and Benchmark for Evaluating Human-Quality Text to Speech Systems",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-2031fe9bd4b6": {
+    "citing_paper": "AudioGenie: A Training-Free Multi-Agent Framework for Diverse Multimodality-to-Multiaudio Generation",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-1c574432bbb1": {
+    "citing_paper": "CapSpeech: Enabling Downstream Applications in Style-Captioned Text-to-Speech",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-6de8e1f69315": {
+    "citing_paper": "MOSS-Audio-Tokenizer: Scaling Audio Tokenizers for Future Audio Foundation Models",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-0a783e239985": {
+    "citing_paper": "KALL-E: Autoregressive Speech Synthesis with Next-Distribution Prediction",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-2c03cc54aceb": {
+    "citing_paper": "FELLE: Autoregressive Speech Synthesis with Token-Wise Coarse-to-Fine Flow Matching",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-e50d94ab9cc3": {
+    "citing_paper": "Sidon: Fast and Robust Open-Source Multilingual Speech Restoration for Large-Scale Dataset Cleansing",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-5dc6caa9e3ed": {
+    "citing_paper": "Pseudo-Autoregressive Neural Codec Language Models for Efficient Zero-Shot Text-to-Speech Synthesis",
+    "score": 3.85,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-8a806a8f70c3": {
+    "citing_paper": "SynParaSpeech: Automated Synthesis of Paralinguistic Datasets for Speech Generation and Understanding",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-10f0a5452f68": {
+    "citing_paper": "Interleaved Speech-Text Language Models for Simple Streaming Text-to-Speech Synthesis",
+    "score": 0.85,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-ed09bcd97a96": {
+    "citing_paper": "ControlAudio: Tackling Text-Guided, Timing-Indicated and Intelligible Audio Generation via Progressive Diffusion Modeling",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-f3be8a32c2e7": {
+    "citing_paper": "Bagpiper: Solving Open-Ended Audio Tasks via Rich Captions",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-d00caa3e1362": {
+    "citing_paper": "FireRedTTS3: Unified Speech Generation and Editing with Semantically Enriched Speech Representations",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-649246262416": {
+    "citing_paper": "FlowTSE: Target Speaker Extraction with Flow Matching",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-bc9e2f3ad90c": {
+    "citing_paper": "SenSE: Semantic-Aware High-Fidelity Universal Speech Enhancement",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-7bf62e176b9e": {
+    "citing_paper": "VibeVoice: Expressive Podcast Generation with Next-Token Diffusion",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-e4d979c2ef90": {
+    "citing_paper": "VoiceMark: Zero-Shot Voice Cloning-Resistant Watermarking Approach Leveraging Speaker-Specific Latents",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-b131fca0d7c0": {
+    "citing_paper": "Can Emotion Fool Anti-spoofing?",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-d73c9d66eb94": {
+    "citing_paper": "StyleTTS-ZS: Efficient High-Quality Zero-Shot Text-to-Speech Synthesis with Distilled Time-Varying Style Diffusion",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-c8d7b1fb138f": {
+    "citing_paper": "AV-Deepfake1M++: A Large-Scale Audio-Visual Deepfake Benchmark with Real-World Perturbations",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-476ae3a19167": {
+    "citing_paper": "CoCoEmo: Composable and Controllable Human-Like Emotional TTS via Activation Steering",
+    "score": 2.35,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-953c729ba6c4": {
+    "citing_paper": "Just-Dub-It: Video dubbing via Joint Audio-Visual Diffusion",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-a7d37ec6a2fa": {
+    "citing_paper": "OV-INSTRUCTTTS: Towards Open-Vocabulary Instruct Text-to-Speech",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-533e21e5a6ce": {
+    "citing_paper": "SafeSpeech: Robust and Universal Voice Protection Against Malicious Speech Synthesis",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-f80a2b841430": {
+    "citing_paper": "Finding A Voice: Exploring the Potential of African American Dialect and Voice Generation for Chatbots",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-115d86012206": {
+    "citing_paper": "Word-Level Emotional Expression Control in Zero-Shot Text-to-Speech Synthesis",
+    "score": 1.85,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-05abd61a5cb7": {
+    "citing_paper": "CoVoMix2: Advancing Zero-Shot Dialogue Generation with Fully Non-Autoregressive Flow Matching",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-89185e6542bc": {
+    "citing_paper": "Towards Interactive Intelligence for Digital Humans",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-b51f94b9108d": {
+    "citing_paper": "AlignDiT: Multimodal Aligned Diffusion Transformer for Synchronized Speech Generation",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-a537df8c7d64": {
+    "citing_paper": "TouchTTS: An Embarrassingly Simple TTS Framework that Everyone Can Touch",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-d01429fa7837": {
+    "citing_paper": "Syncspeech: Efficient and Low-Latency Text-to-Speech Based on Temporal Masked Transformer",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-698be48ac6ba": {
+    "citing_paper": "Qwen-Audio-3.0-TTS: Freely Controllable and Highly Robust Speech Synthesis with Multi-Stage Training Paradigm",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-b40d38e56d93": {
+    "citing_paper": "NV-Bench: Benchmark of Nonverbal Vocalization Synthesis for Expressive Text-to-Speech Generation",
+    "score": 2.35,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-13b5762030cd": {
+    "citing_paper": "AudioGen-Omni: A Unified Multimodal Diffusion Transformer for Video-Synchronized Audio, Speech, and Song Generation",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-42247230e56f": {
+    "citing_paper": "JoyVoice: Long-Context Conditioning for Anthropomorphic Multi-Speaker Conversational Synthesis",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-871426ca467d": {
+    "citing_paper": "M2-omni: Advancing Omni-MLLM for Comprehensive Modality Support with Competitive Performance",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-fa61469418bf": {
+    "citing_paper": "Fanar 2.0: Arabic Generative AI Stack",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-372f5f58347f": {
+    "citing_paper": "FleSpeech: Flexibly Controllable Speech Generation with Various Prompts",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-906bda449fe4": {
+    "citing_paper": "ZipVoice-Dialog: Non-Autoregressive Spoken Dialogue Generation with Flow Matching",
+    "score": 5.0,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-a581d1de0089": {
+    "citing_paper": "MRSAudio: A Large-Scale Multimodal Recorded Spatial Audio Dataset with Refined Annotations",
+    "score": 2.0,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-9933730f4d40": {
+    "citing_paper": "SongEditor: Adapting Zero-Shot Song Generation Language Model as a Multi-Task Editor",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-84361db3f8a0": {
+    "citing_paper": "ChronosAudio: A Comprehensive Long-Audio Benchmark for Evaluating Audio-Large Language Models",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-255f0cd5995a": {
+    "citing_paper": "FlowDubber: Movie Dubbing with LLM-based Semantic-aware Learning and Flow Matching based Voice Enhancing",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-ade4e31960bb": {
+    "citing_paper": "Audio-Omni: Extending Multi-modal Understanding to Versatile Audio Generation and Editing",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-0695d7b2866c": {
+    "citing_paper": "FireRedTTS-1S: An Upgraded Streamable Foundation Text-to-Speech System",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-a217bacffce0": {
+    "citing_paper": "OmniTalker: One-shot Real-time Text-Driven Talking Audio-Video Generation With Multimodal Style Mimicking",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-1f6f1c8df90a": {
+    "citing_paper": "Effective handling of dialogue state in the hidden information state POMDP-based dialogue manager",
+    "score": 1.85,
+    "signals": "入口=False，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-c38b9ff2c5c4": {
+    "citing_paper": "Bayesian update of dialogue state: A POMDP framework for spoken dialogue systems",
+    "score": 0.35,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-9e4926a413a0": {
+    "citing_paper": "Optimisation for POMDP-Based Spoken Dialogue Systems",
+    "score": 2.35,
+    "signals": "入口=False，身份=False，技术=False，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-1b173e0e9a34": {
+    "citing_paper": "Policy optimisation of POMDP-based dialogue systems without state space compression",
+    "score": 0.35,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-56cc564f84a5": {
+    "citing_paper": "Uncertainty management for on-line optimisation of a POMDP-based large-scale spoken dialogue system",
+    "score": 2.35,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-a4cf4b787591": {
+    "citing_paper": "Bayesian reinforcement learning for POMDP-based dialogue systems",
+    "score": 2.35,
+    "signals": "入口=False，身份=False，技术=False，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-941bff728b5d": {
+    "citing_paper": "Distributed dialogue policies for multi-domain statistical dialogue management",
+    "score": 0.35,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-211b5c80fb90": {
+    "citing_paper": "Sample-efficient Actor-Critic Reinforcement Learning with Supervised\n            Data for Dialogue Management",
+    "score": 2.35,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-41cf726c949d": {
+    "citing_paper": "Bayesian dialogue system for the Let's Go Spoken Dialogue Challenge",
+    "score": 0.35,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-eaa4ddcced3f": {
+    "citing_paper": "N-best error simulation for training spoken dialogue systems",
+    "score": 0.35,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-d66b2d84f9c0": {
+    "citing_paper": "The use of discriminative belief tracking in POMDP-based dialogue systems",
+    "score": 0.35,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-f2441fb79522": {
+    "citing_paper": "Recent Trends in Deep Learning Based Natural Language Processing [Review Article]",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-c9d57f31eb69": {
+    "citing_paper": "A Diversity-Promoting Objective Function for Neural Conversation Models",
+    "score": 2.0,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-1706e8959d63": {
+    "citing_paper": "Deep Reinforcement Learning for Dialogue Generation",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-16fd7e424407": {
+    "citing_paper": "A Persona-Based Neural Conversation Model",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-18b891561139": {
+    "citing_paper": "POMDP-Based Statistical Spoken Dialog Systems: A Review",
+    "score": 0.85,
+    "signals": "入口=False，身份=False，技术=False，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-abd03337c049": {
+    "citing_paper": "A Survey on Dialogue Systems: Recent Advances and New Frontiers",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-88dc30da5dc8": {
+    "citing_paper": "A Neural Network Approach to Context-Sensitive Generation of Conversational Responses",
+    "score": 2.35,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-5cda0d781f5a": {
+    "citing_paper": "Neural Belief Tracker: Data-Driven Dialogue State Tracking",
+    "score": 1.85,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-5a20841fd6aa": {
+    "citing_paper": "Sequential Matching Network: A New Architecture for Multi-turn Response Selection in Retrieval-Based Chatbots",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-d9660251853c": {
+    "citing_paper": "Survey on evaluation methods for dialogue systems",
+    "score": 2.35,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-1f6f1f12a9d7": {
+    "citing_paper": "Neural Approaches to Conversational AI",
+    "score": 2.35,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-11a0da7de7ef": {
+    "citing_paper": "Recent advances in deep learning based dialogue systems: a systematic survey",
+    "score": 2.35,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-25495ea2b012": {
+    "citing_paper": "Conversational AI: Dialogue Systems, Conversational Agents, and Chatbots",
+    "score": 0.35,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-4288a83b747b": {
+    "citing_paper": "Sequicity: Simplifying Task-oriented Dialogue Systems with Single Sequence-to-Sequence Architectures",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-ce6e83b7552d": {
+    "citing_paper": "Word-Based Dialog State Tracking with Recurrent Neural Networks",
+    "score": 1.85,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-cf655b458995": {
+    "citing_paper": "The Dialog State Tracking Challenge",
+    "score": 0.35,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-ac1ca72fc69a": {
+    "citing_paper": "Transfer Learning",
+    "score": 1.0,
+    "signals": "入口=False，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-da67c1b72d47": {
+    "citing_paper": "The Dialog State Tracking Challenge Series: A Review",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-6be43c682c9a": {
+    "citing_paper": "Evaluating the state-of-the-art of End-to-End Natural Language Generation: The E2E NLG challenge",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-87aa6e381be9": {
+    "citing_paper": "Multimodal Child-Robot Interaction: Building Social Bonds",
+    "score": 1.0,
+    "signals": "入口=False，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-ecd36b952b82": {
+    "citing_paper": "TripPy: A Triple Copy Strategy for Value Independent Neural Dialog State Tracking",
+    "score": 0.85,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-007425ff5aaf": {
+    "citing_paper": "The Technology Behind Personal Digital Assistants: An overview of the system architecture and key components",
+    "score": 1.0,
+    "signals": "入口=False，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-7b37bb753287": {
+    "citing_paper": "Survey on reinforcement learning for language processing",
+    "score": 2.0,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-10313244c5f6": {
+    "citing_paper": "A Neural Network Approach to Context-Sensitive Generation of Conversational Responses",
+    "score": 2.35,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-fde099a1a290": {
+    "citing_paper": "Sequence-to-Sequence Generation for Spoken Dialogue via Deep Syntax Trees and Strings",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-0b2102e2bc64": {
+    "citing_paper": "PlotMachines: Outline-Conditioned Generation with Dynamic Plot State Tracking",
+    "score": 2.0,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-818ee75a340e": {
+    "citing_paper": "Hierarchical Recurrent Attention Network for Response Generation",
+    "score": 2.0,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-ae9c1df9f200": {
+    "citing_paper": "A Simple and Generic Belief Tracking Mechanism for the Dialog State Tracking Challenge: On the believability of observed information",
+    "score": 1.35,
+    "signals": "入口=False，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-c3db4f2173f6": {
+    "citing_paper": "Response Ranking with Deep Matching Networks and External Knowledge in Information-seeking Conversation Systems",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-95e214923434": {
+    "citing_paper": "Deep Neural Network Approach for the Dialog State Tracking Challenge",
+    "score": -1.15,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-9e39574d889a": {
+    "citing_paper": "Towards Universal Dialogue State Tracking",
+    "score": 1.85,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-89f217c91e88": {
+    "citing_paper": "Faster Teaching via POMDP Planning",
+    "score": 2.0,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-46ddc07ff267": {
+    "citing_paper": "Phrase-Based Statistical Language Generation Using Graphical Models and Active Learning",
+    "score": -0.5,
+    "signals": "入口=False，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-701944ccd0d7": {
+    "citing_paper": "Recent Neural Methods on Slot Filling and Intent Classification for Task-Oriented Dialogue Systems: A Survey",
+    "score": 2.35,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-66f96f9c5f8c": {
+    "citing_paper": "Large-Scale Multi-Domain Belief Tracking with Knowledge Sharing",
+    "score": 1.5,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-d85558dcdcaf": {
+    "citing_paper": "Bootstrapping Semantic Parsers from Conversations",
+    "score": 1.0,
+    "signals": "入口=False，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-e06106c8440a": {
+    "citing_paper": "Gaussian Processes for POMDP-Based Dialogue Manager Optimization",
+    "score": 3.85,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-6ac11d5ae2de": {
+    "citing_paper": "Dialogue Learning With Human-In-The-Loop",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-80817a00d979": {
+    "citing_paper": "BERT-DST: Scalable End-to-End Dialogue State Tracking with Bidirectional Encoder Representations from Transformer",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-204722240e5e": {
+    "citing_paper": "Feedpal: Understanding Opportunities for Chatbots in Breastfeeding Education of Women in India",
+    "score": 2.0,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-f7c0040398bd": {
+    "citing_paper": "Web-style ranking and SLU combination for dialog state tracking",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-486d64110b09": {
+    "citing_paper": "Conditional Generation and Snapshot Learning in Neural Dialogue Systems",
+    "score": 1.85,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-f995a74286dc": {
+    "citing_paper": "Real user evaluation of spoken dialogue systems using Amazon Mechanical Turk",
+    "score": 0.85,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-184e73d89ebd": {
+    "citing_paper": "A Context-aware Natural Language Generator for Dialogue Systems",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-f4c7e3a38ccd": {
+    "citing_paper": "Stochastic Language Generation in Dialogue using Factored Language Models",
+    "score": 1.85,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-e13eea1d12dc": {
+    "citing_paper": "ChatGPT for Zero-shot Dialogue State Tracking: A Solution or an Opportunity?",
+    "score": 0.85,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-a84b6db3d1f4": {
+    "citing_paper": "Incremental on-line adaptation of POMDP-based dialogue managers to extended domains",
+    "score": 1.85,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-2f8d3b82a696": {
+    "citing_paper": "Sequence-to-Sequence Learning for Task-oriented Dialogue with Dialogue State Representation",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-8ca03dae3877": {
+    "citing_paper": "Explicit State Tracking with Semi-Supervisionfor Neural Dialogue Generation",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-9b5cb3558c0d": {
+    "citing_paper": "Deep Learning for Dialogue Systems",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-f8525355ad8d": {
+    "citing_paper": "AgentGraph: Toward Universal Dialogue Management With Structured Deep Reinforcement Learning",
+    "score": 1.85,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-3105d776871a": {
+    "citing_paper": "Agent-Aware Dropout DQN for Safe and Efficient On-line Dialogue Policy Learning",
+    "score": 1.85,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-8bbf6645f174": {
+    "citing_paper": "EmoWOZ: A Large-Scale Corpus and Labelling Scheme for Emotion Recognition in Task-Oriented Dialogue Systems",
+    "score": 1.85,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-8f42dac360c5": {
+    "citing_paper": "TripPy: A Triple Copy Strategy for Value Independent Neural Dialog State Tracking",
+    "score": 0.85,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-ae96a2728d92": {
+    "citing_paper": "LAVA: Latent Action Spaces via Variational Auto-encoding for Dialogue Policy Optimization",
+    "score": 0.85,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-45c43ea215de": {
+    "citing_paper": "Natural Language Generation as Incremental Planning Under Uncertainty: Adaptive Information Presentation for Statistical Dialogue Systems",
+    "score": 1.85,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-7f2dc2b38b92": {
+    "citing_paper": "Policy Learning for Domain Selection in an Extensible Multi-domain Spoken Dialogue System",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-73b61582f46e": {
+    "citing_paper": "Response selection with topic clues for retrieval-based chatbots",
+    "score": 2.0,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-a57d0e1c46eb": {
+    "citing_paper": "Addressee and Response Selection for Multi-Party Conversation",
+    "score": 2.0,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-4f0c402f1a6a": {
+    "citing_paper": "Speech Technologies and the Assessment of Second Language Speaking: Approaches, Challenges, and Opportunities",
+    "score": 2.0,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-7001558f969b": {
+    "citing_paper": "A Systematic Review of Chatbots: Classification, Development, and Their Impact on Tourism",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-143bee26ce2b": {
+    "citing_paper": "User Simulation for Evaluating Information Access Systems",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-85dedf2111cd": {
+    "citing_paper": "A Sequential Matching Framework for Multi-Turn Response Selection in Retrieval-Based Chatbots",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-d89e668c7a57": {
+    "citing_paper": "Multimodal Child-Robot Interaction: Building Social Bonds",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-403a048d7cfd": {
+    "citing_paper": "Shades of BLEU, Flavours of Success: The Case of MultiWOZ",
+    "score": 2.0,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-a4d06b8bf27d": {
+    "citing_paper": "Enabling Robots to Understand Indirect Speech Acts in Task-Based Interactions",
+    "score": 2.0,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-2df5240c1259": {
+    "citing_paper": "Machine Learning for Social Multiparty Human--Robot Interaction",
+    "score": 1.5,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-4bd1b08ca703": {
+    "citing_paper": "XL-NBT: A Cross-lingual Neural Belief Tracking Framework",
+    "score": 2.0,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-6ede51eea4ae": {
+    "citing_paper": "Exploiting shared information for multi-intent natural language sentence classification",
+    "score": 2.0,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-dc09304c5064": {
+    "citing_paper": "POMDP-based dialogue manager adaptation to extended domains",
+    "score": -0.15,
+    "signals": "入口=False，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-1eb2a1cfafe5": {
+    "citing_paper": "Robust partially observable Markov decision process",
+    "score": 1.0,
+    "signals": "入口=False，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-c624e4c64171": {
+    "citing_paper": "Recipe For Building Robust Spoken Dialog State Trackers: Dialog State Tracking Challenge System Description",
+    "score": 1.35,
+    "signals": "入口=False，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-c339fc5463b8": {
+    "citing_paper": "An overview of end-to-end language understanding and dialog management for personal digital assistants",
+    "score": 0.35,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-655bc67d003f": {
+    "citing_paper": "Reinforcement-learning based dialogue system for human–robot interactions with socially-inspired rewards",
+    "score": 1.35,
+    "signals": "入口=False，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-a897d1d5ad10": {
+    "citing_paper": "Emergence of Gricean Maxims from Multi-Agent Decision Theory",
+    "score": 1.0,
+    "signals": "入口=False，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-23d6dc05bf10": {
+    "citing_paper": "Cognitive User Interfaces",
+    "score": -0.5,
+    "signals": "入口=False，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-f1730ec3bae8": {
+    "citing_paper": "A hybrid approach to dialogue management based on probabilistic rules",
+    "score": 1.35,
+    "signals": "入口=False，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-dd465023c982": {
+    "citing_paper": "A Comprehensive Reinforcement Learning Framework for Dialogue Management Optimization",
+    "score": 0.35,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-e4e4a750afcd": {
+    "citing_paper": "Reinforcement learning for parameter estimation in statistical spoken dialogue systems",
+    "score": -1.15,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-67fecc397883": {
+    "citing_paper": "Incremental partition recombination for efficient tracking of multiple dialog states",
+    "score": 1.35,
+    "signals": "入口=False，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-c655b3760e2b": {
+    "citing_paper": "On-line policy optimisation of spoken dialogue systems via live interaction with human subjects",
+    "score": -0.5,
+    "signals": "入口=False，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-75aacf2ff024": {
+    "citing_paper": "Now All Together: Overview of Virtual Health Assistants Emulating Face-to-Face Health Interview Experience",
+    "score": 0.0,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-9b4d6d0e778a": {
+    "citing_paper": "A generalized rule based tracker for dialogue state tracking",
+    "score": -0.15,
+    "signals": "入口=False，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-98d25e4d0081": {
+    "citing_paper": "Let’s talk! speaking virtual counselor offers you a brief intervention",
+    "score": 0.0,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-7731b9796555": {
+    "citing_paper": "Filter, Rank, and Transfer the Knowledge: Learning to Chat",
+    "score": 1.0,
+    "signals": "入口=False，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-8d2b3fc6befb": {
+    "citing_paper": "Dialogue Act Modeling in a Complex Task-Oriented Domain",
+    "score": 1.35,
+    "signals": "入口=False，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-dc0736b9cf91": {
+    "citing_paper": "Knowledge Graph Inference for spoken dialog systems",
+    "score": 0.35,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-ff08ea3a4bdc": {
+    "citing_paper": "On-line policy optimisation of Bayesian spoken dialogue systems via human interaction",
+    "score": -0.5,
+    "signals": "入口=False，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-153672fc0558": {
+    "citing_paper": "Multi-domain learning and generalization in dialog state tracking",
+    "score": 1.35,
+    "signals": "入口=False，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-9b40b6fc0a89": {
+    "citing_paper": "Spoken Language Understanding for a Nutrition Dialogue System",
+    "score": 1.35,
+    "signals": "入口=False，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-defb31be489d": {
+    "citing_paper": "Statistical Methods for Spoken Dialogue Management",
+    "score": 0.85,
+    "signals": "入口=False，身份=False，技术=False，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-4ffde9a12122": {
+    "citing_paper": "Gaussian Processes for Fast Policy Optimisation of POMDP-based Dialogue Managers",
+    "score": -1.15,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-776ce9ecb1e2": {
+    "citing_paper": "Machine Learning for Dialog State Tracking: A Review",
+    "score": 0.35,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-b5ee319a6ca3": {
+    "citing_paper": "A dialogue system for multimodal human-robot interaction",
+    "score": 1.0,
+    "signals": "入口=False，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-3865948016b2": {
+    "citing_paper": "Neural Approaches to Conversational AI",
+    "score": 0.35,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-1a669e093ead": {
+    "citing_paper": "Parameter estimation for agenda-based user simulation",
+    "score": -0.5,
+    "signals": "入口=False，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-6a43713f2292": {
+    "citing_paper": "Structured Discriminative Model For Dialog State Tracking",
+    "score": 1.35,
+    "signals": "入口=False，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-c062d2d5e068": {
+    "citing_paper": "Natural actor and belief critic: Reinforcement algorithm for learning parameters of dialogue systems modelled as POMDPs",
+    "score": -0.15,
+    "signals": "入口=False，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-0e1c22ac6291": {
+    "citing_paper": "Reducing errors in object-fetching interactions through social feedback",
+    "score": 1.0,
+    "signals": "入口=False，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-077989a8266c": {
+    "citing_paper": "Scaling chemistry-specific coarse-graining through large-language-model agents",
+    "score": 0.35,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-ca05f0d7e510": {
+    "citing_paper": "ChemDFM-X: towards large multimodal model for chemistry",
+    "score": 2.35,
+    "signals": "入口=False，身份=False，技术=False，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-46b3c26fb5c2": {
+    "citing_paper": "Developing ChemMLLM as a multimodal large language model for chemistry",
+    "score": 2.35,
+    "signals": "入口=False，身份=False，技术=False，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-bedc5cd988ff": {
+    "citing_paper": "A Survey on the Memory Mechanism of Large Language Model-based Agents",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-d76878c380df": {
+    "citing_paper": "When LLMs meet cybersecurity: a systematic literature review",
+    "score": 2.0,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-96e20e64be3d": {
+    "citing_paper": "Scientific Large Language Models: A Survey on Biological & Chemical Domains",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-4336407d8438": {
+    "citing_paper": "An automatic end-to-end chemical synthesis development platform powered by large language models",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-fb0ce13dc59b": {
+    "citing_paper": "From AI for Science to Agentic Science: A Survey on Autonomous Scientific Discovery",
+    "score": 2.35,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-fcca78c7501a": {
+    "citing_paper": "A Comprehensive Survey of Scientific Large Language Models and Their Applications in Scientific Discovery",
+    "score": 2.35,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-5ce06d5a5012": {
+    "citing_paper": "Towards Scientific Intelligence: A Survey of LLM-based Scientific Agents",
+    "score": 2.35,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-97a6427f1acf": {
+    "citing_paper": "ChemVLM: Exploring the Power of Multimodal Large Language Models in Chemistry Area",
+    "score": 2.35,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-e2b2a2c39388": {
+    "citing_paper": "SciKnowEval: Evaluating Multi-level Scientific Knowledge of Large Language Models",
+    "score": 2.35,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-3ffa8cf365f3": {
+    "citing_paper": "Injecting Domain-Specific Knowledge into Large Language Models: A Comprehensive Survey",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-c9d2400600b4": {
+    "citing_paper": "Graph Machine Learning in the Era of Large Language Models (LLMs)",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-2ac71c2a8250": {
+    "citing_paper": "A Survey of Agent Memory in the Second Half: Towards Self-Evolving and Long-Horizon Agents",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-be73f15ac7b5": {
+    "citing_paper": "Artificial Intelligence Index Report 2026",
+    "score": 2.0,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-4e0b0a520b52": {
+    "citing_paper": "KARMA: Augmenting Embodied AI Agents with Long-and-Short Term Memory Systems",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-7958f36cb73c": {
+    "citing_paper": "ChemReasoner: Heuristic Search over a Large Language Model's Knowledge Space using Quantum-Chemical Feedback",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-84e8ebe3b3bc": {
+    "citing_paper": "A Survey of Scientific Large Language Models: From Data Foundations to Agent Frontiers",
+    "score": 2.35,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-78ff33b94adf": {
+    "citing_paper": "A Survey of AI for Materials Science: Foundation Models, LLM Agents, Datasets, and Tools",
+    "score": 2.0,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-c7ca379fb42a": {
+    "citing_paper": "X-MAS: Towards Building Multi-Agent Systems with Heterogeneous LLMs",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-644f0f57df20": {
+    "citing_paper": "Toward self-driving laboratory 2.0 for chemistry and materials discovery",
+    "score": 2.35,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-edab3f3e6e5d": {
+    "citing_paper": "BatGPT-Chem: A Foundation Large Model for Chemical Engineering",
+    "score": 2.35,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-acdd0c567f8a": {
+    "citing_paper": "Speak-to-Structure: Evaluating LLMs in Open-domain Natural Language-Driven Molecule Generation",
+    "score": 2.0,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-de343b332ef0": {
+    "citing_paper": "ChemEval: A Comprehensive Multi-Level Chemical Evaluation for Large Language Models",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-05de2af97f94": {
+    "citing_paper": "Bioinformatics and biomedical informatics with ChatGPT: Year one review",
+    "score": 2.0,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-4655998dddb7": {
+    "citing_paper": "RetroDFM-R: Reasoning-Driven Retrosynthesis Prediction with Large Language Models via Reinforcement Learning",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-a8e771b83fa2": {
+    "citing_paper": "ChemFM as a scaling law guided foundation model pre-trained on informative chemicals",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-f5d79a290793": {
+    "citing_paper": "Large Language Models (LLMs) for Materials Design",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-f671eb15b18c": {
+    "citing_paper": "Regression with Large Language Models for Materials and Molecular Property Prediction",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-f7f90fef13a2": {
+    "citing_paper": "L+M-24: Building a Dataset for Language+Molecules @ ACL 2024",
+    "score": 2.0,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-c279f0640791": {
+    "citing_paper": "ChemMiner: A Large Language Model Agent System for Chemical Literature Data Mining",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-82c490e2f882": {
+    "citing_paper": "General-Purpose Models for the Chemical Sciences: LLMs and Beyond",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-483424dfd9bc": {
+    "citing_paper": "Developing ChemMLLM as a multimodal large language model for chemistry",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-e271fb36bae2": {
+    "citing_paper": "Chem-R: Learning to Reason as a Chemist",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-74ade6c8b7d6": {
+    "citing_paper": "The Hitchhiker’s Guide to Autonomous Research: A Survey of Scientific Agents",
+    "score": 1.35,
+    "signals": "入口=False，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-fc62e4572553": {
+    "citing_paper": "Explainable artificial intelligence for molecular design in pharmaceutical research",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-1acea94691bf": {
+    "citing_paper": "SoSBench: Benchmarking Safety Alignment on Six Scientific Domains",
+    "score": 2.35,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-9b121e5179c9": {
+    "citing_paper": "From Generalist to Specialist: A Survey of Large Language Models for Chemistry",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-f81b492770dc": {
+    "citing_paper": "Leveraging Biomolecule and Natural Language through Multi-Modal Learning: A Survey",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-d80a0f4f9d65": {
+    "citing_paper": "PRESTO: Progressive Pretraining Enhances Synthetic Chemistry Outcomes",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-40b562899c43": {
+    "citing_paper": "AI and automation: democratizing automation and the evolution towards true AI-autonomous robotics",
+    "score": 2.0,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-d6227e6c3f64": {
+    "citing_paper": "Advancing biomolecular understanding and design following human instructions",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-fc1e199eb972": {
+    "citing_paper": "Enhancing Chemical Reaction and Retrosynthesis Prediction with Large Language Model and Dual-task Learning",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-bae106b9c9d5": {
+    "citing_paper": "Chem3DLLM: 3D Multimodal Large Language Models for Chemistry",
+    "score": 2.35,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-1902c483a262": {
+    "citing_paper": "mCLM: A Modular Chemical Language Model that Generates Functional and Makeable Molecules",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-e7198420935f": {
+    "citing_paper": "ChemPile: A 250 GB Diverse and Curated Dataset for Chemical Foundation Models",
+    "score": 2.35,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-7830d1dec2d7": {
+    "citing_paper": "ReactGPT: Understanding of Chemical Reactions via In-Context Tuning",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-03ae7cd35888": {
+    "citing_paper": "QCBench: Evaluating Large Language Models on Domain-Specific Quantitative Chemistry",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-9648b196e8e8": {
+    "citing_paper": "Chemical Language Model Linker: Blending Text and Molecules with Modular Adapters",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-e8cf264a9c05": {
+    "citing_paper": "LatentChem: From Textual CoT to Latent Thinking in Chemical Reasoning",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-094947a8b29a": {
+    "citing_paper": "Text-Augmented Multimodal LLMs for Chemical Reaction Condition Recommendation",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-929678b46c0d": {
+    "citing_paper": "ECNU-ChemGPT: A Large Language Model for Chemistry and Retrosynthesis Prediction",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-83cbf9ff3728": {
+    "citing_paper": "ChemAmp: Amplified Chemistry Tools via Composable Agents",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-571c740a5c2c": {
+    "citing_paper": "SciCUEval: A Comprehensive Dataset for Evaluating Scientific Context Understanding in Large Language Models",
+    "score": 2.35,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-4c9e59f748d4": {
+    "citing_paper": "MolecularIQ: Characterizing Chemical Reasoning Capabilities Through Symbolic Verification on Molecular Graphs",
+    "score": 2.35,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-e0b508a04383": {
+    "citing_paper": "ChemOrch: Empowering LLMs with Chemical Intelligence via Synthetic Instructions",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-fad56cb252c6": {
+    "citing_paper": "A Scientific Reasoning Model for Organic Synthesis Procedure Generation",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-59152a180fa0": {
+    "citing_paper": "ChemOrch: Empowering LLMs with Chemical Intelligence via Groundbreaking Synthetic Instructions",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-1652f737577b": {
+    "citing_paper": "Round-trip Reinforcement Learning: Self-Consistent Training for Better Chemical LLMs",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-eb05aba79b15": {
+    "citing_paper": "ChemATP: A Training-Free Chemical Reasoning Framework for Large Language Models",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-c65115898999": {
+    "citing_paper": "ChemReason-Bench: Benchmarking Large Language Models for Procedural Reasoning in Experimental Chemistry",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-86ee7bf63ba6": {
+    "citing_paper": "ChemHTS: Hierarchical Tool Stacking for Enhancing Chemical Agents",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-584702b58c56": {
+    "citing_paper": "Organic Chemistry as a Catalyst for AI Innovation: Challenges, Methods, and Emerging Paradigms",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-5b8821c3536d": {
+    "citing_paper": "Learning Mechanistic Reasoning for Chemical Reactions with Large Language Models",
+    "score": 2.35,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-69a685fd7348": {
+    "citing_paper": "MolX: Enhancing Large Language Models for Molecular Understanding With A Multi-Modal Extension",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-9b6e0e02b92e": {
+    "citing_paper": "Mol-LLM: Multimodal Generalist Molecular LLM with Improved Graph Utilization",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-4f189b89768d": {
+    "citing_paper": "MULTI: multimodal understanding leaderboard with text and images",
+    "score": 2.0,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-5e185d24719b": {
+    "citing_paper": "An Automotive Fault Diagnosis Framework Based on Knowledge Graphs and Large Language Models",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-9d4820081cf0": {
+    "citing_paper": "MolLangBench: A Comprehensive Benchmark for Language-Prompted Molecular Structure Recognition, Editing, and Generation",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-652d8a5f3acf": {
+    "citing_paper": "SciDFM: A Large Language Model with Mixture-of-Experts for Science",
+    "score": 5.0,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-1a4d96f94c84": {
+    "citing_paper": "AI for Accelerated Materials Discovery: From Generative Design to Autonomous Realization",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-f4ddf7b795d1": {
+    "citing_paper": "When Single Answer Is Not Enough: Rethinking Single-Step Retrosynthesis Benchmarks for LLMs",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-1a3123736248": {
+    "citing_paper": "Application and Prospects of Large Language Models in Small-Molecule Drug Discovery",
+    "score": 2.0,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-b4d7b6ef4c2a": {
+    "citing_paper": "GrapheneChat: A Large Language Model for Enhancing Graphene Research",
+    "score": 3.0,
+    "signals": "入口=False，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-9db362a80b6b": {
+    "citing_paper": "KBAlign: Efficient Self Adaptation on Specific Textual Knowledge Bases",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-6f0f9dbaee36": {
+    "citing_paper": "Fusing Domain Knowledge with a Fine-Tuned Large Language Model for Enhanced Molecular Property Prediction",
+    "score": 3.0,
+    "signals": "入口=False，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-6d3a27ee50e5": {
+    "citing_paper": "Advancing Identification of Transformation Products and Predicting Their Environmental Fate: The Current State of Machine Learning and Artificial Intelligence in Antibiotic Photolysis",
+    "score": 2.0,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-a797714033ac": {
+    "citing_paper": "RTMol: Rethinking Molecule-text Alignment in a Round-trip View",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-0d54768fa251": {
+    "citing_paper": "Assay2Mol: Large Language Model-based Drug Design Using BioAssay Context",
+    "score": 5.0,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-3249f1c76dba": {
+    "citing_paper": "Data engineering for AI applications in energetic materials",
+    "score": 1.0,
+    "signals": "入口=False，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-836482d58d4a": {
+    "citing_paper": "M^4olGen: Multi-Agent, Multi-Stage Molecular Generation under Precise Multi-Property Constraints",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-74553c9e5a38": {
+    "citing_paper": "HiRes: Inspectable Precedent Memory for Reaction Condition Recommendation",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-a982c17dc6af": {
+    "citing_paper": "Transforming Molecular Synthesis With Large Language Models",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-a36168929250": {
+    "citing_paper": "Llm agent memory: a survey from a unified representation–management perspective",
+    "score": 2.0,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-3d02208e536c": {
+    "citing_paper": "Rethinking Molecular Text Representations for LLMs: An Empirical Study",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-02c3ff281832": {
+    "citing_paper": "A Comparative Survey on Large Language Models for Biological Data",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-3e129d77cc3c": {
+    "citing_paper": "Machine Learning Descriptors for Mapping Structure‐Property‐Performance Relationships of Perovskite Solar Cells",
+    "score": 0.0,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-61541c0d3756": {
+    "citing_paper": "MatPC: Prompting Large Language Model, Crystal Structure Prediction, and First-Principles for Semantic-Driven Material Design",
+    "score": 1.0,
+    "signals": "入口=False，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-c37e3a530c4d": {
+    "citing_paper": "Key technologies and applications of large language models for materials science",
+    "score": 0.0,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-ee6bf1b883a1": {
+    "citing_paper": "Machine learning methods for theoretical heterogeneous catalysis: current status and challenges",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-bc81b5f4c2a1": {
+    "citing_paper": "AnewDDE: An Agentic Drug Discovery Engine for Biomolecular Interaction Modelling and Closed-Loop Design",
+    "score": 4.0,
+    "signals": "入口=True，身份=False，技术=False，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-49c40bd2effa": {
+    "citing_paper": "CCU-Llama: A Knowledge Extraction LLM for Carbon Capture and Utilization by Mining Scientific Literature Data",
+    "score": 3.35,
+    "signals": "入口=False，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-bb6bca4f16f1": {
+    "citing_paper": "Large language model and its application in the questioning-answering system of minerals",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-c08bb122c90a": {
+    "citing_paper": "Large Language Models for Controllable Multi-property Multi-objective Molecule Optimization",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-d4e99071a5c6": {
+    "citing_paper": "Property Enhanced Instruction Tuning for Multi-Task Molecule Generation with Large Language Models",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-d36ea5a88278": {
+    "citing_paper": "From Chatbots to Chemists: Autonomous Agents for Heterogeneous Catalysis",
+    "score": 0.0,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-50f4fe45d463": {
+    "citing_paper": "RL-Guider: Leveraging Historical Decisions and Feedback for Drug Editing with Large Language Models",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-7b28ddd852a3": {
+    "citing_paper": "Advancements in Large Language Models (LLMs): Empowering Drug Discovery",
+    "score": 0.0,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-e53203228440": {
+    "citing_paper": "Large Language Model-Based Natural Language Encoding Could Be All You Need for Drug Biomedical Association Prediction",
+    "score": 1.0,
+    "signals": "入口=False，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-44631fc65fc3": {
+    "citing_paper": "LLM Agent Memory: A Survey from a Unified Representation–Management Perspective",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-a414c1d276ec": {
+    "citing_paper": "Topology only pre-training: towards generalised multi-domain graph models",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-25451799c5c1": {
+    "citing_paper": "Protein2Text: Resampling Mechanism to Translate Protein Sequences into Human-Interpretable Text",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-e527e4da4b12": {
+    "citing_paper": "META-GUI: Towards Multi-modal Conversational Agents on Mobile GUI",
+    "score": 4.35,
+    "signals": "入口=True，身份=False，技术=False，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-e9d2d8927f45": {
+    "citing_paper": "GRASP-SQL: Graph Retrieval and Agentic Schema Pruning for Recall-First Text-to-SQL",
+    "score": 2.35,
+    "signals": "入口=False，身份=False，技术=False，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-f533f19acf6b": {
+    "citing_paper": "MG-SQL: A Multi-Graph Reasoning Framework for Text-to-SQL in Power Grid Dispatching",
+    "score": 2.35,
+    "signals": "入口=False，身份=False，技术=False，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-bc3b88e8927d": {
+    "citing_paper": "GTR-SQL: Graph Pruning, Tournament Selection, and Taxonomy Repair for Text-to-SQL",
+    "score": 2.35,
+    "signals": "入口=False，身份=False，技术=False，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-09de2a18b366": {
+    "citing_paper": "TFFSQL:Enhancing Graph Neural Network through Text Feature Fusion for Text-to-SQL",
+    "score": 2.35,
+    "signals": "入口=False，身份=False，技术=False，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-53aca898bb6b": {
+    "citing_paper": "Graph Reasoning Enhanced Language Models for Text-to-SQL",
+    "score": 3.35,
+    "signals": "入口=False，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-104089977f1c": {
+    "citing_paper": "GRASP: Graph-Enhanced Retrieval for Accurate Schema Pruning in Text-to-SQL",
+    "score": 2.35,
+    "signals": "入口=False，身份=False，技术=False，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-b0adefa3823a": {
+    "citing_paper": "Semantic Enhanced Text-to-SQL Parsing via Iteratively Learning Schema Linking Graph",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-32ea58365550": {
+    "citing_paper": "ER-SQL: Learning enhanced representation for Text-to-SQL using table contents",
+    "score": 2.35,
+    "signals": "入口=False，身份=False，技术=False，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-35fb03b67eac": {
+    "citing_paper": "HeSQLNet: A Heterogeneous graph neural network for SQL-to-Text generation",
+    "score": 0.0,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-a9d529391bd9": {
+    "citing_paper": "An interaction-modeling mechanism for context-dependent Text-to-SQL translation based on heterogeneous graph aggregation",
+    "score": 3.0,
+    "signals": "入口=False，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-7355b276acc7": {
+    "citing_paper": "RGISQL: Integrating Refined Grammatical Information into Relational Graph Neural Network for Text-to-SQL Task",
+    "score": 2.35,
+    "signals": "入口=False，身份=False，技术=False，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-6ce63052049e": {
+    "citing_paper": "Multi-hop Relational Graph Attention Network for Text-to-SQL Parsing",
+    "score": 2.35,
+    "signals": "入口=False，身份=False，技术=False，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-aaa5696dbead": {
+    "citing_paper": "Can LLM Already Serve as A Database Interface? A BIg Bench for Large-Scale Database Grounded Text-to-SQLs",
+    "score": 5.0,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-5537a00f98e6": {
+    "citing_paper": "DIN-SQL: Decomposed In-Context Learning of Text-to-SQL with Self-Correction",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-22073454cdd7": {
+    "citing_paper": "PICARD: Parsing Incrementally for Constrained Auto-Regressive Decoding from Language Models",
+    "score": 4.0,
+    "signals": "入口=True，身份=False，技术=False，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-543a1ac12355": {
+    "citing_paper": "RESDSQL: Decoupling Schema Linking and Skeleton Parsing for Text-to-SQL",
+    "score": 4.35,
+    "signals": "入口=True，身份=False，技术=False，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-f239464463ef": {
+    "citing_paper": "CodeS: Towards Building Open-source Language Models for Text-to-SQL",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-1cb47a105982": {
+    "citing_paper": "C3: Zero-shot Text-to-SQL with ChatGPT",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-e90ecaa33b55": {
+    "citing_paper": "CHESS: Contextual Harnessing for Efficient SQL Synthesis",
+    "score": 5.0,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-fc8ff04dcc1e": {
+    "citing_paper": "A Survey of Text-to-SQL in the Era of LLMs: Where Are We, and Where Are We Going?",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-2cea38db575f": {
+    "citing_paper": "A survey on deep learning approaches for text-to-SQL",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-7099bade4e9a": {
+    "citing_paper": "CHASE-SQL: Multi-Path Reasoning and Preference Optimized Candidate Selection in Text-to-SQL",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-bf9552ac6b0e": {
+    "citing_paper": "A comprehensive evaluation of ChatGPT's zero-shot Text-to-SQL capability",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-348a96362e35": {
+    "citing_paper": "Graphix-T5: Mixing Pre-trained Transformers with Graph-Aware Layers for Text-to-SQL Parsing",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-0ce78ee7007a": {
+    "citing_paper": "OmniSQL: Synthesizing High-Quality Text-to-SQL Data at Scale",
+    "score": 4.35,
+    "signals": "入口=True，身份=False，技术=False，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-c00f3f2f4f89": {
+    "citing_paper": "DTS-SQL: Decomposed Text-to-SQL with Small Large Language Models",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-2f160b486d8b": {
+    "citing_paper": "RASAT: Integrating Relational Structures into Pretrained Seq2Seq Model for Text-to-SQL",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-1bdbabeb5148": {
+    "citing_paper": "A Survey on Text-to-SQL Parsing: Concepts, Methods, and Future Directions",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-c1e854f1632b": {
+    "citing_paper": "ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought",
+    "score": 3.85,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-878e1536abc4": {
+    "citing_paper": "Before Generation, Align it! A Novel and Effective Strategy for Mitigating Hallucinations in Text-to-SQL Generation",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-b53acacf4726": {
+    "citing_paper": "Synthesizing Text-to-SQL Data from Weak and Strong LLMs",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-ca35de436565": {
+    "citing_paper": "LI-EMRSQL: Linking Information Enhanced Text2SQL Parsing on Complex Electronic Medical Records",
+    "score": 3.0,
+    "signals": "入口=False，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-93703a3e9a43": {
+    "citing_paper": "S2SQL: Injecting Syntax to Question-Schema Interaction Graph Encoder for Text-to-SQL Parsers",
+    "score": 5.0,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-771f3f0eeb69": {
+    "citing_paper": "FinSQL: Model-Agnostic LLMs-based Text-to-SQL Framework for Financial Analysis",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-af44e17a7878": {
+    "citing_paper": "Large Language Model Enhanced Text-to-SQL Generation: A Survey",
+    "score": 4.35,
+    "signals": "入口=True，身份=False，技术=False，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-c94bfd5b294c": {
+    "citing_paper": "Reasoning-SQL: Reinforcement Learning with SQL Tailored Partial Rewards for Reasoning-Enhanced Text-to-SQL",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-bd06e8a446fb": {
+    "citing_paper": "PURPLE: Making a Large Language Model a Better SQL Writer",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-c1ba4f6e5dc1": {
+    "citing_paper": "CatSQL: Towards Real World Natural Language to SQL Applications",
+    "score": 1.0,
+    "signals": "入口=False，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-7b6b227ba69d": {
+    "citing_paper": "Few-shot Text-to-SQL Translation using Structure and Content Prompt Learning",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-969a867ce8bf": {
+    "citing_paper": "How to Prompt LLMs for Text-to-SQL: A Study in Zero-shot, Single-domain, and Cross-domain Settings",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-f5937867d1c9": {
+    "citing_paper": "A Survey on Table Question Answering: Recent Advances",
+    "score": 2.0,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-cc1b74576166": {
+    "citing_paper": "Natural Language Interfaces for Tabular Data Querying and Visualization: A Survey",
+    "score": 5.0,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-da4210853e50": {
+    "citing_paper": "Recent Advances in Text-to-SQL: A Survey of What We Have and What We Expect",
+    "score": 4.35,
+    "signals": "入口=True，身份=False，技术=False，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-4b62e08c1d66": {
+    "citing_paper": "Combining Small Language Models and Large Language Models for Zero-Shot NL2SQL",
+    "score": 1.0,
+    "signals": "入口=False，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-7dd40887a2c6": {
+    "citing_paper": "SADGA: Structure-Aware Dual Graph Aggregation Network for Text-to-SQL",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-492cb3ea51e3": {
+    "citing_paper": "SQLBench: A Comprehensive Evaluation for Text-to-SQL Capabilities of Large Language Models",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-b3273f6238e6": {
+    "citing_paper": "Decomposition for Enhancing Attention: Improving LLM-based Text-to-SQL through Workflow Paradigm",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-534f12f8c4a1": {
+    "citing_paper": "Proton: Probing Schema Linking Information from Pre-trained Language Models for Text-to-SQL Parsing",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-a9095293adb9": {
+    "citing_paper": "Prompting GPT-3.5 for Text-to-SQL with De-semanticization and Skeleton Retrieval",
+    "score": 4.35,
+    "signals": "入口=True，身份=False，技术=False，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-8330455c9d17": {
+    "citing_paper": "Importance of Synthesizing High-quality Data for Text-to-SQL Parsing",
+    "score": 4.35,
+    "signals": "入口=True，身份=False，技术=False，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-4de7e315f0eb": {
+    "citing_paper": "Evaluating Cross-Domain Text-to-SQL Models and Benchmarks",
+    "score": 4.35,
+    "signals": "入口=True，身份=False，技术=False，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-f8a70bb21df8": {
+    "citing_paper": "Retrieval-Augmented GPT-3.5-Based Text-to-SQL Framework with Sample-Aware Prompting and Dynamic Revision Chain",
+    "score": 4.35,
+    "signals": "入口=True，身份=False，技术=False，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-973f5749c9bd": {
+    "citing_paper": "MAG-SQL: Multi-Agent Generative Approach with Soft Schema Linking and Iterative Sub-SQL Refinement for Text-to-SQL",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-33d6c4f79c34": {
+    "citing_paper": "HIE-SQL: History Information Enhanced Network for Context-Dependent Text-to-SQL Semantic Parsing",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-7d02f39f6220": {
+    "citing_paper": "Reliable Text-to-SQL with Adaptive Abstention",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-5677489f2c54": {
+    "citing_paper": "Structure Guided Large Language Model for SQL Generation",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-8bca6dc1052f": {
+    "citing_paper": "STAR: SQL Guided Pre-Training for Context-dependent Text-to-SQL Parsing",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-4ffdc50a1b55": {
+    "citing_paper": "ReFSQL: A Retrieval-Augmentation Framework for Text-to-SQL Generation",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-6c9a1d149303": {
+    "citing_paper": "UniSAr: a unified structure-aware autoregressive language model for text-to-SQL semantic parsing",
+    "score": 4.35,
+    "signals": "入口=True，身份=False，技术=False，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-37d576b68edd": {
+    "citing_paper": "LinkAlign: Scalable Schema Linking for Real-World Large-Scale Multi-Database Text-to-SQL",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-19a5f53eb85b": {
+    "citing_paper": "Error Detection for Text-to-SQL Semantic Parsing",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-89f6078dfa7d": {
+    "citing_paper": "mRAT-SQL+GAP: A Portuguese Text-to-SQL Transformer",
+    "score": 4.35,
+    "signals": "入口=True，身份=False，技术=False，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-1b4524223a13": {
+    "citing_paper": "AutoLink: Autonomous Schema Exploration and Expansion for Scalable Schema Linking in Text-to-SQL at Scale",
+    "score": 4.35,
+    "signals": "入口=True，身份=False，技术=False，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-ba5459571409": {
+    "citing_paper": "Towards Knowledge-Intensive Text-to-SQL Semantic Parsing with Formulaic Knowledge",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-d0389e049afd": {
+    "citing_paper": "Parameterizing Context: Unleashing the Power of Parameter-Efficient Fine-Tuning and In-Context Tuning for Continual Table Semantic Parsing",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-6d1ada22b32c": {
+    "citing_paper": "R3: “This is My SQL, Are You With Me?” A Consensus-Based Multi-Agent System for Text-to-SQL Tasks",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-27a354801178": {
+    "citing_paper": "Relation Aware Semi-autoregressive Semantic Parsing for NL2SQL",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-5427b80939b8": {
+    "citing_paper": "Ar-Spider: Text-to-SQL in Arabic",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-fb91da3f9303": {
+    "citing_paper": "LogicCat: A Chain-of-Thought Text-to-SQL Benchmark for Complex Reasoning",
+    "score": 4.35,
+    "signals": "入口=True，身份=False，技术=False，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-948a68f75797": {
+    "citing_paper": "Towards Generalizable and Robust Text-to-SQL Parsing",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-d0ddd3bc4e5f": {
+    "citing_paper": "Hierarchical Neural Data Synthesis for Semantic Parsing",
+    "score": 4.35,
+    "signals": "入口=True，身份=False，技术=False，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-04e2a94a8f11": {
+    "citing_paper": "SchemaGraphSQL: Efficient Schema Linking with Pathfinding Graph Algorithms for Text-to-SQL on Large-Scale Databases",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-016c60df0827": {
+    "citing_paper": "SchemaRAG: A Schema-aware Retrieval-Augmented Generation Framework for Text-to-SQL",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-dfe6a9b3a8e9": {
+    "citing_paper": "MageSQL: Enhancing In-context Learning for Text-to-SQL Applications with Large Language Models",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-c41e5f59066f": {
+    "citing_paper": "ASTormer: An AST Structure-aware Transformer Decoder for Text-to-SQL",
+    "score": 3.85,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-14bd270c3d49": {
+    "citing_paper": "FastRAT: Fast and Efficient Cross-lingual Text-to-SQL Semantic Parsing",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-764c005fef49": {
+    "citing_paper": "Re-appraising the Schema Linking for Text-to-SQL",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-6787b90ad799": {
+    "citing_paper": "Redefining text-to-SQL metrics by incorporating semantic and structural similarity",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-26c2845a955f": {
+    "citing_paper": "SE-HCL: Schema Enhanced Hybrid Curriculum Learning for Multi-Turn Text-to-SQL",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-67e8edee66d0": {
+    "citing_paper": "A robust natural language text-to-SQL generation framework with dynamic strategies based on LLMs",
+    "score": 5.35,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-dd2f6eb67ddc": {
+    "citing_paper": "Interleaving Pre-Trained Language Models and Large Language Models for Zero-Shot NL2SQL Generation",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-d205588cbe85": {
+    "citing_paper": "MIGA: A Unified Multi-Task Generation Framework for Conversational Text-to-SQL",
+    "score": 5.0,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-4bea1f7ec0dc": {
+    "citing_paper": "SPS-SQL: Enhancing Text-to-SQL generation on small-scale LLMs with pre-synthesized queries",
+    "score": 2.35,
+    "signals": "入口=False，身份=False，技术=False，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-367870ee2128": {
+    "citing_paper": "EGC2: Enhanced graph classification with easy graph compression",
+    "score": 2.0,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-14aaf1a7fc76": {
+    "citing_paper": "UniRPG: Unified Discrete Reasoning over Table and Text as Program Generation",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-b4fce54c96e8": {
+    "citing_paper": "TrojanSQL: SQL Injection against Natural Language Interface to Database",
+    "score": 5.0,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-08939460f8d2": {
+    "citing_paper": "Grounding Natural Language to SQL Translation with Data-Based Self-Explanations",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-a6c21cfa8b66": {
+    "citing_paper": "Graph Neural Networks for Databases: A Survey",
+    "score": 5.0,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-65bbd2b6554a": {
+    "citing_paper": "A Heterogeneous Graph to Abstract Syntax Tree Framework for Text-to-SQL",
+    "score": 1.85,
+    "signals": "入口=False，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-8165ce50c3d4": {
+    "citing_paper": "Dynamic Multistep Reasoning based on Video Scene Graph for Video Question Answering",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-d518ff609abb": {
+    "citing_paper": "ChatBI: Towards Natural Language to Complex Business Intelligence SQL",
+    "score": 2.0,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-8fdd9a1bb06f": {
+    "citing_paper": "SNAILS: Schema Naming Assessments for Improved LLM-Based SQL Inference",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-4a49e74cc4c7": {
+    "citing_paper": "LLM-Based SPARQL Generation with Selected Schema from Large Scale Knowledge Base",
+    "score": 0.0,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-df2979cfb98a": {
+    "citing_paper": "ZeroEA: A Zero-Training Entity Alignment Framework via Pre-Trained Language Model",
+    "score": 3.35,
+    "signals": "入口=False，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-16fc0ac035f5": {
+    "citing_paper": "ELT-Bench: An End-to-End Benchmark for Evaluating AI Agents on ELT Pipelines",
+    "score": 5.0,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-6079105702cf": {
+    "citing_paper": "Prompting large language models based on semantic schema for text-to-Cypher transformation towards domain Q&A",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-6695228e7d64": {
+    "citing_paper": "SpCQL: A Semantic Parsing Dataset for Converting Natural Language into Cypher",
+    "score": 3.35,
+    "signals": "入口=False，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-d968a97a3366": {
+    "citing_paper": "Robust Text-to-Cypher Using Combination of BERT, GraphSAGE, and Transformer (CoBGT) Model",
+    "score": 1.0,
+    "signals": "入口=False，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-a7710146917f": {
+    "citing_paper": "A multilingual translator to SQL with database schema pruning to improve self-attention",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-c6f7f069a337": {
+    "citing_paper": "Evaluating NL2SQL via SQL2NL",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-18e32e310b61": {
+    "citing_paper": "CQR-SQL: Conversational Question Reformulation Enhanced Context-Dependent Text-to-SQL Parsers",
+    "score": 4.0,
+    "signals": "入口=True，身份=False，技术=False，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-48e1b19ed6d0": {
+    "citing_paper": "Relational Graph Convolutional Network for Text-Mining-Based Accident Causal Classification",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-e90df5632ea6": {
+    "citing_paper": "Answering Numerical Reasoning Questions in Table-Text Hybrid Contents with Graph-based Encoder and Tree-based Decoder",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-abd3b7445d5d": {
+    "citing_paper": "From Words to Code: Harnessing Data for Program Synthesis from Natural Language",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-b7736278e1db": {
+    "citing_paper": "SiriusBI: A Comprehensive LLM-Powered Solution for Data Analytics in Business Intelligence",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-51d89126bc31": {
+    "citing_paper": "Metasql: A Generate-Then-Rank Framework for Natural Language to SQL Translation",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-11435a4e6cbb": {
+    "citing_paper": "NeuSym-RAG: Hybrid Neural Symbolic Retrieval with Multiview Structuring for PDF Question Answering",
+    "score": 0.5,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-923620dd24ea": {
+    "citing_paper": "Relation-Aware Graph Transformer for SQL-to-Text Generation",
+    "score": 1.5,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-65c225bef008": {
+    "citing_paper": "UniOQA: A Unified Framework for Knowledge Graph Question Answering with Large Language Models",
+    "score": 3.0,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-1509603502f5": {
+    "citing_paper": "DAgent: A Relational Database-Driven Data Analysis Report Generation Agent",
+    "score": 5.0,
+    "signals": "入口=True，身份=False，技术=True，名称=True",
+    "verified_people": [],
+    "verified_teams": []
+  }
+}

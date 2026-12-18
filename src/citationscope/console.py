@@ -26,7 +26,8 @@ jobs = Path("data/console")
 lock = Lock()
 processes = {}
 files = ("coverage", "manifest", "evidence", "high_value_evidence", "important_people",
-         "important_teams", "representative_ranking", "validation", "experiments", "ecosystem", "adoption")
+         "important_teams", "representative_ranking", "validation", "experiments", "ecosystem", "adoption",
+         "research_evaluation")
 
 
 def folder(run):
@@ -57,6 +58,16 @@ def result(run: str):
         if source.is_file():
             data[name] = json.loads(source.read_text(encoding="utf8"))
     data["agent"] = [json.loads(line) for line in (path / "agent_decisions.jsonl").read_text(encoding="utf8").splitlines() if line]
+    if "research_evaluation" in data:
+        for name in ("research_traces", "impact_claims", "retrieval_observations"):
+            source = path / (name + ".jsonl")
+            if source.is_file():
+                rows = [json.loads(line) for line in source.read_text(encoding="utf8").splitlines() if line]
+                data[name] = rows
+        citation_search = path / "citation_search.json"
+        if citation_search.is_file():
+            cohorts = json.loads(citation_search.read_text(encoding="utf8"))
+            data["active_leads"] = {key: value.get("active_retrieval_leads", []) for key, value in cohorts.items()}
     for row in data["representative_ranking"]:
         row["paper"] = {key: row["paper"].get(key) for key in ("title", "year", "cited_by_count", "doi")}
     return data

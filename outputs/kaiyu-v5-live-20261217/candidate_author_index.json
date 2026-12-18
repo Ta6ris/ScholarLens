@@ -1,0 +1,396 @@
+[
+  {
+    "person_id": "P-fbffe33a15df",
+    "name": "Son Nguyen",
+    "identifiers": {},
+    "affiliations": [],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-0ad18585e3d5",
+        "author_position": 1,
+        "title": "DiFlow-TTS: Compact and Low-Latency Zero-Shot Text-to-Speech with Discrete Flow Matching"
+      }
+    ]
+  },
+  {
+    "person_id": "P-a363aac3c140",
+    "name": "Thanh Tran",
+    "identifiers": {},
+    "affiliations": [],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-0ad18585e3d5",
+        "author_position": 2,
+        "title": "DiFlow-TTS: Compact and Low-Latency Zero-Shot Text-to-Speech with Discrete Flow Matching"
+      }
+    ]
+  },
+  {
+    "person_id": "P-79124d144186",
+    "name": "Nghia Huynh",
+    "identifiers": {},
+    "affiliations": [],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-0ad18585e3d5",
+        "author_position": 3,
+        "title": "DiFlow-TTS: Compact and Low-Latency Zero-Shot Text-to-Speech with Discrete Flow Matching"
+      }
+    ]
+  },
+  {
+    "person_id": "P-b16e78e4fc6e",
+    "name": "Son Hy",
+    "identifiers": {},
+    "affiliations": [],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-0ad18585e3d5",
+        "author_position": 4,
+        "title": "DiFlow-TTS: Compact and Low-Latency Zero-Shot Text-to-Speech with Discrete Flow Matching"
+      }
+    ]
+  },
+  {
+    "person_id": "P-f57701c90948",
+    "name": "Van Nguyen",
+    "identifiers": {},
+    "affiliations": [],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-0ad18585e3d5",
+        "author_position": 5,
+        "title": "DiFlow-TTS: Compact and Low-Latency Zero-Shot Text-to-Speech with Discrete Flow Matching"
+      }
+    ]
+  },
+  {
+    "person_id": "P-cc0f513622e3",
+    "name": "Yan Shi",
+    "identifiers": {},
+    "affiliations": [
+      "Ping An Technology,China"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-7e5510f1e6b5",
+        "author_position": 1,
+        "title": "NCF-TTS: Enhancing Flow Matching Based Text-To-Speech with Neighborhood Consistency Flow"
+      }
+    ]
+  },
+  {
+    "person_id": "P-9c16d9b45094",
+    "name": "Jin Shi",
+    "identifiers": {},
+    "affiliations": [
+      "Ping An Technology,China"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-7e5510f1e6b5",
+        "author_position": 2,
+        "title": "NCF-TTS: Enhancing Flow Matching Based Text-To-Speech with Neighborhood Consistency Flow"
+      }
+    ]
+  },
+  {
+    "person_id": "P-f0ab2ffa8cbe",
+    "name": "Minchuan Chen",
+    "identifiers": {},
+    "affiliations": [
+      "Ping An Technology,China"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-7e5510f1e6b5",
+        "author_position": 3,
+        "title": "NCF-TTS: Enhancing Flow Matching Based Text-To-Speech with Neighborhood Consistency Flow"
+      }
+    ]
+  },
+  {
+    "person_id": "P-993948141467",
+    "name": "Ziyang Zhuang",
+    "identifiers": {},
+    "affiliations": [
+      "Ping An Technology,China"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-7e5510f1e6b5",
+        "author_position": 4,
+        "title": "NCF-TTS: Enhancing Flow Matching Based Text-To-Speech with Neighborhood Consistency Flow"
+      }
+    ]
+  },
+  {
+    "person_id": "P-137ce05d212a",
+    "name": "Peng Qi",
+    "identifiers": {},
+    "affiliations": [
+      "Shanghai Jiao Tong University Chongqing Artificial Intelligence Research Institute"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-7e5510f1e6b5",
+        "author_position": 5,
+        "title": "NCF-TTS: Enhancing Flow Matching Based Text-To-Speech with Neighborhood Consistency Flow"
+      }
+    ]
+  },
+  {
+    "person_id": "P-1fc99546aa54",
+    "name": "Shaojun Wang",
+    "identifiers": {},
+    "affiliations": [
+      "Ping An Technology,China"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-7e5510f1e6b5",
+        "author_position": 6,
+        "title": "NCF-TTS: Enhancing Flow Matching Based Text-To-Speech with Neighborhood Consistency Flow"
+      }
+    ]
+  },
+  {
+    "person_id": "P-4bc938c8dc0d",
+    "name": "Jing Xiao",
+    "identifiers": {},
+    "affiliations": [
+      "Ping An Technology,China"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-7e5510f1e6b5",
+        "author_position": 7,
+        "title": "NCF-TTS: Enhancing Flow Matching Based Text-To-Speech with Neighborhood Consistency Flow"
+      }
+    ]
+  },
+  {
+    "person_id": "P-35801628b280",
+    "name": "Hyun Joon Park",
+    "identifiers": {},
+    "affiliations": [],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-1662354c0ef1",
+        "author_position": 1,
+        "title": "RapFlow-TTS: Rapid and High-Fidelity Text-to-Speech with Improved Consistency Flow Matching"
+      }
+    ]
+  },
+  {
+    "person_id": "P-1071175146d5",
+    "name": "Jeongmin Liu",
+    "identifiers": {},
+    "affiliations": [],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-1662354c0ef1",
+        "author_position": 2,
+        "title": "RapFlow-TTS: Rapid and High-Fidelity Text-to-Speech with Improved Consistency Flow Matching"
+      }
+    ]
+  },
+  {
+    "person_id": "P-a0652716ed90",
+    "name": "Jin Sob Kim",
+    "identifiers": {},
+    "affiliations": [],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-1662354c0ef1",
+        "author_position": 3,
+        "title": "RapFlow-TTS: Rapid and High-Fidelity Text-to-Speech with Improved Consistency Flow Matching"
+      }
+    ]
+  },
+  {
+    "person_id": "P-cedd366e107e",
+    "name": "Jeong Yeol Yang",
+    "identifiers": {},
+    "affiliations": [],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-1662354c0ef1",
+        "author_position": 4,
+        "title": "RapFlow-TTS: Rapid and High-Fidelity Text-to-Speech with Improved Consistency Flow Matching"
+      }
+    ]
+  },
+  {
+    "person_id": "P-2867178b59ed",
+    "name": "Sung Won Han",
+    "identifiers": {},
+    "affiliations": [],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-1662354c0ef1",
+        "author_position": 5,
+        "title": "RapFlow-TTS: Rapid and High-Fidelity Text-to-Speech with Improved Consistency Flow Matching"
+      }
+    ]
+  },
+  {
+    "person_id": "P-2d149df74c64",
+    "name": "Eunwoo Song",
+    "identifiers": {},
+    "affiliations": [],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-1662354c0ef1",
+        "author_position": 6,
+        "title": "RapFlow-TTS: Rapid and High-Fidelity Text-to-Speech with Improved Consistency Flow Matching"
+      }
+    ]
+  },
+  {
+    "person_id": "P-c0674eaf125f",
+    "name": "Chunyat Wu",
+    "identifiers": {},
+    "affiliations": [
+      "The Chinese University of Hong Kong,China"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-d860ab122929",
+        "author_position": 1,
+        "title": "ARCHI-TTS: A Flow-Matching-Based Text-to-Speech Model with Self-Supervised Semantic Aligner and Accelerated Inference"
+      }
+    ]
+  },
+  {
+    "person_id": "P-fb31fa3f76c9",
+    "name": "Jiajun Deng",
+    "identifiers": {},
+    "affiliations": [
+      "The Chinese University of Hong Kong,China"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-d860ab122929",
+        "author_position": 2,
+        "title": "ARCHI-TTS: A Flow-Matching-Based Text-to-Speech Model with Self-Supervised Semantic Aligner and Accelerated Inference"
+      }
+    ]
+  },
+  {
+    "person_id": "P-48c77c98752e",
+    "name": "Zhengxi Liu",
+    "identifiers": {},
+    "affiliations": [
+      "The Chinese University of Hong Kong,China"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-d860ab122929",
+        "author_position": 3,
+        "title": "ARCHI-TTS: A Flow-Matching-Based Text-to-Speech Model with Self-Supervised Semantic Aligner and Accelerated Inference"
+      }
+    ]
+  },
+  {
+    "person_id": "P-6dd92552985c",
+    "name": "Zheqi Dai",
+    "identifiers": {},
+    "affiliations": [
+      "The Chinese University of Hong Kong,China"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-d860ab122929",
+        "author_position": 4,
+        "title": "ARCHI-TTS: A Flow-Matching-Based Text-to-Speech Model with Self-Supervised Semantic Aligner and Accelerated Inference"
+      }
+    ]
+  },
+  {
+    "person_id": "P-50eb035e24ac",
+    "name": "Haolin He",
+    "identifiers": {},
+    "affiliations": [
+      "The Chinese University of Hong Kong,China"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-d860ab122929",
+        "author_position": 5,
+        "title": "ARCHI-TTS: A Flow-Matching-Based Text-to-Speech Model with Self-Supervised Semantic Aligner and Accelerated Inference"
+      }
+    ]
+  },
+  {
+    "person_id": "P-92f370d7ba4d",
+    "name": "Qiuqiang Kong",
+    "identifiers": {},
+    "affiliations": [
+      "The Chinese University of Hong Kong,China"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-d860ab122929",
+        "author_position": 6,
+        "title": "ARCHI-TTS: A Flow-Matching-Based Text-to-Speech Model with Self-Supervised Semantic Aligner and Accelerated Inference"
+      }
+    ]
+  },
+  {
+    "person_id": "P-5aab2de89dde",
+    "name": "Giridhar Pamisetty",
+    "identifiers": {},
+    "affiliations": [
+      "Convin.ai"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-6b43d4dd414c",
+        "author_position": 1,
+        "title": "IPACue-TTS: Integrating Prosody and Articulatory Cues in Conditional Flow Matching for Multilingual Zero-Shot TTS"
+      }
+    ]
+  },
+  {
+    "person_id": "P-e24437cd6bb2",
+    "name": "Atul Shree",
+    "identifiers": {},
+    "affiliations": [
+      "Convin.ai"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-6b43d4dd414c",
+        "author_position": 2,
+        "title": "IPACue-TTS: Integrating Prosody and Articulatory Cues in Conditional Flow Matching for Multilingual Zero-Shot TTS"
+      }
+    ]
+  }
+]

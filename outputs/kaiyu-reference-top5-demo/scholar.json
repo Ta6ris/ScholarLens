@@ -1,0 +1,58 @@
+{
+  "url": "https://x-lance.sjtu.edu.cn/~kaiyu/",
+  "heading": "Kai Yu",
+  "biography": "Kai Yu Ph.D. (Cantab) FISCA FIEEE Distinguished Professor Head of the Cross-media Language Intelligence (X-LANCE) Lab (Former SpeechLab) Director of the Machine Intelligence Institute School of Computer Science Shanghai Jiao Tong University Email: kai.yu [AT] sjtu [DOT] edu [DOT] cn Address: School of Computer Science, Shanghai Jiao Tong University, 800 Dongchuan Road, Shanghai 200240, China [中文] |[English]",
+  "research_interests": [
+    "Speech and Audio Processing neural speech signal processing, robust speech and speaker recognition, high-fidelity speech synthesis, audio analysis and auditory cognition, multi-modal speech processing and universal audio model",
+    "Natural Language Processing and Conversational Agent structured language understanding, KBQA and machine reading comprehension, statistical dialogue systems, multi-lingual language processing, LLM, conversational agent system",
+    "Multi-modal LLM and Interaction multi-modal LLM, embodied agent, digital avatar, GUI understanding and manipulation, AGI for science"
+  ],
+  "links": {
+    "[Google Scholar]": "https://scholar.google.com/citations?user=APssqUMAAAAJ&hl=zh-CN",
+    "[More Papers]": "https://x-lance.sjtu.edu.cn/~kaiyu/publication_2023.pdf"
+  },
+  "snapshot": "blobs/a4/a467585eac22e0f5641e7c42c5707a1d28ea51e935f690999206d055362e0e31",
+  "homepage_available": true,
+  "scholar": "Kai Yu",
+  "scholar_zh": "俞凯",
+  "institution": "Shanghai Jiao Tong University",
+  "openalex_id": "https://openalex.org/A5043098653",
+  "configured_orcid": "",
+  "author_candidates": [
+    {
+      "id": "https://openalex.org/A5043098653",
+      "name": "Kai Yu",
+      "orcid_match": false,
+      "institution_match": true,
+      "homepage_title_matches": [
+        "A Survey on Speech Large Language Models for Understanding",
+        "Recent Advances in Discrete Speech Tokens: A Review",
+        "Rejection Improves Reliability: Training LLMs to Refuse Unknown Questions Using RL from Knowledge Feedback",
+        "Developing ChemDFM as a large language foundation model for chemistry",
+        "Large Language Models Are Semi-Parametric Reinforcement Learning Agents."
+      ]
+    },
+    {
+      "id": "https://openalex.org/A5100758006",
+      "name": "Kai Fun Yu",
+      "orcid_match": false,
+      "institution_match": true,
+      "homepage_title_matches": []
+    },
+    {
+      "id": "https://openalex.org/A5110197532",
+      "name": "Kai F. Yu",
+      "orcid_match": false,
+      "institution_match": true,
+      "homepage_title_matches": []
+    },
+    {
+      "id": "https://openalex.org/A5111980517",
+      "name": "Kai Yu",
+      "orcid_match": false,
+      "institution_match": true,
+      "homepage_title_matches": []
+    }
+  ],
+  "homepage_works": 17
+}

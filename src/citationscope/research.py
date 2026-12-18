@@ -102,7 +102,8 @@ def investigate(edge, scholarly, model, document, blocks, tried, contribution):
             tools += ["context","submit"]
         if level>=2 and not spans:
             state["binding_required"] = "没有绑定片段。必须先选择 compare 或 reparse 核对参考文献，不能用搜索材料替代原文。"
-            tools += ["alternate"]
+            if not store.get("fixed_document:" + key):
+                tools += ["alternate"]
             if blocks:
                 tools += ["compare","reparse"]
         if step==model.settings.research_steps-1 or ("stalled","") in seen:

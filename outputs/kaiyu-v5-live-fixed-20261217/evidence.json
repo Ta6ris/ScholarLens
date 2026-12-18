@@ -1,0 +1,726 @@
+[
+  {
+    "evidence_id": "E-04a6c98722e0",
+    "target": {
+      "title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+      "year": 2025,
+      "published": "2025-01-01",
+      "doi": "10.18653/v1/2025.acl-long.313",
+      "openalex_id": "https://openalex.org/W4412945617",
+      "semantic_id": "",
+      "arxiv_id": "2410.06885",
+      "authors": [
+        {
+          "name": "Yushen Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5079946802",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zhikang Niu",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "https://orcid.org/0009-0007-1880-7434",
+          "openalex_id": "https://openalex.org/A5108896784",
+          "semantic_id": ""
+        },
+        {
+          "name": "Ziyang Ma",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-8195-3262",
+          "openalex_id": "https://openalex.org/A5100438492",
+          "semantic_id": ""
+        },
+        {
+          "name": "Keqi Deng",
+          "affiliations": [
+            "University of Cambridge"
+          ],
+          "orcid": "https://orcid.org/0000-0003-1490-963X",
+          "openalex_id": "https://openalex.org/A5068367173",
+          "semantic_id": ""
+        },
+        {
+          "name": "Chunhui Wang",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0009-0009-7178-5742",
+          "openalex_id": "https://openalex.org/A5115695439",
+          "semantic_id": ""
+        },
+        {
+          "name": "JianZhao JianZhao",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5119204549",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "openalex_id": "https://openalex.org/A5043098653",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xie Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "https://orcid.org/0000-0001-7423-617X",
+          "openalex_id": "https://openalex.org/A5100329117",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 771,
+      "count_source": "OpenAlex",
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "landing": [
+        "https://doi.org/10.18653/v1/2025.acl-long.313",
+        "http://arxiv.org/abs/2410.06885"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://aclanthology.org/2025.acl-long.313.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2410.06885",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4412945617"
+      ],
+      "topic": "Speech Recognition and Synthesis",
+      "citation_history": {
+        "2026": 568,
+        "2025": 192,
+        "2024": 11
+      },
+      "citation_percentile": 0.99961286,
+      "fwci": 102.3198,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "2026-12-15T12:51:39+00:00",
+      "abstract": "This paper introduces F5-TTS, a fully non-autoregressive text-to-speech system based on flow matching with Diffusion Transformer (DiT). Without requiring complex designs such as duration model, text encoder, and phoneme alignment, the text input is simply padded with filler tokens to the same length as input speech, and then the denoising is performed for speech generation, which was originally proved feasible by E2 TTS. However, the original design of E2 TTS makes it hard to follow due to its slow convergence and low robustness. To address these issues, we first model the input with ConvNeXt to refine the text representation, making it easy to align with the speech. We further propose an inference-time Sway Sampling strategy, which significantly improves our model’s performance and efficiency. This sampling strategy for flow step can be easily applied to existing flow matching based models without retraining. Our design allows faster training and achieves an inference RTF of 0.15, which is greatly improved compared to state-of-the-art diffusion-based TTS models. Trained on a public 100K hours multilingual dataset, our F5-TTS exhibits highly natural and expressive zero-shot ability, seamless code-switching capability, and speed control efficiency. We have released all codes and checkpoints to promote community development, at https://SWivid.github.io/F5-TTS/ ."
+    },
+    "citing": {
+      "title": "OmniVoice: Towards Omnilingual Zero-Shot Text-to-Speech with Diffusion Language Models",
+      "year": 2026,
+      "published": "2026-09-27",
+      "doi": "10.21437/interspeech.2026-3256",
+      "openalex_id": "https://openalex.org/W7148483669",
+      "semantic_id": "",
+      "arxiv_id": "2604.00688",
+      "authors": [
+        {
+          "name": "Han Zhu",
+          "affiliations": [
+            "Xiaomi (China)"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5132799531",
+          "semantic_id": ""
+        },
+        {
+          "name": "Lingxuan Ye",
+          "affiliations": [
+            "Xiaomi (China)"
+          ],
+          "orcid": "https://orcid.org/0009-0000-3548-9262",
+          "openalex_id": "https://openalex.org/A5083071655",
+          "semantic_id": ""
+        },
+        {
+          "name": "Wei Kang",
+          "affiliations": [
+            "Xiaomi (China)"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5125650175",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zengwei Yao",
+          "affiliations": [
+            "Xiaomi (China)"
+          ],
+          "orcid": "https://orcid.org/0000-0002-2331-2387",
+          "openalex_id": "https://openalex.org/A5066643565",
+          "semantic_id": ""
+        },
+        {
+          "name": "Liyong Guo",
+          "affiliations": [
+            "Xiaomi (China)"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5132792853",
+          "semantic_id": ""
+        },
+        {
+          "name": "Fangjun Kuang",
+          "affiliations": [
+            "Xiaomi (China)"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5004231067",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zhifeng Han",
+          "affiliations": [
+            "Xiaomi (China)"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5132793434",
+          "semantic_id": ""
+        },
+        {
+          "name": "Weiji Zhuang",
+          "affiliations": [
+            "Xiaomi (China)"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5113987256",
+          "semantic_id": ""
+        },
+        {
+          "name": "Long Lin",
+          "affiliations": [
+            "Xiaomi (China)"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5075614707",
+          "semantic_id": ""
+        },
+        {
+          "name": "Daniel Povey",
+          "affiliations": [
+            "Xiaomi (China)"
+          ],
+          "orcid": "https://orcid.org/0000-0002-0611-3634",
+          "openalex_id": "https://openalex.org/A5084286453",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 85,
+      "count_source": "OpenAlex",
+      "venue": "Interspeech (USB)",
+      "landing": [
+        "https://doi.org/10.21437/interspeech.2026-3256",
+        "https://arxiv.org/abs/2604.00688"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://www.isca-archive.org/interspeech_2026/zhu26e_interspeech.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2604.00688",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W7148483669"
+      ],
+      "topic": "Speech Recognition and Synthesis",
+      "citation_history": {
+        "2026": 85
+      },
+      "citation_percentile": 0.99728309,
+      "fwci": 35.9628,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "2026-12-17T12:00:37+00:00",
+      "abstract": "We present OmniVoice, a massively multilingual zero-shot text-to-speech (TTS) model that scales to over 600 languages. At its core is a novel diffusion language model-style discrete non-autoregressive (NAR) architecture. Unlike conventional discrete NAR models that suffer from performance bottlenecks in complex two-stage (text-to-semantic-to-acoustic) pipelines, OmniVoice directly maps text to multi-codebook acoustic tokens. This simplified approach is facilitated by two key technical innovations: (1) a full-codebook random masking strategy for efficient training, and (2) initialization from a pre-trained LLM to ensure superior intelligibility. By leveraging a 581k-hour multilingual dataset curated entirely from open-source data, OmniVoice achieves the broadest language coverage to date and delivers state-of-the-art performance across Chinese, English, and diverse multilingual benchmarks. Our code and pre-trained models are publicly available."
+    },
+    "relations": [
+      "fixed_citation_metadata"
+    ],
+    "document": {
+      "source": "OpenAlex OA",
+      "url": "https://www.isca-archive.org/interspeech_2026/zhu26e_interspeech.pdf",
+      "sha256": "8e9a80cdce23008e7b57dbe98fa4b4c073aa6e5fa04cf8e27878c529094cad0a",
+      "file": "blobs/8e/8e9a80cdce23008e7b57dbe98fa4b4c073aa6e5fa04cf8e27878c529094cad0a"
+    },
+    "excerpts": [
+      {
+        "quote": "In the pursuit of such scalable and high-quality TTS, current research primarily adheres to two paradigms: autoregressive (AR) [3, 4, 5, 6, 7, 8, 9, 10, 11] and non-autoregressive (NAR) models [12, 13, 14].",
+        "context": "In the pursuit of such scalable and high-quality TTS, current research primarily adheres to two paradigms: autoregressive (AR) [3, 4, 5, 6, 7, 8, 9, 10, 11] and non-autoregressive (NAR) models [12, 13, 14]. NAR models offer advantages in both inference speed (via parallel decoding) and robustness (owing to bidirectional context) [12, 14, 15]. Within NAR frameworks, models can be broadly categorized into continuouslatent-based [14, 16, 17, 18] and discrete-token-based [19]. The latter was shown to yield superior prosodic diversity [20].",
+        "page": 1,
+        "section": "1. Introduction",
+        "anchor": "[12, 13, 14]",
+        "span_id": "S-021751a042d8",
+        "block": 8,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          8
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-d57fdf3b3b30",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "NAR models offer advantages in both inference speed (via parallel decoding) and robustness (owing to bidirectional context) [12, 14, 15].",
+        "context": "In the pursuit of such scalable and high-quality TTS, current research primarily adheres to two paradigms: autoregressive (AR) [3, 4, 5, 6, 7, 8, 9, 10, 11] and non-autoregressive (NAR) models [12, 13, 14]. NAR models offer advantages in both inference speed (via parallel decoding) and robustness (owing to bidirectional context) [12, 14, 15]. Within NAR frameworks, models can be broadly categorized into continuouslatent-based [14, 16, 17, 18] and discrete-token-based [19]. The latter was shown to yield superior prosodic diversity [20].",
+        "page": 1,
+        "section": "1. Introduction",
+        "anchor": "[12, 14, 15]",
+        "span_id": "S-410ccea17548",
+        "block": 8,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          8
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-d57fdf3b3b30",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "Within NAR frameworks, models can be broadly categorized into continuouslatent-based [14, 16, 17, 18] and discrete-token-based [19].",
+        "context": "In the pursuit of such scalable and high-quality TTS, current research primarily adheres to two paradigms: autoregressive (AR) [3, 4, 5, 6, 7, 8, 9, 10, 11] and non-autoregressive (NAR) models [12, 13, 14]. NAR models offer advantages in both inference speed (via parallel decoding) and robustness (owing to bidirectional context) [12, 14, 15]. Within NAR frameworks, models can be broadly categorized into continuouslatent-based [14, 16, 17, 18] and discrete-token-based [19]. The latter was shown to yield superior prosodic diversity [20].",
+        "page": 1,
+        "section": "1. Introduction",
+        "anchor": "[14, 16, 17, 18]",
+        "span_id": "S-79d1368a1542",
+        "block": 8,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          8
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-d57fdf3b3b30",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "We first assess its performance in English and Chinese using LibriSpeech-PC [64, 14] and Seed-TTS [2].",
+        "context": "We evaluate OmniVoice on multiple benchmarks. We first assess its performance in English and Chinese using LibriSpeech-PC [64, 14] and Seed-TTS [2]. We then extend the evaluation to 24 languages via the MiniMax multilingual benchmark [65]. Finally, we leverage the test and development sets of the FLEURS dataset [48] to construct an extensive multilingual benchmark covering 102 languages.",
+        "page": 3,
+        "section": "3.5. Evaluation",
+        "anchor": "[64, 14]",
+        "span_id": "S-476a361028a2",
+        "block": 68,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          68
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-d57fdf3b3b30",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "F5-TTS [14]",
+        "context": "Table 2: Evaluation on the MiniMax multilingual test set. We report the averaged performance across all 24 languages.\nF5-TTS [14]",
+        "page": 4,
+        "section": "4.1. Evaluation on English and Chinese",
+        "anchor": "[14]",
+        "span_id": "S-a53274b042eb",
+        "block": 77,
+        "table_comparison": false,
+        "location": "table",
+        "end_page": 4,
+        "blocks": [
+          77
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-d57fdf3b3b30",
+        "table_caption": "Table 2: Evaluation on the MiniMax multilingual test set. We report the averaged performance across all 24 languages.",
+        "probe_source": "citation_marker"
+      }
+    ],
+    "kind": "无法判断",
+    "status": "NEEDS_REVIEW",
+    "reason": "达到调查步数上限",
+    "confidence": 0.0,
+    "classifier": "llm",
+    "labels": [],
+    "support": {},
+    "findings": [],
+    "reference": {
+      "reference_id": "R-d57fdf3b3b30",
+      "method": "arxiv_id",
+      "text": "Y. Chen, Z. Niu, Z. Ma, K. Deng, C. Wang, J. Zhao, K. Yu, and X. Chen, “F5-tts: A fairytaler that fakes fluent and faithful speech with flow matching,” arXiv preprint arXiv:2410.06885, 2024.",
+      "page": 5,
+      "number": 14,
+      "author_key": "chen",
+      "year_key": "2024"
+    },
+    "stage": "located_unknown",
+    "author_overlap": "",
+    "citation_function": "UNKNOWN",
+    "verification_status": "NEEDS_REVIEW",
+    "ambiguity": true
+  },
+  {
+    "evidence_id": "E-0fdbc36ad0ff",
+    "target": {
+      "title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+      "year": 2025,
+      "published": "2025-01-01",
+      "doi": "10.18653/v1/2025.acl-long.313",
+      "openalex_id": "https://openalex.org/W4412945617",
+      "semantic_id": "",
+      "arxiv_id": "2410.06885",
+      "authors": [
+        {
+          "name": "Yushen Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5079946802",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zhikang Niu",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "https://orcid.org/0009-0007-1880-7434",
+          "openalex_id": "https://openalex.org/A5108896784",
+          "semantic_id": ""
+        },
+        {
+          "name": "Ziyang Ma",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-8195-3262",
+          "openalex_id": "https://openalex.org/A5100438492",
+          "semantic_id": ""
+        },
+        {
+          "name": "Keqi Deng",
+          "affiliations": [
+            "University of Cambridge"
+          ],
+          "orcid": "https://orcid.org/0000-0003-1490-963X",
+          "openalex_id": "https://openalex.org/A5068367173",
+          "semantic_id": ""
+        },
+        {
+          "name": "Chunhui Wang",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0009-0009-7178-5742",
+          "openalex_id": "https://openalex.org/A5115695439",
+          "semantic_id": ""
+        },
+        {
+          "name": "JianZhao JianZhao",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5119204549",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "openalex_id": "https://openalex.org/A5043098653",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xie Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "https://orcid.org/0000-0001-7423-617X",
+          "openalex_id": "https://openalex.org/A5100329117",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 771,
+      "count_source": "OpenAlex",
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "landing": [
+        "https://doi.org/10.18653/v1/2025.acl-long.313",
+        "http://arxiv.org/abs/2410.06885"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://aclanthology.org/2025.acl-long.313.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2410.06885",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4412945617"
+      ],
+      "topic": "Speech Recognition and Synthesis",
+      "citation_history": {
+        "2026": 568,
+        "2025": 192,
+        "2024": 11
+      },
+      "citation_percentile": 0.99961286,
+      "fwci": 102.3198,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "2026-12-15T12:51:39+00:00",
+      "abstract": "This paper introduces F5-TTS, a fully non-autoregressive text-to-speech system based on flow matching with Diffusion Transformer (DiT). Without requiring complex designs such as duration model, text encoder, and phoneme alignment, the text input is simply padded with filler tokens to the same length as input speech, and then the denoising is performed for speech generation, which was originally proved feasible by E2 TTS. However, the original design of E2 TTS makes it hard to follow due to its slow convergence and low robustness. To address these issues, we first model the input with ConvNeXt to refine the text representation, making it easy to align with the speech. We further propose an inference-time Sway Sampling strategy, which significantly improves our model’s performance and efficiency. This sampling strategy for flow step can be easily applied to existing flow matching based models without retraining. Our design allows faster training and achieves an inference RTF of 0.15, which is greatly improved compared to state-of-the-art diffusion-based TTS models. Trained on a public 100K hours multilingual dataset, our F5-TTS exhibits highly natural and expressive zero-shot ability, seamless code-switching capability, and speed control efficiency. We have released all codes and checkpoints to promote community development, at https://SWivid.github.io/F5-TTS/ ."
+    },
+    "citing": {
+      "title": "UniAVGen: Unified Audio and Video Generation with Asymmetric Cross-Modal Interactions",
+      "year": 2025,
+      "published": "2025-11-05",
+      "doi": "10.48550/arxiv.2511.03334",
+      "openalex_id": "https://openalex.org/W4416019625",
+      "semantic_id": "",
+      "arxiv_id": "2511.03334",
+      "authors": [
+        {
+          "name": "Guozhen Zhang",
+          "affiliations": [
+            "State Key Laboratory of New Technology of Computer Software",
+            "Nanjing University"
+          ],
+          "orcid": "https://orcid.org/0000-0003-0125-9666",
+          "openalex_id": "https://openalex.org/A5100711272",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zixiang Zhou",
+          "affiliations": [
+            "Tencent (China)"
+          ],
+          "orcid": "https://orcid.org/0009-0007-0443-389X",
+          "openalex_id": "https://openalex.org/A5121168108",
+          "semantic_id": ""
+        },
+        {
+          "name": "Hu, Teng",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Ziqiao Peng",
+          "affiliations": [
+            "Renmin University of China"
+          ],
+          "orcid": "https://orcid.org/0009-0002-6175-7720",
+          "openalex_id": "https://openalex.org/A5090070169",
+          "semantic_id": ""
+        },
+        {
+          "name": "Youliang Zhang",
+          "affiliations": [
+            "Tsinghua University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5115595945",
+          "semantic_id": ""
+        },
+        {
+          "name": "Yi Chen",
+          "affiliations": [
+            "Tencent (China)"
+          ],
+          "orcid": "https://orcid.org/0000-0002-4226-0631",
+          "openalex_id": "https://openalex.org/A5031218506",
+          "semantic_id": ""
+        },
+        {
+          "name": "Yuan Zhou",
+          "affiliations": [
+            "Tencent (China)"
+          ],
+          "orcid": "https://orcid.org/0000-0003-0540-5560",
+          "openalex_id": "https://openalex.org/A5100669962",
+          "semantic_id": ""
+        },
+        {
+          "name": "Qinglin Lu",
+          "affiliations": [
+            "Tencent (China)"
+          ],
+          "orcid": "https://orcid.org/0000-0002-4584-0826",
+          "openalex_id": "https://openalex.org/A5011375148",
+          "semantic_id": ""
+        },
+        {
+          "name": "Limin Wang",
+          "affiliations": [
+            "Shanghai Artificial Intelligence Laboratory",
+            "State Key Laboratory of New Technology of Computer Software",
+            "Nanjing University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-3674-7718",
+          "openalex_id": "https://openalex.org/A5100436505",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 55,
+      "count_source": "OpenAlex",
+      "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+      "landing": [
+        "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_UniAVGen_Unified_Audio_and_Video_Generation_with_Asymmetric_Cross-Modal_Interactions_CVPR_2026_paper.html",
+        "http://arxiv.org/abs/2511.03334"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_UniAVGen_Unified_Audio_and_Video_Generation_with_Asymmetric_Cross-Modal_Interactions_CVPR_2026_paper.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2511.03334",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4416019625"
+      ],
+      "topic": "Generative Adversarial Networks and Image Synthesis",
+      "citation_history": {
+        "2026": 51,
+        "2025": 4
+      },
+      "citation_percentile": 0.97486291,
+      "fwci": 7.4953,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "2026-12-17T12:00:37+00:00",
+      "abstract": "Due to the lack of effective cross-modal modeling, existing open-source audio-video generation methods often exhibit compromised lip synchronization and insufficient semantic consistency. To mitigate these drawbacks, we propose UniAVGen, a unified framework for joint audio and video generation. UniAVGen is anchored in a dual-branch joint synthesis architecture, incorporating two parallel Diffusion Transformers (DiTs) to build a cohesive cross-modal latent space. At its heart lies an Asymmetric Cross-Modal Interaction mechanism, which enables bidirectional, temporally aligned cross-attention, thus ensuring precise spatiotemporal synchronization and semantic consistency. Furthermore, this cross-modal interaction is augmented by a Face-Aware Modulation module, which dynamically prioritizes salient regions in the interaction process. To enhance generative fidelity during inference, we additionally introduce Modality-Aware Classifier-Free Guidance, a novel strategy that explicitly amplifies cross-modal correlation signals. Notably, UniAVGen's robust joint synthesis design enables seamless unification of pivotal audio-video tasks within a single model, such as joint audio-video generation and continuation, video-to-audio dubbing, and audio-driven video synthesis. Comprehensive experiments validate that, with far fewer training samples (1.3M vs. 30.1M), UniAVGen delivers overall advantages in audio-video synchronization, timbre consistency, and emotion consistency."
+    },
+    "relations": [
+      "fixed_citation_metadata"
+    ],
+    "document": {
+      "source": "OpenAlex OA",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_UniAVGen_Unified_Audio_and_Video_Generation_with_Asymmetric_Cross-Modal_Interactions_CVPR_2026_paper.pdf",
+      "sha256": "6fb4ace7606aac708d3ac3a2fe11612312a7f13330446e74cd9f372d7a3100c1",
+      "file": "blobs/6f/6fb4ace7606aac708d3ac3a2fe11612312a7f13330446e74cd9f372d7a3100c1"
+    },
+    "excerpts": [
+      {
+        "quote": "First, a Text-to-Speech (TTS) model [2, 3, 13, 23, 33] synthesizes desired audio waveforms from speech content.",
+        "context": "To enable aligned audio-video generation, the research community has explored three primary paradigms: audiodriven video synthesis, video-to-audio synthesis, and joint audio-video generation. Audio-driven video synthesis. This dominant paradigm typically adopts a two-stage pipeline. First, a Text-to-Speech (TTS) model [2, 3, 13, 23, 33] synthesizes desired audio waveforms from speech content. Subsequently, a separate video synthesis model generates video conditioned on audio, with a focus on lip synchronization [4, 10, 24, 34, 35, 54]. While effective for lip synchronization, this cascaded design suffers from inherent modal decoupling: audio is generated without non-verbal cues, leading to poor semantic consistency between audio and video. Video-to-audio synthesis. The reverse paradigm [5, 9, 22, 29, 37, 40, 41, 44, 49, 55] aims to generate aligned audio for silent videos. However, it retains two key limitations: first, current methods primarily focus on ambient audio dubbing and lack the ability to synthesize natural human audio; second, it inherits the critical flaw of modal decouaudio",
+        "page": 2,
+        "section": "2. Related Work",
+        "anchor": "[2, 3, 13, 23, 33]",
+        "span_id": "S-49092c149d82",
+        "block": 23,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          23
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-a48e381a2e82",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "Following the common practice in text-toaudio (TTS) [3], audios are first sampled at 24,000 Hz and",
+        "context": "Audio branch. Following the common practice in text-toaudio (TTS) [3], audios are first sampled at 24,000 Hz and",
+        "page": 3,
+        "section": "3.1. Overview",
+        "anchor": "[3]",
+        "span_id": "S-e3c24e90e0cf",
+        "block": 68,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          68
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-a48e381a2e82",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "We select representative methods from two categories of paradigms for comparison: (1) Twostage Generation: Since we focus on human=centric joint audio-video generation, we first generate audio using F5-TTS [3], then generate video from audio with state-of-theart OmniAvatar [14] and Wan-S2V [15].",
+        "context": "Compared methods. We select representative methods from two categories of paradigms for comparison: (1) Twostage Generation: Since we focus on human=centric joint audio-video generation, we first generate audio using F5-TTS [3], then generate video from audio with state-of-theart OmniAvatar [14] and Wan-S2V [15]. (2) Joint Generation: We select several latest open-source models for comparison: JavisDiT [26] focuses on general audio-video joint generation without human audio optimization, UniVerse-1 [47] adopts dual pre-trained model stitching, and Ovi [28] employs a symmetric dual-tower architecture with symmetric global cross-model interactions. Evaluation setting. To mitigate test set leakage and better align with the objectives of audio-video generation, we constructed 100 test samples that are not sampled from existing videos. Each sample comprises a reference image, a video caption, and audio content. To comprehensively validate the model’s generalization capability—particularly across diverse visual domains—half of these reference images are real-world captures, while the remaining half consists of AIGC-generated content or anime-style visuals.",
+        "page": 6,
+        "section": "4.2. Comparison with previous methods",
+        "anchor": "[3]",
+        "span_id": "S-f5c36a53489b",
+        "block": 179,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 6,
+        "blocks": [
+          179
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-a48e381a2e82",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "Tab. 1 summarizes quantitative comparisons between our method and existing baselines: For audio quality, our method demonstrates significant superiority over other joint generation approaches in both acoustic quality and aesthetic metrics, with its WER further outperforming F5-TTS—underscoring stronger alignment with linguistic content.",
+        "context": "For evaluation, we measure model performance across three critical dimensions: (1) Audio Quality: Following [47], we adopt AudioBox-Aesthetics [45] to evaluate two core metrics: Production Quality (PQ) and Content Usefulness (CU). Additionally, we leverage the Whisper-largev3 [38] model to compute the Word Error Rate (WER) of the generated audio. (2) Video Quality: We utilize VBench [20]—a widely recognized video evaluation benchmark—to assess video generation quality, focusing on three key metrics: Subject Consistency (SC), Dynamic Degree (DD), and Imaging Quality (IQ). (3) Audio-Video Consistency: Notably, this dimension encompasses three sub-aspects: Lip Synchronization (LS), Timbre Consistency (TC), and Emotion Consistency (EC). Specifically, we employ SyncNet [7]’s confidence score to evaluate lipsync consistency. For timbre and emotion consistency, as no open-source methodologies currently exist to quantify such cross-modal alignment, we instead leverage the multimodal large language model Gemini-2.5-Pro for evaluation. We set the outputs scores within the range [0, 1]. A detailed system prompt (with implementation specifics provided in the supplementary materials) defines the scoring criteria, and the final score for each of these two metrics is computed as the average of three independent evaluations. Quantitative comparison. Tab. 1 summarizes quantitative comparisons between our method and existing baselines: For audio quality, our method demonstrates significant superiority over other joint generation approaches in both acoustic quality and aesthetic metrics, with its WER further outperforming F5-TTS—underscoring stronger alignment with linguistic content. Turning to video quality, while twostage methods exhibit stronger identity consistency, their dynamism scores are near-zero, reflecting their inability to generate actions congruent with audio-driven emotions; in contrast, our method achieves the highest dynamism and aesthetic quality while retaining identity consistency comparable to state-of-the-art alternatives. Notably, for the critical audio-video consistency metric, our method—despite utilizing the fewest effective training samples—shows clear advantages over competitors in timbre and emotion alignment, while maintaining lip-sync performance on par with leading methods. Such training efficiency is attributed to",
+        "page": 7,
+        "section": "4.2. Comparison with previous methods",
+        "anchor": "F5-TTS",
+        "span_id": "S-2d1186652531",
+        "block": 181,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 7,
+        "blocks": [
+          181
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-a48e381a2e82",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      }
+    ],
+    "kind": "无法判断",
+    "status": "NEEDS_REVIEW",
+    "reason": "达到调查步数上限",
+    "confidence": 0.0,
+    "classifier": "llm",
+    "labels": [],
+    "support": {},
+    "findings": [],
+    "reference": {
+      "reference_id": "R-a48e381a2e82",
+      "method": "arxiv_id",
+      "text": "Yushen Chen, Zhikang Niu, Ziyang Ma, Keqi Deng, Chunhui Wang, Jian Zhao, Kai Yu, and Xie Chen. F5-tts: A fairytaler that fakes fluent and faithful speech with flow matching. arXiv preprint arXiv:2410.06885, 2024. 2, 3, 6",
+      "page": 9,
+      "number": 3,
+      "author_key": "chen",
+      "year_key": "2024"
+    },
+    "stage": "located_unknown",
+    "author_overlap": "存在机构重合线索，待核验",
+    "citation_function": "UNKNOWN",
+    "verification_status": "NEEDS_REVIEW",
+    "ambiguity": true
+  }
+]

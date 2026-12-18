@@ -56,6 +56,8 @@ def statistics(store: Store, cases: list[HighValueEvidence] | None = None) -> di
     if cases is None:
         cases = collect_high_value(evidence, profiles)
     plan = set(store.get("analysis_plan") or [])
+    manifest = store.get("manifest") or {}
+    scope = Scope.model_validate(manifest.get("scope") or {})
 
     def summarize(group) -> dict:
         attempted = [evidence[edge.evidence_id] for edge in group if edge.evidence_id in evidence]
@@ -92,9 +94,11 @@ def statistics(store: Store, cases: list[HighValueEvidence] | None = None) -> di
 
     total = summarize(edges)
     model_events = [row for row in store.events("llm") if row.get("prompt") == "citation_analysis"]
+    config = store.get("research_config") or {}
+    unified = config.get("harness") == "V5" and "entities" not in config.get("disabled", [])
     return {
         **total,
-        "high_value": case_counts(cases, evidence),
+        "high_value": case_counts(cases, evidence, unified=unified),
         "important_people_verified": len({row["person_id"] for row in profiles
                                           if "person_id" in row and row["status"] == Status.VERIFIED}),
         "important_teams_verified": len({row["team_id"] for row in profiles
@@ -102,8 +106,8 @@ def statistics(store: Store, cases: list[HighValueEvidence] | None = None) -> di
         "important_identity_pending": sum(row["status"] == Status.NEEDS_REVIEW for row in profiles),
         "pdf_coverage_of_candidates": total["pdf_obtained"] / len(edges) if edges else None,
         "pdf_coverage_of_attempts": total["pdf_obtained"] / total["attempted"] if total["attempted"] else None,
-        "candidate_fill_rate": len(edges) / (len(representatives) * Scope.model_validate(store.get("manifest")["scope"]).candidates_per_work)
-        if representatives else None,
+        "candidate_fill_rate": len(edges) / (len(representatives) * scope.candidates_per_work)
+        if representatives and not scope.all_candidates else None,
         "location_rate_of_pdfs": total["body_located"] / total["pdf_obtained"] if total["pdf_obtained"] else None,
         "classification_rate_of_located": total["status"]["VERIFIED"] / total["body_located"] if total["body_located"] else None,
         "model_request_outcomes": dict(Counter(row["result"] for row in model_events)),
@@ -594,18 +598,34 @@ def _export_snapshot(store: Store, output: Path) -> None:
     records = [e for e in events if e["event"] == "research_result"]
     if records:
         jsonlines(output / "research_traces.jsonl", records)
-        current = {e["evidence_id"]: e for e in records if e["evidence_id"] in evidence}
+        current = {e["evidence_id"]: store.get("research:" + e["evidence_id"]) or e
+                   for e in records if e["evidence_id"] in evidence}
         jsonlines(output / "impact_claims.jsonl", (
             {**claim, **{k: row[k] for k in ("evidence_id","independence","pdf","source")}}
             for row in current.values() for claim in row["claims"]
-            if any(f.finding_id==claim["finding_id"] for f in evidence[row["evidence_id"]].findings)))
+            if claim.get("verification_status") == "VERIFIED" or
+               any(f.finding_id == claim.get("finding_id") for f in evidence[row["evidence_id"]].findings)))
     jsonlines(output / "gap_plans.jsonl", (e for e in events if e["event"] in {"gap_plan","gap_tool"}))
+    research_config = store.get("research_config") or {}
+    if research_config.get("harness"):
+        from .research_experiments import metrics as research_metrics
+        experiment = research_metrics(store, cohorts, evidence, cases)
+        dump(output / "research_evaluation.json", experiment)
+        jsonlines(output / "claim_revisions.jsonl", store.events("claim_revision"))
+        jsonlines(output / "retrieval_observations.jsonl", store.events("retrieval_query"))
     metrics = impact_metrics(store)
     dump(output / "impact_metrics.json", metrics)
     comparison = baseline_comparison(store, evidence)
     if comparison is not None:
         dump(output / "baseline_comparison.json", comparison)
     markdown = report_text(store, counts, evidence, identities, metrics, cases, profiles)
+    if research_config.get("harness"):
+        outcomes = experiment["outcomes"]
+        markdown += (f"\n## 研究架构实验\n\n{research_config['harness']} · {research_config['layer']} 层。"
+                     f"按 Work 归并后有 {outcomes['unique_citing_works']} 篇，"
+                     f"严格正向论文 {outcomes['positive_works']} 篇，"
+                     f"其中独立性已确认 {outcomes['independent_positive_works']} 篇。"
+                     " [研究评测与实体索引](research_evaluation.json)\n")
     if records:
         resources = sum(any(c["kind"]=="DATASET_REUSE" for c in r["claims"]) for r in current.values())
         trained = sum(any(c["role"]=="retraining" for c in r["claims"]) for r in current.values())

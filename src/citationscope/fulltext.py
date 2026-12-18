@@ -4,6 +4,7 @@ import hashlib
 import re
 import unicodedata
 from dataclasses import asdict, dataclass
+from threading import Lock
 from urllib.parse import urljoin, urlsplit
 
 import pymupdf
@@ -23,6 +24,7 @@ HEADING = re.compile(
 SECTION = re.compile(r"^(?:\d+(?:\.\d+)*\.?|[IVX]+\.|[A-Z]\.)\s+(?:[A-Z]\d+\.\s+)?[A-Z][^.!?]{2,105}$")
 APPENDIX = re.compile(r"^(?:appendix\b(?:\s+[A-Z0-9])?(?:\s*[:.]|\s|$)|supplementary material\b)", re.I)
 LETTER_SECTION = re.compile(r"^[A-Z](?:\.\d+)*\s+[A-Z][A-Z0-9 &()\-/:]{6,105}$")
+PDF_READ_LOCK = Lock()
 
 
 @dataclass
@@ -78,17 +80,19 @@ def page_order(records: list[tuple], width: float) -> list[tuple[tuple, int]]:
     return bands
 
 
-def pdf_blocks(data: bytes) -> tuple[list[Block], int]:
+def pdf_blocks(data: bytes, *, order="columns") -> tuple[list[Block], int]:
     blocks = []
     raw = []
     section, reference = "章节未辨识", False
-    with pymupdf.open(stream=data, filetype="pdf") as document:
+    with PDF_READ_LOCK, pymupdf.open(stream=data, filetype="pdf") as document:
         if document.is_encrypted:
             return [], 0
         pages = len(document)
         for page in document:
             records = [record for record in page.get_text("blocks") if record[6] == 0]
-            for record, column in page_order(records, page.rect.width):
+            ordered = page_order(records, page.rect.width) if order == "columns" else [
+                (record, 0) for record in sorted(records, key=lambda item: (item[1], item[0]))]
+            for record, column in ordered:
                 lines = [line.strip() for line in record[4].strip().splitlines() if line.strip()]
                 if not lines or len(lines) == 1 and lines[0].isdigit():
                     continue
@@ -250,20 +254,21 @@ def save_blocks(store: Store, digest: str, blocks: list[Block], pages: int) -> N
     store.put(f"document_text_v3:{digest}", {"sha256": digest, "pages": pages, "blocks": [asdict(block) for block in blocks]})
 
 
-def read_document(document: Document, paper: Paper, store: Store) -> list[Block]:
+def read_document(document: Document, paper: Paper, store: Store, *, order="columns") -> list[Block]:
     path = store.directory / document.file
     if not path.is_file():
         return []
     data = path.read_bytes()
     if hashlib.sha256(data).hexdigest() != document.sha256:
         return []
-    saved = store.get(f"document_text_v3:{document.sha256}")
+    saved = store.get(f"document_text_v3:{document.sha256}") if order == "columns" else None
     try:
         if saved:
             blocks = [Block(**record) for record in saved["blocks"]]
         else:
-            blocks, pages = pdf_blocks(data)
-            save_blocks(store, document.sha256, blocks, pages)
+            blocks, pages = pdf_blocks(data, order=order)
+            if order == "columns":
+                save_blocks(store, document.sha256, blocks, pages)
     except (RuntimeError, ValueError):
         return []
     return blocks if matches_version(blocks, paper) else []

@@ -1,0 +1,28 @@
+[
+  {
+    "target": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+    "selected": true,
+    "platform": "GitHub",
+    "name": "SWivid/F5-TTS",
+    "url": "https://github.com/SWivid/F5-TTS",
+    "at": "2026-12-17T08:43:51+00:00",
+    "basis": "2410.06885",
+    "stars": 15771,
+    "forks": 2315,
+    "updated": "2026-12-08T07:35:00Z",
+    "source": "https://api.github.com/repos/SWivid/F5-TTS/readme"
+  },
+  {
+    "target": "Developing ChemDFM as a large language foundation model for chemistry",
+    "selected": false,
+    "platform": "GitHub",
+    "name": "OpenDFM/ChemDFM",
+    "url": "https://github.com/OpenDFM/ChemDFM",
+    "at": "2026-12-17T08:44:18+00:00",
+    "basis": "2401.14818",
+    "stars": 114,
+    "forks": 12,
+    "updated": "2025-05-06T07:10:47Z",
+    "source": "https://api.github.com/repos/OpenDFM/ChemDFM/readme"
+  }
+]

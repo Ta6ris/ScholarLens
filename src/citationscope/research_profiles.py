@@ -49,7 +49,8 @@ class ResearchProfiles:
         from .identity import institutions, overlapping
 
         saved = self.store.get("research_profiles")
-        if saved is not None:
+        managed = model and model.settings.harness_version not in {"legacy", "V0"}
+        if saved is not None and (not managed or set(saved["priorities"]) == {edge.evidence_id for edge in edges}):
             return saved
         people, teams, priorities = [], [], {}
         if not self.source:
@@ -179,7 +180,7 @@ class ResearchProfiles:
                         record["public_profiles"].append(url)
         from .inquiry import enabled, people_leads
         leads = {}
-        if enabled(model):
+        if enabled(model) and (not managed or identity.remaining > 0):
             for record in authors.values():
                 graph = identity.directory.get(record["identifiers"].get("openalex_id","").rsplit("/",1)[-1]) or {}
                 from .scholarly import person_matches
@@ -260,6 +261,9 @@ class ResearchProfiles:
                 decision="保留第三方核验任务" if claims else "保留原候选优先级",
                 evidence_ids=evidence_ids,
             ))
+        if model and model.settings.mechanism("people"):
+            from .person_research import investigate
+            people.extend(investigate(identity.scholarly, model, authors, leads, by_name, identity.remaining))
         for edge in edges:
             persons = sorted({row["person_id"] for row in people if row["evidence_id"] == edge.evidence_id
                               and row["status"] == Status.VERIFIED})
@@ -273,5 +277,6 @@ class ResearchProfiles:
         result = {"people": people, "teams": teams, "priorities": priorities, "authors": list(authors.values()),
                   "scope": {"relations": len(edges), "curated_public_sources": sum(len(x["sources"]) for x in hints.get("people", [])),
                             "team_sources": len(hints.get("teams", []))}}
-        self.store.put("research_profiles", result)
+        if not managed or not model.blocked:
+            self.store.put("research_profiles", result)
         return result

@@ -1,0 +1,418 @@
+[
+  {
+    "evidence_id": "E-04a6c98722e0",
+    "target": {
+      "title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+      "year": 2025,
+      "published": "2025-01-01",
+      "doi": "10.18653/v1/2025.acl-long.313",
+      "openalex_id": "https://openalex.org/W4412945617",
+      "semantic_id": "",
+      "arxiv_id": "2410.06885",
+      "authors": [
+        {
+          "name": "Yushen Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5079946802",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zhikang Niu",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "https://orcid.org/0009-0007-1880-7434",
+          "openalex_id": "https://openalex.org/A5108896784",
+          "semantic_id": ""
+        },
+        {
+          "name": "Ziyang Ma",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-8195-3262",
+          "openalex_id": "https://openalex.org/A5100438492",
+          "semantic_id": ""
+        },
+        {
+          "name": "Keqi Deng",
+          "affiliations": [
+            "University of Cambridge"
+          ],
+          "orcid": "https://orcid.org/0000-0003-1490-963X",
+          "openalex_id": "https://openalex.org/A5068367173",
+          "semantic_id": ""
+        },
+        {
+          "name": "Chunhui Wang",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0009-0009-7178-5742",
+          "openalex_id": "https://openalex.org/A5115695439",
+          "semantic_id": ""
+        },
+        {
+          "name": "JianZhao JianZhao",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5119204549",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "openalex_id": "https://openalex.org/A5043098653",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xie Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "https://orcid.org/0000-0001-7423-617X",
+          "openalex_id": "https://openalex.org/A5100329117",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 771,
+      "count_source": "OpenAlex",
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "landing": [
+        "https://doi.org/10.18653/v1/2025.acl-long.313",
+        "http://arxiv.org/abs/2410.06885"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://aclanthology.org/2025.acl-long.313.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2410.06885",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4412945617"
+      ],
+      "topic": "Speech Recognition and Synthesis",
+      "citation_history": {
+        "2026": 568,
+        "2025": 192,
+        "2024": 11
+      },
+      "citation_percentile": 0.99961286,
+      "fwci": 102.3198,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "2026-12-15T12:51:39+00:00",
+      "abstract": "This paper introduces F5-TTS, a fully non-autoregressive text-to-speech system based on flow matching with Diffusion Transformer (DiT). Without requiring complex designs such as duration model, text encoder, and phoneme alignment, the text input is simply padded with filler tokens to the same length as input speech, and then the denoising is performed for speech generation, which was originally proved feasible by E2 TTS. However, the original design of E2 TTS makes it hard to follow due to its slow convergence and low robustness. To address these issues, we first model the input with ConvNeXt to refine the text representation, making it easy to align with the speech. We further propose an inference-time Sway Sampling strategy, which significantly improves our model’s performance and efficiency. This sampling strategy for flow step can be easily applied to existing flow matching based models without retraining. Our design allows faster training and achieves an inference RTF of 0.15, which is greatly improved compared to state-of-the-art diffusion-based TTS models. Trained on a public 100K hours multilingual dataset, our F5-TTS exhibits highly natural and expressive zero-shot ability, seamless code-switching capability, and speed control efficiency. We have released all codes and checkpoints to promote community development, at https://SWivid.github.io/F5-TTS/ ."
+    },
+    "citing": {
+      "title": "OmniVoice: Towards Omnilingual Zero-Shot Text-to-Speech with Diffusion Language Models",
+      "year": 2026,
+      "published": "2026-09-27",
+      "doi": "10.21437/interspeech.2026-3256",
+      "openalex_id": "https://openalex.org/W7148483669",
+      "semantic_id": "",
+      "arxiv_id": "2604.00688",
+      "authors": [
+        {
+          "name": "Han Zhu",
+          "affiliations": [
+            "Xiaomi (China)"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5132799531",
+          "semantic_id": ""
+        },
+        {
+          "name": "Lingxuan Ye",
+          "affiliations": [
+            "Xiaomi (China)"
+          ],
+          "orcid": "https://orcid.org/0009-0000-3548-9262",
+          "openalex_id": "https://openalex.org/A5083071655",
+          "semantic_id": ""
+        },
+        {
+          "name": "Wei Kang",
+          "affiliations": [
+            "Xiaomi (China)"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5125650175",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zengwei Yao",
+          "affiliations": [
+            "Xiaomi (China)"
+          ],
+          "orcid": "https://orcid.org/0000-0002-2331-2387",
+          "openalex_id": "https://openalex.org/A5066643565",
+          "semantic_id": ""
+        },
+        {
+          "name": "Liyong Guo",
+          "affiliations": [
+            "Xiaomi (China)"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5132792853",
+          "semantic_id": ""
+        },
+        {
+          "name": "Fangjun Kuang",
+          "affiliations": [
+            "Xiaomi (China)"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5004231067",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zhifeng Han",
+          "affiliations": [
+            "Xiaomi (China)"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5132793434",
+          "semantic_id": ""
+        },
+        {
+          "name": "Weiji Zhuang",
+          "affiliations": [
+            "Xiaomi (China)"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5113987256",
+          "semantic_id": ""
+        },
+        {
+          "name": "Long Lin",
+          "affiliations": [
+            "Xiaomi (China)"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5075614707",
+          "semantic_id": ""
+        },
+        {
+          "name": "Daniel Povey",
+          "affiliations": [
+            "Xiaomi (China)"
+          ],
+          "orcid": "https://orcid.org/0000-0002-0611-3634",
+          "openalex_id": "https://openalex.org/A5084286453",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 85,
+      "count_source": "OpenAlex",
+      "venue": "Interspeech (USB)",
+      "landing": [
+        "https://doi.org/10.21437/interspeech.2026-3256",
+        "https://arxiv.org/abs/2604.00688"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://www.isca-archive.org/interspeech_2026/zhu26e_interspeech.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2604.00688",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W7148483669"
+      ],
+      "topic": "Speech Recognition and Synthesis",
+      "citation_history": {
+        "2026": 85
+      },
+      "citation_percentile": 0.99728309,
+      "fwci": 35.9628,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "2026-12-17T12:00:37+00:00",
+      "abstract": "We present OmniVoice, a massively multilingual zero-shot text-to-speech (TTS) model that scales to over 600 languages. At its core is a novel diffusion language model-style discrete non-autoregressive (NAR) architecture. Unlike conventional discrete NAR models that suffer from performance bottlenecks in complex two-stage (text-to-semantic-to-acoustic) pipelines, OmniVoice directly maps text to multi-codebook acoustic tokens. This simplified approach is facilitated by two key technical innovations: (1) a full-codebook random masking strategy for efficient training, and (2) initialization from a pre-trained LLM to ensure superior intelligibility. By leveraging a 581k-hour multilingual dataset curated entirely from open-source data, OmniVoice achieves the broadest language coverage to date and delivers state-of-the-art performance across Chinese, English, and diverse multilingual benchmarks. Our code and pre-trained models are publicly available."
+    },
+    "relations": [
+      "fixed_citation_metadata"
+    ],
+    "document": {
+      "source": "OpenAlex OA",
+      "url": "https://www.isca-archive.org/interspeech_2026/zhu26e_interspeech.pdf",
+      "sha256": "8e9a80cdce23008e7b57dbe98fa4b4c073aa6e5fa04cf8e27878c529094cad0a",
+      "file": "blobs/8e/8e9a80cdce23008e7b57dbe98fa4b4c073aa6e5fa04cf8e27878c529094cad0a"
+    },
+    "excerpts": [
+      {
+        "quote": "In the pursuit of such scalable and high-quality TTS, current research primarily adheres to two paradigms: autoregressive (AR) [3, 4, 5, 6, 7, 8, 9, 10, 11] and non-autoregressive (NAR) models [12, 13, 14].",
+        "context": "In the pursuit of such scalable and high-quality TTS, current research primarily adheres to two paradigms: autoregressive (AR) [3, 4, 5, 6, 7, 8, 9, 10, 11] and non-autoregressive (NAR) models [12, 13, 14]. NAR models offer advantages in both inference speed (via parallel decoding) and robustness (owing to bidirectional context) [12, 14, 15]. Within NAR frameworks, models can be broadly categorized into continuouslatent-based [14, 16, 17, 18] and discrete-token-based [19]. The latter was shown to yield superior prosodic diversity [20].",
+        "page": 1,
+        "section": "1. Introduction",
+        "anchor": "[12, 13, 14]",
+        "span_id": "S-021751a042d8",
+        "block": 8,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          8
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-d57fdf3b3b30",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "NAR models offer advantages in both inference speed (via parallel decoding) and robustness (owing to bidirectional context) [12, 14, 15].",
+        "context": "In the pursuit of such scalable and high-quality TTS, current research primarily adheres to two paradigms: autoregressive (AR) [3, 4, 5, 6, 7, 8, 9, 10, 11] and non-autoregressive (NAR) models [12, 13, 14]. NAR models offer advantages in both inference speed (via parallel decoding) and robustness (owing to bidirectional context) [12, 14, 15]. Within NAR frameworks, models can be broadly categorized into continuouslatent-based [14, 16, 17, 18] and discrete-token-based [19]. The latter was shown to yield superior prosodic diversity [20].",
+        "page": 1,
+        "section": "1. Introduction",
+        "anchor": "[12, 14, 15]",
+        "span_id": "S-410ccea17548",
+        "block": 8,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          8
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-d57fdf3b3b30",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "Within NAR frameworks, models can be broadly categorized into continuouslatent-based [14, 16, 17, 18] and discrete-token-based [19].",
+        "context": "In the pursuit of such scalable and high-quality TTS, current research primarily adheres to two paradigms: autoregressive (AR) [3, 4, 5, 6, 7, 8, 9, 10, 11] and non-autoregressive (NAR) models [12, 13, 14]. NAR models offer advantages in both inference speed (via parallel decoding) and robustness (owing to bidirectional context) [12, 14, 15]. Within NAR frameworks, models can be broadly categorized into continuouslatent-based [14, 16, 17, 18] and discrete-token-based [19]. The latter was shown to yield superior prosodic diversity [20].",
+        "page": 1,
+        "section": "1. Introduction",
+        "anchor": "[14, 16, 17, 18]",
+        "span_id": "S-79d1368a1542",
+        "block": 8,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          8
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-d57fdf3b3b30",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "We first assess its performance in English and Chinese using LibriSpeech-PC [64, 14] and Seed-TTS [2].",
+        "context": "We evaluate OmniVoice on multiple benchmarks. We first assess its performance in English and Chinese using LibriSpeech-PC [64, 14] and Seed-TTS [2]. We then extend the evaluation to 24 languages via the MiniMax multilingual benchmark [65]. Finally, we leverage the test and development sets of the FLEURS dataset [48] to construct an extensive multilingual benchmark covering 102 languages.",
+        "page": 3,
+        "section": "3.5. Evaluation",
+        "anchor": "[64, 14]",
+        "span_id": "S-476a361028a2",
+        "block": 68,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          68
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-d57fdf3b3b30",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "F5-TTS [14]",
+        "context": "Table 2: Evaluation on the MiniMax multilingual test set. We report the averaged performance across all 24 languages.\nF5-TTS [14]",
+        "page": 4,
+        "section": "4.1. Evaluation on English and Chinese",
+        "anchor": "[14]",
+        "span_id": "S-a53274b042eb",
+        "block": 77,
+        "table_comparison": false,
+        "location": "table",
+        "end_page": 4,
+        "blocks": [
+          77
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-d57fdf3b3b30",
+        "table_caption": "Table 2: Evaluation on the MiniMax multilingual test set. We report the averaged performance across all 24 languages.",
+        "probe_source": "citation_marker"
+      }
+    ],
+    "kind": "背景引用",
+    "status": "VERIFIED",
+    "reason": "The sentence 'current research primarily adheres to two paradigms: autoregressive ... and non-autoregressive (NAR) models [12, 13, 14]' includes F5-TTS among the NAR citations, but does not elaborate on its specific merits. The sentence 'NAR models offer advantages in both inference speed (via parallel decoding) and robustness (owing to bidirectional context) [12, 14, 15]' applies to NAR models generally, not uniquely to F5-TTS.",
+    "confidence": 0.9,
+    "classifier": "llm",
+    "labels": [
+      "背景引用"
+    ],
+    "support": {
+      "背景引用": [
+        "S-021751a042d8",
+        "S-410ccea17548"
+      ]
+    },
+    "findings": [
+      {
+        "label": "背景引用",
+        "span_id": "S-021751a042d8",
+        "quote": "ch primarily adheres to two paradigms: autoregressive (AR) [3, 4, 5, 6, 7, 8, 9, 10, 11] and non-autoregressive (NAR) models [12, 13, 14].",
+        "reason": "The sentence 'current research primarily adheres to two paradigms: autoregressive ... and non-autoregressive (NAR) models [12, 13, 14]' includes F5-TTS among the NAR citations, but does not elaborate on its specific merits.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "places F5-TTS within the NAR TTS paradigm; no further evaluation or detail",
+        "citing_action": "cites F5-TTS as one of the NAR models",
+        "limitations": "",
+        "finding_id": "F-95cc15e279d2",
+        "citation_function": "BACKGROUND_MENTION",
+        "evidence_span": "ch primarily adheres to two paradigms: autoregressive (AR) [3, 4, 5, 6, 7, 8, 9, 10, 11] and non-autoregressive (NAR) models [12, 13, 14].",
+        "reasoning": "The sentence 'current research primarily adheres to two paradigms: autoregressive ... and non-autoregressive (NAR) models [12, 13, 14]' includes F5-TTS among the NAR citations, but does not elaborate on its specific merits.",
+        "ambiguity": false,
+        "verification_status": "VERIFIED"
+      },
+      {
+        "label": "背景引用",
+        "span_id": "S-410ccea17548",
+        "quote": "NAR models offer advantages in both inference speed (via parallel decoding) and robustness (owing to bidirectional context) [12, 14, 15].",
+        "reason": "The sentence 'NAR models offer advantages in both inference speed (via parallel decoding) and robustness (owing to bidirectional context) [12, 14, 15]' applies to NAR models generally, not uniquely to F5-TTS.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "positions F5-TTS as a representative NAR model while discussing general NAR advantages; no specific claim about F5-TTS",
+        "citing_action": "cites F5-TTS among NAR models and discusses NAR advantages",
+        "limitations": "",
+        "finding_id": "F-051026a7d3aa",
+        "citation_function": "BACKGROUND_MENTION",
+        "evidence_span": "NAR models offer advantages in both inference speed (via parallel decoding) and robustness (owing to bidirectional context) [12, 14, 15].",
+        "reasoning": "The sentence 'NAR models offer advantages in both inference speed (via parallel decoding) and robustness (owing to bidirectional context) [12, 14, 15]' applies to NAR models generally, not uniquely to F5-TTS.",
+        "ambiguity": false,
+        "verification_status": "VERIFIED"
+      }
+    ],
+    "reference": {
+      "reference_id": "R-d57fdf3b3b30",
+      "method": "arxiv_id",
+      "text": "Y. Chen, Z. Niu, Z. Ma, K. Deng, C. Wang, J. Zhao, K. Yu, and X. Chen, “F5-tts: A fairytaler that fakes fluent and faithful speech with flow matching,” arXiv preprint arXiv:2410.06885, 2024.",
+      "page": 5,
+      "number": 14,
+      "author_key": "chen",
+      "year_key": "2024"
+    },
+    "stage": "classified",
+    "author_overlap": "",
+    "citation_function": "BACKGROUND_MENTION",
+    "verification_status": "VERIFIED",
+    "ambiguity": false
+  }
+]

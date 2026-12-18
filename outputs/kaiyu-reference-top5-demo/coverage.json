@@ -1,0 +1,265 @@
+{
+  "candidates": 250,
+  "scheduled": 0,
+  "attempted": 0,
+  "pdf_obtained": 0,
+  "body_located": 0,
+  "prose_located": 0,
+  "table_located": 0,
+  "stages": {
+    "fulltext_unavailable": 0,
+    "reference_unresolved": 0,
+    "reference_only": 0,
+    "located_unknown": 0,
+    "classified": 0
+  },
+  "status": {
+    "VERIFIED": 0,
+    "NEEDS_REVIEW": 0,
+    "UNVERIFIABLE": 0
+  },
+  "verified_labels": {},
+  "classification_sources": {},
+  "sample_citing_years": {
+    "2019": 11,
+    "2020": 18,
+    "2021": 9,
+    "2022": 18,
+    "2023": 23,
+    "2024": 51,
+    "2025": 89,
+    "2026": 31
+  },
+  "substantive": 0,
+  "recognition": 0,
+  "positive_evidence": 0,
+  "resolved_nonpositive": 0,
+  "high_value": {
+    "a_papers": 0,
+    "b_papers": 0,
+    "overlap_papers": 0,
+    "distinct_papers": 0,
+    "a_relations": 0,
+    "b_relations": 0
+  },
+  "important_people_verified": 0,
+  "important_teams_verified": 0,
+  "important_identity_pending": 0,
+  "pdf_coverage_of_candidates": 0.0,
+  "pdf_coverage_of_attempts": null,
+  "candidate_fill_rate": 1.0,
+  "location_rate_of_pdfs": null,
+  "classification_rate_of_located": null,
+  "model_request_outcomes": {},
+  "identity_records": 0,
+  "verified_identity_records": 0,
+  "verified_public_role_records": 0,
+  "decisions": 1,
+  "distinct_pdf_hashes": 0,
+  "per_work": [
+    {
+      "title": "Towards Universal Dialogue State Tracking",
+      "doi": "10.18653/v1/d18-1299",
+      "observed_before_sampling": 51,
+      "source_counts": {
+        "OpenAlex": 54,
+        "Semantic Scholar": 0
+      },
+      "candidates": 50,
+      "scheduled": 0,
+      "attempted": 0,
+      "pdf_obtained": 0,
+      "body_located": 0,
+      "prose_located": 0,
+      "table_located": 0,
+      "stages": {
+        "fulltext_unavailable": 0,
+        "reference_unresolved": 0,
+        "reference_only": 0,
+        "located_unknown": 0,
+        "classified": 0
+      },
+      "status": {
+        "VERIFIED": 0,
+        "NEEDS_REVIEW": 0,
+        "UNVERIFIABLE": 0
+      },
+      "verified_labels": {},
+      "classification_sources": {},
+      "sample_citing_years": {
+        "2019": 11,
+        "2020": 18,
+        "2021": 7,
+        "2022": 8,
+        "2023": 4,
+        "2024": 1,
+        "2025": 1
+      },
+      "substantive": 0,
+      "recognition": 0,
+      "positive_evidence": 0,
+      "resolved_nonpositive": 0
+    },
+    {
+      "title": "LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations",
+      "doi": "10.18653/v1/2021.acl-long.198",
+      "observed_before_sampling": 54,
+      "source_counts": {
+        "OpenAlex": 54,
+        "Semantic Scholar": 0
+      },
+      "candidates": 50,
+      "scheduled": 0,
+      "attempted": 0,
+      "pdf_obtained": 0,
+      "body_located": 0,
+      "prose_located": 0,
+      "table_located": 0,
+      "stages": {
+        "fulltext_unavailable": 0,
+        "reference_unresolved": 0,
+        "reference_only": 0,
+        "located_unknown": 0,
+        "classified": 0
+      },
+      "status": {
+        "VERIFIED": 0,
+        "NEEDS_REVIEW": 0,
+        "UNVERIFIABLE": 0
+      },
+      "verified_labels": {},
+      "classification_sources": {},
+      "sample_citing_years": {
+        "2021": 2,
+        "2022": 10,
+        "2023": 16,
+        "2024": 12,
+        "2025": 9,
+        "2026": 1
+      },
+      "substantive": 0,
+      "recognition": 0,
+      "positive_evidence": 0,
+      "resolved_nonpositive": 0
+    },
+    {
+      "title": "META-GUI: Towards Multi-modal Conversational Agents on Mobile GUI",
+      "doi": "10.18653/v1/2022.emnlp-main.449",
+      "observed_before_sampling": 54,
+      "source_counts": {
+        "OpenAlex": 54,
+        "Semantic Scholar": 0
+      },
+      "candidates": 50,
+      "scheduled": 0,
+      "attempted": 0,
+      "pdf_obtained": 0,
+      "body_located": 0,
+      "prose_located": 0,
+      "table_located": 0,
+      "stages": {
+        "fulltext_unavailable": 0,
+        "reference_unresolved": 0,
+        "reference_only": 0,
+        "located_unknown": 0,
+        "classified": 0
+      },
+      "status": {
+        "VERIFIED": 0,
+        "NEEDS_REVIEW": 0,
+        "UNVERIFIABLE": 0
+      },
+      "verified_labels": {},
+      "classification_sources": {},
+      "sample_citing_years": {
+        "2023": 1,
+        "2024": 22,
+        "2025": 23,
+        "2026": 4
+      },
+      "substantive": 0,
+      "recognition": 0,
+      "positive_evidence": 0,
+      "resolved_nonpositive": 0
+    },
+    {
+      "title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+      "doi": "10.1609/aaai.v38i17.29872",
+      "observed_before_sampling": 54,
+      "source_counts": {
+        "OpenAlex": 54,
+        "Semantic Scholar": 0
+      },
+      "candidates": 50,
+      "scheduled": 0,
+      "attempted": 0,
+      "pdf_obtained": 0,
+      "body_located": 0,
+      "prose_located": 0,
+      "table_located": 0,
+      "stages": {
+        "fulltext_unavailable": 0,
+        "reference_unresolved": 0,
+        "reference_only": 0,
+        "located_unknown": 0,
+        "classified": 0
+      },
+      "status": {
+        "VERIFIED": 0,
+        "NEEDS_REVIEW": 0,
+        "UNVERIFIABLE": 0
+      },
+      "verified_labels": {},
+      "classification_sources": {},
+      "sample_citing_years": {
+        "2023": 2,
+        "2024": 12,
+        "2025": 28,
+        "2026": 8
+      },
+      "substantive": 0,
+      "recognition": 0,
+      "positive_evidence": 0,
+      "resolved_nonpositive": 0
+    },
+    {
+      "title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+      "doi": "10.18653/v1/2025.acl-long.313",
+      "observed_before_sampling": 54,
+      "source_counts": {
+        "OpenAlex": 54,
+        "Semantic Scholar": 0
+      },
+      "candidates": 50,
+      "scheduled": 0,
+      "attempted": 0,
+      "pdf_obtained": 0,
+      "body_located": 0,
+      "prose_located": 0,
+      "table_located": 0,
+      "stages": {
+        "fulltext_unavailable": 0,
+        "reference_unresolved": 0,
+        "reference_only": 0,
+        "located_unknown": 0,
+        "classified": 0
+      },
+      "status": {
+        "VERIFIED": 0,
+        "NEEDS_REVIEW": 0,
+        "UNVERIFIABLE": 0
+      },
+      "verified_labels": {},
+      "classification_sources": {},
+      "sample_citing_years": {
+        "2024": 4,
+        "2025": 28,
+        "2026": 18
+      },
+      "substantive": 0,
+      "recognition": 0,
+      "positive_evidence": 0,
+      "resolved_nonpositive": 0
+    }
+  ]
+}

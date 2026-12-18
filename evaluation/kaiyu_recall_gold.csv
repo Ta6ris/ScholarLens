@@ -1,0 +1,10 @@
+task,evidence_id,subject_id,gold,reviewer,source_url,page,verbatim,notes
+candidate,E-b3e1b5948879,,,,https://arxiv.org/abs/1809.08267,,,另从独立索引补录本轮候选未覆盖的关系
+candidate,E-8cdb5ad5c15d,,,,https://arxiv.org/abs/2401.14656,,,人工核对是否确有后续引文关系
+locator,E-b3e1b5948879,,,,https://arxiv.org/pdf/1809.08267,43,,独立核对带目标锚点的评价分句
+locator,E-b56105eff0ca,,,,https://arxiv.org/pdf/2505.09439,2,,区分检索命中和目标评价
+positive_evidence,E-b3e1b5948879,,,,https://arxiv.org/pdf/1809.08267,43,,核对 StateNet 可扩展性
+positive_evidence,E-8cdb5ad5c15d,,,,https://arxiv.org/pdf/2401.14656,20,,核对 SciEval 子集及评价范围
+positive_evidence,E-b56105eff0ca,,,,https://arxiv.org/pdf/2505.09439,2,,区分引用方结果和目标工作评价
+important_scholar,E-b3e1b5948879,P-04794f849609,,,https://www.microsoft.com/en-us/research/people/jfgao/,,,对照同期署名与官方资料
+important_scholar,E-b1b814230e87,P-e9c2d88465a5,,,https://www.microsoft.com/en-us/research/people/jfgao/,,,核对同名和索引标识的歧义

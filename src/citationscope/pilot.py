@@ -82,7 +82,9 @@ def trial(rows, scope, scholarly, model=None, *, prepare_only=False):
             row["prior_evidence"] = True
     choices = shortlist(rows, max(scope.pilot_works, scope.representatives))
     path = Path(scope.research_sources or "configs/kaiyu_public_sources.json")
-    hints = json.loads(path.read_text(encoding="utf8")) if path.is_file() and (scope.research_sources or scope.scholar == "Kai Yu") else {}
+    old_defaults = not model or model.settings.harness_version in {"legacy", "V0"}
+    hints = (json.loads(path.read_text(encoding="utf8")) if path.is_file()
+             and (scope.research_sources or old_defaults and scope.scholar == "Kai Yu") else {})
     held_out = []
     for row in choices:
         target = Paper.model_validate(row["paper"])
@@ -126,6 +128,8 @@ def trial(rows, scope, scholarly, model=None, *, prepare_only=False):
                                    quote=technical.quote if technical else "", page=technical.page if technical else None))
             saved = dict(probes=probes, counts=counts, resources=investigate(web, target),
                          pool=[(p.model_dump(mode="json"), links) for p, links in pool])
+            if model and model.settings.mechanism("retrieval"):
+                saved["openalex_status"] = getattr(scholarly, "citation_gap", "")
             store.put(key, saved)
         if prepare_only:
             return
@@ -143,10 +147,14 @@ def trial(rows, scope, scholarly, model=None, *, prepare_only=False):
         leads = {Paper.model_validate(x["paper"]).key for x in saved["probes"] if x["technical"]}
         sample = sample_citations(target, pool, scope, leads=leads)
         row["held_out"] = len(pool) - len(remaining)
-        store.put("candidate:" + target.key, {
+        cohort = {
             "source_counts": saved["counts"], "deduplicated_pool": len(pool), "holdout": [e.model_dump(mode="json") for e in test],
             "pool": [{"paper": p.model_dump(mode="json"), "relations": links} for p, links in pool],
-            "sample": [edge.model_dump(mode="json") for edge in sample]})
+            "sample": [edge.model_dump(mode="json") for edge in sample]}
+        if model and model.settings.mechanism("retrieval"):
+            reason = saved.get("openalex_status", "")
+            cohort.update(openalex_status=reason, openalex_retry=reason in {"http_429", "http_503", "source_cooldown"})
+        store.put("candidate:" + target.key, cohort)
     from . import inquiry
     chosen = inquiry.portfolio(model, choices, scope.representatives, scope.focus) if inquiry.enabled(model) else []
     chosen = chosen or portfolio(choices, scope.representatives)

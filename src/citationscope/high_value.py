@@ -85,7 +85,14 @@ def collect_high_value(evidence: dict[str, Evidence], profiles: list[dict]) -> l
     return cases
 
 
-def case_counts(cases: list[HighValueEvidence], evidence: dict[str, Evidence]) -> dict:
+def case_counts(cases: list[HighValueEvidence], evidence: dict[str, Evidence], *, unified=False) -> dict:
+    if unified:
+        from .entities import reconcile
+        aliases, _ = reconcile({case.evidence_id: evidence[case.evidence_id] for case in cases})
+        groups = defaultdict(set)
+        for case in cases:
+            groups[aliases[case.evidence_id]].add(case.evidence_type)
+        return _count_groups(groups.values(), cases)
     groups = []
     for case in cases:
         paper = evidence[case.evidence_id].citing
@@ -97,8 +104,12 @@ def case_counts(cases: list[HighValueEvidence], evidence: dict[str, Evidence]) -
             else:
                 separate.append((candidates, types))
         groups = [*separate, (aliases, kinds)]
-    return {"a_papers": sum(EvidenceType.DISTINGUISHED in types for _, types in groups),
-            "b_papers": sum(EvidenceType.SUBSTANTIVE in types for _, types in groups),
-            "overlap_papers": sum(len(types) > 1 for _, types in groups), "distinct_papers": len(groups),
+    return _count_groups([types for _, types in groups], cases)
+
+
+def _count_groups(groups, cases):
+    return {"a_papers": sum(EvidenceType.DISTINGUISHED in types for types in groups),
+            "b_papers": sum(EvidenceType.SUBSTANTIVE in types for types in groups),
+            "overlap_papers": sum(len(types) > 1 for types in groups), "distinct_papers": len(groups),
             "a_relations": len({case.evidence_id for case in cases if case.evidence_type == EvidenceType.DISTINGUISHED}),
             "b_relations": len({case.evidence_id for case in cases if case.evidence_type == EvidenceType.SUBSTANTIVE})}

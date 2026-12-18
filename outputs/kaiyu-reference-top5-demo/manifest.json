@@ -1,0 +1,38 @@
+{
+  "run_id": "kaiyu-reference-top5-demo",
+  "scope": {
+    "scholar": "Kai Yu",
+    "scholar_zh": "俞凯",
+    "institution": "Shanghai Jiao Tong University",
+    "institution_zh": "上海交通大学",
+    "homepage": "https://x-lance.sjtu.edu.cn/~kaiyu/",
+    "orcid": "",
+    "from_year": 2005,
+    "to_year": 2026,
+    "focus": "",
+    "representatives": 5,
+    "candidates_per_work": 50,
+    "fulltext_limit": 250,
+    "pilot_works": 20,
+    "pilot_size": 8,
+    "http_budget": 5000,
+    "llm_budget": 2500,
+    "metadata_pool": 150,
+    "author_followups": 50,
+    "seed": 42,
+    "representative_overrides": {
+      "10.18653/v1/d18-1299": "参考证据集 P01。StateNet 代表跨领域对话状态追踪和槽位参数共享。",
+      "10.18653/v1/2021.acl-long.198": "参考证据集 P02。LGESQL 代表基于数据库结构与图关系的 Text-to-SQL。",
+      "10.18653/v1/2022.emnlp-main.449": "参考证据集 P03。META-GUI 代表移动界面任务型对话和交互数据集。",
+      "10.1609/aaai.v38i17.29872": "参考证据集 P04。SciEval 代表多学科、多层次科学大模型评测。",
+      "10.18653/v1/2025.acl-long.313": "参考证据集 P05。F5-TTS 代表基于流匹配的零样本语音生成。"
+    },
+    "representative_exclusions": [],
+    "research_sources": ""
+  },
+  "started_at": "2026-12-17T12:33:15+00:00",
+  "engine_version": "0.2.0",
+  "reuse_from": null,
+  "same_sample": false,
+  "cache_only": false
+}

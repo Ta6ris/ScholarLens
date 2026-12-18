@@ -1,0 +1,17 @@
+[
+  {
+    "person_id": "P-25465ce609b8",
+    "name": "Steve Young",
+    "identifiers": {},
+    "affiliations": [],
+    "distinctions": [],
+    "status": "NEEDS_REVIEW",
+    "evidence_id": "E-23d6dc05bf10",
+    "citing_paper": "Cognitive User Interfaces",
+    "author_position": 1,
+    "attempted_sources": [
+      "https://royalsociety.org/people/steve-young-12525/"
+    ],
+    "identity_evidence_id": "I-30e4242f8781"
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "evidence_id": "E-01e63f7a212f",
+    "stage": "located_unknown",
+    "reason": "模型未完成判定或要求扩大上下文。",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-ce37661a9cbc"
+    ]
+  },
+  {
+    "evidence_id": "E-408da6c7b5b8",
+    "stage": "fulltext_unavailable",
+    "reason": "公开 PDF 获取或版本校验失败。",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-6119ab36b4b2",
+    "stage": "classified",
+    "reason": "引文在介绍SDS中NLG功能时引用Young et al. (2009)，作为领域背景或常识性陈述的依据，未表明作者采用了HIS模型的具体算法或进行了性能对比。",
+    "overlap": "未发现作者重合线索",
+    "missing": "",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-d0770edd4680",
+    "stage": "fulltext_unavailable",
+    "reason": "公开 PDF 获取或版本校验失败。",
+    "overlap": "未发现作者重合线索",
+    "missing": "公开全文",
+    "unclassified": []
+  },
+  {
+    "evidence_id": "E-e13eea1d12dc",
+    "stage": "located_unknown",
+    "reason": "模型未完成判定或要求扩大上下文。",
+    "overlap": "未发现作者重合线索",
+    "missing": "用途归属",
+    "unclassified": [
+      "S-278aa613d1b0"
+    ]
+  }
+]

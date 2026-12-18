@@ -1,0 +1,2 @@
+﻿title,year,doi,cited_by_count,count_source,venue,reason,attribution,sources
+F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching,2025,10.18653/v1/2025.acl-long.313,771,OpenAlex,Proceedings of the conference - Association for Computational Linguistics. Meeting,固定代表作实验输入,experiment_input,"[""https://openalex.org/W4412945617""]"

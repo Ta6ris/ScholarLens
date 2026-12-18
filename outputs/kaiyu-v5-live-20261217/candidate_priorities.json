@@ -1,0 +1,37 @@
+{
+  "E-0ad18585e3d5": {
+    "citing_paper": "DiFlow-TTS: Compact and Low-Latency Zero-Shot Text-to-Speech with Discrete Flow Matching",
+    "score": 2.35,
+    "signals": "入口=True，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-7e5510f1e6b5": {
+    "citing_paper": "NCF-TTS: Enhancing Flow Matching Based Text-To-Speech with Neighborhood Consistency Flow",
+    "score": 0.35,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-1662354c0ef1": {
+    "citing_paper": "RapFlow-TTS: Rapid and High-Fidelity Text-to-Speech with Improved Consistency Flow Matching",
+    "score": 3.35,
+    "signals": "入口=True，身份=False，技术=True，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-d860ab122929": {
+    "citing_paper": "ARCHI-TTS: A Flow-Matching-Based Text-to-Speech Model with Self-Supervised Semantic Aligner and Accelerated Inference",
+    "score": 0.35,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  },
+  "E-6b43d4dd414c": {
+    "citing_paper": "IPACue-TTS: Integrating Prosody and Articulatory Cues in Conditional Flow Matching for Multilingual Zero-Shot TTS",
+    "score": 0.0,
+    "signals": "入口=False，身份=False，技术=False，名称=False",
+    "verified_people": [],
+    "verified_teams": []
+  }
+}

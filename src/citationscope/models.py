@@ -5,9 +5,10 @@ import re
 import unicodedata
 from datetime import date
 from enum import StrEnum
+from typing import Literal
 from urllib.parse import unquote
 
-from pydantic import BaseModel, Field, HttpUrl, SecretStr, model_validator
+from pydantic import BaseModel, Field, HttpUrl, SecretStr, model_serializer, model_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -53,6 +54,23 @@ class Settings(BaseSettings):
     research_level: int = Field(default=0, ge=0, le=5)
     research_steps: int = Field(default=9, ge=2, le=24)
     disable_thinking: bool = False
+    harness_version: Literal["legacy", "V0", "V1", "V2", "V3", "V4", "V5"] = "legacy"
+    harness_disable: set[Literal["retrieval", "progress", "claims", "people", "entities"]] = Field(default_factory=set)
+    research_workers: int = Field(default=1, ge=1, le=8)
+    openalex_requests_per_minute: int = Field(default=60, ge=1, le=600)
+    source_wait_seconds: float = Field(default=5, ge=0, le=30)
+    brave_search_api_key: SecretStr | None = None
+
+    @model_validator(mode="after")
+    def versioned_level(self) -> Settings:
+        if self.harness_version != "legacy":
+            self.research_level = 5
+        return self
+
+    def mechanism(self, name: str) -> bool:
+        versions = {"retrieval": 1, "progress": 2, "claims": 3, "people": 4, "entities": 5}
+        return (self.harness_version != "legacy" and int(self.harness_version[1:]) >= versions[name]
+                and name not in self.harness_disable)
 
     @property
     def llm_enabled(self) -> bool:
@@ -65,14 +83,15 @@ class Scope(BaseModel):
     scholar_zh: str = "俞凯"
     institution: str = "Shanghai Jiao Tong University"
     institution_zh: str = "上海交通大学"
-    homepage: HttpUrl = HttpUrl("https://x-lance.sjtu.edu.cn/~kaiyu/")
+    homepage: HttpUrl | None = HttpUrl("https://x-lance.sjtu.edu.cn/~kaiyu/")
     orcid: str = ""
     from_year: int = Field(default=2005, ge=1800, le=2100)
     to_year: int = Field(default_factory=lambda: date.today().year, ge=1800, le=2100)
     focus: str = ""
     representatives: int = Field(default=3, ge=1, le=10)
     candidates_per_work: int = Field(default=15, ge=1, le=100)
-    fulltext_limit: int = Field(default=20, ge=1, le=250)
+    all_candidates: bool = False
+    fulltext_limit: int = Field(default=20, ge=1, le=1000)
     pilot_works: int = Field(default=0, ge=0, le=20)
     pilot_size: int = Field(default=4, ge=1, le=8)
     http_budget: int = Field(default=380, ge=1, le=5000)
@@ -126,10 +145,18 @@ class Paper(BaseModel):
     work_type: str = ""
     metrics_retrieved_at: str = ""
     abstract: str = ""
+    entity_key: str = ""
+
+    @model_serializer(mode="wrap")
+    def serialize_entity_key(self, handler):
+        output = handler(self)
+        if not self.entity_key:
+            output.pop("entity_key", None)
+        return output
 
     @property
     def key(self) -> str:
-        return self.doi or self.arxiv_id or normalized(self.title)
+        return self.entity_key or self.doi or self.arxiv_id or normalized(self.title)
 
 
 class Representative(BaseModel):
@@ -152,6 +179,10 @@ class Citation(BaseModel):
     def evidence_id(self) -> str:
         pair = f"{self.target.key}\n{self.paper.key}"
         return "E-" + hashlib.sha256(pair.encode()).hexdigest()[:12]
+
+    @property
+    def active_lead(self) -> bool:
+        return self.relations == ["research_search_unverified"]
 
 
 class Excerpt(BaseModel):

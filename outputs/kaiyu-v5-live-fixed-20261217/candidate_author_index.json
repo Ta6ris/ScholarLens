@@ -1,0 +1,401 @@
+[
+  {
+    "person_id": "P-d87975f8b9a8",
+    "name": "Han Zhu",
+    "identifiers": {
+      "openalex_id": "https://openalex.org/A5132799531"
+    },
+    "affiliations": [
+      "Xiaomi (China)"
+    ],
+    "public_profiles": [
+      "https://openalex.org/A5132799531"
+    ],
+    "papers": [
+      {
+        "evidence_id": "E-04a6c98722e0",
+        "author_position": 1,
+        "title": "OmniVoice: Towards Omnilingual Zero-Shot Text-to-Speech with Diffusion Language Models"
+      }
+    ]
+  },
+  {
+    "person_id": "P-f3c2f0b726b2",
+    "name": "Lingxuan Ye",
+    "identifiers": {
+      "openalex_id": "https://openalex.org/A5083071655",
+      "orcid": "https://orcid.org/0009-0000-3548-9262"
+    },
+    "affiliations": [
+      "Xiaomi (China)"
+    ],
+    "public_profiles": [
+      "https://openalex.org/A5083071655",
+      "https://orcid.org/0009-0000-3548-9262"
+    ],
+    "papers": [
+      {
+        "evidence_id": "E-04a6c98722e0",
+        "author_position": 2,
+        "title": "OmniVoice: Towards Omnilingual Zero-Shot Text-to-Speech with Diffusion Language Models"
+      }
+    ]
+  },
+  {
+    "person_id": "P-e96c3f4e1179",
+    "name": "Wei Kang",
+    "identifiers": {
+      "openalex_id": "https://openalex.org/A5125650175"
+    },
+    "affiliations": [
+      "Xiaomi (China)"
+    ],
+    "public_profiles": [
+      "https://openalex.org/A5125650175"
+    ],
+    "papers": [
+      {
+        "evidence_id": "E-04a6c98722e0",
+        "author_position": 3,
+        "title": "OmniVoice: Towards Omnilingual Zero-Shot Text-to-Speech with Diffusion Language Models"
+      }
+    ]
+  },
+  {
+    "person_id": "P-8eb1419afb5e",
+    "name": "Zengwei Yao",
+    "identifiers": {
+      "openalex_id": "https://openalex.org/A5066643565",
+      "orcid": "https://orcid.org/0000-0002-2331-2387"
+    },
+    "affiliations": [
+      "Xiaomi (China)"
+    ],
+    "public_profiles": [
+      "https://openalex.org/A5066643565",
+      "https://orcid.org/0000-0002-2331-2387"
+    ],
+    "papers": [
+      {
+        "evidence_id": "E-04a6c98722e0",
+        "author_position": 4,
+        "title": "OmniVoice: Towards Omnilingual Zero-Shot Text-to-Speech with Diffusion Language Models"
+      }
+    ]
+  },
+  {
+    "person_id": "P-489eefd93c24",
+    "name": "Liyong Guo",
+    "identifiers": {
+      "openalex_id": "https://openalex.org/A5132792853"
+    },
+    "affiliations": [
+      "Xiaomi (China)"
+    ],
+    "public_profiles": [
+      "https://openalex.org/A5132792853"
+    ],
+    "papers": [
+      {
+        "evidence_id": "E-04a6c98722e0",
+        "author_position": 5,
+        "title": "OmniVoice: Towards Omnilingual Zero-Shot Text-to-Speech with Diffusion Language Models"
+      }
+    ]
+  },
+  {
+    "person_id": "P-64c041e94d2f",
+    "name": "Fangjun Kuang",
+    "identifiers": {
+      "openalex_id": "https://openalex.org/A5004231067"
+    },
+    "affiliations": [
+      "Xiaomi (China)"
+    ],
+    "public_profiles": [
+      "https://openalex.org/A5004231067"
+    ],
+    "papers": [
+      {
+        "evidence_id": "E-04a6c98722e0",
+        "author_position": 6,
+        "title": "OmniVoice: Towards Omnilingual Zero-Shot Text-to-Speech with Diffusion Language Models"
+      }
+    ]
+  },
+  {
+    "person_id": "P-3ff7d553a68b",
+    "name": "Zhifeng Han",
+    "identifiers": {
+      "openalex_id": "https://openalex.org/A5132793434"
+    },
+    "affiliations": [
+      "Xiaomi (China)"
+    ],
+    "public_profiles": [
+      "https://openalex.org/A5132793434"
+    ],
+    "papers": [
+      {
+        "evidence_id": "E-04a6c98722e0",
+        "author_position": 7,
+        "title": "OmniVoice: Towards Omnilingual Zero-Shot Text-to-Speech with Diffusion Language Models"
+      }
+    ]
+  },
+  {
+    "person_id": "P-79329b8e83ee",
+    "name": "Weiji Zhuang",
+    "identifiers": {
+      "openalex_id": "https://openalex.org/A5113987256"
+    },
+    "affiliations": [
+      "Xiaomi (China)"
+    ],
+    "public_profiles": [
+      "https://openalex.org/A5113987256"
+    ],
+    "papers": [
+      {
+        "evidence_id": "E-04a6c98722e0",
+        "author_position": 8,
+        "title": "OmniVoice: Towards Omnilingual Zero-Shot Text-to-Speech with Diffusion Language Models"
+      }
+    ]
+  },
+  {
+    "person_id": "P-560644fd65d6",
+    "name": "Long Lin",
+    "identifiers": {
+      "openalex_id": "https://openalex.org/A5075614707"
+    },
+    "affiliations": [
+      "Xiaomi (China)"
+    ],
+    "public_profiles": [
+      "https://openalex.org/A5075614707"
+    ],
+    "papers": [
+      {
+        "evidence_id": "E-04a6c98722e0",
+        "author_position": 9,
+        "title": "OmniVoice: Towards Omnilingual Zero-Shot Text-to-Speech with Diffusion Language Models"
+      }
+    ]
+  },
+  {
+    "person_id": "P-04a6793b6862",
+    "name": "Daniel Povey",
+    "identifiers": {
+      "openalex_id": "https://openalex.org/A5084286453",
+      "orcid": "https://orcid.org/0000-0002-0611-3634"
+    },
+    "affiliations": [
+      "Xiaomi (China)"
+    ],
+    "public_profiles": [
+      "https://openalex.org/A5084286453",
+      "https://orcid.org/0000-0002-0611-3634"
+    ],
+    "papers": [
+      {
+        "evidence_id": "E-04a6c98722e0",
+        "author_position": 10,
+        "title": "OmniVoice: Towards Omnilingual Zero-Shot Text-to-Speech with Diffusion Language Models"
+      }
+    ]
+  },
+  {
+    "person_id": "P-dd6e20fec168",
+    "name": "Guozhen Zhang",
+    "identifiers": {
+      "openalex_id": "https://openalex.org/A5100711272",
+      "orcid": "https://orcid.org/0000-0003-0125-9666"
+    },
+    "affiliations": [
+      "State Key Laboratory of New Technology of Computer Software",
+      "Nanjing University"
+    ],
+    "public_profiles": [
+      "https://openalex.org/A5100711272",
+      "https://orcid.org/0000-0003-0125-9666"
+    ],
+    "papers": [
+      {
+        "evidence_id": "E-0fdbc36ad0ff",
+        "author_position": 1,
+        "title": "UniAVGen: Unified Audio and Video Generation with Asymmetric Cross-Modal Interactions"
+      }
+    ]
+  },
+  {
+    "person_id": "P-586e0586e010",
+    "name": "Zixiang Zhou",
+    "identifiers": {
+      "openalex_id": "https://openalex.org/A5121168108",
+      "orcid": "https://orcid.org/0009-0007-0443-389X"
+    },
+    "affiliations": [
+      "Tencent (China)"
+    ],
+    "public_profiles": [
+      "https://openalex.org/A5121168108",
+      "https://orcid.org/0009-0007-0443-389X"
+    ],
+    "papers": [
+      {
+        "evidence_id": "E-0fdbc36ad0ff",
+        "author_position": 2,
+        "title": "UniAVGen: Unified Audio and Video Generation with Asymmetric Cross-Modal Interactions"
+      }
+    ]
+  },
+  {
+    "person_id": "P-455187559380",
+    "name": "Hu, Teng",
+    "identifiers": {},
+    "affiliations": [
+      "Shanghai Jiao Tong University"
+    ],
+    "public_profiles": [],
+    "papers": [
+      {
+        "evidence_id": "E-0fdbc36ad0ff",
+        "author_position": 3,
+        "title": "UniAVGen: Unified Audio and Video Generation with Asymmetric Cross-Modal Interactions"
+      }
+    ]
+  },
+  {
+    "person_id": "P-741c358f77e6",
+    "name": "Ziqiao Peng",
+    "identifiers": {
+      "openalex_id": "https://openalex.org/A5090070169",
+      "orcid": "https://orcid.org/0009-0002-6175-7720"
+    },
+    "affiliations": [
+      "Renmin University of China"
+    ],
+    "public_profiles": [
+      "https://openalex.org/A5090070169",
+      "https://orcid.org/0009-0002-6175-7720"
+    ],
+    "papers": [
+      {
+        "evidence_id": "E-0fdbc36ad0ff",
+        "author_position": 4,
+        "title": "UniAVGen: Unified Audio and Video Generation with Asymmetric Cross-Modal Interactions"
+      }
+    ]
+  },
+  {
+    "person_id": "P-0b83c5dbf965",
+    "name": "Youliang Zhang",
+    "identifiers": {
+      "openalex_id": "https://openalex.org/A5115595945"
+    },
+    "affiliations": [
+      "Tsinghua University"
+    ],
+    "public_profiles": [
+      "https://openalex.org/A5115595945"
+    ],
+    "papers": [
+      {
+        "evidence_id": "E-0fdbc36ad0ff",
+        "author_position": 5,
+        "title": "UniAVGen: Unified Audio and Video Generation with Asymmetric Cross-Modal Interactions"
+      }
+    ]
+  },
+  {
+    "person_id": "P-4fe04e8c2d0c",
+    "name": "Yi Chen",
+    "identifiers": {
+      "openalex_id": "https://openalex.org/A5031218506",
+      "orcid": "https://orcid.org/0000-0002-4226-0631"
+    },
+    "affiliations": [
+      "Tencent (China)"
+    ],
+    "public_profiles": [
+      "https://openalex.org/A5031218506",
+      "https://orcid.org/0000-0002-4226-0631"
+    ],
+    "papers": [
+      {
+        "evidence_id": "E-0fdbc36ad0ff",
+        "author_position": 6,
+        "title": "UniAVGen: Unified Audio and Video Generation with Asymmetric Cross-Modal Interactions"
+      }
+    ]
+  },
+  {
+    "person_id": "P-708dbf8facb1",
+    "name": "Yuan Zhou",
+    "identifiers": {
+      "openalex_id": "https://openalex.org/A5100669962",
+      "orcid": "https://orcid.org/0000-0003-0540-5560"
+    },
+    "affiliations": [
+      "Tencent (China)"
+    ],
+    "public_profiles": [
+      "https://openalex.org/A5100669962",
+      "https://orcid.org/0000-0003-0540-5560"
+    ],
+    "papers": [
+      {
+        "evidence_id": "E-0fdbc36ad0ff",
+        "author_position": 7,
+        "title": "UniAVGen: Unified Audio and Video Generation with Asymmetric Cross-Modal Interactions"
+      }
+    ]
+  },
+  {
+    "person_id": "P-6af31fd6c189",
+    "name": "Qinglin Lu",
+    "identifiers": {
+      "openalex_id": "https://openalex.org/A5011375148",
+      "orcid": "https://orcid.org/0000-0002-4584-0826"
+    },
+    "affiliations": [
+      "Tencent (China)"
+    ],
+    "public_profiles": [
+      "https://openalex.org/A5011375148",
+      "https://orcid.org/0000-0002-4584-0826"
+    ],
+    "papers": [
+      {
+        "evidence_id": "E-0fdbc36ad0ff",
+        "author_position": 8,
+        "title": "UniAVGen: Unified Audio and Video Generation with Asymmetric Cross-Modal Interactions"
+      }
+    ]
+  },
+  {
+    "person_id": "P-35ef751b7514",
+    "name": "Limin Wang",
+    "identifiers": {
+      "openalex_id": "https://openalex.org/A5100436505",
+      "orcid": "https://orcid.org/0000-0002-3674-7718"
+    },
+    "affiliations": [
+      "Shanghai Artificial Intelligence Laboratory",
+      "State Key Laboratory of New Technology of Computer Software",
+      "Nanjing University"
+    ],
+    "public_profiles": [
+      "https://openalex.org/A5100436505",
+      "https://orcid.org/0000-0002-3674-7718"
+    ],
+    "papers": [
+      {
+        "evidence_id": "E-0fdbc36ad0ff",
+        "author_position": 9,
+        "title": "UniAVGen: Unified Audio and Video Generation with Asymmetric Cross-Modal Interactions"
+      }
+    ]
+  }
+]

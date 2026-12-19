@@ -31,7 +31,21 @@ def domain(paper: Paper) -> str:
     return "其他"
 
 
+def consolidate(works):
+    from .models import merge_papers
+    merged = []
+    for paper, source in sorted(works, key=lambda x: (x[0].cited_by_count is not None, bool(x[0].doi)), reverse=True):
+        for i, (prior, attribution) in enumerate(merged):
+            if same_paper(prior, paper):
+                merged[i] = merge_papers(prior, paper), attribution + " / " + source
+                break
+        else:
+            merged.append((paper, source))
+    return merged
+
+
 def representative_shortlist(works: list[tuple[Paper, str]], scope: Scope) -> list[dict]:
+    works = consolidate(works)
     scores = [math.log1p(paper.cited_by_count) for paper, _ in works if paper.cited_by_count is not None]
     top = max(scores, default=1) or 1
     rows = []
@@ -89,6 +103,11 @@ def select_representatives(works: list[tuple[Paper, str]], scope: Scope, model: 
             components = {k: v for k, v in row["components"].items() if k != "public_access"}
             row["score"] = round(sum(v["weight"] * v["value"] for v in components.values()) /
                                  sum(v["weight"] for v in components.values()), 6)
+            if row["paper"]["cited_by_count"] is None:
+                row["score"] *= .70
+            if scope.focus and normalized(scope.focus) in normalized(" ".join(
+                    [row["paper"]["title"], row["paper"]["topic"], row["domain"]])):
+                row["score"] += .15
             row["observability"] = {"public_link": row["public_link_signal"]}
         ranked.sort(key=lambda row: row["score"], reverse=True)
     exclusions = set(scope.representative_exclusions)

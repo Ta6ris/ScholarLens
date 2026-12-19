@@ -350,7 +350,15 @@ def same_paper(left: Paper, right: Paper) -> bool:
     if left.doi and right.doi and not any(doi.startswith("10.48550/") for doi in (left.doi, right.doi)):
         return False
     if not title_matches(left.title, right.title):
-        return False
+        # A homepage may omit a short project acronym before the subtitle.
+        long, short = sorted((left.title, right.title), key=len, reverse=True)
+        prefix, sep, body = long.partition(":")
+        if not (sep and re.fullmatch(r"[A-Za-z0-9-]{2,16}", prefix.strip())
+                and len(normalized(body).split()) >= 5 and normalized(body) == normalized(short)
+                and left.year and left.year == right.year and left.authors and right.authors
+                and normalized(left.authors[0].name)
+                and normalized(left.authors[0].name) == normalized(right.authors[0].name)):
+            return False
     if left.year and right.year and abs(left.year - right.year) > 3:
         return False
     first = {normalized(author.name).split()[-1] for author in left.authors if normalized(author.name)}

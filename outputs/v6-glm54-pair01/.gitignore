@@ -1,0 +1,11 @@
+inputs/
+*.sqlite*
+**/*.sqlite3*
+**/trace.json
+**/result.json
+**/failure.json
+before.txt
+old.txt
+preflight400/
+
+/manifest.json

@@ -185,6 +185,10 @@ class Model:
                 if status and 400 <= status < 500 and status not in {408, 429}:
                     break
                 if status == 200:
+                    if name == "facts_v61":
+                        break  # runtime owns the single format repair
+                    if name == "facts_v6" and (attempt or payload.get("repair")):
+                        break
                     body["messages"][0]["content"] = prompt + "\nReturn a single valid JSON object matching the schema exactly."
                 continue
             self.failures = 0

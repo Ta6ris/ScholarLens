@@ -1,0 +1,88 @@
+{
+  "source": "8dc6156c33bcd34d19af252faa814e344199ffd803f2caffae7cbe6daf7a2db1",
+  "proposals": 55,
+  "mismatch": 0,
+  "searches": [
+    [
+      "E-1607cb20e490",
+      2,
+      "keyword"
+    ],
+    [
+      "E-3dd00f7ba352",
+      2,
+      "keyword"
+    ],
+    [
+      "E-e181c5877f17",
+      2,
+      "keyword"
+    ],
+    [
+      "E-1feeeaf37c0d",
+      3,
+      "keyword"
+    ],
+    [
+      "E-f81b492770dc",
+      1,
+      "keyword"
+    ]
+  ],
+  "errors": {
+    "original": {
+      "evidence:unseen_or_version": 12,
+      "accepted": 14,
+      "kind:comparison_is_not_use": 4,
+      "modification:need_exact_change_else_record_supported_adoption": 3,
+      "advantage:exact_target_advantage_required": 1,
+      "evidence:first_id_requires_bound_marker": 8,
+      "kind:missing_behavior_support": 12,
+      "evidence:need_body": 1
+    },
+    "protocol": {
+      "evidence:ellipsis": 1,
+      "evidence:not_contiguous": 3,
+      "accepted": 17,
+      "kind:comparison_is_not_use": 4,
+      "modification:need_exact_change_else_record_supported_adoption": 3,
+      "advantage:exact_target_advantage_required": 1,
+      "evidence:first_id_requires_bound_marker": 8,
+      "kind:missing_behavior_support": 14,
+      "evidence:misplaced_id": 2,
+      "evidence:id_text_conflict": 1,
+      "evidence:need_body": 1
+    },
+    "binding": {
+      "evidence:ellipsis": 1,
+      "evidence:not_contiguous": 3,
+      "accepted": 16,
+      "modification:need_exact_change_else_record_supported_adoption": 5,
+      "kind:comparison_is_not_use": 2,
+      "advantage:exact_target_advantage_required": 1,
+      "binding:need_explicit_anchor": 7,
+      "kind:missing_behavior_support": 15,
+      "evidence:misplaced_id": 2,
+      "evidence:id_text_conflict": 1,
+      "conflicting:check_subject_ChemLLMBench": 1,
+      "evidence:need_body": 1
+    },
+    "behavior": {
+      "evidence:ellipsis": 1,
+      "evidence:not_contiguous": 3,
+      "accepted": 15,
+      "modification_missing": 5,
+      "use_action_missing": 8,
+      "joint_behavior_unresolved": 1,
+      "binding:need_explicit_anchor": 7,
+      "specific_resource_missing": 4,
+      "no_criticism": 2,
+      "evidence:misplaced_id": 2,
+      "current_actor_required": 3,
+      "protocol_not_behavior": 1,
+      "evidence:id_text_conflict": 1,
+      "conflicting:check_subject_ChemLLMBench": 1,
+      "body_required": 1
+    }
+  }
+}

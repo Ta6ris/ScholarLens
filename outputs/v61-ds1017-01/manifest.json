@@ -1,0 +1,77 @@
+{
+  "base": "d45d6c0957ddb01d54a00dce3fc9517659c7cc94",
+  "source": "8dc6156c33bcd34d19af252faa814e344199ffd803f2caffae7cbe6daf7a2db1",
+  "runner": "7ffe2363f65174476bc013ce85b3e778dc14cba20f3081b0750212d4f8c26a65",
+  "prompt": "32997a08cc12c68b38ce7971108f078217e62f589ffa74500a7fb622e39b2c31",
+  "model": "deepseek-v4.1-flash-1017",
+  "endpoint_hash": "216b88176e90da970c6190aac13c4fdbe8130a02231364bb46c73bdefbbf13a8",
+  "rpm": 10,
+  "retries": 2,
+  "timeout": 120,
+  "thinking": "provider default",
+  "layer": "C",
+  "steps": 8,
+  "cap": 96,
+  "per_relation": 12,
+  "workers": 2,
+  "order": [
+    1,
+    8,
+    4,
+    2,
+    3,
+    5,
+    6,
+    7
+  ],
+  "samples": [
+    {
+      "id": "E-05de2af97f94",
+      "pdf": "afa95ea20669e655240277c11eadb40f8814a22f7b65057de27082d71453545c",
+      "input": "82eec06be4721729a9774029f6f140bf42353264eb947f59973b57f728451412",
+      "anchors": 1
+    },
+    {
+      "id": "E-1607cb20e490",
+      "pdf": "7870e2b1406a8ead1908e4dee84f67de75a9801dc6e04838917d253cf6dbe1f2",
+      "input": "4e98da2f73bc8861b6051d6900c95fbcadd985ab7e0ecabd28d092d25df76ccb",
+      "anchors": 7
+    },
+    {
+      "id": "E-3dd00f7ba352",
+      "pdf": "23965e035b83d26dc9404c69ed129082d5279ecc12233d874991374c9911a8da",
+      "input": "e77d89dccd9a1d2e38e481778dea05c787e701fb9515ead935420ad53115e257",
+      "anchors": 2
+    },
+    {
+      "id": "E-e181c5877f17",
+      "pdf": "8a18fb0e9533649182286c57c07211b7453046c9a6a1f3b8a678f53172e85802",
+      "input": "523152f60d23d51606732af3719edd38cc2bf74c03bd5f2ca37a323e2e0b4949",
+      "anchors": 2
+    },
+    {
+      "id": "E-cb6c87b9d202",
+      "pdf": "d288761dc6f5fb090f5300d5c7956082a2c68495671d724cce2f416ebc80c9af",
+      "input": "4db61801678108380fcefb70a9e043ea1eeb94bc79a1690404cb9dabf8f77554",
+      "anchors": 19
+    },
+    {
+      "id": "E-1feeeaf37c0d",
+      "pdf": "230addc5416fb26992f693bb5e4defe14847b7f88905d97d67245ad1cf1eb49c",
+      "input": "7a90399c61efd3416834e4345b45eb0ecd56f8cbef63cf616c99eccb32a7097b",
+      "anchors": 7
+    },
+    {
+      "id": "E-1fe7c837f0d7",
+      "pdf": "8f54d901331dac215b4da5e8a62631db1b3d87fad1549ccbda32d9d498539831",
+      "input": "6fabda347cbc17d7e92dfb1df846dfa6179038107251eca9ec28983912390bb3",
+      "anchors": 1
+    },
+    {
+      "id": "E-f81b492770dc",
+      "pdf": "9e4b6de13db597f4ec76034e45def04cc82596ec174535e23c85b9bc5c983bec",
+      "input": "b78468663375f53866601fe94f1ef7bed22f78f66dd232cd566ab20728a064dd",
+      "anchors": 4
+    }
+  ]
+}

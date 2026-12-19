@@ -1,6 +1,6 @@
 const $ = id => document.getElementById(id)
-const pages = {home:['◫','调研总览'], rank:['≡','代表作筛选'], graph:['◎','影响力图谱'], evidence:['▤','证据浏览'], eco:['◇','开源与产业'], trace:['↳','智能体轨迹'], eval:['▥','实验评测'], new:['＋','发起调研']}
-let baseline, liveRun, meta, data, run, page='home', timer, step=0, currentId='', graphObserver
+const pages = {home:['◫','调研总览'], rank:['≡','代表作筛选'], graph:['◎','影响力图谱'], evidence:['▤','证据浏览'], eco:['◇','开源与产业'], eval:['▥','实验评测'], new:['＋','发起调研']}
+let baseline, liveRun, meta, data, run, page='home', currentId='', graphObserver
 const esc = value => String(value ?? '—').replace(/[&<>"']/g, c => '&#'+c.charCodeAt(0)+';')
 const tag = (s,dim=false) => `<span class="tag ${dim?'dim':''}">${esc(s)}</span>`
 const link = (url,title) => /^https?:\/\//i.test(url) ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(title)} ↗</a>` : ''
@@ -15,7 +15,7 @@ const metrics = pairs => `<div class="metrics">${pairs.map(([title,value])=>`<di
 const bar = (label,n,total) => `<div class="row">${esc(label)}<b>${n} / ${total}</b></div><div class="track"><i style="width:${100*n/Math.max(1,total)}%"></i></div>`
 const title = (name,sub) => `<h1>${esc(name)}</h1><p class="sub">${esc(sub)}</p>`
 const workName = s => s.split(':')[0].slice(0,38)
-const high = id => data.high_value_evidence.filter(x=>x.evidence_id===id)
+const high = id => (data.high_value_evidence||[]).filter(x=>x.evidence_id===id)
 const impact = id => high(id).length ? tag('高价值') : ''
 const works = () => data.coverage.per_work
 const selected = () => data.representative_ranking.filter(x=>x.selected)
@@ -48,7 +48,6 @@ async function load(name){
   }
   data=result
   run=name
-  step=0
   currentId=''
   show(Object.hasOwn(pages,requestedView)?requestedView:page)
 }
@@ -80,7 +79,6 @@ async function live(){
   ${t.status==='外部任务'?'':t.status==='已结束'?'<button data-open="'+t.run+'">查看结果</button>':`<button data-control="${t.status==='运行中'?'pause':'resume'}" data-run="${t.run}">${t.status==='运行中'?'暂停':'继续'}</button>`}</div>`).join('')
 }
 function show(tab){
-  clearInterval(timer)
   graphObserver?.disconnect()
   page=tab
   if(run){
@@ -89,11 +87,11 @@ function show(tab){
     url.searchParams.set('run',run)
     history.replaceState(null,'',url)
   }
-  $('live').hidden=tab==='eco'
+  $('live').hidden=tab!=='new'
   $('section').textContent=pages[page][1]
   document.querySelector('nav').innerHTML=Object.entries(pages).filter(([k])=>k!=='new').map(([k,[icon,label]])=>`<button data-tab="${k}" class="${page===k?'active':''}"><span>${icon}</span>${label}</button>`).join('')
   if(!data&&tab!=='new')return
-  ;({home,rank,graph,evidence,eco,trace,eval:evaluation,new:launch})[page]()
+  ;({home,rank,graph,evidence,eco,eval:evaluation,new:launch})[page]()
   window.scrollTo(0,0)
 }
 function comparison(){
@@ -179,13 +177,14 @@ async function detail(id){
   currentId=id
   const e=data.evidence.find(x=>x.evidence_id===id)
   if(!e)return
-  const people=[...data.important_people,...data.important_teams].filter(p=>p.evidence_id===id)
+  const people=[...(data.important_people||[]),...(data.important_teams||[])].filter(p=>p.evidence_id===id)
   const url=e.document?.url
   const pageNo=e.excerpts[0]?.page||e.reference?.page||1
   const research=data.research_traces?.findLast(r=>r.evidence_id===id)
   const claims=(data.impact_claims||[]).filter(c=>c.evidence_id===id)
-  const independence=data.research_evaluation?.independence[id]
-  $('detail').innerHTML=`<h2>${esc(e.citing.title)}</h2>${tag(e.target.title,true)} ${buttonTrace(id)}
+  const independence=data.research_evaluation?.independence?.[id]
+  $('detail').innerHTML=`<h2>${esc(e.citing.title)}</h2>${tag(e.target.title,true)}
+  ${page==='graph'?'<div>'+citationLabels(e).map(label=>tag(label,true)).join('')+'</div>':''}
   <div class="dual"><div id="pdf">${link(url,'打开公开全文')}</div><div><h3>核查结果 · ${esc(id)}</h3><p>${esc(e.reason)}</p>${e.note?entry(tag('复核有争议')+esc(e.note)):''}${data.frozen?tag(e.candidate)+' '+tag(e.independence,true):''}
   <p>${tag(e.author_overlap||'作者重合情况未知',true)}</p>
   ${independence?entry(tag(independence.status,true)+' '+esc(independence.basis||independence.limitation||'')):''}
@@ -212,50 +211,305 @@ async function detail(id){
   go(pageNo)
   document.querySelectorAll('[data-pdf]').forEach(b=>b.onclick=()=>go(b.dataset.pdf))
 }
-function buttonTrace(id){return `<button class="link" data-trace="${id}">查看调查轨迹 →</button>`}
-function graph(){
-  $('view').innerHTML=title('影响力图谱','中心为目标作品，外围为引用论文、关联资源和重要引用者。点击节点查看证据。')+
-    `<div class="tools"><select id="target">${works().map(w=>opt(w.title,workName(w.title))).join('')}</select><select id="layer">${['综合','论文','资源','引用者'].map(v=>opt(v,v)).join('')}</select></div>`+
-    card('<canvas id="map"></canvas><div id="legend"></div>')
-  const canvas=$('map')
-  function draw(){
-    const w=$('target').value,layer=$('layer').value
-    let nodes=[]
-    if(['综合','论文'].includes(layer))nodes.push(...data.evidence.filter(x=>x.target.title===w).map(x=>({name:x.citing.title,id:x.evidence_id,color:high(x.evidence_id).length?'#087767':'#617c94',label:x.kind})))
-    if(['综合','资源'].includes(layer))nodes.push(...(data.ecosystem||[]).filter(x=>x.target===w).map(x=>({...x,color:'#aa631e',label:x.platform})))
-    if(['综合','引用者'].includes(layer))nodes.push(...[...data.important_people,...data.important_teams].filter(x=>x.status==='VERIFIED'&&data.evidence.some(e=>e.target.title===w&&e.evidence_id===x.evidence_id)).map(x=>({name:x.name||x.team_id,id:x.evidence_id,color:'#7152b1',label:'身份已核验'})))
-    const width=canvas.clientWidth,height=Math.max(410,nodes.length*24)
-    canvas.style.height=height+'px'
-    canvas.width=width*2;canvas.height=height*2
-    const ctx=canvas.getContext('2d')
-    ctx.scale(2,2)
-    ctx.font='13px Segoe UI, sans-serif'
-    const cx=width*.5,cy=height/2
-    nodes.forEach((node,i)=>{
-      const side=i%2?1:-1
-      node.x=cx+side*width*.18
-      node.y=(Math.floor(i/2)+.5)*height/Math.ceil(nodes.length/2)
-      ctx.beginPath();ctx.moveTo(cx,cy);ctx.lineTo(node.x,node.y)
-      ctx.strokeStyle=node.color+'66';ctx.stroke()
-      ctx.beginPath();ctx.arc(node.x,node.y,6,0,Math.PI*2);ctx.fillStyle=node.color;ctx.fill()
-      ctx.textAlign=side===1?'left':'right'
-      const cut=Math.max(6,Math.floor(width*.033))
-      ctx.fillText(node.name.slice(0,cut)+(node.name.length>cut?'…':''),node.x+side*11,node.y-1,width*.28)
-      ctx.fillText(node.label,node.x+side*11,node.y+15,width*.28)
-    })
-    ctx.fillStyle='#142f3e';ctx.beginPath();ctx.arc(cx,cy,Math.min(width*.12,60),0,Math.PI*2);ctx.fill()
-    ctx.fillStyle='white';ctx.textAlign='center';ctx.fillText(workName(w),cx,cy+4,Math.min(width*.21,104))
-    const hit=event=>nodes.find(n=>Math.abs(n.y-event.offsetY)<19&&(n.x-cx)*(event.offsetX-cx)>0)
-    canvas.onmousemove=e=>canvas.title=hit(e)?.name||w
-    canvas.onclick=e=>{
-      const item=hit(e)
-      if(item?.id)detail(item.id)
-      else if(item?.url&&/^https?:/.test(item.url))window.open(item.url,'_blank','noopener')
+const graphKinds = {
+  '明确正面评价':'#2d7860',
+  '方法采用':'#376da5',
+  '方法扩展':'#725697',
+  '其他':'#637581',
+  '开源与产业资源':'#9a5c24',
+  '已核验引用者':'#187a80'
+}
+const graphLayers = [
+  ['high','高价值引用','当前作品暂无已确认的高价值引用证据。'],
+  ['all','全部引用','当前作品暂无引用论文记录。'],
+  ['people','引用者','当前作品暂无已核验且关联到引用证据的作者或团队。'],
+  ['resources','资源','当前作品暂无关联的开源与产业资源。']
+]
+const citationLabels = row => [...new Set([row.kind,...(row.labels||[])].filter(Boolean))]
+const graphCitationKind = kind => ['明确正面评价','方法采用','方法扩展'].includes(kind) ? kind : '其他'
+
+function graphPapers(rows){
+  const papers=[]
+  for(const row of rows.values()){
+    const p=row.citing
+    const identifiers=['entity_key','doi','arxiv_id','openalex_id','semantic_id']
+      .filter(key=>p[key]).map(key=>key+':'+p[key].trim().toLowerCase())
+    const title=p.title.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim()
+    const matches=papers.filter(paper=>paper.identities.some(i=>identifiers.some(id=>i.identifiers.includes(id))))
+    if(!matches.length){
+      const byTitle=papers.filter(paper=>(!identifiers.length||paper.identities.every(i=>!i.identifiers.length))&&
+        paper.identities.some(i=>title&&i.title===title&&(!i.year||!p.year||i.year===p.year)))
+      if(byTitle.length===1)matches.push(byTitle[0])
     }
-    $('legend').innerHTML=nodes.length?nodes.map(x=>entry(tag(x.label,true)+(x.id?button(x.id,x.name):link(x.url,x.name)))).join(''):'该层暂无匹配记录。'
+    const identity={identifiers,title,year:p.year}
+    const paper=matches[0]
+    if(!paper){
+      papers.push({name:p.title,rows:[row],identities:[identity]})
+      continue
+    }
+    paper.rows.push(row)
+    paper.identities.push(identity)
+    for(const match of matches.slice(1)){
+      paper.rows.push(...match.rows)
+      paper.identities.push(...match.identities)
+      papers.splice(papers.indexOf(match),1)
+    }
   }
-  $('target').onchange=$('layer').onchange=draw
-  graphObserver=new ResizeObserver(draw);graphObserver.observe(canvas);draw()
+  return papers
+}
+
+function graph(){
+  $('view').innerHTML=title('影响力图谱','选择一篇代表作，点击节点查看引用证据、引用者身份或资源来源。')+
+    `<div class="graph-controls">
+      <label for="target">目标作品 <select id="target">${works().map(w=>opt(w.title,workName(w.title))).join('')}</select></label>
+      <div id="graph-layers" class="graph-layers" role="group" aria-label="图谱范围">
+        ${graphLayers.map(([key,label])=>`<button type="button" data-layer="${key}" aria-pressed="${key==='high'}">${label}</button>`).join('')}
+      </div>
+    </div>
+    <div id="graph-stats" class="graph-stats" aria-live="polite"></div>
+    <section class="card graph-card">
+      <div id="graph-legend" class="graph-legend" aria-label="颜色图例"></div>
+      <div class="graph-viewport"><canvas id="map" tabindex="0" aria-label="影响力图谱，使用方向键浏览节点，按回车跳到详情链接"></canvas></div>
+      <p id="graph-empty" role="status" hidden></p>
+      <div id="graph-selection" class="graph-selection" aria-live="polite" hidden></div>
+      <details id="graph-all" class="graph-all"><summary>查看全部引用</summary><div class="graph-list"></div></details>
+    </section>`
+  const canvas=$('map'),ctx=canvas.getContext('2d'),all=$('graph-all'),selection=$('graph-selection')
+  let layer='high', work, papers=[], groups=[], positions=[], active=null
+
+  function clipped(text,width){
+    if(ctx.measureText(text).width<=width)return text
+    const chars=Array.from(text)
+    while(chars.length&&ctx.measureText(chars.join('')+'…').width>width)chars.pop()
+    return chars.join('')+'…'
+  }
+
+  function draw(){
+    const width=canvas.clientWidth
+    if(!width)return
+    const columns=width>=560?2:1
+    const rowHeight=42, groupGap=35
+    const contentHeight=groups.reduce((sum,group)=>sum+groupGap+rowHeight*Math.ceil(group.nodes.length/columns),0)
+    const height=groups.length?Math.max(280,contentHeight+34):130
+    const scale=Math.min(window.devicePixelRatio||1,2)
+    canvas.style.height=height+'px'
+    canvas.width=Math.round(width*scale)
+    canvas.height=Math.round(height*scale)
+    ctx.scale(scale,scale)
+    const cx=columns===2||!groups.length?width/2:40
+    const cy=Math.min(height/2,columns===2?175:125)
+    const radius=Math.min(columns===2||!groups.length?39:28,width/8)
+    const padding=12
+    positions=[]
+    let top=(height-contentHeight)/2
+    for(const {kind,nodes} of groups){
+      ctx.font=`600 ${graphCitationKind(kind)==='其他'?12:14}px Segoe UI, Microsoft YaHei, sans-serif`
+      ctx.textAlign='left'
+      ctx.fillStyle=graphKinds[kind]
+      ctx.fillText(kind+' · '+nodes.length,columns===2?padding:92,top+11)
+      top+=groupGap
+      nodes.forEach((node,i)=>{
+        const side=columns===2&&i%2===0?-1:1
+        const x=columns===2?cx+side*width*.18:84
+        const y=top+(Math.floor(i/columns)+.5)*rowHeight
+        const labelX=x+side*14
+        const labelWidth=side===-1?labelX-padding:width-labelX-padding
+        positions.push({node,x,y,side,labelX,labelWidth,
+          left:side===-1?padding:x-10,right:side===-1?x+10:width-padding})
+      })
+      top+=Math.ceil(nodes.length/columns)*rowHeight
+    }
+    for(const {node,x,y} of positions){
+      ctx.beginPath();ctx.moveTo(cx,cy);ctx.lineTo(x,y)
+      ctx.strokeStyle=graphKinds[node.kind]+(node===active?'bb':'54')
+      ctx.lineWidth=node===active?2:1
+      ctx.stroke()
+    }
+    for(const position of positions){
+      const {node,x,y,side,labelX,labelWidth,left,right}=position
+      const color=graphKinds[node.kind]
+      const emphasized=graphCitationKind(node.kind)!=='其他'
+      const labelOffset=emphasized?19:15
+      position.hitBottom=y+labelOffset+2
+      if(node===active){
+        ctx.fillStyle=color+'18'
+        ctx.beginPath();ctx.roundRect(left,y-17,right-left,19+labelOffset,7);ctx.fill()
+      }
+      ctx.fillStyle=color
+      ctx.beginPath();ctx.arc(x,y,node===active?6:4.5,0,Math.PI*2);ctx.fill()
+      ctx.textAlign=side===-1?'right':'left'
+      ctx.font='600 13px Segoe UI, Microsoft YaHei, sans-serif'
+      ctx.fillStyle='#162e3c'
+      const name=clipped(node.name,labelWidth)
+      const nameWidth=ctx.measureText(name).width
+      ctx.fillText(name,labelX,y)
+      ctx.font=`${emphasized?14:12}px Segoe UI, Microsoft YaHei, sans-serif`
+      ctx.fillStyle=color
+      const label=clipped(node.label,labelWidth)
+      ctx.fillText(label,labelX,y+labelOffset)
+      const textWidth=Math.max(nameWidth,ctx.measureText(label).width)
+      position.hitLeft=side===-1?Math.max(left,labelX-textWidth-4):left
+      position.hitRight=side===-1?right:Math.min(right,labelX+textWidth+4)
+    }
+    ctx.fillStyle='#142f3e'
+    ctx.beginPath();ctx.arc(cx,cy,radius,0,Math.PI*2);ctx.fill()
+    ctx.fillStyle='white'
+    ctx.textAlign='center'
+    ctx.font='600 12px Segoe UI, Microsoft YaHei, sans-serif'
+    ctx.fillText(clipped(workName(work),radius*2-12),cx,cy+4)
+  }
+
+  function labels(rows){
+    return [...new Set(rows.flatMap(citationLabels))].map(label=>tag(label,true)).join('')
+  }
+
+  function evidenceLinks(rows){
+    return rows.map((row,i)=>button(row.evidence_id,rows.length===1?'查看证据':'查看证据 '+(i+1)+' · '+row.kind)).join(' ')
+  }
+
+  function openList(){
+    const list=all.querySelector('.graph-list')
+    if(!all.open||list.childElementCount)return
+    list.innerHTML=papers.length?papers.map(p=>entry(
+      p.rows.length===1?button(p.rows[0].evidence_id,p.name)+`<div>${labels(p.rows)}</div>`
+      :`<strong>${esc(p.name)}</strong><div>${labels(p.rows)}</div><div class="graph-evidence-links">${evidenceLinks(p.rows)}</div>`)).join('')
+      :'<p class="sub">当前作品暂无引用论文记录。</p>'
+  }
+
+  function selectNode(node){
+    active=node
+    draw()
+    selection.hidden=false
+    let content
+    if(node.profiles){
+      const institutions=[...new Set(node.profiles.flatMap(p=>[...(p.affiliations||[]),p.institution]).filter(Boolean))]
+      const bases=[...new Set(node.profiles.flatMap(p=>[p.basis,p.bibliographic_link?.method,p.binding]).filter(Boolean))]
+      const sources=new Map()
+      for(const profile of node.profiles){
+        for(const d of profile.distinctions||[])sources.set(d.title+'|'+d.source,d)
+        if(profile.source)sources.set(profile.source,{title:'团队核验来源',source:profile.source})
+        const bibliography=profile.bibliographic_link?.source
+        if(bibliography)sources.set(bibliography,{title:'作者与论文关联来源',source:bibliography})
+      }
+      content=tag(node.label,true)+(institutions.length?`<p>${esc(institutions.join(' · '))}</p>`:'')+
+        bases.map(basis=>`<p class="sub">${esc(basis)}</p>`).join('')+
+        [...sources.values()].map(d=>link(d.source,d.title)||esc(d.title)).join(' · ')+
+        `<div class="graph-evidence-links">${evidenceLinks(node.rows)}</div>`
+    }else if(node.resource){
+      content=tag(node.label,true)+' '+link(node.resource.url,'打开资源来源')
+    }else{
+      content=labels(node.rows)+(node.highCount?tag(node.highCount+' 条高价值证据'):'')+
+        `<div class="graph-evidence-links">${evidenceLinks(node.rows)}</div>`
+    }
+    selection.innerHTML=`<h2>${esc(node.name)}</h2>${content}`
+  }
+
+  function update(){
+    work=$('target').value
+    const rows=new Map((data.evidence||[]).filter(e=>e.target.title===work).map(e=>[e.evidence_id,e]))
+    const cases=new Map()
+    for(const item of data.high_value_evidence||[]){
+      if(!rows.has(item.evidence_id))continue
+      if(!cases.has(item.evidence_id))cases.set(item.evidence_id,new Set())
+      cases.get(item.evidence_id).add(item.case_id||JSON.stringify([
+        item.evidence_type,item.span_id,item.page,item.evidence_span,item.supporting_finding_ids
+      ]))
+    }
+    papers=graphPapers(rows)
+    const people=new Map()
+    for(const profile of [...(data.important_people||[]),...(data.important_teams||[])]){
+      const row=rows.get(profile.evidence_id)
+      if(profile.status!=='VERIFIED'||!row)continue
+      const label=profile.team_id?'已核验团队':'已核验作者'
+      const name=profile.name||profile.team_id
+      const key=profile.team_id||profile.person_id||JSON.stringify([name,profile.identifiers,profile.affiliations])
+      if(!people.has(key))people.set(key,{name,label,kind:'已核验引用者',profiles:[],evidence:new Map()})
+      const person=people.get(key)
+      person.profiles.push(profile)
+      person.evidence.set(row.evidence_id,row)
+    }
+    const highCount=[...cases.values()].reduce((sum,ids)=>sum+ids.size,0)
+    $('graph-stats').innerHTML=[['引用论文',papers.length],['高价值证据',highCount],['已核验引用者',people.size]]
+      .map(([label,total])=>`<span>${label} <strong>${count(total)}</strong></span>`).join('')
+
+    let nodes
+    if(layer==='people'){
+      nodes=[...people.values()].map(person=>({...person,rows:[...person.evidence.values()]}))
+    }else if(layer==='resources'){
+      nodes=(data.ecosystem||[]).filter(x=>x.target===work)
+        .map(resource=>({resource,name:resource.name,label:resource.platform,kind:'开源与产业资源'}))
+    }else{
+      nodes=papers.flatMap(paper=>{
+        const highRows=paper.rows.filter(row=>cases.has(row.evidence_id))
+        if(layer==='high'&&!highRows.length)return []
+        const primary=highRows.length?highRows:paper.rows
+        const row=primary.find(item=>graphCitationKind(item.kind)!=='其他')||primary[0]
+        const kind=graphCitationKind(row.kind)
+        return [{...paper,kind,label:kind,highCount:highRows.reduce((sum,row)=>sum+cases.get(row.evidence_id).size,0)}]
+      })
+    }
+    groups=Object.keys(graphKinds).map(kind=>({kind,nodes:nodes.filter(node=>node.kind===kind)}))
+      .filter(group=>group.nodes.length)
+    $('graph-legend').innerHTML=groups.map(({kind})=>
+      `<span class="${graphCitationKind(kind)==='其他'?'':'graph-legend-emphasis'}"><i style="background:${graphKinds[kind]}"></i>${kind==='其他'?'背景、一般引用及其他':kind}</span>`).join('')
+    $('graph-legend').hidden=!groups.length
+    $('graph-empty').hidden=!!groups.length
+    $('graph-empty').textContent=graphLayers.find(([key])=>key===layer)[2]
+    canvas.tabIndex=groups.length?0:-1
+    canvas.title=work
+    canvas.style.cursor=''
+    all.open=false
+    all.querySelector('.graph-list').replaceChildren()
+    active=null
+    selection.hidden=true
+    selection.replaceChildren()
+    draw()
+  }
+
+  function hit(event){
+    const {left,top}=canvas.getBoundingClientRect()
+    const x=event.clientX-left,y=event.clientY-top
+    return positions.find(p=>x>=p.hitLeft&&x<=p.hitRight&&y>p.y-17&&y<p.hitBottom)?.node
+  }
+  canvas.onpointermove=event=>{
+    const node=hit(event)
+    canvas.title=node?.name||work
+    canvas.style.cursor=node?'pointer':'default'
+  }
+  canvas.onclick=event=>{
+    const node=hit(event)
+    if(node)selectNode(node)
+  }
+  canvas.onkeydown=event=>{
+    const direction={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[event.key]
+    if(direction){
+      event.preventDefault()
+      const index=positions.findIndex(p=>p.node===active)
+      const position=positions[index===-1?0:Math.min(Math.max(0,index+direction),positions.length-1)]
+      if(position){
+        selectNode(position.node)
+        const viewport=canvas.parentElement
+        if(position.y<viewport.scrollTop||position.y>viewport.scrollTop+viewport.clientHeight-20)
+          viewport.scrollTop=Math.max(0,position.y-viewport.clientHeight/2)
+      }
+    }
+    if(event.key==='Enter'&&active){
+      event.preventDefault()
+      selection.querySelector('button,a')?.focus()
+    }
+  }
+  $('target').onchange=update
+  $('graph-layers').onclick=event=>{
+    const selected=event.target.closest('button[data-layer]')
+    if(!selected||selected.dataset.layer===layer)return
+    layer=selected.dataset.layer
+    for(const b of selected.parentElement.children)b.setAttribute('aria-pressed',b===selected)
+    update()
+  }
+  all.ontoggle=openList
+  graphObserver=new ResizeObserver(draw)
+  graphObserver.observe(canvas)
+  update()
 }
 async function eco(){
   const root=$('view'), current=run
@@ -283,35 +537,6 @@ async function eco(){
     root.innerHTML='<p role="alert">生态影响面板加载失败。请刷新页面重试。</p>'
     console.error(error)
   }
-}
-function trace(){
-  const rows=data.agent.filter(x=>!currentId||x.evidence_ids?.includes(currentId))
-  $('view').innerHTML=title('智能体轨迹',data.frozen?'按代表作、冻结排名和调查轮次回放。点击论文编号可查看原文。':'按真实事件顺序回放，单步检查触发原因、工具返回与后续决策。')+
-    `<div class="tools"><button id="play" class="primary">播放</button><button id="prev">上一步</button><button id="next">下一步</button><button data-tab="trace">全部事件</button>${esc(currentId||run)}</div><div class="dual">${card('<div id="trace"></div>')}${card('<div id="event"></div>')}</div>`
-  function stop(){clearInterval(timer);timer=null;$('play').textContent='播放'}
-  function draw(){
-    if(!rows.length){$('event').textContent='本条关系没有独立决策记录。';return}
-    step=Math.min(rows.length-1,Math.max(0,step))
-    const x=rows[step]
-    $('trace').innerHTML=rows.map((r,i)=>`<button class="${i===step?'selected':''}" data-step="${i}">${i+1}　${esc(r.action)}</button>`).join('')
-    $('trace').querySelector('.selected').scrollIntoView({block:'nearest'})
-    $('event').innerHTML=bar('回放进度',step+1,rows.length)+tag(x.tool)+'<small>'+esc(x.at)+'</small><h2>'+esc(x.action)+'</h2>'+
-      [['触发条件',x.observation],['工具结果',x.result],['后续决策',x.decision]].map(([k,v])=>entry('<b>'+k+'</b><p>'+esc(v)+'</p>')).join('')+
-      (x.evidence_ids||[]).filter(id=>data.evidence.some(e=>e.evidence_id===id)).map(id=>button(id,id)).join(' ')
-    if(step===rows.length-1)stop()
-  }
-  stop()
-  $('trace').onclick=e=>{if(e.target.dataset.step){step=+e.target.dataset.step;draw()}}
-  $('play').onclick=()=>{
-    if(timer)return stop()
-    if(!rows.length)return
-    if(step===rows.length-1){step=0;draw()}
-    $('play').textContent='暂停'
-    timer=setInterval(()=>{step++;draw()},2500)
-  }
-  $('prev').onclick=()=>{step--;draw()}
-  $('next').onclick=()=>{step++;draw()}
-  draw()
 }
 function evaluation(){
   if(data.frozen){
@@ -387,9 +612,8 @@ document.addEventListener('click',async event=>{
   const b=event.target.closest('button')
   if(!b)return
   const x=b.dataset
-  if(x.tab){currentId='';step=0;show(x.tab)}
+  if(x.tab){currentId='';show(x.tab)}
   if(x.id)await detail(x.id)
-  if(x.trace){document.querySelector('dialog').close();currentId=x.trace;step=0;show('trace')}
   if(x.control){
     try{await api('control/'+x.run+'/'+x.control,{});await live()}catch(e){alert(e.message)}
   }

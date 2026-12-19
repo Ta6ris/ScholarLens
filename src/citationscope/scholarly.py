@@ -312,6 +312,8 @@ class Scholarly:
                     return
             found.append((paper, [link]))
 
+        wide = getattr(self.settings,"harness_version",None)=="V6.8"
+        depth = self.settings.citation_graph_limit if wide else cap+4
         identifier = target.openalex_id
         self.citation_gap = ""
         if not identifier and target.doi:
@@ -323,7 +325,7 @@ class Scholarly:
             work_id = identifier.rsplit("/", 1)[-1]
             rows = self.oa_pages(
                 f"cites:{work_id},from_publication_date:{max(scope.from_year, first_public_year(target))}-01-01,"
-                f"to_publication_date:{scope.to_year}-12-31", maximum=cap + 4, sort="cited_by_count:desc",
+                f"to_publication_date:{scope.to_year}-12-31", maximum=depth, sort="cited_by_count:desc",
             )
             self.citation_gap = self.web.last_error
             source_counts["OpenAlex"] = len(rows)
@@ -338,6 +340,17 @@ class Scholarly:
                         break
                 if len(found) > before:
                     source_counts["OpenAlex cached metadata supplement"] = len(found) - before
+        if wide:
+            from .v68 import versions
+            for alt in versions(self,target,self.web.store):
+                if not alt.openalex_id or alt.openalex_id==identifier:
+                    continue
+                wid=alt.openalex_id.rsplit("/",1)[-1]
+                rows=self.oa_pages(f"cites:{wid},from_publication_date:{first_public_year(alt)}-01-01,"
+                                   f"to_publication_date:{scope.to_year}-12-31",maximum=depth,sort="cited_by_count:desc")
+                source_counts["OpenAlex preprint"]=len(rows)
+                for p in rows:
+                    append(p,f"{OA}/works?filter=cites:{wid} · {p.openalex_id}")
         s2_id = target.semantic_id or (f"DOI:{target.doi}" if target.doi else
                                       f"ARXIV:{target.arxiv_id}" if target.arxiv_id else "")
         if s2_id:
@@ -386,6 +399,10 @@ class Scholarly:
                         append(paper, f"{oc_url} · OCI {row.get('oci', '')}")
                     if len(found) >= cap + 3 or attempts >= cap + 8:
                         break
+        if wide and len(found)>depth:
+            from .v68 import shortlist
+            chosen = {p.key for p in shortlist([p for p,_ in found],target,depth)}
+            found = [(p,links) for p,links in found if p.key in chosen][:depth]
         return found, source_counts
 
     def cached_citation_pages(self, work_id):

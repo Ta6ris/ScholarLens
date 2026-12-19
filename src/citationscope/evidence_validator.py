@@ -95,6 +95,9 @@ def validation(store: Store, evidence: dict[str, Evidence], report: str, counts:
         strict = locate_detail(blocks, item.target, expanded=False)
         broader = locate_detail(blocks, item.target, expanded=True, relaxed=True)
         recovery_method = item.reference.method.split(":")[0] if item.reference else ""
+        if recovery_method == "version":
+            from .v68 import alternate_location
+            broader = alternate_location(store, blocks, item.target, broader)
         if recovery_method in {"reparse", "compare"}:
             from .binding import recover
             broader = recover(blocks, item.target, recovery_method)
@@ -120,7 +123,7 @@ def validation(store: Store, evidence: dict[str, Evidence], report: str, counts:
                 if claim.get("verification_status") != "VERIFIED":
                     continue
                 fragments = {row["evidence_id"]: row for row in claim["evidence_fragments"]}
-                ids = set(claim["supporting_evidence_ids"] + claim["counter_evidence_ids"])
+                ids = set(claim["supporting_evidence_ids"] + claim.get("counter_evidence_ids", []))
                 if (claim["target_work_id"] != item.target.key or claim["citing_work_id"] != item.citing.key
                         or ids != set(fragments) or claim["anchor_id"] not in index.bound
                         or any(index.fragments.get(k) != fragments[k] for k in ids)):
@@ -152,7 +155,7 @@ def validation(store: Store, evidence: dict[str, Evidence], report: str, counts:
         if cases != expected_cases or len({case.case_id for case in cases}) != len(cases):
             errors.append("高价值证据与关系、正文判定或身份索引不一致")
         config = store.get("research_config") or {}
-        unified = config.get("harness") == "V5" and "entities" not in config.get("disabled", [])
+        unified = config.get("harness") in {"V5", "V6.7", "V6.8"} and "entities" not in config.get("disabled", [])
         if counts is not None and counts.get("high_value") != case_counts(expected_cases, evidence, unified=unified):
             errors.append("高价值证据的独立论文计数不一致")
         for case in expected_cases:

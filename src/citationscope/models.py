@@ -54,8 +54,9 @@ class Settings(BaseSettings):
     research_level: int = Field(default=0, ge=0, le=5)
     research_steps: int = Field(default=9, ge=2, le=24)
     disable_thinking: bool = False
-    harness_version: Literal["legacy", "V0", "V1", "V2", "V3", "V4", "V5", "V6", "V6.1"] = "legacy"
+    harness_version: Literal["legacy", "V0", "V1", "V2", "V3", "V4", "V5", "V6", "V6.1", "V6.2", "V6.3", "V6.4", "V6.5", "V6.6", "V6.7", "V6.8"] = "legacy"
     harness_disable: set[Literal["retrieval", "progress", "claims", "people", "entities"]] = Field(default_factory=set)
+    citation_graph_limit: int = Field(default=50, ge=1, le=200)
     research_workers: int = Field(default=1, ge=1, le=8)
     openalex_requests_per_minute: int = Field(default=60, ge=1, le=600)
     source_wait_seconds: float = Field(default=5, ge=0, le=30)
@@ -71,7 +72,7 @@ class Settings(BaseSettings):
         return self
 
     def mechanism(self, name: str) -> bool:
-        if self.harness_version in {"V6","V6.1"}:
+        if self.harness_version in {"V6","V6.1", "V6.2", "V6.3", "V6.4", "V6.5", "V6.6", "V6.7", "V6.8"}:
             return name in {"retrieval", "progress", "people", "entities"} and name not in self.harness_disable
         versions = {"retrieval": 1, "progress": 2, "claims": 3, "people": 4, "entities": 5}
         return (self.harness_version != "legacy" and int(self.harness_version[1:]) >= versions[name]

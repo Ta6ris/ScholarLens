@@ -4,6 +4,36 @@
 
 [自主调研模式与小样本评测](RESEARCH_AGENT.md)
 
+## 当前主版本 V6.7
+
+命令行未指定 `HARNESS_VERSION` 时使用 V6.7。已配置的环境变量优先，旧版运行请显式指定原版本。主流程由单个 Agent 选择调查动作，程序核对原文、记录提交回执并生成已确认事实清单。以 `research_traces.jsonl` 中的 `confirmed` 和 `high_value_evidence.json` 为准，结束理由可能早于最后一次裁决。
+
+完成下方安装并配置模型接口后，可用以下 PowerShell 命令从学者主页启动三篇代表作调查。配置文件开启 12 篇作品试查，计划每篇代表作取 15 条候选，最多核查 45 条。使用新的运行编号可隔离既有结果。
+
+```powershell
+$env:HARNESS_VERSION = "V6.7"
+$env:OPENAI_MODEL = "deepseek-v4.1-flash-1017"
+$env:RESEARCH_STEPS = "8"
+$env:RESEARCH_WORKERS = "8"
+$env:DISABLE_THINKING = "false"
+python -m citationscope.cli --config configs/kaiyu-v67-main.json --run-id kaiyu-v67-example run
+```
+
+## V6.8 固定代表作验证
+
+V6.8 复用 V6.7 的调查协议，由同一个 Agent 从引文图谱和主动检索结果中择优调查。每篇图谱默认最多 50 条，主动检索线索另计，最终调查名额由 `candidates_per_work` 控制。首次验证 `kaiyu-v68-main-3` 在调整默认上限前已冻结，每篇图谱 100 条，最多展示 80 条图谱候选，调查 15 条。修改参数时请使用新编号。
+
+下面只从旧归档读取代表作元数据。B 层跳过选作，重新执行检索、筛选、身份核查、全文调查与导出。运行前先按上方命令设置模型和并发参数。
+
+```powershell
+$env:HARNESS_VERSION = "V6.8"
+$env:CITATION_GRAPH_LIMIT = "50"
+python -c "from citationscope.v6_audit import Path,read,save; save(Path('data/fixed-works.json'),dict(layer='B',works=[x['paper'] for x in read(Path('outputs/kaiyu-v67-main-3/representatives.json'))]))"
+python -m citationscope.cli --config configs/kaiyu-v67-main.json --research-input data/fixed-works.json --run-id kaiyu-v68-example run
+```
+
+归档对比命令 `python tools/main67_audit.py --v68` 只读取 H5、V5、V6.7 和首次 V6.8 主实验结果，在 V6.8 目录生成 comparison。检索池命中、实际入选、入表、严格正向以及相同 PDF 配对分别统计。历史正向保留率不等于人工标注的召回率。
+
 ## 安装
 
 需要 Python 3.11 或更高版本。PowerShell 示例：

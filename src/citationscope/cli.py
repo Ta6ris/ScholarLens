@@ -37,6 +37,8 @@ def options(
         raise typer.BadParameter("仅允许字母、数字、下划线及连字符", param_hint="--run-id")
     try:
         settings = Settings()
+        if "harness_version" not in settings.model_fields_set:
+            settings = Settings(harness_version="V6.7")
         raw = json.loads(config.read_bytes()) if config else None
         if isinstance(raw, dict) and settings.harness_version not in {"legacy", "V0"}:
             if not raw.get("scholar"):
@@ -76,7 +78,7 @@ def execute_run(ctx: typer.Context, phase: str, store: Store) -> None:
         fixture = None
         if research_input:
             if reuse_from or settings.harness_version == "legacy":
-                raise typer.BadParameter("--research-input 需要 V0–V5，且不能与 --reuse-from 组合")
+                raise typer.BadParameter("--research-input 需要 V0–V6.8，且不能与 --reuse-from 组合")
             from .research_experiments import LabInput
             try:
                 fixture = LabInput.model_validate_json(research_input.read_bytes())

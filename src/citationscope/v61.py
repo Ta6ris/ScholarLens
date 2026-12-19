@@ -129,7 +129,7 @@ def support(f,row,edge):
         return "modification_missing"
 
 
-def accept(raw,state,visible,index,ref,edge,level="behavior"):
+def accept(raw,state,visible,index,ref,edge,level="behavior",*,validate=support,save=v6.persist,combine=True):
     detail={}
     try:
         f=Fact.model_validate(raw)
@@ -158,16 +158,16 @@ def accept(raw,state,visible,index,ref,edge,level="behavior"):
         if level=="binding":
             problem=v6.check(proposal,visible,index,ref)
         else:
-            problem=support(f,visible[k],edge)
+            problem=validate(f,visible[k],edge)
         qualifier=k
-        if problem=="modification_missing":
+        if combine and problem=="modification_missing":
             for link in sorted(keys):
                 extra=visible[link]["text"]
                 aliases=names(edge.target.title)
                 if (any(a in extra.casefold() and a in visible[k]["text"].casefold() for a in aliases)
                         and re.search(r"\b(?:we|our)\b", extra,re.I)
                         and f.modification in extra and not visible[k].get("grouped")
-                        and not support(f,{**visible[k],"text":visible[k]["text"]+" "+extra},edge)):
+                        and not validate(f,{**visible[k],"text":visible[k]["text"]+" "+extra},edge)):
                     qualifier=link
                     problem=None
                     break
@@ -177,7 +177,7 @@ def accept(raw,state,visible,index,ref,edge,level="behavior"):
         row=visible[k]
         detail.update(binding=k,behavior=k,qualifier=qualifier if f.advantage or f.modification else None,
                       original_grouped=row.get("grouped"),text=row["text"],page=row["page"])
-        err=v6.persist(proposal,state,visible,index,edge)
+        err=save(proposal,state,visible,index,edge)
         if not err:
             q=list(state["records"].values())[-1]
             q["roles"]=detail
@@ -215,11 +215,13 @@ def command(action,paths,used):
     return tool,arg
 
 
-def investigate(edge,scholarly,model,document,blocks,tried,contribution):
+def investigate(edge,scholarly,model,document,blocks,tried,contribution,*,adapter=None):
     store=model.store
     loc=v6.find_location(blocks,edge)
+    if hasattr(adapter,"alternate_location"):
+        loc=adapter.alternate_location(store,blocks,edge.target,loc)
     idx=v6.DocumentIndex(document,blocks,loc)
-    key="v61:"+v6.digest([edge.model_dump(),idx.digest,contribution,model.settings.openai_model,list(idx.bound)])
+    key=getattr(adapter,"prefix","v62:" if adapter else "v61:")+v6.digest([edge.model_dump(),idx.digest,contribution,model.settings.openai_model,list(idx.bound)])
     st=store.get(key) or dict(records={},revisions=[],rejected=[],steps=[],pool={},used=[],stop="",binding="",gaps=[],pin=[])
     if st["binding"]:
         loc=v6.find_location(blocks,edge,st["binding"])
@@ -236,12 +238,14 @@ def investigate(edge,scholarly,model,document,blocks,tried,contribution):
                 seen.add(row["evidence_id"])
         return new
     if not pool:
-        add(v6.initial(idx))
+        add(adapter.initial(idx) if adapter else v6.initial(idx))
     for turn in range(len(st["steps"]),min(8,model.settings.research_steps)):
         if st["stop"]:
             break
         before=list(st["records"])
         shown=list(dict.fromkeys(st["pin"][-4:]+list(pool)[-7:]+list(pool)[:4]))
+        if adapter:
+            shown=adapter.window(pool,shown,idx)
         visible={k:pool[k] for k in shown}
         seen={r["evidence_id"] for r in pool.values()}
         paths={}
@@ -261,7 +265,7 @@ def investigate(edge,scholarly,model,document,blocks,tried,contribution):
             reference=loc.reference.model_dump() if loc.reference else None,visible=visible,schema=schema(visible,paths),
             saved={k:q["statement"] for k,q in st["records"].items()},remaining=8-turn,unresolved=st["gaps"][-6:],
             exhausted=st["used"],available=list(paths),resolve=[k for k in paths if k in ("compare","reparse")])
-        reply=model.ask("facts_v61",packet)
+        reply=adapter.ask(model,packet,paths,st,idx,loc.reference,edge) if adapter else model.ask("facts_v61",packet)
         step=dict(visible=shown,before=before,errors=[],added=[],reviews=[],proposals=[],executed=False,action="invalid")
         st["steps"].append(step)
         if reply is None:
@@ -277,18 +281,20 @@ def investigate(edge,scholarly,model,document,blocks,tried,contribution):
         step["proposals"]=facts
         details=[]
         for raw in facts:
-            err,d=accept(raw,st,visible,idx,loc.reference,edge)
+            err,d=(adapter.review if adapter else accept)(raw,st,visible,idx,loc.reference,edge)
             details.append(d)
             step["reviews"].append(err)
         step["details"]=details
         action=reply.get("next")
+        if adapter:
+            action=adapter.normalize(action,reply,paths,step)
         if not isinstance(action,dict):
             action={}
         step.update(action=action.get("op","invalid"),question=action.get("question",""),where=action.get("where",""))
         bad={str(n):facts[n] for n,e in enumerate(step["reviews"]) if e and e[0].startswith("evidence:")}
         bad={n:q for n,q in bad.items() if step["reviews"][int(n)][0] not in
              {"evidence:id_text_conflict","evidence:wrong_version","evidence:unseen_id","evidence:ambiguous"}}
-        if bad and action.get("op")=="finish" and model.calls<model.budget:
+        if not adapter and bad and action.get("op")=="finish" and model.calls<model.budget:
             store.put(key,st)
             fix=model.ask("facts_v61",dict(repair="Return {corrections:{index:[visible IDs]}} for the same quotes only. Skip ambiguous cases.",
                     bad=bad,visible=visible,target=edge.target.title))
@@ -308,6 +314,8 @@ def investigate(edge,scholarly,model,document,blocks,tried,contribution):
                 details[int(n)]["repair_result"]=[err,d]
                 if not err:
                     step.setdefault("recovered",[]).append(int(n))
+        if action.get("op")=="finish" and hasattr(adapter,"repair"):
+            adapter.repair(step,st,visible,idx,loc.reference,edge,model)
         for n,errors in enumerate(step["reviews"]):
             if n not in step.get("recovered",[]):
                 step["errors"].extend(errors)
@@ -340,9 +348,11 @@ def investigate(edge,scholarly,model,document,blocks,tried,contribution):
                         st["binding"]=tool
                         loc=candidate
                         idx=v6.DocumentIndex(document,blocks,loc)
-                        step["added"]=add(v6.initial(idx))
+                        step["added"]=add(adapter.initial(idx) if adapter else v6.initial(idx))
                 else:
                     step["added"]=add(idx.read(tool,arg,seen))
+        if adapter:
+            adapter.feedback(step,st)
         step["after"]=list(st["records"])
         step["new"]=sorted(set(step["after"])-set(before))
         step["revised"]=sorted(set(before)-set(step["after"]))
@@ -350,7 +360,7 @@ def investigate(edge,scholarly,model,document,blocks,tried,contribution):
         step["progress"]="FACT" if step["new"] else "ANCHOR" if step["related"] else "TEXT" if step["added"] else "NONE"
         st["gaps"]=(st["gaps"]+step["errors"]+([step["question"]] if not step["new"] and step["question"] else []))[-6:]
         step["unresolved"]=st["gaps"][:]
-        if not st["stop"] and turn and all(not x["executed"] and not x.get("new") for x in st["steps"][-2:]):
+        if not adapter and not st["stop"] and turn and all(not x["executed"] and not x.get("new") for x in st["steps"][-2:]):
             st["stop"]="NO_PROGRESS"
         store.put(key,st)
     compatible={k:q for k,q in st["records"].items() if q["kind"] in BEHAVIORS}
@@ -360,6 +370,8 @@ def investigate(edge,scholarly,model,document,blocks,tried,contribution):
                 claims=list(st["records"].values()),issues=st["gaps"],pdf=idx.digest,source=document.url if document else "",
                 identity="unknown",independence="unknown",evidence_map=pool,revisions=st["revisions"],review_returns=0,
                 review_return_step=0,reached_step_limit=len(st["steps"])>=8)
+    if hasattr(adapter,"finalize"):
+        adapter.finalize(record)
     store.put("research:"+edge.evidence_id,record)
     store.event("research_result",record)
     return document,loc.excerpts,loc.reference,combined,stop

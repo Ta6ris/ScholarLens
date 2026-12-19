@@ -126,10 +126,13 @@ def costs(root):
         return [dict(x) for x in db.execute("SELECT * FROM calls ORDER BY id")]
 
 
-def run_one(root,sample,branch,*,cfg=None,runtime=None,cap=192):
+def run_one(root,sample,branch,*,cfg=None,runtime=None,cap=192,resuming=False):
     i=sample["id"]
     arm=branch+"/"+i
     folder=root/arm
+    checkpoint=folder
+    if resuming:
+        folder=folder/"continued"
     dest=folder/"result.json"
     if dest.exists():
         return read(dest)
@@ -145,7 +148,7 @@ def run_one(root,sample,branch,*,cfg=None,runtime=None,cap=192):
     cfg=cfg or settings(branch)
     if not cfg.llm_enabled:
         raise RuntimeError("credentials missing")
-    store=Store(folder,arm)
+    store=Store(checkpoint,arm)
     store.put("fixed_document:"+i,True)
     transport=Ledger(root,arm,cfg.openai_requests_per_minute)
     transport.total_cap=cap

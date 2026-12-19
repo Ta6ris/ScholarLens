@@ -20,6 +20,13 @@ def expand(model, scholarly, scope, target, cohort):
     graph = [Paper.model_validate(x["paper"]) for x in cohort["pool"]
              if x["relations"] != ["research_search_unverified"]]
 
+    joint = getattr(model.settings,"harness_version",None)=="V6.8"
+    if joint and not state["leads"] and not state["finished"]:
+        from .v68 import shortlist
+        for p in shortlist(graph,target,80):
+            state["leads"].append(dict(index=len(state["leads"]),paper=p.model_dump(mode="json"),
+                                       paths=[{"source":"citation_graph"}]))
+
     def execute(row):
         result = tools.search(row["source"], row["query"], operation=row.get("operation", "search_papers_by_query"),
                               author=row.get("author", ""))
@@ -74,7 +81,12 @@ def expand(model, scholarly, scope, target, cohort):
                                 for author in lead["paper"]["authors"][:5])
         reply = model.ask("retrieval_research", {
             "target": target.model_dump(mode="json", include={"title", "abstract", "topic", "work_type", "pdf_links"}),
-            "goal": "Find plausible citing papers and follow their technical and author clues",
+            "goal": (f"Choose up to {scope.candidates_per_work} distinct citing works from the combined graph and search "
+                     "results. Search additional directions if needed. Prefer independent, accessible technical "
+                     "adoption, extension, explicit evaluation and implementation reuse over incidental mentions. "
+                     "Avoid duplicates, surveys without original work, and self citations when possible. "
+                     "Return your best indices in priority order. A preprint counts as the same work."
+                     if joint else "Find plausible citing papers and follow their technical and author clues"),
             "graph_candidates": [{"title": p.title, "authors": [
                 a.model_dump(include={"name", "openalex_id"}) for a in p.authors[:4]]} for p in graph[:12]],
             "reverse_author_search": model.settings.mechanism("people"), "available_sources": choices,
@@ -83,6 +95,8 @@ def expand(model, scholarly, scope, target, cohort):
             "action_feedback": state.get("last_error", ""),
             "results": [{"index": x["index"], "title": x["paper"]["title"], "abstract": x["paper"]["abstract"][:350],
                          "authors": [{k: a[k] for k in ("name", "openalex_id")} for a in x["paper"]["authors"][:5]],
+                         **({"full_text_hint":bool(x["paper"]["pdf_links"] or x["paper"]["arxiv_id"]),
+                             "year":x["paper"]["year"]} if joint else {}),
                          "paths": [p["source"] for p in x["paths"]]} for x in state["leads"][:120]],
         })
         if not reply:
@@ -139,7 +153,7 @@ def expand(model, scholarly, scope, target, cohort):
         graph_match = next(((p, paths) for p, paths in graph_rows if matches(p, paper)), None)
         paper, relations = graph_match or (paper, ["research_search_unverified"])
         candidates.append(Citation(target=target, paper=paper, relations=relations,
-                                   sample_reason="主动检索线索：" + state.get("reason", ""),
+                                   sample_reason=("图谱自主选择：" if joint and graph_match else "主动检索线索：") + state.get("reason", ""),
                                    author_overlap=author_overlap(target, paper)))
     base = cohort.setdefault("citation_graph_candidates", [x for x in cohort["sample"]
                        if x["relations"] != ["research_search_unverified"]])
@@ -150,5 +164,12 @@ def expand(model, scholarly, scope, target, cohort):
     for row in base:
         sample.setdefault(Citation.model_validate(row).evidence_id, row)
     rows = list(sample.values())
+    if joint:
+        unique={}
+        for row in rows:
+            p=Paper.model_validate(row["paper"])
+            key=(normalized(p.title),normalized(p.authors[0].name) if p.authors else p.key)
+            unique.setdefault(key,row)
+        rows=list(unique.values())
     cohort["sample"] = rows if scope.all_candidates else rows[:scope.candidates_per_work]
     return cohort

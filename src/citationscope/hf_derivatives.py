@@ -44,6 +44,10 @@ def collect(ctx, paper, assets, names, legacy_derivatives):
     with_counts = {a["name"] for a in assets if a.get("downloads")}
     bases = sorted(set(bases), key=lambda name: (name.split("/")[0].casefold() != mapped_owner,
                                                 name not in with_counts, name.casefold()))
+    return collect_bases(ctx, paper, bases[:ctx.config.hf_base_models], names)
+
+
+def collect_bases(ctx, target, bases, names):
     result = []
     cards = {}
 
@@ -53,7 +57,7 @@ def collect(ctx, paper, assets, names, legacy_derivatives):
             cards[model] = (page, ctx.web.last_fetched_at) if page else None
         return cards[model]
 
-    for base in bases[:ctx.config.hf_base_models]:
+    for base in bases:
         snapshot = fetch_card(base)
         meta, _, _ = model_card(snapshot[0].data.decode("utf8", "replace")) if snapshot else ({}, "", "")
         if set(base_ids(meta)) - {base.casefold()}:
@@ -73,7 +77,7 @@ def collect(ctx, paper, assets, names, legacy_derivatives):
                                                           "base_model_filter" in x[2], x[1].get("downloads") or 0),
                          reverse=True)
         for name, item, methods in ordered[:ctx.config.hf_cards]:
-            result.append(inspect(ctx, paper, base, name, item, methods, fetch_card(name)))
+            result.append(inspect(ctx, target, base, name, item, methods, fetch_card(name)))
     return result
 
 

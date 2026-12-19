@@ -37,6 +37,9 @@ def main():
             if (scope.get("ecosystem_impact") or {}).get("enabled"):
                 subprocess.run([sys.executable, "-X", "utf8", "-m", "citationscope.ecosystem_impact", args.run],
                                check=False)
+            if (scope.get("scholar_impact") or {}).get("enabled"):
+                subprocess.run([sys.executable, "-X", "utf8", "-m", "citationscope.scholar_impact", args.run],
+                               check=False)
         for module in ["downstream","holdout","ablation"]:
             subprocess.run([sys.executable, "-X", "utf8", "-m", "citationscope." + module, args.run],check=True)
         from .paired import run as paired

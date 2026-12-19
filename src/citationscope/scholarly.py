@@ -5,7 +5,7 @@ from urllib.parse import quote, urljoin
 
 from bs4 import BeautifulSoup
 
-from .http import Web
+from .http import Download, Web
 from .models import (Author, Paper, PDFLink, Scope, Settings, canonical_doi, merge_papers,
                      normalized, same_paper)
 
@@ -388,7 +388,7 @@ class Scholarly:
                         break
         return found, source_counts
 
-    def cached_citation_pages(self, work_id):
+    def cached_citation_pages(self, work_id, *, with_metadata=False):
         """Reuse original cite-filter responses whose query parameters differ from this run."""
         import hashlib
         import json
@@ -423,7 +423,11 @@ class Scholarly:
                 if not isinstance(raw, dict) or not raw.get("id"):
                     continue
                 paper = open_alex_paper(raw).model_copy(update={"metrics_retrieved_at": fetched})
-                yield paper, f"{url} · {paper.openalex_id}"
+                relation = f"{url} · {paper.openalex_id}"
+                if with_metadata:
+                    yield paper, relation, raw, (Download(content, url, body, path.name), fetched)
+                else:
+                    yield paper, relation
 
     def matches_work(self, first: Paper, second: Paper) -> bool:
         if self.settings.mechanism("entities"):

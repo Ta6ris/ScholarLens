@@ -3,6 +3,12 @@ export const renderEcosystemPanel = (() => {
     github_fork: 'GitHub Fork', github_issue: 'GitHub Issues',
     huggingface_model: 'Hugging Face', web_article: '技术博客与产业案例'
   }
+  const scholarSources={github_project:'GitHub 项目',hf_project:'Hugging Face 模型',academic_group:'学术引用元数据',
+    scholar_web:'公开网页'}
+  const scholarCategories={open_source:'开源生态',academic:'学术社区',industry:'产业与技术社区'}
+  const webSourceRelations={third_party:'第三方',uncertain:'来源不明确',first_party:'第一方'}
+  const applicationEvidence={third_party_report:'第三方报道',company_disclosure:'招股材料转述',signed_agreement:'已签署合作文件'}
+  const sourceLabel=key=>sources[key]||scholarSources[key]||'公开来源'
   const types = {
     PORT:'代码移植', EXTENSION:'代码功能扩展', OPTIMIZATION:'性能优化', REPRODUCTION:'技术方案复现', DIRECT_FORK:'仓库复制',
     REAL_WORLD_USAGE:'实际项目使用', THIRD_PARTY_INTEGRATION:'实际项目集成', TECHNICAL_EXTENSION:'技术功能扩展',
@@ -10,7 +16,14 @@ export const renderEcosystemPanel = (() => {
     FINETUNE:'模型微调', QUANTIZATION:'模型量化', ADAPTER:'轻量模型适配', MODEL_MERGE:'模型融合', LANGUAGE_ADAPTATION:'模型语言适配',
     MODEL_DERIVATIVE:'模型衍生', TECHNICAL_TUTORIAL:'使用教程', THIRD_PARTY_REPRODUCTION:'技术方案复现',
     PUBLIC_HOSTED_API:'在线 API 服务', INDUSTRIAL_ADOPTION:'企业采用', PRODUCTION_DEPLOYMENT:'实际生产部署', MENTION_ONLY:'文章提及',
-    UNKNOWN:'影响类型未明确'
+    UNKNOWN:'影响类型未明确', SCHOLAR_PROJECT:'学者公开成果', LAB_PROJECT:'团队公开成果',
+    UNKNOWN_OWNERSHIP:'归属证据不足', THIRD_PARTY_ADOPTION:'第三方采用', PROJECT_EXTENSION:'外部项目扩展',
+    TEAM_PLATFORM_ACTIVITY:'学者或团队账号活动',
+    PROJECT_REPRODUCTION:'外部项目复现', SAME_PUBLISHER_MODEL:'同账号发布或归属待确认',
+    RECURRING_AUTHOR:'持续引用的作者', RECURRING_TEAM:'持续引用的团队', CITING_AUTHOR:'引用作者',
+    CITING_TEAM:'引用团队', CITING_INSTITUTION:'引用者所在机构', INDUSTRY_COLLABORATION:'企业合作',
+    PRODUCT_INTEGRATION:'产品集成', TECHNICAL_COMMUNITY_USE:'第三方技术实践', TECHNICAL_COMMUNITY_INTEGRATION:'第三方技术集成',
+    COMMUNITY_DISCUSSION:'实质技术讨论', PUBLIC_HOSTED_SERVICE:'公开在线服务'
   }
   const statuses = {verified:'已确认', candidate:'证据不足', rejected:'不构成有效影响', unknown:'状态未标注'}
   const compactStatus = {...statuses, rejected:'已排除'}
@@ -29,7 +42,10 @@ export const renderEcosystemPanel = (() => {
     PORT:5, EXTENSION:5, TECHNICAL_EXTENSION:5, OPTIMIZATION:5,
     LANGUAGE_ADAPTATION:4, FINETUNE:4, QUANTIZATION:4, ADAPTER:4, MODEL_MERGE:4, MODEL_DERIVATIVE:3,
     THIRD_PARTY_REPRODUCTION:3, REPRODUCTION:3, PUBLIC_HOSTED_API:2, TECHNICAL_TUTORIAL:2,
-    DEVELOPMENT_DISCUSSION:1, DIRECT_FORK:0
+    DEVELOPMENT_DISCUSSION:1, DIRECT_FORK:0, SCHOLAR_PROJECT:4, LAB_PROJECT:4, THIRD_PARTY_ADOPTION:6,
+    PROJECT_EXTENSION:5, PROJECT_REPRODUCTION:3, RECURRING_AUTHOR:5, RECURRING_TEAM:5, CITING_INSTITUTION:2,
+    INDUSTRY_COLLABORATION:4, PRODUCT_INTEGRATION:6, TECHNICAL_COMMUNITY_USE:4, TECHNICAL_COMMUNITY_INTEGRATION:5,
+    COMMUNITY_DISCUSSION:2, PUBLIC_HOSTED_SERVICE:2
   }
   const verificationRank = {verified:3, candidate:2, unknown:1, rejected:0}
   const confidenceRank = {high:3, medium:2, low:1, unknown:0}
@@ -96,28 +112,64 @@ export const renderEcosystemPanel = (() => {
       return {updatedAt:d.modified_at, heat:[],
         metadata:[['发布机构',raw.publisher]], details:[['系统提取的使用场景',raw.verification_status==='verified'?d.use_case:''],
           ['正文来源',({provider_extract:'Tavily 提取',direct_html:'网页正文'})[d.body_source]]]}
+    },
+    github_project(raw,d,m){
+      return {updatedAt:d.updated_at,heat:[m.stars],metadata:[['Stars',numeric(m.stars)],['Forks',numeric(m.forks)]],
+        details:[['许可',d.license],['默认分支',d.default_branch]]}
+    },
+    hf_project(raw,d,m){
+      return {updatedAt:d.updated_at,heat:[m.downloads,m.likes],metadata:[['下载',numeric(m.downloads)],['点赞',numeric(m.likes)]],
+        details:[['公开声明的基础模型',list(d.base_model).join('、')]]}
+    },
+    academic_group(raw,d,m){
+      return {heat:[m.distinct_works_cited,m.total_citations],
+        metadata:[['关联作品',numeric(m.distinct_works_cited)],['引用论文',numeric(m.total_citations)],
+          ['机构',list(d.affiliations).join('、')]],
+        details:[['主题',list(d.research_topics).join('、')],['不同已识别引用作者',numeric(m.distinct_identified_authors)]]}
+    },
+    scholar_web(raw,d){
+      const company=[['关联企业',d.affiliated_company?.name],['应用或合作方',d.application_actor],
+        ['证据类型',applicationEvidence[d.application_evidence_basis]]]
+      return {heat:[],metadata:[['发布机构',raw.publisher],['来源关系',webSourceRelations[d.source_relation]],
+        ...company],details:[...company,['来源关系',webSourceRelations[d.source_relation]],['来源判断依据',d.relation_reason],
+          ['公开使用场景',raw.verification_status==='verified'?d.use_case:'']]}
     }
   }
 
   function normalizeImpactCase(raw){
-    if (!raw || !Object.hasOwn(sources,raw.source_type)) return null
+    if (!raw || !Object.hasOwn(adapters,raw.source_type)) return null
     const sourceType = raw.source_type
     const adapted = adapters[sourceType](raw,raw.details||{},raw.metrics||{})
     const title = text(raw.title) || text(adapted.title)
     const sourceUrl = publicUrl(raw.source_url)
     const evidenceUrl = publicUrl(raw.evidence_url)
     if (!title && !sourceUrl && !evidenceUrl) return null
-    const resource = publicUrl(sourceUrl||evidenceUrl,true) || text(raw.case_id) ||
+    const resource = sourceType==='academic_group'&&text(raw.case_id) || publicUrl(sourceUrl||evidenceUrl,true) || text(raw.case_id) ||
       JSON.stringify([sourceType,title,text(raw.publisher)])
     const target = {id:text(raw.target_work_id), title:text(raw.target_work)}
     const row = {...adapted, raw, sourceType, resource,
       id:text(raw.case_id) || JSON.stringify([sourceType,resource,target.id||target.title]),
-      title:title||'未命名案例', publisher:text(raw.publisher), impactType:text(raw.impact_type), target,
+      title:title||'未命名案例', publisher:text(raw.publisher), impactType:text(raw.impact_type), target, category:text(raw.category),
       description:text(raw.description), evidenceText:text(raw.evidence_text), sourceUrl, evidenceUrl,
       verificationStatus:Object.hasOwn(statuses,raw.verification_status)?raw.verification_status:'unknown',
       confidence:Object.hasOwn(confidenceLabels,raw.confidence)?raw.confidence:'unknown',
       publishedAt:time(raw.published_at), updatedAt:time(adapted.updatedAt), collectedAt:time(raw.collected_at)}
-    return {...row, impactExplanation:explainImpact(row)}
+    return {...row, impactExplanation:row.category ? scholarExplanation(row) : explainImpact(row)}
+  }
+
+  function scholarExplanation(row){
+    if(text(row.raw.impact_explanation))return row.raw.impact_explanation
+    if(row.verificationStatus==='rejected')return '原文没有提供明确的持续使用或技术影响证据。'
+    if(row.verificationStatus!=='verified')return '已发现相关公开线索，现有材料尚不足以确认实际关联。'
+    const projects=list(row.raw.related_project_ids).map(id=>id.replace(/^[^:]+:/,''))
+    const subject=row.publisher||'公开来源的发布者'
+    const target=projects.length?projects.map(id=>'「'+id+'」').join('、'):'相关项目'
+    if(row.impactType==='DIRECT_FORK')return subject+'复制了'+target+'的仓库，现有证据只支持派生关系。'
+    const action=row.sourceType==='huggingface_model' ?
+      (row.extraEvidence&&modelActions[row.raw.details?.original_impact_type]||'在模型卡中说明了基础模型来源') :
+      forkActions[row.raw.details?.original_impact_type]||issueActions[row.raw.details?.original_impact_type]
+    if(action)return '公开材料显示，'+subject+'围绕'+target+action+'。'
+    return '已找到支持关联的公开证据，可展开查看原文。'
   }
 
   const forkActions = {
@@ -212,8 +264,9 @@ export const renderEcosystemPanel = (() => {
       Object.hasOwn(matchesBase,row.raw.details?.base_model_match))return matchesBase[row.raw.details.base_model_match]+'。'
     const origin={
       github_fork:row.impactType==='DIRECT_FORK'?'GitHub 仓库关系记录':'仓库说明',
-      github_issue:'讨论正文或评论',huggingface_model:'模型发布页',web_article:'文章正文'
-    }[row.sourceType]
+      github_issue:'讨论正文或评论',huggingface_model:'模型发布页',web_article:'文章正文',
+      github_project:'项目归属资料',hf_project:'模型发布资料',academic_group:'公开引用元数据',scholar_web:'网页正文'
+    }[row.sourceType]||'公开来源'
     if(row.verificationStatus==='verified')return '依据公开的'+origin+'。'
     if(row.verificationStatus==='rejected')return '留存'+origin+'，供回查排除依据。'
     return '已留存'+origin+'，材料仍不足以确认实际关联。'
@@ -261,27 +314,34 @@ export const renderEcosystemPanel = (() => {
     const cases = list(raw).map(normalizeImpactCase).filter(Boolean)
     const groups = new Map()
     for (const row of cases){
-      const key = JSON.stringify([row.sourceType,row.resource])
+      const key = JSON.stringify([row.sourceType,industryAgreement(row)||row.resource])
       if (!groups.has(key)) groups.set(key,[])
       groups.get(key).push(row)
     }
     const records = [...groups.values()].map(group => ({
       ...group.toSorted(byValue)[0],
-      relations:uniqueBy(group,row=>JSON.stringify([row.target.id||row.target.title,row.impactType]))
+      relations:uniqueBy(group,row=>JSON.stringify([row.target.id||row.target.title,row.impactType,industryAgreement(row)?row.resource:null]))
     }))
     return {cases,records}
+  }
+
+  function industryAgreement(row){
+    const d=row.raw.details
+    if(row.category!=='industry'||row.verificationStatus!=='verified'||d?.application_evidence_basis!=='signed_agreement'||
+       !d.affiliated_company?.name||!d.application_actor)return null
+    const agreement=row.evidenceText.match(/\bsigned\b[\s\S]*/i)?.[0]
+    if(!agreement)return null
+    return JSON.stringify([row.impactType,d.affiliated_company.name,d.application_actor,date(row.publishedAt),
+      agreement.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'')])
   }
 
   function summarize(cases){
     const verified = cases.filter(row=>row.verificationStatus==='verified')
     const countResources=rows=>new Set(rows.map(row=>row.resource)).size
-    const verifiedResources=new Set(verified.map(row=>row.resource))
     const active=cases.filter(row=>['verified','candidate'].includes(row.verificationStatus))
     const totals=[
       ['发现案例',countResources(active)], ['已确认影响',countResources(verified)],
-      ['第三方采用',countResources(verified.filter(thirdParty))], ['产业应用',countResources(verified.filter(direction))],
-      ['尚无充分证据',countResources(active.filter(row=>row.verificationStatus==='candidate' &&
-        !verifiedResources.has(row.resource)))]
+      ['第三方采用',countResources(verified.filter(thirdParty))]
     ]
     const supported=verified.filter(row=>row.evidenceText).sort(byValue)
     const developments=supported.filter(thirdParty)
@@ -317,17 +377,25 @@ export const renderEcosystemPanel = (() => {
     return {totals,findings}
   }
 
-  function highlights(records){
+  function highlights(records,categories=[]){
     const pool=records.filter(row=>row.verificationStatus==='verified'&&evidenceBinding(row)&&
       (impactPriority[row.impactType]??0)>0).sort(byValue)
     const chosen=[]
+    for(const category of categories){
+      const eligible=pool.filter(item=>item.category===category&&!chosen.some(pick=>pick.resource===item.resource))
+      const row=category==='academic'?eligible.sort((a,b)=>descending(impactPriority[a.impactType],impactPriority[b.impactType])||
+        byEvidence(a,b)||sorts.heat(a,b))[0]:eligible[0]
+      if(row)chosen.push(row)
+    }
     for (const row of pool){
       if(chosen.length===4)break
       if(!chosen.some(item=>item.resource===row.resource||item.impactType===row.impactType)) chosen.push(row)
     }
     // Keep one place for a different source when the first four come from a single platform.
-    const alternate=pool.find(row=>!chosen.some(item=>item.sourceType===row.sourceType||item.resource===row.resource))
-    if(alternate && chosen.length===4 && chosen.filter(row=>row.sourceType===chosen[3].sourceType).length>1) chosen[3]=alternate
+    if(!categories.length){
+      const alternate=pool.find(row=>!chosen.some(item=>item.sourceType===row.sourceType||item.resource===row.resource))
+      if(alternate && chosen.length===4 && chosen.filter(row=>row.sourceType===chosen[3].sourceType).length>1) chosen[3]=alternate
+    }
     return chosen.sort(byValue)
   }
 
@@ -352,12 +420,22 @@ export const renderEcosystemPanel = (() => {
   }
 
   function evidenceDetails(row){
-    return '<div class="eco-evidence"><p class="eco-evidence-target">'+esc(row.target.title||row.target.id||'未标注代表作')+
+    const refs=list(row.raw.details?.representative_citing_papers)
+    const papers=refs.length?'<h4>代表性引用论文</h4><ul>'+refs.map(ref=>
+      '<li>'+(link(publicUrl(ref.url),ref.citing_title)||esc(ref.citing_title))+' · 引用 '+esc(ref.work_title)+'</li>').join('')+'</ul>':''
+    const attribution=row.raw.details?.identity_evidence
+    const relation=attribution?.url?'<h4>归属依据</h4><p>'+esc(attribution.quote||'')+' '+
+      link(publicUrl(attribution.url),'查看官方入口')+'</p>':''
+    const companyProof=list(row.raw.details?.affiliated_company?.evidence).find(item=>item.quote&&publicUrl(item.url))
+    const companyRelation=companyProof?'<h4>学者与企业的关联依据</h4><p>'+esc(companyProof.quote)+' '+
+      link(publicUrl(companyProof.url),'查看资料')+'</p>':''
+    return '<div class="eco-evidence"><p class="eco-evidence-target">'+esc(row.target.title||row.target.id||
+      list(row.raw.related_project_ids).map(id=>id.replace(/^[^:]+:/,'')).join('、')|| (row.category?'学者整体影响':'未标注代表作'))+
       ' '+stateBadge(row,statuses)+'</p><h4>案例影响力说明</h4><p>'+esc(row.impactExplanation)+'</p>'+
       '<h4>判断依据</h4><p>'+esc(evidenceSummary(row))+'</p>'+
       '<h4>原始证据</h4>'+(row.evidenceText?'<blockquote>'+esc(row.evidenceText)+'</blockquote>':'<p class="sub">当前记录没有可展示的原文。</p>')+
       (row.extraEvidence&&row.extraEvidence!==row.evidenceText?'<blockquote>'+esc(row.extraEvidence)+'</blockquote>':'')+
-      metaList([['发布',date(row.publishedAt)],['更新',date(row.updatedAt)],['采集',date(row.collectedAt)], ...row.details])+links(row)+'</div>'
+      papers+relation+companyRelation+metaList([['发布',date(row.publishedAt)],['更新',date(row.updatedAt)],['采集',date(row.collectedAt)], ...row.details])+links(row)+'</div>'
   }
 
   function recordCard(row,featured=false){
@@ -365,15 +443,25 @@ export const renderEcosystemPanel = (() => {
     const type=typeLabel(row.impactType,row.sourceType)+(row.verificationStatus==='candidate'?'线索':'')
     const facts=featured?[]:[...row.metadata,['发布',date(row.publishedAt)],['更新',date(row.updatedAt)]]
     return '<section class="'+(featured?'eco-highlight':'eco-record')+'"><div class="eco-card-title"><span>'+
-      esc(sources[row.sourceType])+'</span><h3>'+titleLink(row)+'</h3>'+stateBadge(row)+'</div>'+
+      esc(sourceLabel(row.sourceType))+'</span><h3>'+titleLink(row)+'</h3>'+stateBadge(row)+'</div>'+
       '<p class="eco-impact-explanation">'+esc(row.impactExplanation)+'</p>'+
       '<div class="eco-card-context"><div class="eco-badges"><span>'+esc(type)+'</span><span>'+
       (row.confidence==='unknown'?'置信度未标注':confidenceLabels[row.confidence]+'置信度')+'</span></div>'+
       metaList(facts)+'</div>'+
       (!featured&&targets.length?'<p class="eco-targets">'+targets.map(esc).join(' · ')+'</p>':'')+
       '<div class="eco-card-proof"><p>'+esc(evidenceSummary(row))+'</p><details><summary>查看证据'+
-      (row.relations.length>1?' · '+row.relations.length+' 项关联':'')+'</summary>'+
+      (row.relations.length>1?' · '+row.relations.length+(industryAgreement(row)?' 个来源':' 项关联'):'')+'</summary>'+
       row.relations.map(evidenceDetails).join('')+'</details></div></section>'
+  }
+
+  function featuredCases(records,{categories=[],archived='',industry=[]}={}){
+    const picks=[...industry,...highlights(records,categories)]
+    return '<section class="eco-section" id="eco-featured" aria-labelledby="eco-featured-heading"><h2 id="eco-featured-heading">代表性案例</h2>'+
+      (picks.length?'<div class="eco-highlights">'+picks.map(row=>recordCard(categories.length?{
+        ...row,relations:row.relations.filter(item=>item.verificationStatus==='verified'&&evidenceBinding(item))
+      }:row,true)).join('')+'</div>':
+        '<p class="eco-empty">当前没有具备充分原文证据的代表性案例。'+
+        (archived?' <a href="'+esc(archived)+'">查看前五篇代表作的结果</a>':'')+'</p>')+'</section>'
   }
 
   function archivedEvidence(assets,adoption){
@@ -389,9 +477,9 @@ export const renderEcosystemPanel = (() => {
       ])):'')+'</details>'
   }
 
-  function recordsPanel(root,records,modules){
-    const keys=Object.keys(sources)
-    const grouped=Object.fromEntries(keys.map(key=>[key,records.filter(row=>row.sourceType===key)]))
+  function recordsPanel(root,records,modules,labels=sources){
+    const keys=Object.keys(labels)
+    const grouped=Object.fromEntries(keys.map(key=>[key,records.filter(row=>(row.category||row.sourceType)===key)]))
     let source=keys.map((key,index)=>[key,index,grouped[key].filter(row=>row.verificationStatus==='verified').length])
       .sort((a,b)=>b[2]-a[2]||a[1]-b[1])[0][0]
     let position=0
@@ -421,9 +509,10 @@ export const renderEcosystemPanel = (() => {
     function activate(key){
       source=key
       position=0
-      const options=[...new Set(grouped[source].flatMap(row=>row.relations.map(item=>item.impactType)).filter(Boolean))]
-        .sort((a,b)=>typeLabel(a,source).localeCompare(typeLabel(b,source),'zh-CN'))
-      controls.type.innerHTML=opt('','全部类型')+options.map(type=>opt(type,typeLabel(type,source))).join('')
+      const options=[...new Map(grouped[source].flatMap(row=>row.relations.map(item=>
+        [item.impactType,typeLabel(item.impactType,item.sourceType)]))).entries()].filter(([type])=>type)
+        .sort((a,b)=>a[1].localeCompare(b[1],'zh-CN'))
+      controls.type.innerHTML=opt('','全部类型')+options.map(([type,label])=>opt(type,label)).join('')
       for(const tab of tabs){
         const current=tab.dataset.source===source
         tab.setAttribute('aria-selected',String(current))
@@ -441,7 +530,8 @@ export const renderEcosystemPanel = (() => {
           if(status!=='active'&&status!=='all'&&item.verificationStatus!==status)return false
           if(controls.type.value&&item.impactType!==controls.type.value)return false
           if(controls.confidence.value&&item.confidence!==controls.confidence.value)return false
-          const haystack=[item.title,item.description,item.impactExplanation,item.publisher,item.evidenceText,item.extraEvidence,item.target.title]
+          const haystack=[item.title,item.description,item.impactExplanation,item.publisher,item.evidenceText,item.extraEvidence,
+            item.target.title,...item.metadata.map(pair=>pair[1])]
             .join(' ').normalize('NFKC').toLocaleLowerCase()
           return query.every(part=>haystack.includes(part))
         })
@@ -468,24 +558,10 @@ export const renderEcosystemPanel = (() => {
     activate(source)
   }
 
-  return function render(root,result,{run,archived,assets,adoption}){
-    const {cases,records}=organize(result?.cases)
-    const {totals,findings}=summarize(cases)
-    const picks=highlights(records)
-    const known=Array.isArray(result?.cases)
+  function directory(labels){
     const filter=(id,label,options)=>'<label>'+label+'<select id="eco-'+id+'">'+options.map(pair=>opt(...pair)).join('')+'</select></label>'
-    root.innerHTML='<div class="eco-panel">'+title('开源与产业影响力',run)+
-      '<section aria-label="生态影响力总览"><dl class="eco-stats">'+totals.map(([label,value])=>
-        '<div><dt>'+label+'</dt><dd>'+count(known?value:null)+'</dd></div>').join('')+'</dl>'+
-      '<p class="eco-count-note">按资源去重。第三方采用和产业应用按已确认的类型统计。不构成有效影响的记录可通过筛选查看。</p>'+
-      '<p class="eco-count-note">'+insufficientEvidence+'</p></section>'+
-      '<section class="eco-findings"><h2>核心发现</h2><dl>'+findings.map(([label,value])=>
-        '<div><dt>'+esc(label)+'</dt><dd>'+esc(value)+'</dd></div>').join('')+'</dl></section>'+
-      '<section class="eco-section"><h2>代表性案例</h2>'+(picks.length?'<div class="eco-highlights">'+picks.map(row=>recordCard(row,true)).join('')+'</div>':
-        '<p class="eco-empty">当前没有具备充分原文证据的代表性案例。'+
-        (archived?' <a href="'+esc(archived)+'">查看前五篇代表作的结果</a>':'')+'</p>')+'</section>'+
-      '<section class="eco-section" aria-labelledby="eco-records-heading"><h2 id="eco-records-heading">全部发现记录</h2>'+
-      '<div class="eco-browser"><div class="eco-tabs" role="tablist" aria-label="影响来源">'+Object.entries(sources).map(([key,label])=>
+    return '<section class="eco-section" aria-labelledby="eco-records-heading"><h2 id="eco-records-heading">全部发现记录</h2>'+
+      '<div class="eco-browser"><div class="eco-tabs" role="tablist" aria-label="影响来源">'+Object.entries(labels).map(([key,label])=>
         '<button type="button" role="tab" id="eco-tab-'+key+'" aria-controls="eco-tab-panel" data-source="'+key+'">'+label+' <small></small></button>').join('')+
       '</div><div id="eco-tab-panel" role="tabpanel" tabindex="0"><div class="eco-filters">'+
       '<label>关键词<input type="search" id="eco-query" placeholder="名称、发布者或证据"></label>'+
@@ -496,8 +572,177 @@ export const renderEcosystemPanel = (() => {
       '</div><div class="eco-results-line"><p id="eco-count" role="status"></p><p id="eco-stage"></p></div>'+
       '<div id="eco-items" class="eco-items"></div><div id="eco-pagination" class="eco-pagination" hidden>'+
       '<button type="button" id="eco-previous">上一页</button><span id="eco-page-number" aria-live="polite"></span>'+
-      '<button type="button" id="eco-next">下一页</button></div></div></div></section>'+
-      archivedEvidence(assets,adoption)+'</div>'
+      '<button type="button" id="eco-next">下一页</button></div></div></div></section>'
+  }
+
+  function statsCards(totals, missing){
+    return '<dl class="eco-stats">'+totals.map(([label,value])=>'<div><dt>'+label+'</dt><dd>'+
+      (value==null?missing:count(value))+'</dd></div>').join('')+'</dl>'
+  }
+  function representativePanel(root,result,{archived,assets,adoption}){
+    const {cases,records}=organize(result?.cases)
+    const {totals,findings}=summarize(cases)
+    const known=Array.isArray(result?.cases)
+    root.innerHTML='<section aria-label="代表作影响总览">'+statsCards(known?totals:totals.map(([label])=>[label,null]),'—')+
+      '<p class="eco-count-note">按资源去重。第三方采用按已确认的类型统计。不构成有效影响的记录可通过筛选查看。</p>'+
+      '<p class="eco-count-note">'+insufficientEvidence+'</p></section>'+
+      '<section class="eco-findings"><h2>核心发现</h2><dl>'+findings.map(([label,value])=>
+        '<div><dt>'+esc(label)+'</dt><dd>'+esc(value)+'</dd></div>').join('')+'</dl></section>'+
+      featuredCases(records,{archived})+
+      directory(sources)+archivedEvidence(assets,adoption)
     recordsPanel(root,records,result?.modules)
+  }
+
+  const coverageErrors = {
+    not_in_cache:'无对应缓存', bibliography_partial:'论文目录只覆盖所选范围的一部分',
+    bibliography_unavailable:'缺少可确认的论文目录', verified_resource_entries_unavailable:'缺少可确认的开源资源入口',
+    official_homepage_unavailable:'无法获取官方主页', official_homepage_missing:'缺少官方主页入口',
+    homepage_identity_unconfirmed:'主页身份尚未确认', homepage_affiliation_unconfirmed:'主页机构尚未确认',
+    citation_metadata_unavailable:'缺少引用元数据', missing_TAVILY_API_KEY:'未配置网页检索凭证',
+    http_401:'来源要求认证', http_403:'来源限制访问', http_404:'来源页面不可获取',
+    http_429:'请求频率超限', source_cooldown:'来源触发限流，后续访问已暂停',
+    extract_failed:'网页正文提取失败', model_output_or_quote_invalid:'分类或原文证据未通过旧版校验',
+    tavily_extract_failed:'Tavily 正文提取失败', direct_fetch_failed:'备用网页读取失败',
+    invalid_json:'模型响应无法解析为 JSON 对象', invalid_document_id:'模型返回的文档标识不匹配',
+    invalid_impact_type:'模型未返回有效的影响类型', quote_not_found:'在归档正文中找不到摘录',
+    quote_too_short:'原文摘录过短', anchor_not_found:'缺少可核实的学者、团队或项目关联',
+    action_not_supported:'原文缺少对应行为证据', publisher_not_supported:'发布方身份未达到确认要求',
+    body_too_short:'正文长度不足', model_unavailable:'模型未配置、已暂停或预算用尽', model_cache_miss:'没有可复用的模型结果',
+    model_request_failed:'模型服务请求失败',
+    source_relation_uncertain:'发布者与目标项目的关系尚不能确认',
+    http_budget_exhausted:'请求预算用尽', fetch_skipped_budget:'请求预算不足，未执行在线查询',
+    fetch_disabled:'本轮仅使用缓存', fetch_error:'在线查询失败', parse_error:'来源响应结构不合要求',
+    http_400:'请求参数无效', http_500:'来源服务器出错', http_503:'来源服务暂不可用',
+    TIMEOUT:'来源读取超时', SOURCE_UNAVAILABLE:'来源暂不可用', AUTH_REQUIRED:'来源要求认证',
+    RuntimeError:'模块执行异常', ValueError:'模块数据校验失败', PermissionError:'模块访问受限',
+    invalid_search_results:'搜索结果包含无法解析的条目'
+  }
+
+  const coverageStages={tavily_search:'网页搜索',tavily_extract:'正文提取',direct_fetch:'备用网页读取',
+    body:'正文校验',relevance:'关联校验',model_evidence:'分类及摘录',verification:'正式证据核验',
+    quote_repair:'摘录复核',openalex_citation:'学术引用查询',openalex_catalog:'学术目录查询'}
+  const queryOutcomeLabels={cache_hit:'命中引用缓存',cache_miss_fetch_success:'在线取得结果',
+    cache_miss_fetch_empty:'在线返回空结果',fetch_skipped_budget:'预算不足',fetch_disabled:'仅缓存，无匹配记录',
+    fetch_error:'在线查询失败',not_attempted:'未发起查询'}
+  const errorLabel=code=>coverageErrors[code]||(/^[\w_]+$/.test(code||'')?'来源或模块执行异常':code||'未记录原因')
+  const metric=(value,unit)=>value==null?'暂无数据':count(value)+(unit?' '+unit:'')
+  const combinedCount=(first,second)=>first==null&&second==null?null:(first??0)+(second??0)
+
+  function moduleStatus(module){
+    if(!module)return '<p class="eco-coverage-note">尚未运行</p>'
+    const date=value=>value ? new Date(value).toLocaleString('zh-CN',{hour12:false}) : '未记录'
+    const errors=list(module.errors)
+    const grouped=new Map()
+    for(const error of errors){
+      const stage=coverageStages[error.stage]||'采集'
+      const label=stage+' · '+errorLabel(error.reason)
+      if(!grouped.has(label))grouped.set(label,[])
+      grouped.get(label).push(error)
+    }
+    return '<p class="eco-coverage-note">最近尝试 '+esc(stageLabels[module.status]||'状态未记录')+
+      ' · '+esc(date(module.last_attempt_at||module.generated_at))+'<br>最近成功 '+esc(date(module.last_success_at||
+        (['complete','partial'].includes(module.status)?module.generated_at:null)))+
+      (module.using_previous_snapshot?' · 含上次有效归档':'')+'</p>'+(grouped.size?'<details class="eco-coverage-errors"><summary>查看执行缺口（'+
+      count(errors.length)+' 条）</summary><ul>'+Array.from(grouped,([label,entries])=>'<li>'+esc(label)+' · '+count(entries.length)+' 条'+
+      entries.slice(0,3).map(error=>'<div>'+esc(error.anchor||'')+' '+(error.url?(link(publicUrl(error.url),'查看来源')||''):'')+
+      (error.cause?' · '+esc(errorLabel(error.cause)):'')+'</div>').join('')+'</li>').join('')+'</ul></details>':'')
+  }
+
+  function scholarMetrics(c,s,modules,records,confirmedIndustry){
+    const funnel=c.bibliography_funnel||{}
+    const open=modules.open_source||{}, academic=modules.academic||{}, industry=modules.industry||{}
+    const web=industry.attempt_statistics||c
+    const mentions=web.pages_mention_only??(!industry.attempt_statistics ? records.filter(row=>row.category==='industry'&&
+      row.impact_type==='MENTION_ONLY'&&row.verification_status==='rejected').length : null)
+    const coverage=['partial','failed','skipped'].includes(academic.status)||c.bibliography_complete_for_scope===false
+    const group=(name,source,fields,module,detail='')=>'<section class="eco-scholar-metric-group"><h2>'+name+'</h2><p class="eco-coverage-note">'+
+      source+'</p>'+metaList(fields.map(([label,value,unit])=>[label,metric(value,unit)]))+detail+moduleStatus(module)+'</section>'
+    const stages=[['搜索候选',web.web_candidates],['正文深查',web.pages_examined],['获取正文',web.pages_with_text],
+      ['关联校验',web.pages_relevant],['有效分类',web.pages_valid_impact_type],['原文匹配',web.pages_quote_matched??web.pages_classified],
+      ['通过核验的网页',web.pages_verified??(web.pages_classified?0:null)]]
+    const countIndustry=(...types)=>confirmedIndustry.filter(row=>types.includes(row.impactType)).length
+    const industryStats=confirmedIndustry.length?[
+      ['已确认案例',confirmedIndustry.length,'例'],
+      ['部署与产品应用',countIndustry('PRODUCTION_DEPLOYMENT','PRODUCT_INTEGRATION','INDUSTRIAL_ADOPTION'),'例'],
+      ['产业合作',countIndustry('INDUSTRY_COLLABORATION'),'例'],
+      ['技术社区案例',countIndustry('TECHNICAL_COMMUNITY_USE','TECHNICAL_COMMUNITY_INTEGRATION','COMMUNITY_DISCUSSION','PUBLIC_HOSTED_SERVICE'),'例']
+    ].filter(([,value])=>value>0):[['已确认案例',industry.status==='complete'&&web.pages_classified?0:null,'例']]
+    const relationCounts=web.web_candidate_source_relations&&web.web_examined_source_relations ?
+      '<details class="eco-coverage-errors"><summary>查看网页来源关系</summary>'+metaList(Object.entries(webSourceRelations)
+        .map(([key,label])=>[label,metric(web.web_candidate_source_relations[key],'条候选')+' · '+
+          metric(web.web_examined_source_relations[key],'页深查')]))+'</details>':''
+    const outcomes=Object.entries(c.citation_query_outcomes||{}).map(([stage,total])=>[queryOutcomeLabels[stage]||'其他状态',metric(total,'篇')])
+    return '<div class="eco-scholar-metrics">'+group('开源生态','已归属项目及抽查样本 · GitHub、Hugging Face',[
+      ['公开成果',combinedCount(s.team_open_source_projects,s.scholar_open_source_projects),'项'],
+      ['第三方仓库复制',s.third_party_repository_copies,'个'],['第三方模型衍生',s.third_party_model_derivatives,'个'],
+      ['深查 GitHub 仓库',c.github_repos_analyzed,'个'],['取得 GitHub README',c.github_readmes_obtained,'份'],
+      ['深查 Hugging Face 模型',c.hf_models_analyzed,'个']],open,
+      c.github_checkpoint?.rate_limit?.retry_at?'<p class="eco-coverage-note">GitHub 可重试时间 '+
+      esc(new Date(c.github_checkpoint.rate_limit.retry_at*1000).toLocaleString('zh-CN',{hour12:false}))+'</p>':'')+
+      group('学术社区','入选论文及其引用记录 · OpenAlex、已归档引用图',[
+      ['索引报告总数',funnel.index_reported_total??c.publication_list_total,'篇'],['取得索引记录',funnel.index_records_fetched,'篇'],
+      ['归集去重',funnel.deduplicated??c.works_discovered,'篇'],['纳入分析',funnel.selected_for_analysis??c.works_analyzed,'篇'],
+      ['取得引用数据的作品',s.works_with_citation_data,'篇'],['引用关系',s.citing_edges,'条'],['不同引用论文',s.unique_citing_works,'篇'],
+      ['已识别引用作者及团队',combinedCount(s.distinct_citing_authors,s.distinct_citing_teams)],
+      ['重要引用作者及团队',combinedCount(s.important_citing_authors,s.important_citing_teams)],
+      ['已识别引用机构',s.distinct_affiliations,'个'],['待消歧的机构名称',c.unresolved_affiliation_labels,'个']],academic,
+      (coverage?'<p class="eco-coverage-note">论文目录或引用数据覆盖不完整，统计基于已有公开资料。</p>':'')+
+      (outcomes.length?'<details class="eco-coverage-errors"><summary>查看引用查询状态</summary>'+metaList(outcomes)+'</details>':''))+
+      group('产业与技术社区','Tavily、公开网页及原文核验',[...industryStats,['证据不足的线索',s.industry_candidate_leads,'条']],industry,
+      (confirmedIndustry.length?'<p class="eco-coverage-note"><a href="#eco-featured">查看代表性案例</a></p>':'')+
+      '<p class="eco-coverage-note">最近一次尝试的网页样本</p><ol class="eco-scholar-funnel" aria-label="网页发现漏斗">'+stages.map(([label,value])=>'<li>'+label+' <strong>'+
+        metric(value,'页')+'</strong></li>').join('')+'</ol>'+
+      relationCounts+
+      (mentions?'<p class="eco-coverage-note">'+count(mentions)+' 页完成原文校验，正文仅提及相关对象。</p>':'')+
+      (list(web.web_query_plan).length?'<details class="eco-coverage-errors"><summary>查看网页查询锚点</summary><ul>'+
+        web.web_query_plan.map(row=>'<li>'+esc(row.name)+' · '+esc(row.query)+' · '+count(row.results)+' 条</li>').join('')+'</ul></details>':''))+'</div>'
+  }
+
+  function scholarPanel(root,result){
+    if(!result){
+      root.innerHTML='<p class="eco-empty">当前运行没有学者整体调查记录。完成学者影响专项采集后可在此查看。</p>'
+      return
+    }
+    const p=result.profile||{}, c=result.coverage||{}, s=result.statistics||{}
+    const {records}=organize(result.cases)
+    const confirmedIndustry=records.filter(row=>row.category==='industry'&&row.verificationStatus==='verified'&&evidenceBinding(row))
+      .sort(byValue).map(row=>{
+        const d=row.raw.details||{}
+        const label=d.application_evidence_basis==='company_disclosure'?'披露的产品应用':typeLabel(row.impactType,row.sourceType)
+        return {...row,title:d.application_actor?d.application_actor+' · '+label:row.title}
+      })
+    const reasons=errors=>[...new Set(list(errors).map(e=>errorLabel(e.reason)))].slice(0,5).join('、')
+    const linksFor=values=>list(values).map(x=>{
+      const platform={github:'GitHub',huggingface:'Hugging Face'}[x.platform]
+      const name=platform?platform+' / '+x.account:x.name||x.account
+      return link(publicUrl(x.homepage||x.url),name)||esc(name)
+    }).join(' · ')
+    root.innerHTML='<section class="eco-findings eco-scholar-coverage"><h2>调查范围</h2><p><strong>'+esc(p.name||'学者身份未取得')+'</strong> '+
+      link(publicUrl(p.homepage),'官方主页')+'</p>'+metaList([['机构',list(p.affiliations).join('、')],['论文年份',list(c.year_range).join('–')],
+        ['已确认平台账号',c.verified_accounts]])+
+      (p.teams?.length?'<p class="eco-coverage-note">团队入口 '+linksFor(p.teams)+
+        (p.teams.some(t=>t.verification_status!=='verified')?' · 含证据不足的团队线索':'')+'</p>':'')+
+      (p.verified_accounts?.length?'<p class="eco-coverage-note">已确认平台账号 '+linksFor(p.verified_accounts)+'</p>':'')+
+      (p.account_candidates?.length?'<p class="eco-coverage-note">平台账号线索 '+linksFor(p.account_candidates)+'</p>':'')+
+      (c.identity_errors?.length?'<p class="eco-coverage-note">身份资料 '+esc(reasons(c.identity_errors))+'</p>':'')+
+      '</section>'+scholarMetrics(c,s,result.modules||{},list(result.cases),confirmedIndustry)+
+      featuredCases(records.filter(row=>row.category!=='industry'),{categories:['open_source','academic'],industry:confirmedIndustry})+
+      directory(scholarCategories)
+    recordsPanel(root,records,result.modules,scholarCategories)
+  }
+
+  return function render(root,result,options){
+    root.innerHTML='<div class="eco-panel">'+title('开源与产业影响力',options.run)+
+      '<div class="eco-scope" role="group" aria-label="分析视图"><button type="button" data-scope="works">代表作影响</button>'+
+      '<button type="button" data-scope="scholar">学者整体影响</button></div><div id="eco-scope-content"></div></div>'
+    const content=root.querySelector('#eco-scope-content')
+    const buttons=[...root.querySelectorAll('[data-scope]')]
+    function select(view){
+      buttons.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.scope===view)))
+      if(view==='scholar')scholarPanel(content,result?.scholar_impact)
+      else representativePanel(content,result,options)
+    }
+    buttons.forEach(button=>button.onclick=()=>select(button.dataset.scope))
+    select(options.view==='scholar'?'scholar':'works')
   }
 })()

@@ -1,5 +1,7 @@
 """Normalized public web search and extraction over the shared HTTP client."""
 from dataclasses import dataclass
+from datetime import datetime, timezone
+from hashlib import sha256
 import json
 import math
 
@@ -26,12 +28,15 @@ class WebPage:
     title: str = ""
     publisher: str = ""
     published_at: str | None = None
+    author: str = ""
+    author_url: str = ""
 
 
 @dataclass
 class Extraction:
     pages: dict[str, WebPage]
     errors: dict[str, str]
+    cache_hits: int = 0
 
 
 class Tavily:
@@ -70,6 +75,7 @@ class Tavily:
                 invalid += 1
                 continue
             item = {"title": row["title"], "url": url, "description": text(row, "content")}
+            item.update({key: text(row, key) for key in ("publisher", "author", "author_url") if text(row, key)})
             score = row.get("score")
             if type(score) in {float, int} and 0 <= score <= 1 and math.isfinite(score):
                 item["score"] = score
@@ -83,17 +89,57 @@ class Tavily:
                           provenance=[{"url": reply.url, "sha256": reply.sha256, "snapshot": reply.file,
                                        "fetched_at": self.web.last_fetched_at}])
 
-    def extract(self, urls):
+    def cached_extractions(self, urls):
+        """Reuse Tavily page snapshots when the URL batch changes between runs."""
+        wanted, pages = set(urls), {}
+        directory = self.web.store.directory
+        now = datetime.now(timezone.utc)
+        for row in reversed(self.web.store.events("web_extract_snapshot")):
+            url = row.get("url")
+            if row.get("provider") != self.name or url not in wanted or url in pages:
+                continue
+            try:
+                captured = row["fetched_at"]
+                if not self.web.cache_only and (now - datetime.fromisoformat(captured)).total_seconds() >= self.page_cache_days * 86400:
+                    continue
+                digest, raw_digest = row["sha256"], row["response_sha256"]
+                if any(not isinstance(value, str) or len(value) != 64 or any(c not in '0123456789abcdef' for c in value)
+                       for value in (digest, raw_digest)):
+                    continue
+                blob = directory / "blobs" / digest[:2] / digest
+                response = (directory / "blobs" / raw_digest[:2] / raw_digest).read_bytes()
+                body = blob.read_bytes()
+                if sha256(body).hexdigest() != digest or sha256(response).hexdigest() != raw_digest:
+                    continue
+                item = next((item for item in json.loads(response)["results"] if isinstance(item, dict)
+                             and canonical_url(item.get("url")) == url and text(item, "raw_content").encode() == body), None)
+                if item:
+                    proof = Download(body, url, blob.relative_to(directory).as_posix(), digest)
+                    pages[url] = WebPage(url, body.decode("utf-8"), (proof, captured), text(item, "title"),
+                                         text(item, "publisher"), text(item, "published_date") or None,
+                                         text(item, "author"), text(item, "author_url"))
+            except (OSError, KeyError, TypeError, ValueError):
+                continue
+        return pages
+
+    def extract(self, urls, *, reuse_pages=False):
         requested = sorted({url for raw in urls if (url := canonical_url(raw))})
         result = Extraction({}, {})
         if not requested:
             return result
         if not self.available:
             return Extraction({}, dict.fromkeys(requested, "missing_TAVILY_API_KEY"))
+        if reuse_pages and not self.web.refresh:
+            result.pages = self.cached_extractions(requested)
+            result.cache_hits = len(result.pages)
+            requested = [url for url in requested if url not in result.pages]
+            if not requested:
+                return result
         reply = self.request("/extract", {"urls": requested, "extract_depth": "basic", "format": "markdown"},
                              self.page_cache_days, response_with("results", "failed_results"))
         if not reply:
-            return Extraction({}, dict.fromkeys(requested, self.web.last_error))
+            result.errors = dict.fromkeys(requested, self.web.last_error)
+            return result
         captured = self.web.last_fetched_at
         payload = json.loads(reply.data)
         for row in payload["results"]:
@@ -105,7 +151,7 @@ class Tavily:
                 digest, file = self.web.store.blob(content.encode("utf-8"))
                 snapshot = Download(content.encode("utf-8"), url, file.as_posix(), digest), captured
                 result.pages[url] = WebPage(url, content, snapshot, text(row, "title"), text(row, "publisher"),
-                                            text(row, "published_date") or None)
+                                            text(row, "published_date") or None, text(row, "author"), text(row, "author_url"))
                 self.web.store.event("web_extract_snapshot", {"provider": self.name, "url": url,
                                      "sha256": digest, "file": file.as_posix(), "fetched_at": captured,
                                      "response_sha256": reply.sha256})

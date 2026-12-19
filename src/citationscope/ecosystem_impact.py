@@ -1,6 +1,7 @@
 """Collect public ecosystem evidence for an existing representative-work portfolio."""
 from collections import Counter
 import json
+import os
 from pathlib import Path
 import re
 import ssl
@@ -60,7 +61,9 @@ def write(path, value):
     try:
         with NamedTemporaryFile(dir=path.parent, encoding="utf-8", mode="w", delete=False) as file:
             temp = Path(file.name)
-            json.dump(value, file, ensure_ascii=False, indent=2)
+            json.dump(value, file, ensure_ascii=False, indent=2, allow_nan=False)
+            file.flush()
+            os.fsync(file.fileno())
         temp.replace(path)
     finally:
         if temp:
@@ -70,7 +73,7 @@ def write(path, value):
 def collect(folder, ctx, works, *, only=None, discover_missing=True):
     active = SELECTIONS[only] if only else MODULES
     output = folder / "ecosystem_impact.json"
-    previous = load(output, {}) if only else {}
+    previous = load(output, {})
     active_papers = {paper.key for paper, _, _ in works}
     cases = [EcosystemImpactCase.model_validate(case) for case in previous.get("cases", [])
              if case["source_type"] not in active and case["target_work_id"] in active_papers]
@@ -154,6 +157,8 @@ def collect(folder, ctx, works, *, only=None, discover_missing=True):
              "representatives": len(works), "statistics": statistics, "resource_discovery_errors": lookup_errors,
              "model_available": ctx.settings.llm_enabled and bool(ctx.model.budget),
              "modules": modules, "cases": [case.model_dump(mode="json") for case in unique.values()]}
+    if "scholar_impact" in previous:
+        value["scholar_impact"] = previous["scholar_impact"]
     write(output, value)
     return value
 

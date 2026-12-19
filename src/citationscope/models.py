@@ -220,7 +220,7 @@ class Document(BaseModel):
 class Finding(BaseModel):
     label: Kind
     span_id: str
-    quote: str = Field(min_length=12, max_length=300)
+    quote: str = Field(min_length=12, max_length=950)
     reason: str = Field(min_length=1, max_length=500)
     confidence: float = Field(ge=0, le=1)
     source: str = ""

@@ -1,0 +1,90 @@
+[
+  {
+    "source": "https://ece.illinois.edu/news/54579",
+    "snapshot": "blobs/a3/a3c5145f86531a87f50ad815ecd9b1e0d8db7efdd34650a5b97ea365b3fd1590",
+    "retrieved_at": "2026-12-19T12:22:13+00:00",
+    "name": "Mark Hasegawa-Johnson",
+    "affiliation": "University of Illinois Urbana-Champaign",
+    "title": "ISCA Fellow",
+    "raw": "Mark Hasegawa-Johnson has been elected as a Fellow of the International Speech Communication Association (ISCA)",
+    "year": "2023",
+    "time_basis": "election year"
+  },
+  {
+    "source": "https://www.apsipa.org/asc_web/apsipa2022/index.html_10657.html",
+    "snapshot": "blobs/35/357516d77afe4c77a84022660a404eab5a9c442d736b9635c5bc99875d54169f",
+    "retrieved_at": "2026-12-19T12:22:13+00:00",
+    "name": "Dong Yu",
+    "affiliation": "Tencent AI Lab",
+    "title": "ISCA Fellow",
+    "raw": "Dong Yu is an IEEE Fellow, an ISCA Fellow",
+    "year": "2021",
+    "time_basis": "election year"
+  },
+  {
+    "source": "https://air.tsinghua.edu.cn/en/info/1044/1172.htm",
+    "snapshot": "blobs/5a/5abe8089ca3a4c403f7115b1cd49418e899b3cebcc6f7a4405185261363036c4",
+    "retrieved_at": "2026-12-19T12:22:15+00:00",
+    "name": "Ya-Qin Zhang",
+    "affiliation": "Tsinghua University",
+    "title": "IEEE Fellow",
+    "raw": "He is a Fellow of IEEE and CAAI.",
+    "year": "",
+    "time_basis": "profile only"
+  },
+  {
+    "source": "https://air.tsinghua.edu.cn/en/info/1046/1193.htm",
+    "snapshot": "blobs/68/68903730c4a17ddb083dcf0e7b00dcc2e340eb0d6605f170da9c66ac650b1e6f",
+    "retrieved_at": "2026-12-19T12:22:15+00:00",
+    "name": "Yunxin Liu",
+    "affiliation": "Tsinghua University",
+    "title": "IEEE Fellow",
+    "raw": "Tsinghua University, IEEE Fellow",
+    "year": "",
+    "time_basis": "profile only"
+  },
+  {
+    "source": "https://people.gix.tsinghua.edu.cn/yunhao/en.html",
+    "snapshot": "blobs/c8/c869311e93fedeca1ead2efdabc24fb7c9e3de8c99d8cd4dcfb0dd025249b153",
+    "retrieved_at": "2026-12-19T12:22:15+00:00",
+    "name": "Yunhao Liu",
+    "affiliation": "Tsinghua University",
+    "title": "ACM Fellow",
+    "raw": "ACM Fellow, IEEE Fellow",
+    "year": "",
+    "time_basis": "profile only"
+  },
+  {
+    "source": "https://people.gix.tsinghua.edu.cn/yunhao/en.html",
+    "snapshot": "blobs/c8/c869311e93fedeca1ead2efdabc24fb7c9e3de8c99d8cd4dcfb0dd025249b153",
+    "retrieved_at": "2026-12-19T12:22:15+00:00",
+    "name": "Yunhao Liu",
+    "affiliation": "Tsinghua University",
+    "title": "IEEE Fellow",
+    "raw": "ACM Fellow, IEEE Fellow",
+    "year": "",
+    "time_basis": "profile only"
+  },
+  {
+    "source": "https://personal.ntu.edu.sg/boan/index.html",
+    "snapshot": "blobs/ee/eec454ca205526c90097440de636f77b72de7072843b5961cda521d22bfa9f53",
+    "retrieved_at": "2026-12-19T12:22:17+00:00",
+    "name": "Bo An",
+    "affiliation": "Nanyang Technological University",
+    "title": "AAAI Fellow",
+    "raw": "He is a fellow of AAAI.",
+    "year": "",
+    "time_basis": "profile only"
+  },
+  {
+    "source": "https://www.aclweb.org/portal/node/4322",
+    "snapshot": "blobs/81/8161378c70fa89d01d5768838dd96dd1fdd7cdb3564469cff22f5bee78535987",
+    "retrieved_at": "2026-12-19T12:22:19+00:00",
+    "name": "Hang Li",
+    "affiliation": "Bytedance",
+    "title": "ACL Fellow",
+    "raw": "Hang Li Bytedance",
+    "year": "2019",
+    "time_basis": "election year"
+  }
+]

@@ -1,0 +1,853 @@
+{
+  "key": "META-GUI",
+  "id": "C75",
+  "fp": "d1e917ff4992564a9810a97e24a9c1ccd309e3566550ae07d977bb9f11d7bcbd",
+  "title": "MobiBench: Multi-Branch, Modular Benchmark for Mobile GUI Agents",
+  "eid": "E-88f509e7cded",
+  "origin": "external",
+  "stage": "classified",
+  "stop": "FINISHED",
+  "claims": [
+    {
+      "kind": "BACKGROUND_MENTION",
+      "evidence": [
+        "S1"
+      ],
+      "statement": "The MobiBench authors group META-GUI [33] with other offline benchmarks ([3, 4, 18, 29, 33, 46, 54]) that they characterize as relying on static datasets where each step is paired with a single \"correct\" action and any deviation from the prerecorded \"golden path\" is treated as failure.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": true,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-efe9b8a4b15f3f1053bf",
+      "anchor_id": "S-fcbd3df8acb9",
+      "proof": "Offline benchmarks [3, 4, 18, 29, 33, 46, 54] rely on static datasets where each step is paired with a single \"correct\" action, treating any deviation from this prerecorded \"golden path\" as failure.",
+      "page": 1,
+      "supporting_evidence_ids": [
+        "S-fcbd3df8acb9"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-fcbd3df8acb9",
+          "document_id": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01",
+          "page": 1,
+          "section": "1 Introduction",
+          "text": "Offline benchmarks [3, 4, 18, 29, 33, 46, 54] rely on static datasets where each step is paired with a single \"correct\" action, treating any deviation from this prerecorded \"golden path\" as failure.",
+          "anchor": "[3, 4, 18, 29, 33, 46, 54]",
+          "paragraph_id": 10,
+          "source_hash": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01",
+          "grouped": true,
+          "location": "body",
+          "end_page": 1
+        }
+      ],
+      "attribution_scope": "joint",
+      "reason": "The MobiBench authors group META-GUI [33] with other offline benchmarks ([3, 4, 18, 29, 33, 46, 54]) that they characterize as relying on static datasets where each step is paired with a single \"correct\" action and any deviation from the prerecorded \"golden path\" is treated as failure.",
+      "action": "The MobiBench authors group META-GUI [33] with other offline benchmarks ([3, 4, 18, 29, 33, 46, 54]) that they characterize as relying on static datasets where each step is paired with a single \"correct\" action and any deviation from the prerecorded \"golden path\" is treated as failure.",
+      "contribution": "The MobiBench authors group META-GUI [33] with other offline benchmarks ([3, 4, 18, 29, 33, 46, 54]) that they characterize as relying on static datasets where each step is paired with a single \"correct\" action and any deviation from the prerecorded \"golden path\" is treated as failure.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2022.emnlp-main.449",
+      "citing_work_id": "10.48550/arxiv.2512.12634",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S1",
+            "id": "S1",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S1",
+        "behavior": "S1",
+        "qualifier": null,
+        "original_grouped": true,
+        "text": "Offline benchmarks [3, 4, 18, 29, 33, 46, 54] rely on static datasets where each step is paired with a single \"correct\" action, treating any deviation from this prerecorded \"golden path\" as failure.",
+        "page": 1,
+        "normalizations": [],
+        "per_anchor": {
+          "S1": {
+            "page": 1,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "source": "S1"
+      },
+      "finding_id": "F-e4a5a01cece5"
+    }
+  ],
+  "shown": [
+    "S-fcbd3df8acb9",
+    "S-8361b3d1536b",
+    "S-82de2766d828"
+  ],
+  "B": false,
+  "A": false,
+  "independent": false,
+  "snippets": [
+    {
+      "span_id": "S-fcbd3df8acb9",
+      "text": "Offline benchmarks [3, 4, 18, 29, 33, 46, 54] rely on static datasets where each step is paired with a single \"correct\" action, treating any deviation from this prerecorded \"golden path\" as failure.",
+      "page": 1,
+      "section": "1 Introduction",
+      "marker": "[3, 4, 18, 29, 33, 46, 54]",
+      "grouped": true,
+      "version": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01",
+      "location": "body",
+      "next_sentence": "However, mobile interfaces rarely offer only one valid way to accomplish a task.",
+      "other_anchors": 2
+    },
+    {
+      "span_id": "S-8361b3d1536b",
+      "text": "Apps Offline Benchmarks AITW [29] ✗ ✗ ✓ ✓ ✓ MoTiF [3] ✗ ✗ ✓ ✓ ✓ Meta-Gui [33] ✗ ✗ ✗ ✓ ✓ Mobile-Bench-v2 [46] ✗ ✓ ✗ ✓ ✓ MobileGPT [18] ✗ ✗ ✓ ✓ ✓ DroidTask [40] ✗ ✗ ✓ ✓ ✓ Online Benchmarks AndroidArena [45] ✗ ✓ ✓ ✗ ✓ LlamaTouch [56] ✗ ✓ ✗ ✗ ✓ Mobile-Bench [9] ✗ ✓ ✗ ✗ ✓ MobileAgentBench [37] ✗ ✓ ✗ ✗ ✗ Android Lab [47] ✗ ✓ ✗ ✓ ✓ AndroidWorld [28] ✗ ✓ ✗ ✓ ✗ MobiBench (ours) ✓ ✓ ✓ ✓ ✓",
+      "page": 2,
+      "section": "1 Introduction",
+      "marker": "[33]",
+      "grouped": true,
+      "version": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01",
+      "location": "body",
+      "next_sentence": "",
+      "other_anchors": 2
+    },
+    {
+      "span_id": "S-82de2766d828",
+      "text": "Offline benchmarks [3, 8, 29, 33, 36] use static datasets of prerecorded screenshot sequences, each paired with a single groundtruth action.",
+      "page": 3,
+      "section": "2.2 Benchmarking Mobile GUI Agent",
+      "marker": "[3, 8, 29, 33, 36]",
+      "grouped": true,
+      "version": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01",
+      "location": "body",
+      "next_sentence": "",
+      "other_anchors": 2
+    }
+  ],
+  "cases": [],
+  "status": "UNKNOWN",
+  "issues": [
+    "Table 1 row for Meta-Gui is a table alone (insufficient); need explicit surrounding text stating what META-GUI lacks (apps, multi-path, etc.) to support a benchmark-comparison fact.",
+    "Only background evidence exists: META-GUI is grouped with offline benchmarks that rely on static prerecorded screenshot datasets with a single ground-truth action (S1, already saved; S3 is a near-duplicate characterization in Section 2.2), and its Table 1 row is a table alone and thus insufficient to support a comparison claim. No visible passage attributes any method inheritance, dataset/model reuse, evaluation result, or target-specific assessment to META-GUI, and the Related Works and page-2 reads produced no further META-GUI-specific anchors. Further browsing would be absence-proving rather than resolving a concrete missing fact, so I stop; the remaining gap is a citing-paper statement explicitly describing what META-GUI lacks or how it was used."
+  ],
+  "steps": [
+    {
+      "visible": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "before": [],
+      "errors": [],
+      "added": [
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+      ],
+      "reviews": [
+        []
+      ],
+      "proposals": [
+        {
+          "kind": "BACKGROUND_MENTION",
+          "joint": true,
+          "source": {
+            "id": "S1"
+          },
+          "statement": "The MobiBench authors group META-GUI [33] with other offline benchmarks ([3, 4, 18, 29, 33, 46, 54]) that they characterize as relying on static datasets where each step is paired with a single \"correct\" action and any deviation from the prerecorded \"golden path\" is treated as failure."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S1",
+              "id": "S1",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S1",
+          "behavior": "S1",
+          "qualifier": null,
+          "original_grouped": true,
+          "text": "Offline benchmarks [3, 4, 18, 29, 33, 46, 54] rely on static datasets where each step is paired with a single \"correct\" action, treating any deviation from this prerecorded \"golden path\" as failure.",
+          "page": 1,
+          "normalizations": [],
+          "per_anchor": {
+            "S1": {
+              "page": 1,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "source": "S1",
+          "accepted_id": "C-efe9b8a4b15f3f1053bf"
+        }
+      ],
+      "seen_saved": 0,
+      "menu_key": "read_section:5 Related Works",
+      "question": "Need a source that discusses META-GUI specifically (dataset/model/method contributions, any explicit comparison or limitation), since the current anchors only place it in a grouped offline-benchmark list and a table row.",
+      "where": "read_section:5 Related Works",
+      "actual": [
+        "read_section",
+        "5 Related Works"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "BACKGROUND_MENTION",
+          "source": "S1",
+          "status": "saved",
+          "id": "C-efe9b8a4b15f3f1053bf",
+          "issues": []
+        }
+      ],
+      "saved_after": [
+        "C-efe9b8a4b15f3f1053bf"
+      ],
+      "after": [
+        "C-efe9b8a4b15f3f1053bf"
+      ],
+      "new": [
+        "C-efe9b8a4b15f3f1053bf"
+      ],
+      "revised": [],
+      "related": [],
+      "progress": "FACT",
+      "unresolved": []
+    },
+    {
+      "visible": [
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "before": [
+        "C-efe9b8a4b15f3f1053bf"
+      ],
+      "errors": [],
+      "added": [
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "details": [],
+      "seen_saved": 1,
+      "menu_key": "read_page:2",
+      "question": "Table 1 row for Meta-Gui is a table alone (insufficient); need explicit surrounding text stating what META-GUI lacks (apps, multi-path, etc.) to support a benchmark-comparison fact.",
+      "where": "read_page:2",
+      "actual": [
+        "read_page",
+        "2"
+      ],
+      "receipt": [],
+      "saved_after": [
+        "C-efe9b8a4b15f3f1053bf"
+      ],
+      "after": [
+        "C-efe9b8a4b15f3f1053bf"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "Table 1 row for Meta-Gui is a table alone (insufficient); need explicit surrounding text stating what META-GUI lacks (apps, multi-path, etc.) to support a benchmark-comparison fact."
+      ]
+    },
+    {
+      "visible": [
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "before": [
+        "C-efe9b8a4b15f3f1053bf"
+      ],
+      "errors": [],
+      "added": [],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "finish",
+      "details": [],
+      "seen_saved": 1,
+      "question": "Only background evidence exists: META-GUI is grouped with offline benchmarks that rely on static prerecorded screenshot datasets with a single ground-truth action (S1, already saved; S3 is a near-duplicate characterization in Section 2.2), and its Table 1 row is a table alone and thus insufficient to support a comparison claim. No visible passage attributes any method inheritance, dataset/model reuse, evaluation result, or target-specific assessment to META-GUI, and the Related Works and page-2 reads produced no further META-GUI-specific anchors. Further browsing would be absence-proving rather than resolving a concrete missing fact, so I stop; the remaining gap is a citing-paper statement explicitly describing what META-GUI lacks or how it was used.",
+      "where": "",
+      "receipt": [],
+      "saved_after": [
+        "C-efe9b8a4b15f3f1053bf"
+      ],
+      "after": [
+        "C-efe9b8a4b15f3f1053bf"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "NONE",
+      "unresolved": [
+        "Table 1 row for Meta-Gui is a table alone (insufficient); need explicit surrounding text stating what META-GUI lacks (apps, multi-path, etc.) to support a benchmark-comparison fact.",
+        "Only background evidence exists: META-GUI is grouped with offline benchmarks that rely on static prerecorded screenshot datasets with a single ground-truth action (S1, already saved; S3 is a near-duplicate characterization in Section 2.2), and its Table 1 row is a table alone and thus insufficient to support a comparison claim. No visible passage attributes any method inheritance, dataset/model reuse, evaluation result, or target-specific assessment to META-GUI, and the Related Works and page-2 reads produced no further META-GUI-specific anchors. Further browsing would be absence-proving rather than resolving a concrete missing fact, so I stop; the remaining gap is a citing-paper statement explicitly describing what META-GUI lacks or how it was used."
+      ]
+    }
+  ],
+  "visible": true,
+  "profiles": [],
+  "basis": {
+    "status": "UNKNOWN",
+    "limitation": "Incomplete author identifiers or affiliations"
+  },
+  "evidence": {
+    "evidence_id": "E-88f509e7cded",
+    "target": {
+      "title": "META-GUI: Towards Multi-modal Conversational Agents on Mobile GUI",
+      "year": 2022,
+      "published": "2022-01-01",
+      "doi": "10.18653/v1/2022.emnlp-main.449",
+      "openalex_id": "https://openalex.org/W4385574370",
+      "semantic_id": "",
+      "arxiv_id": "2205.11029",
+      "authors": [
+        {
+          "name": "Liangtai Sun",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5111220718",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xingyu Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-6729-2277",
+          "openalex_id": "https://openalex.org/A5100387346",
+          "semantic_id": ""
+        },
+        {
+          "name": "Lu Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-5685-7017",
+          "openalex_id": "https://openalex.org/A5100432093",
+          "semantic_id": ""
+        },
+        {
+          "name": "Tianle Dai",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zichen Zhu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-9321-5662",
+          "openalex_id": "https://openalex.org/A5067207088",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "openalex_id": "https://openalex.org/A5043098653",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 130,
+      "count_source": "OpenAlex",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "landing": [
+        "https://doi.org/10.18653/v1/2022.emnlp-main.449",
+        "http://arxiv.org/abs/2205.11029"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://aclanthology.org/2022.emnlp-main.449.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2205.11029",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4385574370"
+      ],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2026": 40,
+        "2025": 56,
+        "2024": 30,
+        "2023": 3,
+        "2022": 1
+      },
+      "citation_percentile": 0.96998877,
+      "fwci": 5.1337,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "Task-oriented dialogue (TOD) systems have been widely used by mobile phone intelligent assistants to accomplish tasks such as calendar scheduling or hotel reservation. Current TOD systems usually focus on multi-turn text/speech interaction, then they would call back-end APIs designed for TODs to perform the task. However, this API-based architecture greatly limits the information-searching capability of intelligent assistants and may even lead to task failure if TOD-specific APIs are not available or the task is too complicated to be executed by the provided APIs. In this paper, we propose a new TOD architecture: GUI-based task-oriented dialogue system (GUI-TOD). A GUI-TOD system can directly perform GUI operations on real APPs and execute tasks without invoking TOD-specific backend APIs. Furthermore, we release META-GUI, a dataset for training a Multi-modal convErsaTional Agent on mobile GUI. We also propose a multi-model action prediction and response model, which show promising results on META-GUI. The dataset, codes and leaderboard are publicly available."
+    },
+    "citing": {
+      "title": "MobiBench: Multi-Branch, Modular Benchmark for Mobile GUI Agents",
+      "year": 2025,
+      "published": "2025-12-14",
+      "doi": "10.48550/arxiv.2512.12634",
+      "openalex_id": "https://openalex.org/W4417449770",
+      "semantic_id": "",
+      "arxiv_id": "2512.12634",
+      "authors": [
+        {
+          "name": "Youngmin Im",
+          "affiliations": [
+            "Korea Advanced Institute of Science and Technology"
+          ],
+          "orcid": "https://orcid.org/0009-0005-8652-0529",
+          "openalex_id": "https://openalex.org/A5120840688",
+          "semantic_id": ""
+        },
+        {
+          "name": "Byeongung Jo",
+          "affiliations": [
+            "Sungkyunkwan University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5120840689",
+          "semantic_id": ""
+        },
+        {
+          "name": "Jaeyoung Wi",
+          "affiliations": [
+            "Korea Advanced Institute of Science and Technology"
+          ],
+          "orcid": "https://orcid.org/0009-0005-7382-9041",
+          "openalex_id": "https://openalex.org/A5120464498",
+          "semantic_id": ""
+        },
+        {
+          "name": "S.G. Baek",
+          "affiliations": [
+            "Sungkyunkwan University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5103748205",
+          "semantic_id": ""
+        },
+        {
+          "name": "Tae Hoon Min",
+          "affiliations": [
+            "Sungkyunkwan University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5120840691",
+          "semantic_id": ""
+        },
+        {
+          "name": "Joo Hyung Lee",
+          "affiliations": [
+            "Sungkyunkwan University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5166040987",
+          "semantic_id": ""
+        },
+        {
+          "name": "Sangeun Oh",
+          "affiliations": [
+            "Korea University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-2294-6572",
+          "openalex_id": "https://openalex.org/A5038510569",
+          "semantic_id": ""
+        },
+        {
+          "name": "Insik Shin",
+          "affiliations": [
+            "Korea Advanced Institute of Science and Technology"
+          ],
+          "orcid": "https://orcid.org/0000-0002-9128-2415",
+          "openalex_id": "https://openalex.org/A5077052539",
+          "semantic_id": ""
+        },
+        {
+          "name": "Sunjae Lee",
+          "affiliations": [
+            "Sungkyunkwan University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-2755-5511",
+          "openalex_id": "https://openalex.org/A5101954729",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 11,
+      "count_source": "OpenAlex",
+      "venue": "arXiv",
+      "landing": [
+        "https://arxiv.org/abs/2512.12634"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://arxiv.org/pdf/2512.12634",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4417449770"
+      ],
+      "topic": "Usability and User Interface Design",
+      "citation_history": {
+        "2026": 11
+      },
+      "citation_percentile": null,
+      "fwci": null,
+      "work_type": "preprint",
+      "metrics_retrieved_at": "2026-12-15T14:54:38+00:00",
+      "abstract": "Mobile GUI Agents, AI agents capable of interacting with mobile applications on behalf of users, have the potential to transform human computer interaction. However, current evaluation practices for GUI agents face two fundamental limitations. First, they either rely on single path offline benchmarks or online live benchmarks. Offline benchmarks using static, single path annotated datasets unfairly penalize valid alternative actions, while online benchmarks suffer from poor scalability and reproducibility due to the dynamic and unpredictable nature of live evaluation. Second, existing benchmarks treat agents as monolithic black boxes, overlooking the contributions of individual components, which often leads to unfair comparisons or obscures key performance bottlenecks. To address these limitations, we present MobiBench, the first modular and multi path aware offline benchmarking framework for mobile GUI agents that enables high fidelity, scalable, and reproducible evaluation entirely in offline settings. Our experiments demonstrate that MobiBench achieves 94.72 percent agreement with human evaluators, on par with carefully engineered online benchmarks, while preserving the scalability and reproducibility of static offline benchmarks. Furthermore, our comprehensive module level analysis uncovers several key insights, including a systematic evaluation of diverse techniques used in mobile GUI agents, optimal module configurations across model scales, the inherent limitations of current LFMs, and actionable guidelines for designing more capable and cost efficient mobile agents."
+    },
+    "relations": [
+      "cached graph W4385574370"
+    ],
+    "document": {
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/2512.12634",
+      "sha256": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01",
+      "file": "blobs/be/be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01"
+    },
+    "excerpts": [
+      {
+        "quote": "Offline benchmarks [3, 4, 18, 29, 33, 46, 54] rely on static datasets where each step is paired with a single \"correct\" action, treating any deviation from this prerecorded \"golden path\" as failure.",
+        "context": "Existing benchmarks fall into two categories: offline or online evaluation, each with its own limitations. Offline benchmarks [3, 4, 18, 29, 33, 46, 54] rely on static datasets where each step is paired with a single \"correct\" action, treating any deviation from this prerecorded \"golden path\" as failure. However, mobile interfaces rarely offer only one valid way to accomplish a task. For instance, when booking a flight, one could tap the ‘Search Flights’ button, type a destination directly into the search bar, or select an ‘Explore Trips’ shortcut. Although all options are perfectly valid, singlepath datasets would unfairly penalize any decision that does not follow the \"golden\" path. While static datasets are easy to scale and provide a reproducible evaluation environment, their rigidity fails to capture the path-diversity in mobile tasks, leading to systematic underestimation of agent capabilities and unreliable evaluation results.",
+        "page": 1,
+        "section": "1 Introduction",
+        "anchor": "[3, 4, 18, 29, 33, 46, 54]",
+        "span_id": "S-fcbd3df8acb9",
+        "block": 10,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          10
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-23f01520b447",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "Apps Offline Benchmarks AITW [29] ✗ ✗ ✓ ✓ ✓ MoTiF [3] ✗ ✗ ✓ ✓ ✓ Meta-Gui [33] ✗ ✗ ✗ ✓ ✓ Mobile-Bench-v2 [46] ✗ ✓ ✗ ✓ ✓ MobileGPT [18] ✗ ✗ ✓ ✓ ✓ DroidTask [40] ✗ ✗ ✓ ✓ ✓ Online Benchmarks AndroidArena [45] ✗ ✓ ✓ ✗ ✓ LlamaTouch [56] ✗ ✓ ✗ ✗ ✓ Mobile-Bench [9] ✗ ✓ ✗ ✗ ✓ MobileAgentBench [37] ✗ ✓ ✗ ✗ ✗ Android Lab [47] ✗ ✓ ✗ ✓ ✓ AndroidWorld [28] ✗ ✓ ✗ ✓ ✗ MobiBench (ours) ✓ ✓ ✓ ✓ ✓",
+        "context": "Apps Offline Benchmarks AITW [29] ✗ ✗ ✓ ✓ ✓ MoTiF [3] ✗ ✗ ✓ ✓ ✓ Meta-Gui [33] ✗ ✗ ✗ ✓ ✓ Mobile-Bench-v2 [46] ✗ ✓ ✗ ✓ ✓ MobileGPT [18] ✗ ✗ ✓ ✓ ✓ DroidTask [40] ✗ ✗ ✓ ✓ ✓ Online Benchmarks AndroidArena [45] ✗ ✓ ✓ ✗ ✓ LlamaTouch [56] ✗ ✓ ✗ ✗ ✓ Mobile-Bench [9] ✗ ✓ ✗ ✗ ✓ MobileAgentBench [37] ✗ ✓ ✗ ✗ ✗ Android Lab [47] ✗ ✓ ✗ ✓ ✓ AndroidWorld [28] ✗ ✓ ✗ ✓ ✗ MobiBench (ours) ✓ ✓ ✓ ✓ ✓",
+        "page": 2,
+        "section": "1 Introduction",
+        "anchor": "[33]",
+        "span_id": "S-8361b3d1536b",
+        "block": 18,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          18
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-23f01520b447",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "Offline benchmarks [3, 8, 29, 33, 36] use static datasets of prerecorded screenshot sequences, each paired with a single groundtruth action.",
+        "context": "Offline benchmarks [3, 8, 29, 33, 36] use static datasets of prerecorded screenshot sequences, each paired with a single groundtruth action. These actions collectively form a \"golden path\" for a given task. Such datasets are easy to use and reproduce: the evaluator presents each screenshot to the agent and checks whether the predicted action matches the ground-truth, marking any deviation as failure. This simplicity also makes static datasets easy to scale, as non-expert annotators can readily create new task entries through simple demonstration. However, mobile tasks inherently support multiple valid paths. By annotating only one, static datasets penalize agents that pursue equally valid alternatives. Our analysis shows that mobile tasks have on average 2.95 valid actions at each step, suggesting that current static benchmarks systematically underestimate agent capabilities (§ 4.1).",
+        "page": 3,
+        "section": "2.2 Benchmarking Mobile GUI Agent",
+        "anchor": "[3, 8, 29, 33, 36]",
+        "span_id": "S-82de2766d828",
+        "block": 39,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          39
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-23f01520b447",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      }
+    ],
+    "kind": "背景引用",
+    "status": "VERIFIED",
+    "reason": "The MobiBench authors group META-GUI [33] with other offline benchmarks ([3, 4, 18, 29, 33, 46, 54]) that they characterize as relying on static datasets where each step is paired with a single \"correct\" action and any deviation from the prerecorded \"golden path\" is treated as failure.",
+    "confidence": 0.9,
+    "classifier": "llm",
+    "labels": [
+      "背景引用"
+    ],
+    "support": {
+      "背景引用": [
+        "S-fcbd3df8acb9"
+      ]
+    },
+    "findings": [
+      {
+        "label": "背景引用",
+        "span_id": "S-fcbd3df8acb9",
+        "quote": "Offline benchmarks [3, 4, 18, 29, 33, 46, 54] rely on static datasets where each step is paired with a single \"correct\" action, treating any deviation from this prerecorded \"golden path\" as failure.",
+        "reason": "The MobiBench authors group META-GUI [33] with other offline benchmarks ([3, 4, 18, 29, 33, 46, 54]) that they characterize as relying on static datasets where each step is paired with a single \"correct\" action and any deviation from the prerecorded \"golden path\" is treated as failure.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "The MobiBench authors group META-GUI [33] with other offline benchmarks ([3, 4, 18, 29, 33, 46, 54]) that they characterize as relying on static datasets where each step is paired with a single \"correct\" action and any deviation from the prerecorded \"golden path\" is treated as failure.",
+        "citing_action": "The MobiBench authors group META-GUI [33] with other offline benchmarks ([3, 4, 18, 29, 33, 46, 54]) that they characterize as relying on static datasets where each step is paired with a single \"correct\" action and any deviation from the prerecorded \"golden path\" is treated as failure.",
+        "limitations": ""
+      }
+    ],
+    "reference": {
+      "reference_id": "R-23f01520b447",
+      "method": "arxiv_id",
+      "text": "Liangtai Sun, Xingyu Chen, Lu Chen, Tianle Dai, Zichen Zhu, and Kai Yu. 2022. META-GUI: Towards Multi-modal Conversational Agents on Mobile GUI. arXiv preprint arXiv:2205.11029 (2022).",
+      "page": 11,
+      "number": 33,
+      "author_key": "sun",
+      "year_key": "2022"
+    },
+    "stage": "classified",
+    "author_overlap": "未发现作者重合线索"
+  },
+  "map": {
+    "S1": {
+      "evidence_id": "S-fcbd3df8acb9",
+      "document_id": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01",
+      "page": 1,
+      "section": "1 Introduction",
+      "text": "Offline benchmarks [3, 4, 18, 29, 33, 46, 54] rely on static datasets where each step is paired with a single \"correct\" action, treating any deviation from this prerecorded \"golden path\" as failure.",
+      "anchor": "[3, 4, 18, 29, 33, 46, 54]",
+      "paragraph_id": 10,
+      "source_hash": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01",
+      "grouped": true,
+      "location": "body",
+      "end_page": 1
+    },
+    "S2": {
+      "evidence_id": "S-8361b3d1536b",
+      "document_id": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01",
+      "page": 2,
+      "section": "1 Introduction",
+      "text": "Apps Offline Benchmarks AITW [29] ✗ ✗ ✓ ✓ ✓ MoTiF [3] ✗ ✗ ✓ ✓ ✓ Meta-Gui [33] ✗ ✗ ✗ ✓ ✓ Mobile-Bench-v2 [46] ✗ ✓ ✗ ✓ ✓ MobileGPT [18] ✗ ✗ ✓ ✓ ✓ DroidTask [40] ✗ ✗ ✓ ✓ ✓ Online Benchmarks AndroidArena [45] ✗ ✓ ✓ ✗ ✓ LlamaTouch [56] ✗ ✓ ✗ ✗ ✓ Mobile-Bench [9] ✗ ✓ ✗ ✗ ✓ MobileAgentBench [37] ✗ ✓ ✗ ✗ ✗ Android Lab [47] ✗ ✓ ✗ ✓ ✓ AndroidWorld [28] ✗ ✓ ✗ ✓ ✗ MobiBench (ours) ✓ ✓ ✓ ✓ ✓",
+      "anchor": "[33]",
+      "paragraph_id": 18,
+      "source_hash": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01",
+      "grouped": true,
+      "location": "body",
+      "end_page": 2
+    },
+    "S3": {
+      "evidence_id": "S-82de2766d828",
+      "document_id": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01",
+      "page": 3,
+      "section": "2.2 Benchmarking Mobile GUI Agent",
+      "text": "Offline benchmarks [3, 8, 29, 33, 36] use static datasets of prerecorded screenshot sequences, each paired with a single groundtruth action.",
+      "anchor": "[3, 8, 29, 33, 36]",
+      "paragraph_id": 39,
+      "source_hash": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01",
+      "grouped": true,
+      "location": "body",
+      "end_page": 3
+    },
+    "S4": {
+      "evidence_id": "S-6bd2b715273d7ac36bb3",
+      "document_id": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01",
+      "page": 10,
+      "section": "5 Related Works",
+      "paragraph_id": 213,
+      "offset": 0,
+      "text": "Multi-path Offline Benchmarks.",
+      "anchor": "",
+      "source_hash": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01"
+    },
+    "S5": {
+      "evidence_id": "S-57ad18614eee06629d65",
+      "document_id": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01",
+      "page": 10,
+      "section": "5 Related Works",
+      "paragraph_id": 213,
+      "offset": 31,
+      "text": "Evaluating long-horizon tasks with multi-path diversity remains a long-standing challenge in offline benchmarking.",
+      "anchor": "",
+      "source_hash": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01"
+    },
+    "S6": {
+      "evidence_id": "S-33f11fc500e07f9f1f64",
+      "document_id": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01",
+      "page": 10,
+      "section": "5 Related Works",
+      "paragraph_id": 213,
+      "offset": 146,
+      "text": "While various approaches have been explored to address this, scalable solutions remain elusive.",
+      "anchor": "",
+      "source_hash": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01"
+    },
+    "S7": {
+      "evidence_id": "S-bb1dc4f3ee9ce8514492",
+      "document_id": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01",
+      "page": 10,
+      "section": "5 Related Works",
+      "paragraph_id": 213,
+      "offset": 242,
+      "text": "Notably, Mobile-Bench-v2 [46] leverages a state–action transition graph [43] to support multi-path evaluation.",
+      "anchor": "",
+      "source_hash": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01"
+    },
+    "S8": {
+      "evidence_id": "S-fd6f03ce5483d36c34cf",
+      "document_id": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01",
+      "page": 10,
+      "section": "5 Related Works",
+      "paragraph_id": 213,
+      "offset": 353,
+      "text": "However, constructing such graphs requires exhaustive annotation and incurs substantial overhead and cost, limiting practical scalability.",
+      "anchor": "",
+      "source_hash": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01"
+    },
+    "S9": {
+      "evidence_id": "S-fdbe1d6de6b4e442ff63",
+      "document_id": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01",
+      "page": 10,
+      "section": "5 Related Works",
+      "paragraph_id": 213,
+      "offset": 492,
+      "text": "Another line of work employs simulated environments that replicate the front-end behavior of real web pages [12].",
+      "anchor": "",
+      "source_hash": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01"
+    },
+    "S10": {
+      "evidence_id": "S-ac1550c8921d85257a4c",
+      "document_id": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01",
+      "page": 10,
+      "section": "5 Related Works",
+      "paragraph_id": 213,
+      "offset": 606,
+      "text": "Yet, accurately replicating the complex logic of real-world applications demands significant engineering effort, making this approach difficult to scale across diverse domains.",
+      "anchor": "",
+      "source_hash": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01"
+    },
+    "S11": {
+      "evidence_id": "S-653dfdc2f1980cdac517",
+      "document_id": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01",
+      "page": 2,
+      "section": "1 Introduction",
+      "paragraph_id": 14,
+      "offset": 0,
+      "text": "Conference’17, July 2017, Washington, DC, USA Y.",
+      "anchor": "",
+      "source_hash": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01"
+    },
+    "S12": {
+      "evidence_id": "S-fe2edbfa56023471717e",
+      "document_id": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01",
+      "page": 2,
+      "section": "1 Introduction",
+      "paragraph_id": 14,
+      "offset": 49,
+      "text": "Im, B.",
+      "anchor": "",
+      "source_hash": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01"
+    },
+    "S13": {
+      "evidence_id": "S-6b5339972a2820f523b2",
+      "document_id": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01",
+      "page": 2,
+      "section": "1 Introduction",
+      "paragraph_id": 14,
+      "offset": 56,
+      "text": "Jo, et al.",
+      "anchor": "",
+      "source_hash": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01"
+    },
+    "S14": {
+      "evidence_id": "S-b1b57c3cf95860cfe567",
+      "document_id": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01",
+      "page": 2,
+      "section": "1 Introduction",
+      "paragraph_id": 15,
+      "offset": 0,
+      "text": "Table 1: Comparison of MobiBench to other benchmarks.",
+      "anchor": "",
+      "source_hash": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01"
+    },
+    "S15": {
+      "evidence_id": "S-c1a658e88b9d534ca26e",
+      "document_id": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01",
+      "page": 2,
+      "section": "1 Introduction",
+      "paragraph_id": 15,
+      "offset": 54,
+      "text": "MobiBench is the first offline benchmarking framework to support multi-path evaluation of mobile GUI agents while preserving the scalability and reproducibility of offline evaluation.",
+      "anchor": "",
+      "source_hash": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01"
+    },
+    "S16": {
+      "evidence_id": "S-7ba1e17746827c812a49",
+      "document_id": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01",
+      "page": 2,
+      "section": "1 Introduction",
+      "paragraph_id": 15,
+      "offset": 238,
+      "text": "In addition, it enables modular assessment of mobile GUI agents, facilitating deeper insight into their true performance.",
+      "anchor": "",
+      "source_hash": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01"
+    },
+    "S17": {
+      "evidence_id": "S-d449e74bcab82c6c1ea9",
+      "document_id": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01",
+      "page": 2,
+      "section": "1 Introduction",
+      "paragraph_id": 16,
+      "offset": 0,
+      "text": "Benchmark Modular Assessment",
+      "anchor": "",
+      "source_hash": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01"
+    }
+  },
+  "seconds": 67.17,
+  "cost": {
+    "model": 3
+  }
+}

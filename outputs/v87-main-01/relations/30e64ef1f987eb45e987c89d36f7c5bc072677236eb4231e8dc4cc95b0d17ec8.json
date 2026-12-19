@@ -1,0 +1,1677 @@
+{
+  "key": "META-GUI",
+  "id": "C04",
+  "fp": "30e64ef1f987eb45e987c89d36f7c5bc072677236eb4231e8dc4cc95b0d17ec8",
+  "title": "AutoDroid: LLM-powered Task Automation in Android",
+  "eid": "E-1f146a757a98",
+  "origin": "initial",
+  "stage": "classified",
+  "stop": "FINISHED",
+  "claims": [
+    {
+      "kind": "BASELINE_RETRAINING",
+      "evidence": [
+        "S2",
+        "S7"
+      ],
+      "statement": "The authors train META-GUI, a training-based conversational agent on mobile GUI, on the MoTiF dataset.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": false,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-f8d2421c8e65aae6efa9",
+      "anchor_id": "S-6d8b9b66d2f9",
+      "proof": "META-GUI [35] is a training-based conversational agent on mobile GUI that can accomplish various tasks.",
+      "page": 10,
+      "supporting_evidence_ids": [
+        "S-6d8b9b66d2f9",
+        "S-8000f4d734166e445fef"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-6d8b9b66d2f9",
+          "document_id": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+          "page": 10,
+          "section": "6.1 Experimental Setup",
+          "text": "META-GUI [35] is a training-based conversational agent on mobile GUI that can accomplish various tasks.",
+          "anchor": "[35]",
+          "paragraph_id": 203,
+          "source_hash": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+          "grouped": false,
+          "location": "body",
+          "end_page": 10,
+          "following": "We train it on the MoTiF [3] dataset."
+        },
+        {
+          "evidence_id": "S-8000f4d734166e445fef",
+          "document_id": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+          "page": 10,
+          "section": "6.1 Experimental Setup",
+          "text": "META-GUI [35] is a training-based conversational agent on mobile GUI that can accomplish various tasks. We train it on the MoTiF [3] dataset.",
+          "anchor": "[35]",
+          "paragraph_id": 203,
+          "source_hash": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+          "grouped": false,
+          "location": "body",
+          "end_page": 10,
+          "context_of": "S-6d8b9b66d2f9",
+          "same_block": true
+        }
+      ],
+      "attribution_scope": "unique",
+      "reason": "The authors train META-GUI, a training-based conversational agent on mobile GUI, on the MoTiF dataset.",
+      "action": "The authors train META-GUI, a training-based conversational agent on mobile GUI, on the MoTiF dataset.",
+      "contribution": "The authors train META-GUI, a training-based conversational agent on mobile GUI, on the MoTiF dataset.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2022.emnlp-main.449",
+      "citing_work_id": "10.1145/3636534.3649379",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S2",
+            "id": "S2",
+            "offset": 0,
+            "method": "exact"
+          },
+          {
+            "raw": "S7",
+            "id": "S7",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S2",
+        "behavior": "S2",
+        "qualifier": null,
+        "original_grouped": false,
+        "text": "META-GUI [35] is a training-based conversational agent on mobile GUI that can accomplish various tasks.",
+        "page": 10,
+        "normalizations": [],
+        "per_anchor": {
+          "S2": {
+            "page": 10,
+            "issues": []
+          }
+        },
+        "fields": {
+          "action": {
+            "id": "S7",
+            "quote": "We train it on the MoTiF [3] dataset."
+          }
+        },
+        "attribution": "",
+        "source": "S2",
+        "outcome": {
+          "id": "S7",
+          "parent": "S2",
+          "page": 10,
+          "offset": 104,
+          "length": 37,
+          "quote": "We train it on the MoTiF [3] dataset.",
+          "evidence_id": "S-8000f4d734166e445fef"
+        }
+      },
+      "finding_id": "F-87cd20330ff0"
+    }
+  ],
+  "shown": [
+    "S-1ccb9f7e51bb",
+    "S-6d8b9b66d2f9",
+    "S-d9f2c08faa6d",
+    "S-20b1eef24924",
+    "S-720a2650b81f",
+    "S-6e7b7ddc9b5152a29718",
+    "S-8000f4d734166e445fef"
+  ],
+  "B": false,
+  "A": false,
+  "independent": false,
+  "snippets": [
+    {
+      "span_id": "S-1ccb9f7e51bb",
+      "text": "the LLM going larger, LLM-based methods outperform the model trained from scratch [35].",
+      "page": 10,
+      "section": "6.2 Action Accuracy",
+      "marker": "[35]",
+      "grouped": false,
+      "version": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "location": "body",
+      "next_sentence": "This is because the model has only been exposed to apps and tasks from specific datasets [3].",
+      "other_anchors": 8
+    },
+    {
+      "span_id": "S-6d8b9b66d2f9",
+      "text": "META-GUI [35] is a training-based conversational agent on mobile GUI that can accomplish various tasks.",
+      "page": 10,
+      "section": "6.1 Experimental Setup",
+      "marker": "[35]",
+      "grouped": false,
+      "version": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "location": "body",
+      "next_sentence": "We train it on the MoTiF [3] dataset.",
+      "other_anchors": 8
+    },
+    {
+      "span_id": "S-d9f2c08faa6d",
+      "text": "On the other hand, scrolling and inputting necessitate specifying the direction or value of the UI element, and determining completion entails considering all previous actions.It is also observed that with the LLM going larger, LLM-based methods outperform the model trained from scratch [35].",
+      "page": 10,
+      "section": "6.2 Action Accuracy",
+      "marker": "[35]",
+      "grouped": false,
+      "version": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "location": "body",
+      "next_sentence": "",
+      "other_anchors": 8
+    }
+  ],
+  "cases": [],
+  "status": "UNKNOWN",
+  "issues": [
+    "Need the exact marked sentence and attribution for the claim that prior benchmarks, including META-GUI, lack a reproducible environment; this is a distinct limitation/comparison not covered by the saved baseline-retraining fact.",
+    "current_actor_required",
+    "Need an independently marked sentence reporting the action-accuracy comparison between AutoDroid and META-GUI with a clear actor and outcome, because the S3 observation was declined for lacking a current actor.",
+    "facts:list_required",
+    "Need the exact marked sentence for anchor:2 to see whether META-GUI is described as a GUI-manipulating agent in a citation-anchored background statement that could support a joint BACKGROUND_MENTION.",
+    "No material gap remains: the only independently supported relation is that AutoDroid retrains META-GUI as a baseline on the MoTiF dataset (already saved), while the remaining anchors (S4 baseline selection, S3/S1 model-size observation without a current-study actor, and the collective passes S22/S5/S30) cannot support any separately attributable use, extension, or evaluation of META-GUI; further reading of pages 13 or the experiment sections is unlikely to change this conclusion."
+  ],
+  "steps": [
+    {
+      "visible": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ],
+      "before": [],
+      "errors": [
+        "need_independent_anchor_or_joint",
+        "current_actor_required"
+      ],
+      "added": [
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14"
+      ],
+      "reviews": [
+        [
+          "need_independent_anchor_or_joint"
+        ],
+        [],
+        [
+          "current_actor_required"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "BENCHMARK_COMPARISON",
+          "source": {
+            "id": "S4"
+          },
+          "statement": "The authors select META-GUI as one of their main baselines."
+        },
+        {
+          "kind": "BASELINE_RETRAINING",
+          "source": {
+            "id": "S2"
+          },
+          "outcome": {
+            "id": "S7",
+            "quote": "We train it on the MoTiF [3] dataset."
+          },
+          "statement": "The authors train META-GUI, a training-based conversational agent on mobile GUI, on the MoTiF dataset."
+        },
+        {
+          "kind": "BENCHMARK_COMPARISON",
+          "source": {
+            "id": "S3"
+          },
+          "statement": "The authors observe that with larger LLMs, LLM-based methods outperform the model trained from scratch [35]."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S4",
+              "id": "S4",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S4": {
+              "page": 10,
+              "issues": [
+                "need_independent_anchor_or_joint"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S4": 10
+          },
+          "source": "S4"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S2",
+              "id": "S2",
+              "offset": 0,
+              "method": "exact"
+            },
+            {
+              "raw": "S7",
+              "id": "S7",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S2",
+          "behavior": "S2",
+          "qualifier": null,
+          "original_grouped": false,
+          "text": "META-GUI [35] is a training-based conversational agent on mobile GUI that can accomplish various tasks.",
+          "page": 10,
+          "normalizations": [],
+          "per_anchor": {
+            "S2": {
+              "page": 10,
+              "issues": []
+            }
+          },
+          "fields": {
+            "action": {
+              "id": "S7",
+              "quote": "We train it on the MoTiF [3] dataset."
+            }
+          },
+          "attribution": "",
+          "source": "S2",
+          "outcome": {
+            "id": "S7",
+            "parent": "S2",
+            "page": 10,
+            "offset": 104,
+            "length": 37,
+            "quote": "We train it on the MoTiF [3] dataset.",
+            "evidence_id": "S-8000f4d734166e445fef"
+          },
+          "accepted_id": "C-f8d2421c8e65aae6efa9"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S3",
+              "id": "S3",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S3": {
+              "page": 10,
+              "issues": [
+                "current_actor_required"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S3": 10
+          },
+          "source": "S3"
+        }
+      ],
+      "seen_saved": 0,
+      "menu_key": "read_context:S4",
+      "question": "Need to check whether the META-GUI baseline setup used its official implementation, which could add CODE_REUSE; grouped negative statements cannot be individually attributed.",
+      "where": "read_context:S4",
+      "actual": [
+        "read_context",
+        "S-20b1eef24924"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "BENCHMARK_COMPARISON",
+          "source": "S4",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "need_independent_anchor_or_joint"
+          ]
+        },
+        {
+          "index": 1,
+          "kind": "BASELINE_RETRAINING",
+          "source": "S2",
+          "status": "saved",
+          "id": "C-f8d2421c8e65aae6efa9",
+          "issues": []
+        },
+        {
+          "index": 2,
+          "kind": "BENCHMARK_COMPARISON",
+          "source": "S3",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "current_actor_required"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-f8d2421c8e65aae6efa9"
+      ],
+      "after": [
+        "C-f8d2421c8e65aae6efa9"
+      ],
+      "new": [
+        "C-f8d2421c8e65aae6efa9"
+      ],
+      "revised": [],
+      "related": [],
+      "progress": "FACT",
+      "unresolved": [
+        "need_independent_anchor_or_joint",
+        "current_actor_required"
+      ]
+    },
+    {
+      "visible": [
+        "S4",
+        "S3",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S1",
+        "S2",
+        "S5"
+      ],
+      "before": [
+        "C-f8d2421c8e65aae6efa9"
+      ],
+      "errors": [],
+      "added": [
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "details": [],
+      "seen_saved": 1,
+      "menu_key": "read_context:S3",
+      "question": "Does the surrounding text show that the comparison between LLM-based methods and META-GUI is the citing authors' own experimental result with a clear current actor, rather than an unattributed general observation?",
+      "where": "read_context:S3",
+      "actual": [
+        "read_context",
+        "S-d9f2c08faa6d"
+      ],
+      "receipt": [],
+      "saved_after": [
+        "C-f8d2421c8e65aae6efa9"
+      ],
+      "after": [
+        "C-f8d2421c8e65aae6efa9"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "need_independent_anchor_or_joint",
+        "current_actor_required",
+        "Does the surrounding text show that the comparison between LLM-based methods and META-GUI is the citing authors' own experimental result with a clear current actor, rather than an unattributed general observation?"
+      ]
+    },
+    {
+      "visible": [
+        "S4",
+        "S3",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S1",
+        "S2",
+        "S5"
+      ],
+      "before": [
+        "C-f8d2421c8e65aae6efa9"
+      ],
+      "errors": [],
+      "added": [
+        "S22"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "details": [],
+      "seen_saved": 1,
+      "menu_key": "anchor:3",
+      "question": "Need the exact marked sentence and attribution for the claim that prior benchmarks, including META-GUI, lack a reproducible environment; this is a distinct limitation/comparison not covered by the saved baseline-retraining fact.",
+      "where": "anchor:3",
+      "actual": [
+        "anchor",
+        "S-9ccc2b56587a"
+      ],
+      "receipt": [],
+      "saved_after": [
+        "C-f8d2421c8e65aae6efa9"
+      ],
+      "after": [
+        "C-f8d2421c8e65aae6efa9"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [
+        "S22"
+      ],
+      "progress": "ANCHOR",
+      "unresolved": [
+        "need_independent_anchor_or_joint",
+        "current_actor_required",
+        "Does the surrounding text show that the comparison between LLM-based methods and META-GUI is the citing authors' own experimental result with a clear current actor, rather than an unattributed general observation?",
+        "Need the exact marked sentence and attribution for the claim that prior benchmarks, including META-GUI, lack a reproducible environment; this is a distinct limitation/comparison not covered by the saved baseline-retraining fact."
+      ]
+    },
+    {
+      "visible": [
+        "S4",
+        "S3",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S1",
+        "S2",
+        "S5"
+      ],
+      "before": [
+        "C-f8d2421c8e65aae6efa9"
+      ],
+      "errors": [
+        "current_actor_required"
+      ],
+      "added": [
+        "S23",
+        "S24",
+        "S25",
+        "S26",
+        "S27",
+        "S28",
+        "S29"
+      ],
+      "reviews": [
+        [
+          "current_actor_required"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "BENCHMARK_COMPARISON",
+          "source": {
+            "id": "S22"
+          },
+          "joint": true,
+          "statement": "The authors state that previous benchmarks [3, 16, 35], including META-GUI, provide tasks and corresponding actions but lack a reproducible environment."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S22",
+              "id": "S22",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S22": {
+              "page": 9,
+              "issues": [
+                "current_actor_required"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S22": 9
+          },
+          "source": "S22"
+        }
+      ],
+      "seen_saved": 1,
+      "menu_repair": [
+        "read_section:6.2",
+        "read_section:6.2 Action Accuracy"
+      ],
+      "menu_key": "read_section:6.2 Action Accuracy",
+      "question": "Need an independently marked sentence reporting the action-accuracy comparison between AutoDroid and META-GUI with a clear actor and outcome, because the S3 observation was declined for lacking a current actor.",
+      "where": "read_section:6.2 Action Accuracy",
+      "actual": [
+        "read_section",
+        "6.2 Action Accuracy"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "BENCHMARK_COMPARISON",
+          "source": "S22",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "current_actor_required"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-f8d2421c8e65aae6efa9"
+      ],
+      "after": [
+        "C-f8d2421c8e65aae6efa9"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "need_independent_anchor_or_joint",
+        "current_actor_required",
+        "Does the surrounding text show that the comparison between LLM-based methods and META-GUI is the citing authors' own experimental result with a clear current actor, rather than an unattributed general observation?",
+        "Need the exact marked sentence and attribution for the claim that prior benchmarks, including META-GUI, lack a reproducible environment; this is a distinct limitation/comparison not covered by the saved baseline-retraining fact.",
+        "current_actor_required",
+        "Need an independently marked sentence reporting the action-accuracy comparison between AutoDroid and META-GUI with a clear actor and outcome, because the S3 observation was declined for lacking a current actor."
+      ]
+    },
+    {
+      "visible": [
+        "S4",
+        "S3",
+        "S22",
+        "S23",
+        "S24",
+        "S25",
+        "S26",
+        "S27",
+        "S28",
+        "S29",
+        "S1",
+        "S2",
+        "S5"
+      ],
+      "before": [
+        "C-f8d2421c8e65aae6efa9"
+      ],
+      "errors": [
+        "facts:list_required"
+      ],
+      "added": [
+        "S30"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "details": [],
+      "seen_saved": null,
+      "menu_key": "anchor:2",
+      "question": "Need the exact marked sentence for anchor:2 to see whether META-GUI is described as a GUI-manipulating agent in a citation-anchored background statement that could support a joint BACKGROUND_MENTION.",
+      "where": "anchor:2",
+      "actual": [
+        "anchor",
+        "S-31cbf59b19a4"
+      ],
+      "receipt": [],
+      "saved_after": [
+        "C-f8d2421c8e65aae6efa9"
+      ],
+      "after": [
+        "C-f8d2421c8e65aae6efa9"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [
+        "S30"
+      ],
+      "progress": "ANCHOR",
+      "unresolved": [
+        "Does the surrounding text show that the comparison between LLM-based methods and META-GUI is the citing authors' own experimental result with a clear current actor, rather than an unattributed general observation?",
+        "Need the exact marked sentence and attribution for the claim that prior benchmarks, including META-GUI, lack a reproducible environment; this is a distinct limitation/comparison not covered by the saved baseline-retraining fact.",
+        "current_actor_required",
+        "Need an independently marked sentence reporting the action-accuracy comparison between AutoDroid and META-GUI with a clear actor and outcome, because the S3 observation was declined for lacking a current actor.",
+        "facts:list_required",
+        "Need the exact marked sentence for anchor:2 to see whether META-GUI is described as a GUI-manipulating agent in a citation-anchored background statement that could support a joint BACKGROUND_MENTION."
+      ]
+    },
+    {
+      "visible": [
+        "S4",
+        "S3",
+        "S22",
+        "S24",
+        "S25",
+        "S26",
+        "S27",
+        "S28",
+        "S29",
+        "S30",
+        "S1",
+        "S2",
+        "S5"
+      ],
+      "before": [
+        "C-f8d2421c8e65aae6efa9"
+      ],
+      "errors": [],
+      "added": [],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "finish",
+      "details": [],
+      "seen_saved": 1,
+      "question": "No material gap remains: the only independently supported relation is that AutoDroid retrains META-GUI as a baseline on the MoTiF dataset (already saved), while the remaining anchors (S4 baseline selection, S3/S1 model-size observation without a current-study actor, and the collective passes S22/S5/S30) cannot support any separately attributable use, extension, or evaluation of META-GUI; further reading of pages 13 or the experiment sections is unlikely to change this conclusion.",
+      "where": "",
+      "legacy_errors": [],
+      "resolved": {},
+      "open_gaps": [],
+      "receipt": [],
+      "saved_after": [
+        "C-f8d2421c8e65aae6efa9"
+      ],
+      "after": [
+        "C-f8d2421c8e65aae6efa9"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "NONE",
+      "unresolved": [
+        "Need the exact marked sentence and attribution for the claim that prior benchmarks, including META-GUI, lack a reproducible environment; this is a distinct limitation/comparison not covered by the saved baseline-retraining fact.",
+        "current_actor_required",
+        "Need an independently marked sentence reporting the action-accuracy comparison between AutoDroid and META-GUI with a clear actor and outcome, because the S3 observation was declined for lacking a current actor.",
+        "facts:list_required",
+        "Need the exact marked sentence for anchor:2 to see whether META-GUI is described as a GUI-manipulating agent in a citation-anchored background statement that could support a joint BACKGROUND_MENTION.",
+        "No material gap remains: the only independently supported relation is that AutoDroid retrains META-GUI as a baseline on the MoTiF dataset (already saved), while the remaining anchors (S4 baseline selection, S3/S1 model-size observation without a current-study actor, and the collective passes S22/S5/S30) cannot support any separately attributable use, extension, or evaluation of META-GUI; further reading of pages 13 or the experiment sections is unlikely to change this conclusion."
+      ]
+    }
+  ],
+  "visible": true,
+  "profiles": [
+    {
+      "author_position": 8,
+      "name": "Yunhao Liu",
+      "status": "VERIFIED",
+      "person_id": "P-3d091e3c19f8",
+      "evidence_id": "E-1f146a757a98",
+      "identifiers": [
+        "https://openalex.org/A5101877973",
+        "https://orcid.org/0000-0001-8052-9200"
+      ],
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "byline_page": 1,
+      "byline_hash": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "binding": "affiliation marker 5",
+      "bibliographic_link": null,
+      "distinctions": [
+        {
+          "source": "https://people.gix.tsinghua.edu.cn/yunhao/en.html",
+          "snapshot": "blobs/c8/c869311e93fedeca1ead2efdabc24fb7c9e3de8c99d8cd4dcfb0dd025249b153",
+          "retrieved_at": "2026-12-19T12:22:15+00:00",
+          "name": "Yunhao Liu",
+          "affiliation": "Tsinghua University",
+          "title": "ACM Fellow",
+          "raw": "ACM Fellow, IEEE Fellow",
+          "year": "",
+          "time_basis": "profile only",
+          "after_publication": null
+        },
+        {
+          "source": "https://people.gix.tsinghua.edu.cn/yunhao/en.html",
+          "snapshot": "blobs/c8/c869311e93fedeca1ead2efdabc24fb7c9e3de8c99d8cd4dcfb0dd025249b153",
+          "retrieved_at": "2026-12-19T12:22:15+00:00",
+          "name": "Yunhao Liu",
+          "affiliation": "Tsinghua University",
+          "title": "IEEE Fellow",
+          "raw": "ACM Fellow, IEEE Fellow",
+          "year": "",
+          "time_basis": "profile only",
+          "after_publication": null
+        }
+      ],
+      "identity_evidence_id": "I-674e27d6a246"
+    },
+    {
+      "author_position": 9,
+      "name": "Ya-Qin Zhang",
+      "status": "VERIFIED",
+      "person_id": "P-143f1f3a7ebd",
+      "evidence_id": "E-1f146a757a98",
+      "identifiers": [
+        "https://openalex.org/A5107228559",
+        "https://orcid.org/0000-0003-4515-6212"
+      ],
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "byline_page": 1,
+      "byline_hash": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "binding": "affiliation marker 1",
+      "bibliographic_link": null,
+      "distinctions": [
+        {
+          "source": "https://air.tsinghua.edu.cn/en/info/1044/1172.htm",
+          "snapshot": "blobs/5a/5abe8089ca3a4c403f7115b1cd49418e899b3cebcc6f7a4405185261363036c4",
+          "retrieved_at": "2026-12-19T12:22:15+00:00",
+          "name": "Ya-Qin Zhang",
+          "affiliation": "Tsinghua University",
+          "title": "IEEE Fellow",
+          "raw": "He is a Fellow of IEEE and CAAI.",
+          "year": "",
+          "time_basis": "profile only",
+          "after_publication": null
+        }
+      ],
+      "identity_evidence_id": "I-bbde67b13c1d"
+    },
+    {
+      "author_position": 10,
+      "name": "Yunxin Liu",
+      "status": "VERIFIED",
+      "person_id": "P-3d65ea8b0138",
+      "evidence_id": "E-1f146a757a98",
+      "identifiers": [
+        "https://openalex.org/A5102880548",
+        "https://orcid.org/0000-0001-7352-8955"
+      ],
+      "affiliations": [
+        "Tsinghua University"
+      ],
+      "byline_page": 1,
+      "byline_hash": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "binding": "affiliation marker 1",
+      "bibliographic_link": null,
+      "distinctions": [
+        {
+          "source": "https://air.tsinghua.edu.cn/en/info/1046/1193.htm",
+          "snapshot": "blobs/68/68903730c4a17ddb083dcf0e7b00dcc2e340eb0d6605f170da9c66ac650b1e6f",
+          "retrieved_at": "2026-12-19T12:22:15+00:00",
+          "name": "Yunxin Liu",
+          "affiliation": "Tsinghua University",
+          "title": "IEEE Fellow",
+          "raw": "Tsinghua University, IEEE Fellow",
+          "year": "",
+          "time_basis": "profile only",
+          "after_publication": null
+        }
+      ],
+      "identity_evidence_id": "I-0e693b1e486b"
+    }
+  ],
+  "basis": {
+    "status": "UNKNOWN",
+    "limitation": "Incomplete author identifiers or affiliations"
+  },
+  "evidence": {
+    "evidence_id": "E-1f146a757a98",
+    "target": {
+      "title": "META-GUI: Towards Multi-modal Conversational Agents on Mobile GUI",
+      "year": 2022,
+      "published": "2022-01-01",
+      "doi": "10.18653/v1/2022.emnlp-main.449",
+      "openalex_id": "https://openalex.org/W4385574370",
+      "semantic_id": "",
+      "arxiv_id": "2205.11029",
+      "authors": [
+        {
+          "name": "Liangtai Sun",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5111220718",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xingyu Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-6729-2277",
+          "openalex_id": "https://openalex.org/A5100387346",
+          "semantic_id": ""
+        },
+        {
+          "name": "Lu Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-5685-7017",
+          "openalex_id": "https://openalex.org/A5100432093",
+          "semantic_id": ""
+        },
+        {
+          "name": "Tianle Dai",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zichen Zhu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-9321-5662",
+          "openalex_id": "https://openalex.org/A5067207088",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "openalex_id": "https://openalex.org/A5043098653",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 130,
+      "count_source": "OpenAlex",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "landing": [
+        "https://doi.org/10.18653/v1/2022.emnlp-main.449",
+        "http://arxiv.org/abs/2205.11029"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://aclanthology.org/2022.emnlp-main.449.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2205.11029",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4385574370"
+      ],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2026": 40,
+        "2025": 56,
+        "2024": 30,
+        "2023": 3,
+        "2022": 1
+      },
+      "citation_percentile": 0.96998877,
+      "fwci": 5.1337,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "Task-oriented dialogue (TOD) systems have been widely used by mobile phone intelligent assistants to accomplish tasks such as calendar scheduling or hotel reservation. Current TOD systems usually focus on multi-turn text/speech interaction, then they would call back-end APIs designed for TODs to perform the task. However, this API-based architecture greatly limits the information-searching capability of intelligent assistants and may even lead to task failure if TOD-specific APIs are not available or the task is too complicated to be executed by the provided APIs. In this paper, we propose a new TOD architecture: GUI-based task-oriented dialogue system (GUI-TOD). A GUI-TOD system can directly perform GUI operations on real APPs and execute tasks without invoking TOD-specific backend APIs. Furthermore, we release META-GUI, a dataset for training a Multi-modal convErsaTional Agent on mobile GUI. We also propose a multi-model action prediction and response model, which show promising results on META-GUI. The dataset, codes and leaderboard are publicly available."
+    },
+    "citing": {
+      "title": "AutoDroid: LLM-powered Task Automation in Android",
+      "year": 2024,
+      "published": "2024-05-29",
+      "doi": "10.1145/3636534.3649379",
+      "openalex_id": "https://openalex.org/W4399121418",
+      "semantic_id": "",
+      "arxiv_id": "2308.15272",
+      "authors": [
+        {
+          "name": "Hao Wen",
+          "affiliations": [
+            "Tsinghua University"
+          ],
+          "orcid": "https://orcid.org/0009-0008-8450-7795",
+          "openalex_id": "https://openalex.org/A5012209822",
+          "semantic_id": ""
+        },
+        {
+          "name": "Yuanchun Li",
+          "affiliations": [
+            "Tsinghua University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-1591-2526",
+          "openalex_id": "https://openalex.org/A5100628298",
+          "semantic_id": ""
+        },
+        {
+          "name": "Guohong Liu",
+          "affiliations": [
+            "Tsinghua University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-5959-8604",
+          "openalex_id": "https://openalex.org/A5101888173",
+          "semantic_id": ""
+        },
+        {
+          "name": "Shanhui Zhao",
+          "affiliations": [
+            "Tsinghua University"
+          ],
+          "orcid": "https://orcid.org/0009-0002-4205-0770",
+          "openalex_id": "https://openalex.org/A5102824255",
+          "semantic_id": ""
+        },
+        {
+          "name": "Tao Yu",
+          "affiliations": [
+            "Tsinghua University"
+          ],
+          "orcid": "https://orcid.org/0009-0003-8815-7407",
+          "openalex_id": "https://openalex.org/A5082600784",
+          "semantic_id": ""
+        },
+        {
+          "name": "Toby Jia-Jun Li",
+          "affiliations": [
+            "University of Notre Dame"
+          ],
+          "orcid": "https://orcid.org/0000-0001-7902-7625",
+          "openalex_id": "https://openalex.org/A5007240808",
+          "semantic_id": ""
+        },
+        {
+          "name": "Shiqi Jiang",
+          "affiliations": [
+            "Microsoft Research Asia (China)"
+          ],
+          "orcid": "https://orcid.org/0000-0002-4685-9633",
+          "openalex_id": "https://openalex.org/A5101989690",
+          "semantic_id": ""
+        },
+        {
+          "name": "Yunhao Liu",
+          "affiliations": [
+            "Tsinghua University"
+          ],
+          "orcid": "https://orcid.org/0000-0001-8052-9200",
+          "openalex_id": "https://openalex.org/A5101877973",
+          "semantic_id": ""
+        },
+        {
+          "name": "Ya-Qin Zhang",
+          "affiliations": [
+            "Tsinghua University"
+          ],
+          "orcid": "https://orcid.org/0000-0003-4515-6212",
+          "openalex_id": "https://openalex.org/A5107228559",
+          "semantic_id": ""
+        },
+        {
+          "name": "Yunxin Liu",
+          "affiliations": [
+            "Tsinghua University"
+          ],
+          "orcid": "https://orcid.org/0000-0001-7352-8955",
+          "openalex_id": "https://openalex.org/A5102880548",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 461,
+      "count_source": "OpenAlex",
+      "venue": "ACM Annual International Conference on Mobile Computing and Networking (MobiCom)",
+      "landing": [
+        "https://doi.org/10.1145/3636534.3649379",
+        "http://arxiv.org/abs/2308.15272"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://dl.acm.org/doi/pdf/10.1145/3636534.3649379",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2308.15272",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4399121418"
+      ],
+      "topic": "Software Testing and Debugging Techniques",
+      "citation_history": {
+        "2026": 219,
+        "2025": 168,
+        "2024": 73,
+        "2023": 1
+      },
+      "citation_percentile": 0.99926847,
+      "fwci": 72.1504,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "2026-12-15T14:54:35+00:00",
+      "abstract": "Mobile task automation is an attractive technique that aims to enable voice-based hands-free user interaction with smartphones. However, existing approaches suffer from poor scalability due to the limited language understanding ability and the non-trivial manual efforts required from developers or endusers. The recent advance of large language models (LLMs) in language understanding and reasoning inspires us to rethink the problem from a model-centric perspective, where task preparation, comprehension, and execution are handled by a unified language model. In this work, we introduce AutoDroid, a mobile task automation system capable of handling arbitrary tasks on any Android application without manual efforts. The key insight is to combine the commonsense knowledge of LLMs and domain-specific knowledge of apps through automated dynamic analysis. The main components include a functionality-aware UI representation method that bridges the UI with the LLM, exploration-based memory injection techniques that augment the app-specific domain knowledge of LLM, and a multi-granularity query optimization module that reduces the cost of model inference. We integrate AutoDroid with off-the-shelf LLMs including online GPT-4/GPT-3.5 and on-device Vicuna, and evaluate its performance on a new benchmark for memory-augmented Android task automation with 158 common tasks. The results demonstrated that AutoDroid is able to precisely generate actions with an accuracy of 90.9%, and complete tasks with a success rate of 71.3%, outperforming the GPT-4-powered baselines by 36.4% and 39.7%."
+    },
+    "relations": [
+      "cached cites:W4385574370 page=1 size=50",
+      "cached cites:W4385574370 page=1 size=44",
+      "cached graph W4385574370"
+    ],
+    "document": {
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/2308.15272",
+      "sha256": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "file": "blobs/a0/a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601"
+    },
+    "excerpts": [
+      {
+        "quote": "However, these methods still suffer from poor scalability, since they either require ad-hoc and/or large-scale human demonstrations of tasks (e.g. programming-by-demonstration approaches [2, 14, 15] and supervised learning approaches [3, 16, 35]) or require defining a clear reward for task completion (e.g. reinforcement learning approaches [10, 19, 39]).",
+        "context": "support a new task. For example, to enable an automated task with Google Assistant, app developers need to identify the functionality which they want to trigger, configure and implement the corresponding intent, and register the intent with the assistant. When executing a task, the assistant uses natural language understanding (NLU) modules to map the user command to the intent, extract the intent parameters, and invoke the corresponding developer-defined function. Researchers have explored various methods to ease the development efforts. However, these methods still suffer from poor scalability, since they either require ad-hoc and/or large-scale human demonstrations of tasks (e.g. programming-by-demonstration approaches [2, 14, 15] and supervised learning approaches [3, 16, 35]) or require defining a clear reward for task completion (e.g. reinforcement learning approaches [10, 19, 39]). Due to the lack of scalability, there are few automated tasks supported today, even in the most popular apps.",
+        "page": 2,
+        "section": "1 INTRODUCTION",
+        "anchor": "[3, 16, 35]",
+        "span_id": "S-720a2650b81f",
+        "block": 25,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          25
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-b3ba002474fe",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "Researchers have also attempted to build agents that can directly manipulate GUI elements like human users [15, 16, 35, 42].",
+        "context": "First, LLMs have the potential to significantly advance the applications of mobile task automation. The voicecontrolled intelligent personal assistants (IPA) are typical applications of mobile task automation, aiming to provide intelligent, efficient, hands-free user experience on mobile devices. Such applications are not only useful in smartphones, but also in many other scenarios, including automotive in-vehicle infotainment (IVI) systems [31], wearable fitness trackers [34, 46], and VR/AR devices [12]. To support IPA services, developers usually have to manually configure the task workflows, which is a cumbersome process even for experienced developers. Researchers have also attempted to build agents that can directly manipulate GUI elements like human users [15, 16, 35, 42]. However, they usually require a lot of human demonstrations, step-by-step instructions, or clearly-designed",
+        "page": 3,
+        "section": "2.3 LLM meets Mobile Task Automation",
+        "anchor": "[15, 16, 35, 42]",
+        "span_id": "S-31cbf59b19a4",
+        "block": 50,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          50
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-b3ba002474fe",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "While previous benchmarks [3, 16, 35] also provide tasks and corresponding actions, they lack a reproducible environment.",
+        "context": "collected our data. While previous benchmarks [3, 16, 35] also provide tasks and corresponding actions, they lack a reproducible environment. However, with the emergence of LLM-powered task automation methods [30, 47], which often require dynamic information about the environment for decision-making, our benchmark offers greater convenience for evaluating the performance of autonomous agents on mobile phones.",
+        "page": 9,
+        "section": "5 BENCHMARK",
+        "anchor": "[3, 16, 35]",
+        "span_id": "S-9ccc2b56587a",
+        "block": 196,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 9,
+        "blocks": [
+          196
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-b3ba002474fe",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "We choose META-GUI [35] and an existing LLM-based design for UI task automation [42] (referred to as LLM-framework) as our main baselines.",
+        "context": "Baselines. We choose META-GUI [35] and an existing LLM-based design for UI task automation [42] (referred to as LLM-framework) as our main baselines. META-GUI [35] is a training-based conversational agent on mobile GUI that can accomplish various tasks. We train it on the MoTiF [3] dataset. LLM-framework [42] is an LLM-based framework that enables diverse language-based interactions with mobile UIs. We also implement two relatively simple baselines, random performer (randomly selecting one UI element within each UI screen) and similarity-based (selecting the UI element that is semantically closest to the task using a SOTA embedding model [33]) performer.",
+        "page": 10,
+        "section": "6.1 Experimental Setup",
+        "anchor": "[35]",
+        "span_id": "S-20b1eef24924",
+        "block": 203,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 10,
+        "blocks": [
+          203
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-b3ba002474fe",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "META-GUI [35] is a training-based conversational agent on mobile GUI that can accomplish various tasks.",
+        "context": "Baselines. We choose META-GUI [35] and an existing LLM-based design for UI task automation [42] (referred to as LLM-framework) as our main baselines. META-GUI [35] is a training-based conversational agent on mobile GUI that can accomplish various tasks. We train it on the MoTiF [3] dataset. LLM-framework [42] is an LLM-based framework that enables diverse language-based interactions with mobile UIs. We also implement two relatively simple baselines, random performer (randomly selecting one UI element within each UI screen) and similarity-based (selecting the UI element that is semantically closest to the task using a SOTA embedding model [33]) performer.",
+        "page": 10,
+        "section": "6.1 Experimental Setup",
+        "anchor": "[35]",
+        "span_id": "S-6d8b9b66d2f9",
+        "block": 203,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 10,
+        "blocks": [
+          203
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-b3ba002474fe",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "On the other hand, scrolling and inputting necessitate specifying the direction or value of the UI element, and determining completion entails considering all previous actions.It is also observed that with the LLM going larger, LLM-based methods outperform the model trained from scratch [35].",
+        "context": "We first evaluate the action accuracy of AutoDroid. The opensourced LLM Vicuna-7B [5] is fine-tuned using the generated app-specific data, as mentioned in §3.2.3. For the closedsource LLM such as GPT-3.5 [28] and GPT-4 [29], which can not be fine-tuned directly, we augment them with automatically generated app memory, as mentioned in §3.2.2. The temperature of the LLMs is set to a lower value of 0.25 to encourage creativity while preventing it from being overly random. The action accuracy of AutoDroid and baselines is listed in Table 2. AutoDroid outperforms baselines on every action type, resulting in an overall accuracy improvement of 37.6%. Among all the actions, clicking is the simplest, only requiring the decision of the element ID. On the other hand, scrolling and inputting necessitate specifying the direction or value of the UI element, and determining completion entails considering all previous actions.It is also observed that with the LLM going larger, LLM-based methods outperform the model trained from scratch [35]. This is because the model has only been exposed to apps and tasks from specific datasets [3]. Thus, it will not perform well on new apps and tasks in the DroidTask. However, by accumulating sufficient prior knowledge and incorporating our memory integration, LLMs can engage in rational reasoning on how to solve problems on new apps. For scrollable UIs, AutoDroid will first browse and traverse all the components on the screen, eliminating the need for the “scroll” action. From the scroll accuracy of the baseline, it is observed that the probability of the agent actively selecting this action is very low. Thus, browsing and traversing first can improve the overall accuracy of the agent.",
+        "page": 10,
+        "section": "6.2 Action Accuracy",
+        "anchor": "[35]",
+        "span_id": "S-d9f2c08faa6d",
+        "block": 207,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 10,
+        "blocks": [
+          207,
+          208
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-b3ba002474fe",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "the LLM going larger, LLM-based methods outperform the model trained from scratch [35].",
+        "context": "the LLM going larger, LLM-based methods outperform the model trained from scratch [35]. This is because the model has only been exposed to apps and tasks from specific datasets [3]. Thus, it will not perform well on new apps and tasks in the DroidTask. However, by accumulating sufficient prior knowledge and incorporating our memory integration, LLMs can engage in rational reasoning on how to solve problems on new apps. For scrollable UIs, AutoDroid will first browse and traverse all the components on the screen, eliminating the need for the “scroll” action. From the scroll accuracy of the baseline, it is observed that the probability of the agent actively selecting this action is very low. Thus, browsing and traversing first can improve the overall accuracy of the agent.",
+        "page": 10,
+        "section": "6.2 Action Accuracy",
+        "anchor": "[35]",
+        "span_id": "S-1ccb9f7e51bb",
+        "block": 208,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 10,
+        "blocks": [
+          208
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-b3ba002474fe",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "It is crucial for various interaction tasks such as UI automation and accessibility. 2) Mapping user instructions to UI elements [15, 16, 35].",
+        "context": "7 RELATED WORK UI Understanding and Automation. There has been growing interest in using machine learning techniques to comprehend and summarize user interfaces, enabling use cases such as accessibility and task-oriented bots. Key areas of research include: 1) Semantic analysis of GUIs to summarize functions [13, 18], interpret UI elements’ purposes [17, 48], and address user questions related to the GUI [42, 43]. It is crucial for various interaction tasks such as UI automation and accessibility. 2) Mapping user instructions to UI elements [15, 16, 35]. These methods aim to to select the most relevant GUI elements for given tasks. 3) Mobile UI task automation [45, 49]. These methods build agents to complete tasks for users by performing actions on the GUI. AutoDroid, on the other hand, leverages the UI transition memory to complete complex, multi-step tasks on smartphones. The memory can help agents to understand richly informative UIs and the usage of apps, and augment the LLMs in reasoning and planning. After the first release of AutoDroid, there were various LLM-based UI agents proposed, which had been comprehensively summarized in a recent survey [20].",
+        "page": 13,
+        "section": "6.6 Influence of Security/Privacy Filtering",
+        "anchor": "[15, 16, 35]",
+        "span_id": "S-8fef8f05e3de",
+        "block": 283,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 13,
+        "blocks": [
+          283
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-b3ba002474fe",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "Subsequently, smaller models could be employed to associate these guidelines with UI elements [16, 35].",
+        "context": "Increased latency limits the practical use of AutoDroid. Our work could be extended by a collaborative approach between LLMs and smaller models. We could call LLMs only once for each task to create a guideline based on the filtered domain-specific knowledge about the app. Subsequently, smaller models could be employed to associate these guidelines with UI elements [16, 35]. Introducing an instruction cache could further reduce latency by storing and reusing common commands, minimizing the need for repeated LLM invocations.",
+        "page": 13,
+        "section": "8 DISCUSSION",
+        "anchor": "[16, 35]",
+        "span_id": "S-e05d57bd1e0c",
+        "block": 287,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 13,
+        "blocks": [
+          287
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-b3ba002474fe",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      }
+    ],
+    "kind": "基线比较",
+    "status": "VERIFIED",
+    "reason": "The authors train META-GUI, a training-based conversational agent on mobile GUI, on the MoTiF dataset.",
+    "confidence": 0.9,
+    "classifier": "llm",
+    "labels": [
+      "基线比较"
+    ],
+    "support": {
+      "基线比较": [
+        "S-6d8b9b66d2f9"
+      ]
+    },
+    "findings": [
+      {
+        "label": "基线比较",
+        "span_id": "S-6d8b9b66d2f9",
+        "quote": "META-GUI [35] is a training-based conversational agent on mobile GUI that can accomplish various tasks.",
+        "reason": "The authors train META-GUI, a training-based conversational agent on mobile GUI, on the MoTiF dataset.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "The authors train META-GUI, a training-based conversational agent on mobile GUI, on the MoTiF dataset.",
+        "citing_action": "The authors train META-GUI, a training-based conversational agent on mobile GUI, on the MoTiF dataset.",
+        "limitations": ""
+      }
+    ],
+    "reference": {
+      "reference_id": "R-b3ba002474fe",
+      "method": "arxiv_id",
+      "text": "Liangtai Sun, Xingyu Chen, Lu Chen, Tianle Dai, Zichen Zhu, and Kai Yu. 2022. META-GUI: Towards Multi-modal Conversational Agents on Mobile GUI. arXiv preprint arXiv:2205.11029 (2022).",
+      "page": 15,
+      "number": 35,
+      "author_key": "sun",
+      "year_key": "2022"
+    },
+    "stage": "classified",
+    "author_overlap": "未发现作者重合线索"
+  },
+  "map": {
+    "S1": {
+      "evidence_id": "S-1ccb9f7e51bb",
+      "document_id": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "page": 10,
+      "section": "6.2 Action Accuracy",
+      "text": "the LLM going larger, LLM-based methods outperform the model trained from scratch [35].",
+      "anchor": "[35]",
+      "paragraph_id": 208,
+      "source_hash": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "grouped": false,
+      "location": "body",
+      "end_page": 10
+    },
+    "S2": {
+      "evidence_id": "S-6d8b9b66d2f9",
+      "document_id": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "page": 10,
+      "section": "6.1 Experimental Setup",
+      "text": "META-GUI [35] is a training-based conversational agent on mobile GUI that can accomplish various tasks.",
+      "anchor": "[35]",
+      "paragraph_id": 203,
+      "source_hash": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "grouped": false,
+      "location": "body",
+      "end_page": 10
+    },
+    "S3": {
+      "evidence_id": "S-d9f2c08faa6d",
+      "document_id": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "page": 10,
+      "section": "6.2 Action Accuracy",
+      "text": "On the other hand, scrolling and inputting necessitate specifying the direction or value of the UI element, and determining completion entails considering all previous actions.It is also observed that with the LLM going larger, LLM-based methods outperform the model trained from scratch [35].",
+      "anchor": "[35]",
+      "paragraph_id": 207,
+      "source_hash": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "grouped": false,
+      "location": "body",
+      "end_page": 10
+    },
+    "S4": {
+      "evidence_id": "S-20b1eef24924",
+      "document_id": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "page": 10,
+      "section": "6.1 Experimental Setup",
+      "text": "We choose META-GUI [35] and an existing LLM-based design for UI task automation [42] (referred to as LLM-framework) as our main baselines.",
+      "anchor": "[35]",
+      "paragraph_id": 203,
+      "source_hash": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "grouped": true,
+      "location": "body",
+      "end_page": 10
+    },
+    "S5": {
+      "evidence_id": "S-720a2650b81f",
+      "document_id": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "page": 2,
+      "section": "1 INTRODUCTION",
+      "text": "However, these methods still suffer from poor scalability, since they either require ad-hoc and/or large-scale human demonstrations of tasks (e.g. programming-by-demonstration approaches [2, 14, 15] and supervised learning approaches [3, 16, 35]) or require defining a clear reward for task completion (e.g. reinforcement learning approaches [10, 19, 39]).",
+      "anchor": "[3, 16, 35]",
+      "paragraph_id": 25,
+      "source_hash": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "grouped": true,
+      "location": "body",
+      "end_page": 2
+    },
+    "S6": {
+      "evidence_id": "S-6e7b7ddc9b5152a29718",
+      "document_id": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "page": 10,
+      "section": "6.2 Action Accuracy",
+      "text": "the LLM going larger, LLM-based methods outperform the model trained from scratch [35]. This is because the model has only been exposed to apps and tasks from specific datasets [3].",
+      "anchor": "[35]",
+      "paragraph_id": 208,
+      "source_hash": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "grouped": false,
+      "location": "body",
+      "end_page": 10,
+      "context_of": "S-1ccb9f7e51bb",
+      "same_block": true
+    },
+    "S7": {
+      "evidence_id": "S-8000f4d734166e445fef",
+      "document_id": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "page": 10,
+      "section": "6.1 Experimental Setup",
+      "text": "META-GUI [35] is a training-based conversational agent on mobile GUI that can accomplish various tasks. We train it on the MoTiF [3] dataset.",
+      "anchor": "[35]",
+      "paragraph_id": 203,
+      "source_hash": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "grouped": false,
+      "location": "body",
+      "end_page": 10,
+      "context_of": "S-6d8b9b66d2f9",
+      "same_block": true
+    },
+    "S8": {
+      "evidence_id": "S-ac9ca9c6e227b1d50a7c",
+      "document_id": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "page": 10,
+      "section": "6.1 Experimental Setup",
+      "text": "Baselines. We choose META-GUI [35] and an existing LLM-based design for UI task automation [42] (referred to as LLM-framework) as our main baselines. META-GUI [35] is a training-based conversational agent on mobile GUI that can accomplish various tasks. We train it on the MoTiF [3] dataset. LLM-framework [42] is an LLM-based framework that enables diverse language-based interactions with mobile UIs. We also implement two relatively simple baselines, random performer (randomly selecting one UI element within each UI screen) and similarity-based (selecting the UI element that is semantically closest to the task using a SOTA embedding model [33]) performer.",
+      "anchor": "[35]",
+      "paragraph_id": 203,
+      "source_hash": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "grouped": true,
+      "location": "body",
+      "end_page": 10,
+      "context_of": "S-20b1eef24924"
+    },
+    "S9": {
+      "evidence_id": "S-cb6f5b0fa3aaa2c7447d",
+      "document_id": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "page": 10,
+      "section": "6.1 Experimental Setup",
+      "paragraph_id": 201,
+      "offset": 0,
+      "text": "ACM MobiCom ’24, September 30–October 4, 2024, Washington D.C., DC, USA Wen and Li et al.",
+      "anchor": "",
+      "source_hash": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601"
+    },
+    "S10": {
+      "evidence_id": "S-5de44c7c7ce4d23cfa58",
+      "document_id": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "page": 10,
+      "section": "6.1 Experimental Setup",
+      "paragraph_id": 202,
+      "offset": 0,
+      "text": "based on Machine Learning Compilation for LLM (MLC LLM) [37].",
+      "anchor": "",
+      "source_hash": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601"
+    },
+    "S11": {
+      "evidence_id": "S-52baae24b6e15580a666",
+      "document_id": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "page": 10,
+      "section": "6.1 Experimental Setup",
+      "paragraph_id": 202,
+      "offset": 62,
+      "text": "Additionally, it is deployed on an edge server equipped with 1 NVIDIA 3090 24G GPU to assess inference latency in an edge computing context.",
+      "anchor": "",
+      "source_hash": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601"
+    },
+    "S12": {
+      "evidence_id": "S-5a450967e456bde5d1fb",
+      "document_id": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "page": 10,
+      "section": "6.1 Experimental Setup",
+      "paragraph_id": 202,
+      "offset": 203,
+      "text": "The Vicuna-7B model is fine-tuned on an 8× A100 80GB server for about 4 GPU hours.",
+      "anchor": "",
+      "source_hash": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601"
+    },
+    "S13": {
+      "evidence_id": "S-d6b3bce6b76341eb4dfa",
+      "document_id": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "page": 10,
+      "section": "6.1 Experimental Setup",
+      "paragraph_id": 203,
+      "offset": 0,
+      "text": "Baselines.",
+      "anchor": "",
+      "source_hash": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601"
+    },
+    "S14": {
+      "evidence_id": "S-e2e07c645c4356e413fc",
+      "document_id": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "page": 10,
+      "section": "6.1 Experimental Setup",
+      "paragraph_id": 203,
+      "offset": 11,
+      "text": "We choose META-GUI [35] and an existing LLM-based design for UI task automation [42] (referred to as LLM-framework) as our main baselines.",
+      "anchor": "",
+      "source_hash": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601"
+    },
+    "S15": {
+      "evidence_id": "S-f7a00265a02a8e3fa123",
+      "document_id": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "page": 10,
+      "section": "6.2 Action Accuracy",
+      "text": "We first evaluate the action accuracy of AutoDroid. The opensourced LLM Vicuna-7B [5] is fine-tuned using the generated app-specific data, as mentioned in §3.2.3. For the closedsource LLM such as GPT-3.5 [28] and GPT-4 [29], which can not be fine-tuned directly, we augment them with automatically generated app memory, as mentioned in §3.2.2. The temperature of the LLMs is set to a lower value of 0.25 to encourage creativity while preventing it from being overly random. The action accuracy of AutoDroid and baselines is listed in Table 2. AutoDroid outperforms baselines on every action type, resulting in an overall accuracy improvement of 37.6%. Among all the actions, clicking is the simplest, only requiring the decision of the element ID. On the other hand, scrolling and inputting necessitate specifying the direction or value of the UI element, and determining completion entails considering all previous actions.It is also observed that with the LLM going larger, LLM-based methods outperform the model trained from scratch [35]. This is because the model has only been exposed to apps and tasks from specific datasets [3]. Thus, it will not perform well on new apps and tasks in the DroidTask. However, by accumulating sufficient prior knowledge and incorporating our memory integration, LLMs can engage in rational reasoning on how to solve problems on new apps. For scrollable UIs, AutoDroid will first browse and traverse all the components on the screen, eliminating the need for the “scroll” action. From the scroll accuracy of the baseline, it is observed that the probability of the agent actively selecting this action is very low. Thus, browsing and traversing first can improve the overall accuracy of the agent.",
+      "anchor": "[35]",
+      "paragraph_id": 207,
+      "source_hash": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "grouped": false,
+      "location": "body",
+      "end_page": 10,
+      "context_of": "S-d9f2c08faa6d"
+    },
+    "S16": {
+      "evidence_id": "S-453907a29983c9700750",
+      "document_id": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "page": 10,
+      "section": "6.1 Experimental Setup",
+      "paragraph_id": 205,
+      "offset": 0,
+      "text": "(i) Action Accuracy: The ratio of the action ˆAimatching the ground-truth actions Ai, namely P( ˆAi= Ai).",
+      "anchor": "",
+      "source_hash": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601"
+    },
+    "S17": {
+      "evidence_id": "S-fc62ef2b4206a2714926",
+      "document_id": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "page": 10,
+      "section": "6.1 Experimental Setup",
+      "paragraph_id": 205,
+      "offset": 106,
+      "text": "One action is right only if the target UI element and input text (“null” if there is no need to input) are both right.",
+      "anchor": "",
+      "source_hash": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601"
+    },
+    "S18": {
+      "evidence_id": "S-0d70fa6702cc57d97cd3",
+      "document_id": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "page": 10,
+      "section": "6.1 Experimental Setup",
+      "paragraph_id": 205,
+      "offset": 225,
+      "text": "This metric reflects the ability of the agent to make correct decisions based on the available information.",
+      "anchor": "",
+      "source_hash": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601"
+    },
+    "S19": {
+      "evidence_id": "S-a76d6a229c2b024a0f9a",
+      "document_id": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "page": 10,
+      "section": "6.1 Experimental Setup",
+      "paragraph_id": 206,
+      "offset": 0,
+      "text": "(ii) Completion Rate: The probability of completing all the actions in one sequence correctly, namely P( ˆ A = A).",
+      "anchor": "",
+      "source_hash": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601"
+    },
+    "S20": {
+      "evidence_id": "S-5a5267ca77221515c625",
+      "document_id": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "page": 10,
+      "section": "6.1 Experimental Setup",
+      "paragraph_id": 206,
+      "offset": 115,
+      "text": "This metric reflects the probability of the agent being able to consistently and successfully complete a task.",
+      "anchor": "",
+      "source_hash": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601"
+    },
+    "S21": {
+      "evidence_id": "S-c27faf34302261cdd0a1",
+      "document_id": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "page": 10,
+      "section": "6.2 Action Accuracy",
+      "paragraph_id": 207,
+      "offset": 0,
+      "text": "We first evaluate the action accuracy of AutoDroid.",
+      "anchor": "",
+      "source_hash": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601"
+    },
+    "S22": {
+      "evidence_id": "S-9ccc2b56587a",
+      "document_id": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "page": 9,
+      "section": "5 BENCHMARK",
+      "text": "While previous benchmarks [3, 16, 35] also provide tasks and corresponding actions, they lack a reproducible environment.",
+      "anchor": "[3, 16, 35]",
+      "paragraph_id": 196,
+      "source_hash": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "grouped": true,
+      "location": "body",
+      "end_page": 9
+    },
+    "S23": {
+      "evidence_id": "S-cfc5db04e307850df6fa",
+      "document_id": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "page": 10,
+      "section": "6.2 Action Accuracy",
+      "paragraph_id": 207,
+      "offset": 52,
+      "text": "The opensourced LLM Vicuna-7B [5] is fine-tuned using the generated app-specific data, as mentioned in §3.2.3.",
+      "anchor": "",
+      "source_hash": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601"
+    },
+    "S24": {
+      "evidence_id": "S-4d8e6f32dce58d4c9db9",
+      "document_id": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "page": 10,
+      "section": "6.2 Action Accuracy",
+      "paragraph_id": 207,
+      "offset": 163,
+      "text": "For the closedsource LLM such as GPT-3.5 [28] and GPT-4 [29], which can not be fine-tuned directly, we augment them with automatically generated app memory, as mentioned in §3.2.2.",
+      "anchor": "",
+      "source_hash": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601"
+    },
+    "S25": {
+      "evidence_id": "S-3cc3f2dc18e711f2ac9d",
+      "document_id": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "page": 10,
+      "section": "6.2 Action Accuracy",
+      "paragraph_id": 207,
+      "offset": 344,
+      "text": "The temperature of the LLMs is set to a lower value of 0.25 to encourage creativity while preventing it from being overly random.",
+      "anchor": "",
+      "source_hash": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601"
+    },
+    "S26": {
+      "evidence_id": "S-b27b9ef97fb36b224428",
+      "document_id": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "page": 10,
+      "section": "6.2 Action Accuracy",
+      "paragraph_id": 207,
+      "offset": 474,
+      "text": "The action accuracy of AutoDroid and baselines is listed in Table 2.",
+      "anchor": "",
+      "source_hash": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601"
+    },
+    "S27": {
+      "evidence_id": "S-0b8af8948e107a9befac",
+      "document_id": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "page": 10,
+      "section": "6.2 Action Accuracy",
+      "paragraph_id": 207,
+      "offset": 543,
+      "text": "AutoDroid outperforms baselines on every action type, resulting in an overall accuracy improvement of 37.6%.",
+      "anchor": "",
+      "source_hash": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601"
+    },
+    "S28": {
+      "evidence_id": "S-c104ae64d89448714d3b",
+      "document_id": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "page": 10,
+      "section": "6.2 Action Accuracy",
+      "paragraph_id": 207,
+      "offset": 652,
+      "text": "Among all the actions, clicking is the simplest, only requiring the decision of the element ID.",
+      "anchor": "",
+      "source_hash": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601"
+    },
+    "S29": {
+      "evidence_id": "S-8ef6ae3cf080efcbc71a",
+      "document_id": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "page": 10,
+      "section": "6.2 Action Accuracy",
+      "paragraph_id": 207,
+      "offset": 748,
+      "text": "On the other hand, scrolling and inputting necessitate specifying the direction or value of the UI element, and determining completion entails considering all previous actions.It is also observed that with",
+      "anchor": "",
+      "source_hash": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601"
+    },
+    "S30": {
+      "evidence_id": "S-31cbf59b19a4",
+      "document_id": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "page": 3,
+      "section": "2.3 LLM meets Mobile Task Automation",
+      "text": "Researchers have also attempted to build agents that can directly manipulate GUI elements like human users [15, 16, 35, 42].",
+      "anchor": "[15, 16, 35, 42]",
+      "paragraph_id": 50,
+      "source_hash": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+      "grouped": true,
+      "location": "body",
+      "end_page": 3
+    }
+  },
+  "seconds": 191.36,
+  "cost": {
+    "model": 7
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "config": {
+    "scholar": {
+      "name": "Kai Yu",
+      "affiliation": "Jiao Tong"
+    },
+    "works": "configs/v7.json",
+    "years": [
+      2015,
+      2026
+    ],
+    "sources": [
+      "OpenAlex",
+      "Semantic Scholar",
+      "arXiv",
+      "Crossref"
+    ],
+    "screen": 84,
+    "cutoffs": [
+      10,
+      15,
+      20
+    ],
+    "investigate": 20,
+    "model": "deepseek-v4.1-flash-1017",
+    "version": "8.7",
+    "budget": {
+      "model": 320,
+      "http": 0
+    },
+    "workers": 10,
+    "inputs": {
+      "F5-TTS": "outputs/v86-main-01",
+      "META-GUI": "outputs/v86-main-01"
+    },
+    "directory_source": "outputs/v83-main-01/directory.json",
+    "frozen": "outputs/v86-main-01",
+    "rpm": 36
+  },
+  "targets": {
+    "F5-TTS": {
+      "snapshot": "bff0f1536244836e70e2c3aa89a8ffdb90331855f4a9580afe1bf77dec5011a1",
+      "ranking": "e10409c6703b1da1dc345aa23a8dd5068575468941fb246ff84e53a89a46a311",
+      "selected": [
+        "C479",
+        "C226",
+        "C50",
+        "C49",
+        "C200",
+        "C437",
+        "C492",
+        "C37",
+        "C298",
+        "C54",
+        "C387",
+        "C338",
+        "C63",
+        "C490",
+        "C303",
+        "C474",
+        "C493",
+        "C487",
+        "C172",
+        "C53"
+      ],
+      "compared": 74,
+      "decision": "fdebc98612825ac0d9bd25f79b23f20f8a668d6f8c729bd6bc2a53b33dc75e9b",
+      "inputs": "da7bae289f5dc0246bcd3f2494549db220d56fdda617be2caa83a1999555e28b"
+    },
+    "META-GUI": {
+      "snapshot": "443a5014404c71c73856d591ba4628ad0c5a3389a236ee971062909836f03e5f",
+      "ranking": "ff634fecdb886d51fafd91009478e5327232e0f9c33fe63ec61663c0d34e9256",
+      "selected": [
+        "C83",
+        "C20",
+        "C06",
+        "C96",
+        "C23",
+        "C21",
+        "C59",
+        "C58",
+        "C57",
+        "C34",
+        "C75",
+        "C32",
+        "C55",
+        "C18",
+        "C50",
+        "C67",
+        "C15",
+        "C04",
+        "C08",
+        "C25"
+      ],
+      "compared": 60,
+      "decision": "a823211152e4d36a0b2b979eb722db12eebc135e0f71587075bc578bd0a48fe8",
+      "inputs": "c26ae9fba22f8894ba5105ac0137b18aac3b65bb2c5c5be42e27765202a581be"
+    }
+  },
+  "works": [
+    {
+      "key": "StateNet",
+      "title": "Towards Universal Dialogue State Tracking",
+      "doi": "10.18653/v1/d18-1299"
+    },
+    {
+      "key": "F5-TTS",
+      "title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+      "doi": "10.18653/v1/2025.acl-long.313"
+    },
+    {
+      "key": "META-GUI",
+      "title": "META-GUI: Towards Multi-modal Conversational Agents on Mobile GUI",
+      "doi": "10.18653/v1/2022.emnlp-main.449"
+    }
+  ],
+  "parent": "5b8055023a8d204011314c397d316196be1ed6074a3ed93c56eebc7696a63435"
+}

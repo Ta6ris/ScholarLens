@@ -1,0 +1,818 @@
+{
+  "key": "StateNet",
+  "id": "C48",
+  "fp": "299caa259eb8948b35853e4ef658ab262a7abb9dadaccf62797b6f61c177b137",
+  "title": "Slot Attention with Value Normalization for Multi-Domain Dialogue State Tracking",
+  "eid": "E-4838f22a4841",
+  "origin": "initial",
+  "stage": "classified",
+  "stop": "FINISHED",
+  "claims": [
+    {
+      "kind": "BACKGROUND_MENTION",
+      "evidence": [
+        "S1"
+      ],
+      "statement": "Ren et al. (2018) propose StateNet, which shares all parameters among slots and fixes the word embeddings during training to handle new slots.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": true,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-b025cba84054bc9e211e",
+      "anchor_id": "S-94cd8df4b614",
+      "proof": "ransfer knowledge between slots, Zhong et al. (2018) propose a global-local architecture to share parameters among slots and Ren et al. (2018) propose StateNet that shares all parameters among slots and fix the word embeddings during training to handle new slots.",
+      "page": 8,
+      "supporting_evidence_ids": [
+        "S-94cd8df4b614"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-94cd8df4b614",
+          "document_id": "f270980fae86faa903aab51fbb812ac7c3fdbd3c34b4dca5efa77b99644e1280",
+          "page": 8,
+          "section": "6 Related Work",
+          "text": "To transfer knowledge between slots, Zhong et al. (2018) propose a global-local architecture to share parameters among slots and Ren et al. (2018) propose StateNet that shares all parameters among slots and fix the word embeddings during training to handle new slots.",
+          "anchor": "Ren et al. (2018)",
+          "paragraph_id": 283,
+          "source_hash": "f270980fae86faa903aab51fbb812ac7c3fdbd3c34b4dca5efa77b99644e1280",
+          "grouped": true,
+          "location": "body",
+          "end_page": 8
+        }
+      ],
+      "attribution_scope": "joint",
+      "reason": "Ren et al. (2018) propose StateNet, which shares all parameters among slots and fixes the word embeddings during training to handle new slots.",
+      "action": "Ren et al. (2018) propose StateNet, which shares all parameters among slots and fixes the word embeddings during training to handle new slots.",
+      "contribution": "Ren et al. (2018) propose StateNet, which shares all parameters among slots and fixes the word embeddings during training to handle new slots.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/d18-1299",
+      "citing_work_id": "10.18653/v1/2020.emnlp-main.243",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S1",
+            "id": "S1",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S1",
+        "behavior": "S1",
+        "qualifier": null,
+        "original_grouped": true,
+        "text": "To transfer knowledge between slots, Zhong et al. (2018) propose a global-local architecture to share parameters among slots and Ren et al. (2018) propose StateNet that shares all parameters among slots and fix the word embeddings during training to handle new slots.",
+        "page": 8,
+        "normalizations": [
+          "restrict_to_joint"
+        ],
+        "per_anchor": {
+          "S1": {
+            "page": 8,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "source": "S1"
+      },
+      "finding_id": "F-915e1912a123"
+    }
+  ],
+  "shown": [
+    "S-94cd8df4b614"
+  ],
+  "B": false,
+  "A": false,
+  "independent": true,
+  "snippets": [
+    {
+      "span_id": "S-94cd8df4b614",
+      "text": "To transfer knowledge between slots, Zhong et al. (2018) propose a global-local architecture to share parameters among slots and Ren et al. (2018) propose StateNet that shares all parameters among slots and fix the word embeddings during training to handle new slots.",
+      "page": 8,
+      "section": "6 Related Work",
+      "marker": "Ren et al. (2018)",
+      "grouped": true,
+      "version": "f270980fae86faa903aab51fbb812ac7c3fdbd3c34b4dca5efa77b99644e1280",
+      "location": "body",
+      "next_sentence": "",
+      "other_anchors": 0
+    }
+  ],
+  "cases": [],
+  "status": "INDEPENDENT",
+  "issues": [
+    "The saved related-work mention establishes only that Ren et al. proposed StateNet. The visible results list begins with GLAD, so page 7 may reveal whether StateNet is another named baseline and whether the citing authors compared against or used it.",
+    "StateNet may be used or compared outside Related Work; a results-table, baseline, or retraining mention would change whether only a background mention is warranted.",
+    "Need to inspect the remaining results excerpt (S5–S9) to determine whether StateNet appears as a named baseline/comparison; current visible evidence supports only the saved background mention.",
+    "No material gap remains: the only supported link is a related-work description of StateNet; no citing-author use, baseline comparison, retraining, or target-specific evaluation is evidenced, and further reading of already covered related-work/results material is unlikely to change that conclusion."
+  ],
+  "steps": [
+    {
+      "visible": [
+        "S1"
+      ],
+      "before": [],
+      "errors": [],
+      "added": [
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "reviews": [
+        []
+      ],
+      "proposals": [
+        {
+          "kind": "BACKGROUND_MENTION",
+          "source": {
+            "id": "S1"
+          },
+          "statement": "Ren et al. (2018) propose StateNet, which shares all parameters among slots and fixes the word embeddings during training to handle new slots."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S1",
+              "id": "S1",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S1",
+          "behavior": "S1",
+          "qualifier": null,
+          "original_grouped": true,
+          "text": "To transfer knowledge between slots, Zhong et al. (2018) propose a global-local architecture to share parameters among slots and Ren et al. (2018) propose StateNet that shares all parameters among slots and fix the word embeddings during training to handle new slots.",
+          "page": 8,
+          "normalizations": [
+            "restrict_to_joint"
+          ],
+          "per_anchor": {
+            "S1": {
+              "page": 8,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "source": "S1",
+          "accepted_id": "C-b025cba84054bc9e211e"
+        }
+      ],
+      "seen_saved": 0,
+      "menu_key": "read_section:4.2 Results",
+      "question": "The related-work sentence describes StateNet, but the visible evidence does not yet show whether the citing authors used StateNet as a baseline or compared results against it. Results may resolve that material gap.",
+      "where": "read_section:4.2 Results",
+      "actual": [
+        "read_section",
+        "4.2 Results"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "BACKGROUND_MENTION",
+          "source": "S1",
+          "status": "saved",
+          "id": "C-b025cba84054bc9e211e",
+          "issues": []
+        }
+      ],
+      "saved_after": [
+        "C-b025cba84054bc9e211e"
+      ],
+      "after": [
+        "C-b025cba84054bc9e211e"
+      ],
+      "new": [
+        "C-b025cba84054bc9e211e"
+      ],
+      "revised": [],
+      "related": [],
+      "progress": "FACT",
+      "unresolved": []
+    },
+    {
+      "visible": [
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S1"
+      ],
+      "before": [
+        "C-b025cba84054bc9e211e"
+      ],
+      "errors": [],
+      "added": [
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "details": [],
+      "seen_saved": 1,
+      "menu_key": "read_page:7",
+      "question": "The saved related-work mention establishes only that Ren et al. proposed StateNet. The visible results list begins with GLAD, so page 7 may reveal whether StateNet is another named baseline and whether the citing authors compared against or used it.",
+      "where": "read_page:7",
+      "actual": [
+        "read_page",
+        "7"
+      ],
+      "receipt": [],
+      "saved_after": [
+        "C-b025cba84054bc9e211e"
+      ],
+      "after": [
+        "C-b025cba84054bc9e211e"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "The saved related-work mention establishes only that Ren et al. proposed StateNet. The visible results list begins with GLAD, so page 7 may reveal whether StateNet is another named baseline and whether the citing authors compared against or used it."
+      ]
+    },
+    {
+      "visible": [
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "before": [
+        "C-b025cba84054bc9e211e"
+      ],
+      "errors": [],
+      "added": [
+        "S16"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "details": [],
+      "seen_saved": 1,
+      "menu_key": "search_document",
+      "question": "StateNet may be used or compared outside Related Work; a results-table, baseline, or retraining mention would change whether only a background mention is warranted.",
+      "where": "search_document",
+      "actual": [
+        "search_document",
+        "StateNet"
+      ],
+      "receipt": [],
+      "saved_after": [
+        "C-b025cba84054bc9e211e"
+      ],
+      "after": [
+        "C-b025cba84054bc9e211e"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "The saved related-work mention establishes only that Ren et al. proposed StateNet. The visible results list begins with GLAD, so page 7 may reveal whether StateNet is another named baseline and whether the citing authors compared against or used it.",
+        "StateNet may be used or compared outside Related Work; a results-table, baseline, or retraining mention would change whether only a background mention is warranted."
+      ]
+    },
+    {
+      "visible": [
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "before": [
+        "C-b025cba84054bc9e211e"
+      ],
+      "errors": [],
+      "added": [],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "details": [],
+      "seen_saved": 1,
+      "menu_key": "redisplay:S5",
+      "question": "Need to inspect the remaining results excerpt (S5–S9) to determine whether StateNet appears as a named baseline/comparison; current visible evidence supports only the saved background mention.",
+      "where": "redisplay:S5",
+      "actual": [
+        "redisplay",
+        "S5"
+      ],
+      "redisplayed": "S5",
+      "receipt": [],
+      "saved_after": [
+        "C-b025cba84054bc9e211e"
+      ],
+      "after": [
+        "C-b025cba84054bc9e211e"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "NONE",
+      "unresolved": [
+        "The saved related-work mention establishes only that Ren et al. proposed StateNet. The visible results list begins with GLAD, so page 7 may reveal whether StateNet is another named baseline and whether the citing authors compared against or used it.",
+        "StateNet may be used or compared outside Related Work; a results-table, baseline, or retraining mention would change whether only a background mention is warranted.",
+        "Need to inspect the remaining results excerpt (S5–S9) to determine whether StateNet appears as a named baseline/comparison; current visible evidence supports only the saved background mention."
+      ]
+    },
+    {
+      "visible": [
+        "S5",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "before": [
+        "C-b025cba84054bc9e211e"
+      ],
+      "errors": [],
+      "added": [],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "finish",
+      "details": [],
+      "seen_saved": 1,
+      "question": "No material gap remains: the only supported link is a related-work description of StateNet; no citing-author use, baseline comparison, retraining, or target-specific evaluation is evidenced, and further reading of already covered related-work/results material is unlikely to change that conclusion.",
+      "where": "",
+      "receipt": [],
+      "saved_after": [
+        "C-b025cba84054bc9e211e"
+      ],
+      "after": [
+        "C-b025cba84054bc9e211e"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "NONE",
+      "unresolved": [
+        "The saved related-work mention establishes only that Ren et al. proposed StateNet. The visible results list begins with GLAD, so page 7 may reveal whether StateNet is another named baseline and whether the citing authors compared against or used it.",
+        "StateNet may be used or compared outside Related Work; a results-table, baseline, or retraining mention would change whether only a background mention is warranted.",
+        "Need to inspect the remaining results excerpt (S5–S9) to determine whether StateNet appears as a named baseline/comparison; current visible evidence supports only the saved background mention.",
+        "No material gap remains: the only supported link is a related-work description of StateNet; no citing-author use, baseline comparison, retraining, or target-specific evaluation is evidenced, and further reading of already covered related-work/results material is unlikely to change that conclusion."
+      ]
+    }
+  ],
+  "visible": true,
+  "profiles": [],
+  "basis": {
+    "status": "INDEPENDENT",
+    "basis": "Disjoint stable author identifiers and publication affiliations"
+  },
+  "evidence": {
+    "evidence_id": "E-4838f22a4841",
+    "target": {
+      "title": "Towards Universal Dialogue State Tracking",
+      "year": 2018,
+      "published": "2018-01-01",
+      "doi": "10.18653/v1/d18-1299",
+      "openalex_id": "https://openalex.org/W2963641152",
+      "semantic_id": "",
+      "arxiv_id": "1810.09587",
+      "authors": [
+        {
+          "name": "Liliang Ren",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5055976235",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kaige Xie",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5032594507",
+          "semantic_id": ""
+        },
+        {
+          "name": "Chen Lü",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0003-1927-2391",
+          "openalex_id": "https://openalex.org/A5100605099",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "openalex_id": "https://openalex.org/A5043098653",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 170,
+      "count_source": "OpenAlex",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "landing": [
+        "https://doi.org/10.18653/v1/d18-1299",
+        "http://arxiv.org/abs/1810.09587"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://www.aclweb.org/anthology/D18-1299.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1810.09587",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W2963641152"
+      ],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2026": 4,
+        "2025": 12,
+        "2024": 11,
+        "2023": 26,
+        "2022": 27,
+        "2021": 26,
+        "2020": 35,
+        "2019": 29
+      },
+      "citation_percentile": 0.97121787,
+      "fwci": 6.4019,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "Dialogue state tracker is the core part of a spoken dialogue system. It estimates the beliefs of possible user’s goals at every dialogue turn. However, for most current approaches, it’s difficult to scale to large dialogue domains. They have one or more of following limitations: (a) Some models don’t work in the situation where slot values in ontology changes dynamically; (b) The number of model parameters is proportional to the number of slots; (c) Some models extract features based on hand-crafted lexicons. To tackle these challenges, we propose StateNet, a universal dialogue state tracker. It is independent of the number of values, shares parameters across all slots, and uses pre-trained word vectors instead of explicit semantic dictionaries. Our experiments on two datasets show that our approach not only overcomes the limitations, but also significantly outperforms the performance of state-of-the-art approaches."
+    },
+    "citing": {
+      "title": "Slot Attention with Value Normalization for Multi-Domain Dialogue State Tracking",
+      "year": 2020,
+      "published": "2020-01-01",
+      "doi": "10.18653/v1/2020.emnlp-main.243",
+      "openalex_id": "https://openalex.org/W3099140977",
+      "semantic_id": "",
+      "arxiv_id": "",
+      "authors": [
+        {
+          "name": "Yexiang Wang",
+          "affiliations": [
+            "East China University of Science and Technology"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5032683572",
+          "semantic_id": ""
+        },
+        {
+          "name": "Yi Guo",
+          "affiliations": [
+            "East China University of Science and Technology"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5103574985",
+          "semantic_id": ""
+        },
+        {
+          "name": "Siqi Zhu",
+          "affiliations": [
+            "East China University of Science and Technology"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5102377737",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 38,
+      "count_source": "OpenAlex",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "landing": [
+        "https://doi.org/10.18653/v1/2020.emnlp-main.243"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://www.aclweb.org/anthology/2020.emnlp-main.243.pdf",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W3099140977"
+      ],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2026": 4,
+        "2025": 2,
+        "2024": 11,
+        "2023": 11,
+        "2022": 8,
+        "2021": 2
+      },
+      "citation_percentile": 0.82109438,
+      "fwci": 1.0662,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "Incompleteness of domain ontology and unavailability of some values are two inevitable problems of dialogue state tracking (DST). Existing approaches generally fall into two extremes: choosing models without ontology or embedding ontology in models leading to over-dependence. In this paper, we propose a new architecture to cleverly exploit ontology, which consists of Slot Attention (SA) and Value Normalization (VN), referred to as SAVN. Moreover, we supplement the annotation of supporting span for MultiWOZ 2.1, which is the shortest span in utterances to support the labeled value. SA shares knowledge between slots and utterances and only needs a simple structure to predict the supporting span. VN is designed specifically for the use of ontology, which can convert supporting spans to the values. Empirical results demonstrate that SAVN achieves the state-of-the-art joint accuracy of 54.52% on MultiWOZ 2.0 and 54.86% on MultiWOZ 2.1. Besides, we evaluate VN with incomplete ontology. The results show that even if only 30% ontology is used, VN can also contribute to our model."
+    },
+    "relations": [
+      "OpenAlex cites:W2963641152 page=2",
+      "OpenAlex publication_date:desc",
+      "OpenAlex publication_date:asc",
+      "OpenAlex cited_by_count:desc",
+      "cached graph W2963641152"
+    ],
+    "document": {
+      "source": "OpenAlex OA",
+      "url": "https://aclanthology.org/2020.emnlp-main.243.pdf",
+      "sha256": "f270980fae86faa903aab51fbb812ac7c3fdbd3c34b4dca5efa77b99644e1280",
+      "file": "blobs/f2/f270980fae86faa903aab51fbb812ac7c3fdbd3c34b4dca5efa77b99644e1280"
+    },
+    "excerpts": [
+      {
+        "quote": "To transfer knowledge between slots, Zhong et al. (2018) propose a global-local architecture to share parameters among slots and Ren et al. (2018) propose StateNet that shares all parameters among slots and fix the word embeddings during training to handle new slots.",
+        "context": "Traditional dialogue state tracking models extract utterance semantics by hand-crafted features and complex domain-specific lexicons (Wang and Lemon, 2013; Williams, 2014; Henderson et al., 2014) to predict the dialogue states, which is hard to adapt to new domains. Then, to overcome this drawback, Mrkˇsi ́c et al. (2017) propose a novel Neural Belief Tracking (NBT) framework with learning n-gram representation of utterance by using a convolutional neural network, and achieve better performance. At the same time, Models for multi-domain DST have then been proposed. Rastogi et al. (2017) build a multi-domain DST model by two-layer bi-GRU and Ramadan et al. (2018) track domain and the dialogue states jointly through multiple bi-LSTM. They employ semantic similarity between utterances and the values in ontology and allow the knowledge to be shared across domains. To transfer knowledge between slots, Zhong et al. (2018) propose a global-local architecture to share parameters among slots and Ren et al. (2018) propose StateNet that shares all parameters among slots and fix the word embeddings during training to handle new slots.",
+        "page": 8,
+        "section": "6 Related Work",
+        "anchor": "Ren et al. (2018)",
+        "span_id": "S-94cd8df4b614",
+        "block": 283,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 8,
+        "blocks": [
+          283
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-4615e13f5eec",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      }
+    ],
+    "kind": "背景引用",
+    "status": "VERIFIED",
+    "reason": "Ren et al. (2018) propose StateNet, which shares all parameters among slots and fixes the word embeddings during training to handle new slots.",
+    "confidence": 0.9,
+    "classifier": "llm",
+    "labels": [
+      "背景引用"
+    ],
+    "support": {
+      "背景引用": [
+        "S-94cd8df4b614"
+      ]
+    },
+    "findings": [
+      {
+        "label": "背景引用",
+        "span_id": "S-94cd8df4b614",
+        "quote": "ransfer knowledge between slots, Zhong et al. (2018) propose a global-local architecture to share parameters among slots and Ren et al. (2018) propose StateNet that shares all parameters among slots and fix the word embeddings during training to handle new slots.",
+        "reason": "Ren et al. (2018) propose StateNet, which shares all parameters among slots and fixes the word embeddings during training to handle new slots.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "Ren et al. (2018) propose StateNet, which shares all parameters among slots and fixes the word embeddings during training to handle new slots.",
+        "citing_action": "Ren et al. (2018) propose StateNet, which shares all parameters among slots and fixes the word embeddings during training to handle new slots.",
+        "limitations": ""
+      }
+    ],
+    "reference": {
+      "reference_id": "R-4615e13f5eec",
+      "method": "title_author",
+      "text": "Liliang Ren, Kaige Xie, Lu Chen, and Kai Yu. 2018. Towards universal dialogue state tracking. In Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing, pages 2780– 2786, Brussels, Belgium. Association for Computational Linguistics.",
+      "page": 9,
+      "number": null,
+      "author_key": "ren",
+      "year_key": "2018"
+    },
+    "stage": "classified",
+    "author_overlap": "未发现作者重合线索"
+  },
+  "map": {
+    "S1": {
+      "evidence_id": "S-94cd8df4b614",
+      "document_id": "f270980fae86faa903aab51fbb812ac7c3fdbd3c34b4dca5efa77b99644e1280",
+      "page": 8,
+      "section": "6 Related Work",
+      "text": "To transfer knowledge between slots, Zhong et al. (2018) propose a global-local architecture to share parameters among slots and Ren et al. (2018) propose StateNet that shares all parameters among slots and fix the word embeddings during training to handle new slots.",
+      "anchor": "Ren et al. (2018)",
+      "paragraph_id": 283,
+      "source_hash": "f270980fae86faa903aab51fbb812ac7c3fdbd3c34b4dca5efa77b99644e1280",
+      "grouped": true,
+      "location": "body",
+      "end_page": 8
+    },
+    "S2": {
+      "evidence_id": "S-1c2115697393d4e3128b",
+      "document_id": "f270980fae86faa903aab51fbb812ac7c3fdbd3c34b4dca5efa77b99644e1280",
+      "page": 6,
+      "section": "4.2 Results",
+      "paragraph_id": 238,
+      "offset": 0,
+      "text": "Two standard metrics, joint accuracy and slot accuracy, can be employed to evaluate the performance of our model.",
+      "anchor": "",
+      "source_hash": "f270980fae86faa903aab51fbb812ac7c3fdbd3c34b4dca5efa77b99644e1280"
+    },
+    "S3": {
+      "evidence_id": "S-b211fe6ea983e7c15c73",
+      "document_id": "f270980fae86faa903aab51fbb812ac7c3fdbd3c34b4dca5efa77b99644e1280",
+      "page": 6,
+      "section": "4.2 Results",
+      "paragraph_id": 238,
+      "offset": 114,
+      "text": "Joint accuracy is the accuracy of dialogue states, which requires that all (domain, slot, value) triples in the dialogue states are predicted correctly.",
+      "anchor": "",
+      "source_hash": "f270980fae86faa903aab51fbb812ac7c3fdbd3c34b4dca5efa77b99644e1280"
+    },
+    "S4": {
+      "evidence_id": "S-4fb9bd546ef89bd63b60",
+      "document_id": "f270980fae86faa903aab51fbb812ac7c3fdbd3c34b4dca5efa77b99644e1280",
+      "page": 6,
+      "section": "4.2 Results",
+      "paragraph_id": 238,
+      "offset": 267,
+      "text": "And slot accuracy is the accuracy of (domain, slot, value) triples, which requires that the predicted value of (domain, slot) pair is predicted correctly.",
+      "anchor": "",
+      "source_hash": "f270980fae86faa903aab51fbb812ac7c3fdbd3c34b4dca5efa77b99644e1280"
+    },
+    "S5": {
+      "evidence_id": "S-7ce51a9de95b9c88701f",
+      "document_id": "f270980fae86faa903aab51fbb812ac7c3fdbd3c34b4dca5efa77b99644e1280",
+      "page": 6,
+      "section": "4.2 Results",
+      "paragraph_id": 238,
+      "offset": 422,
+      "text": "The joint accuracy is a more challenging metric, for there is a considerable number of (domain, slot) pairs in dialogue states.",
+      "anchor": "",
+      "source_hash": "f270980fae86faa903aab51fbb812ac7c3fdbd3c34b4dca5efa77b99644e1280"
+    },
+    "S6": {
+      "evidence_id": "S-71b2485b8a6e880e8ffe",
+      "document_id": "f270980fae86faa903aab51fbb812ac7c3fdbd3c34b4dca5efa77b99644e1280",
+      "page": 6,
+      "section": "4.2 Results",
+      "paragraph_id": 239,
+      "offset": 0,
+      "text": "To better evaluate the role of supporting spans, we have trained two versions of SA, one of which utilizes the original training set called SAraw and the other employs the SP training set called SAsp.",
+      "anchor": "",
+      "source_hash": "f270980fae86faa903aab51fbb812ac7c3fdbd3c34b4dca5efa77b99644e1280"
+    },
+    "S7": {
+      "evidence_id": "S-524079b19ad57a160d41",
+      "document_id": "f270980fae86faa903aab51fbb812ac7c3fdbd3c34b4dca5efa77b99644e1280",
+      "page": 6,
+      "section": "4.2 Results",
+      "paragraph_id": 239,
+      "offset": 201,
+      "text": "And we make a comparison with the following existing models:",
+      "anchor": "",
+      "source_hash": "f270980fae86faa903aab51fbb812ac7c3fdbd3c34b4dca5efa77b99644e1280"
+    },
+    "S8": {
+      "evidence_id": "S-07dc367ef16135be892f",
+      "document_id": "f270980fae86faa903aab51fbb812ac7c3fdbd3c34b4dca5efa77b99644e1280",
+      "page": 6,
+      "section": "4.2 Results",
+      "paragraph_id": 240,
+      "offset": 0,
+      "text": "• GLAD (Zhong et al., 2018) shares parameters",
+      "anchor": "",
+      "source_hash": "f270980fae86faa903aab51fbb812ac7c3fdbd3c34b4dca5efa77b99644e1280"
+    },
+    "S9": {
+      "evidence_id": "S-23df8623ccad5fd27490",
+      "document_id": "f270980fae86faa903aab51fbb812ac7c3fdbd3c34b4dca5efa77b99644e1280",
+      "page": 7,
+      "section": "4.2 Results",
+      "paragraph_id": 254,
+      "offset": 0,
+      "text": "θ 10% 20% 30% 40% 50% 60% 70% 80% 90% 100% -1.0 8.41 12.05 13.19 14.67 19.46 22.41 31.49 38.50 46.76 54.86 -0.5 33.35 22.30 17.48 20.15 20.89 26.97 31.84 38.68 46.76 54.86 0 33.35 25.83 25.99 24.86 22.58 29.61 36.43 41.67 48.29 54.86 0.3 33.35 30.20 33.66 38.18 39.81 48.60 48.75 51.43 53.5 54.86 0.5 33.44 35.71 43.44 46.88 49.43 49.81 51.40 51.87 53.57 54.86 0.7 34.03 40.64 45.97 47.19 48.14 49.42 51.28 49.55 51.18 54.86 0.9 33.44 41.76 45.39 46.10 46.90 47.84 48.19 46.52 47.43 52.10 1.0 45.74 45.74 45.74 45.74 45.74 45.74 45.74 45.74 45.74 45.74",
+      "anchor": "",
+      "source_hash": "f270980fae86faa903aab51fbb812ac7c3fdbd3c34b4dca5efa77b99644e1280"
+    },
+    "S10": {
+      "evidence_id": "S-a9e5f084321bcc092ba2",
+      "document_id": "f270980fae86faa903aab51fbb812ac7c3fdbd3c34b4dca5efa77b99644e1280",
+      "page": 7,
+      "section": "4.2 Results",
+      "paragraph_id": 255,
+      "offset": 0,
+      "text": "Table 4: The performance of SAVN with incomplete ontology on MultiWOZ 2.1.",
+      "anchor": "",
+      "source_hash": "f270980fae86faa903aab51fbb812ac7c3fdbd3c34b4dca5efa77b99644e1280"
+    },
+    "S11": {
+      "evidence_id": "S-e1979a988e4f0d0d801c",
+      "document_id": "f270980fae86faa903aab51fbb812ac7c3fdbd3c34b4dca5efa77b99644e1280",
+      "page": 7,
+      "section": "4.2 Results",
+      "paragraph_id": 255,
+      "offset": 75,
+      "text": "The percentage in the header refers to the usage rate of ontology and the θ is introduced in Equation 10.",
+      "anchor": "",
+      "source_hash": "f270980fae86faa903aab51fbb812ac7c3fdbd3c34b4dca5efa77b99644e1280"
+    },
+    "S12": {
+      "evidence_id": "S-a368a4a5e59b483f9b9a",
+      "document_id": "f270980fae86faa903aab51fbb812ac7c3fdbd3c34b4dca5efa77b99644e1280",
+      "page": 7,
+      "section": "4.2 Results",
+      "paragraph_id": 256,
+      "offset": 0,
+      "text": "VN gains 9.12% absolute improvement.",
+      "anchor": "",
+      "source_hash": "f270980fae86faa903aab51fbb812ac7c3fdbd3c34b4dca5efa77b99644e1280"
+    },
+    "S13": {
+      "evidence_id": "S-2904d078a2b22fc7dac9",
+      "document_id": "f270980fae86faa903aab51fbb812ac7c3fdbd3c34b4dca5efa77b99644e1280",
+      "page": 7,
+      "section": "4.2 Results",
+      "paragraph_id": 256,
+      "offset": 37,
+      "text": "Combining results from two tables, we demonstrate that the performance of SA is similar to TRADE and SA has about 5% higher absolute performance than DST-span, which is also a span-based method using BERT.",
+      "anchor": "",
+      "source_hash": "f270980fae86faa903aab51fbb812ac7c3fdbd3c34b4dca5efa77b99644e1280"
+    },
+    "S14": {
+      "evidence_id": "S-f67158deff07dd0528a4",
+      "document_id": "f270980fae86faa903aab51fbb812ac7c3fdbd3c34b4dca5efa77b99644e1280",
+      "page": 7,
+      "section": "4.2 Results",
+      "paragraph_id": 257,
+      "offset": 0,
+      "text": "Comparing SAraw with SAsp, we find that their performance is similar without VN and the improvement of SAsp performance is obviously greater than that of SAraw by VN, which shows that SAsp has learned more about semantics so that it could output the supporting span and can be better combined with VN.",
+      "anchor": "",
+      "source_hash": "f270980fae86faa903aab51fbb812ac7c3fdbd3c34b4dca5efa77b99644e1280"
+    },
+    "S15": {
+      "evidence_id": "S-15218bcbe14c1a504588",
+      "document_id": "f270980fae86faa903aab51fbb812ac7c3fdbd3c34b4dca5efa77b99644e1280",
+      "page": 7,
+      "section": "4.2 Results",
+      "paragraph_id": 257,
+      "offset": 302,
+      "text": "Furthermore, by comparing VN1 with VN12, we prove that VN has enough performance for the MultiWOZ dataset with only one transformer layer.",
+      "anchor": "",
+      "source_hash": "f270980fae86faa903aab51fbb812ac7c3fdbd3c34b4dca5efa77b99644e1280"
+    },
+    "S16": {
+      "evidence_id": "S-dede11d348940205d1c3",
+      "document_id": "f270980fae86faa903aab51fbb812ac7c3fdbd3c34b4dca5efa77b99644e1280",
+      "page": 8,
+      "section": "6 Related Work",
+      "paragraph_id": 283,
+      "offset": 873,
+      "text": "To transfer knowledge between slots, Zhong et al. (2018) propose a global-local architecture to share parameters among slots and Ren et al. (2018) propose StateNet that shares all parameters among slots and fix the word embeddings during training to handle new slots.",
+      "anchor": "",
+      "source_hash": "f270980fae86faa903aab51fbb812ac7c3fdbd3c34b4dca5efa77b99644e1280"
+    }
+  },
+  "seconds": 69.05,
+  "cost": {
+    "model": 5
+  }
+}

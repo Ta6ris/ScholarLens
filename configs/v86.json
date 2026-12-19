@@ -1,0 +1,39 @@
+{
+  "scholar": {
+    "name": "Kai Yu",
+    "affiliation": "Jiao Tong"
+  },
+  "works": "configs/v7.json",
+  "years": [
+    2015,
+    2026
+  ],
+  "sources": [
+    "OpenAlex",
+    "Semantic Scholar",
+    "arXiv",
+    "Crossref"
+  ],
+  "screen": 84,
+  "cutoffs": [
+    10,
+    15,
+    20
+  ],
+  "investigate": 20,
+  "model": "deepseek-v4.1-flash-1017",
+  "version": "8.6",
+  "budget": {
+    "model": 420,
+    "http": 600
+  },
+  "workers": 10,
+  "inputs": {
+    "StateNet": "outputs/v82-main-01",
+    "META-GUI": "outputs/v83-main-01",
+    "F5-TTS": "outputs/v83-main-01"
+  },
+  "directory_source": "outputs/v83-main-01/directory.json",
+  "frozen": "outputs/v85-select-01",
+  "rpm": 36
+}

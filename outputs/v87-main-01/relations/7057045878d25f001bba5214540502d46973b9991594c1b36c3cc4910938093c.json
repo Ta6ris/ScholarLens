@@ -1,0 +1,757 @@
+{
+  "key": "META-GUI",
+  "id": "C50",
+  "fp": "7057045878d25f001bba5214540502d46973b9991594c1b36c3cc4910938093c",
+  "title": "Mobile-Bench-v2: A More Realistic and Comprehensive Benchmark for VLM-based Mobile Agents",
+  "eid": "E-ba4d6ef33530",
+  "origin": "initial",
+  "stage": "classified",
+  "stop": "FINISHED",
+  "claims": [
+    {
+      "kind": "BACKGROUND_MENTION",
+      "evidence": [
+        "S1"
+      ],
+      "statement": "META-GUI is cited as providing tasks for multi-round dialogues in an overview of mobile-agent benchmarks.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": false,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-5cf947600c7ad32c869a",
+      "anchor_id": "S-0f31c9537e5e",
+      "proof": "Meta-GUI [48] provides tasks for multi-round dialogues.",
+      "page": 4,
+      "supporting_evidence_ids": [
+        "S-0f31c9537e5e"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-0f31c9537e5e",
+          "document_id": "f5d6dfd9c3d30c94d78a9d35d5ccc7c305c70c6df3743cc883afa37049889057",
+          "page": 4,
+          "section": "2.2 Mobile Agent Benchmarks",
+          "text": "Meta-GUI [48] provides tasks for multi-round dialogues.",
+          "anchor": "[48]",
+          "paragraph_id": 32,
+          "source_hash": "f5d6dfd9c3d30c94d78a9d35d5ccc7c305c70c6df3743cc883afa37049889057",
+          "grouped": false,
+          "location": "body",
+          "end_page": 4
+        }
+      ],
+      "attribution_scope": "unique",
+      "reason": "META-GUI is cited as providing tasks for multi-round dialogues in an overview of mobile-agent benchmarks.",
+      "action": "META-GUI is cited as providing tasks for multi-round dialogues in an overview of mobile-agent benchmarks.",
+      "contribution": "META-GUI is cited as providing tasks for multi-round dialogues in an overview of mobile-agent benchmarks.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2022.emnlp-main.449",
+      "citing_work_id": "10.48550/arxiv.2505.11891",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S1",
+            "id": "S1",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S1",
+        "behavior": "S1",
+        "qualifier": null,
+        "original_grouped": false,
+        "text": "Meta-GUI [48] provides tasks for multi-round dialogues.",
+        "page": 4,
+        "normalizations": [],
+        "per_anchor": {
+          "S1": {
+            "page": 4,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "attribution": "",
+        "source": "S1"
+      },
+      "finding_id": "F-4697a9908414"
+    }
+  ],
+  "shown": [
+    "S-0f31c9537e5e",
+    "S-79b4849c4975"
+  ],
+  "B": false,
+  "A": false,
+  "independent": false,
+  "snippets": [
+    {
+      "span_id": "S-0f31c9537e5e",
+      "text": "Meta-GUI [48] provides tasks for multi-round dialogues.",
+      "page": 4,
+      "section": "2.2 Mobile Agent Benchmarks",
+      "marker": "[48]",
+      "grouped": false,
+      "version": "f5d6dfd9c3d30c94d78a9d35d5ccc7c305c70c6df3743cc883afa37049889057",
+      "location": "body",
+      "next_sentence": "",
+      "other_anchors": 1
+    },
+    {
+      "span_id": "S-79b4849c4975",
+      "text": "Subsequently, Mind2web [47] incorporates additional GUI data of varying sizes, and Meta-GUI [48] provides tasks for multi-round dialogues.",
+      "page": 4,
+      "section": "2.2 Mobile Agent Benchmarks",
+      "marker": "[48]",
+      "grouped": true,
+      "version": "f5d6dfd9c3d30c94d78a9d35d5ccc7c305c70c6df3743cc883afa37049889057",
+      "location": "body",
+      "next_sentence": "",
+      "other_anchors": 1
+    }
+  ],
+  "cases": [],
+  "status": "UNKNOWN",
+  "issues": [
+    "Need to determine whether the citing paper actually uses META-GUI tasks or only cites it as related benchmark work."
+  ],
+  "steps": [
+    {
+      "visible": [
+        "S1",
+        "S2"
+      ],
+      "before": [],
+      "errors": [],
+      "added": [
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "details": [],
+      "seen_saved": 0,
+      "menu_key": "read_context:S1",
+      "question": "Need to determine whether the citing paper actually uses META-GUI tasks or only cites it as related benchmark work.",
+      "where": "read_context:S1",
+      "actual": [
+        "read_context",
+        "S-0f31c9537e5e"
+      ],
+      "receipt": [],
+      "saved_after": [],
+      "after": [],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "Need to determine whether the citing paper actually uses META-GUI tasks or only cites it as related benchmark work."
+      ]
+    },
+    {
+      "visible": [
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S1",
+        "S2"
+      ],
+      "before": [],
+      "errors": [],
+      "added": [],
+      "reviews": [
+        []
+      ],
+      "proposals": [
+        {
+          "kind": "BACKGROUND_MENTION",
+          "source": {
+            "id": "S1"
+          },
+          "statement": "META-GUI is cited as providing tasks for multi-round dialogues in an overview of mobile-agent benchmarks."
+        }
+      ],
+      "executed": true,
+      "action": "finish",
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S1",
+              "id": "S1",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S1",
+          "behavior": "S1",
+          "qualifier": null,
+          "original_grouped": false,
+          "text": "Meta-GUI [48] provides tasks for multi-round dialogues.",
+          "page": 4,
+          "normalizations": [],
+          "per_anchor": {
+            "S1": {
+              "page": 4,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "attribution": "",
+          "source": "S1",
+          "accepted_id": "C-5cf947600c7ad32c869a"
+        }
+      ],
+      "seen_saved": 0,
+      "question": "Only a related-work characterization is supported; no explicit use, comparison, or evaluation of META-GUI by the citing paper is visible, so further evidence would need a methods or dataset section that directly names META-GUI.",
+      "where": "",
+      "legacy_errors": [],
+      "resolved": {},
+      "open_gaps": null,
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "BACKGROUND_MENTION",
+          "source": "S1",
+          "status": "saved",
+          "id": "C-5cf947600c7ad32c869a",
+          "issues": []
+        }
+      ],
+      "saved_after": [
+        "C-5cf947600c7ad32c869a"
+      ],
+      "after": [
+        "C-5cf947600c7ad32c869a"
+      ],
+      "new": [
+        "C-5cf947600c7ad32c869a"
+      ],
+      "revised": [],
+      "related": [],
+      "progress": "FACT",
+      "unresolved": [
+        "Need to determine whether the citing paper actually uses META-GUI tasks or only cites it as related benchmark work."
+      ]
+    }
+  ],
+  "visible": true,
+  "profiles": [
+    {
+      "author_position": 8,
+      "name": "Yunxin Liu",
+      "status": "VERIFIED",
+      "person_id": "P-3d65ea8b0138",
+      "evidence_id": "E-ba4d6ef33530",
+      "identifiers": [
+        "https://openalex.org/A5102880548",
+        "https://orcid.org/0000-0001-7352-8955"
+      ],
+      "affiliations": [
+        "Renmin University of China",
+        "Tsinghua University"
+      ],
+      "byline_page": 1,
+      "byline_hash": "f5d6dfd9c3d30c94d78a9d35d5ccc7c305c70c6df3743cc883afa37049889057",
+      "binding": "affiliation marker 5",
+      "bibliographic_link": null,
+      "distinctions": [
+        {
+          "source": "https://air.tsinghua.edu.cn/en/info/1046/1193.htm",
+          "snapshot": "blobs/68/68903730c4a17ddb083dcf0e7b00dcc2e340eb0d6605f170da9c66ac650b1e6f",
+          "retrieved_at": "2026-12-19T12:22:15+00:00",
+          "name": "Yunxin Liu",
+          "affiliation": "Tsinghua University",
+          "title": "IEEE Fellow",
+          "raw": "Tsinghua University, IEEE Fellow",
+          "year": "",
+          "time_basis": "profile only",
+          "after_publication": null
+        }
+      ],
+      "identity_evidence_id": "I-20e6624b1c61"
+    },
+    {
+      "author_position": 10,
+      "name": "Bo An",
+      "status": "VERIFIED",
+      "person_id": "P-745b75be7a27",
+      "evidence_id": "E-ba4d6ef33530",
+      "identifiers": [
+        "https://openalex.org/A5017743551",
+        "https://orcid.org/0000-0002-7064-7438"
+      ],
+      "affiliations": [
+        "Nanyang Technological University"
+      ],
+      "byline_page": 1,
+      "byline_hash": "f5d6dfd9c3d30c94d78a9d35d5ccc7c305c70c6df3743cc883afa37049889057",
+      "binding": "affiliation marker 1",
+      "bibliographic_link": null,
+      "distinctions": [
+        {
+          "source": "https://personal.ntu.edu.sg/boan/index.html",
+          "snapshot": "blobs/ee/eec454ca205526c90097440de636f77b72de7072843b5961cda521d22bfa9f53",
+          "retrieved_at": "2026-12-19T12:22:17+00:00",
+          "name": "Bo An",
+          "affiliation": "Nanyang Technological University",
+          "title": "AAAI Fellow",
+          "raw": "He is a fellow of AAAI.",
+          "year": "",
+          "time_basis": "profile only",
+          "after_publication": null
+        }
+      ],
+      "identity_evidence_id": "I-fc07ceda848d"
+    }
+  ],
+  "basis": {
+    "status": "UNKNOWN",
+    "limitation": "Incomplete author identifiers or affiliations"
+  },
+  "evidence": {
+    "evidence_id": "E-ba4d6ef33530",
+    "target": {
+      "title": "META-GUI: Towards Multi-modal Conversational Agents on Mobile GUI",
+      "year": 2022,
+      "published": "2022-01-01",
+      "doi": "10.18653/v1/2022.emnlp-main.449",
+      "openalex_id": "https://openalex.org/W4385574370",
+      "semantic_id": "",
+      "arxiv_id": "2205.11029",
+      "authors": [
+        {
+          "name": "Liangtai Sun",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5111220718",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xingyu Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-6729-2277",
+          "openalex_id": "https://openalex.org/A5100387346",
+          "semantic_id": ""
+        },
+        {
+          "name": "Lu Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-5685-7017",
+          "openalex_id": "https://openalex.org/A5100432093",
+          "semantic_id": ""
+        },
+        {
+          "name": "Tianle Dai",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zichen Zhu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-9321-5662",
+          "openalex_id": "https://openalex.org/A5067207088",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "openalex_id": "https://openalex.org/A5043098653",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 130,
+      "count_source": "OpenAlex",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "landing": [
+        "https://doi.org/10.18653/v1/2022.emnlp-main.449",
+        "http://arxiv.org/abs/2205.11029"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://aclanthology.org/2022.emnlp-main.449.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2205.11029",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4385574370"
+      ],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2026": 40,
+        "2025": 56,
+        "2024": 30,
+        "2023": 3,
+        "2022": 1
+      },
+      "citation_percentile": 0.96998877,
+      "fwci": 5.1337,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "Task-oriented dialogue (TOD) systems have been widely used by mobile phone intelligent assistants to accomplish tasks such as calendar scheduling or hotel reservation. Current TOD systems usually focus on multi-turn text/speech interaction, then they would call back-end APIs designed for TODs to perform the task. However, this API-based architecture greatly limits the information-searching capability of intelligent assistants and may even lead to task failure if TOD-specific APIs are not available or the task is too complicated to be executed by the provided APIs. In this paper, we propose a new TOD architecture: GUI-based task-oriented dialogue system (GUI-TOD). A GUI-TOD system can directly perform GUI operations on real APPs and execute tasks without invoking TOD-specific backend APIs. Furthermore, we release META-GUI, a dataset for training a Multi-modal convErsaTional Agent on mobile GUI. We also propose a multi-model action prediction and response model, which show promising results on META-GUI. The dataset, codes and leaderboard are publicly available."
+    },
+    "citing": {
+      "title": "Mobile-Bench-v2: A More Realistic and Comprehensive Benchmark for VLM-based Mobile Agents",
+      "year": 2025,
+      "published": "2025-05-17",
+      "doi": "10.48550/arxiv.2505.11891",
+      "openalex_id": "https://openalex.org/W4417300244",
+      "semantic_id": "",
+      "arxiv_id": "2505.11891",
+      "authors": [
+        {
+          "name": "Weikai Xu",
+          "affiliations": [
+            "Nanyang Technological University",
+            "Xiaomi (China)"
+          ],
+          "orcid": "https://orcid.org/0000-0001-7172-1807",
+          "openalex_id": "https://openalex.org/A5021956496",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zhizheng Jiang",
+          "affiliations": [
+            "Xiaomi (China)"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5166040254",
+          "semantic_id": ""
+        },
+        {
+          "name": "Yuxuan Liu",
+          "affiliations": [
+            "Renmin University of China",
+            "Tsinghua University"
+          ],
+          "orcid": "https://orcid.org/0000-0003-4394-1989",
+          "openalex_id": "https://openalex.org/A5100460417",
+          "semantic_id": ""
+        },
+        {
+          "name": "Pengzhi Gao",
+          "affiliations": [
+            "Xiaomi (China)"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5166040255",
+          "semantic_id": ""
+        },
+        {
+          "name": "Wei Liu",
+          "affiliations": [
+            "Xiaomi (China)"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5165952853",
+          "semantic_id": ""
+        },
+        {
+          "name": "Jian Luan",
+          "affiliations": [
+            "Xiaomi (China)"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5165944228",
+          "semantic_id": ""
+        },
+        {
+          "name": "Yuanchun Li",
+          "affiliations": [
+            "Tsinghua University"
+          ],
+          "orcid": "https://orcid.org/0000-0001-9021-3429",
+          "openalex_id": "https://openalex.org/A5100628295",
+          "semantic_id": ""
+        },
+        {
+          "name": "Yunxin Liu",
+          "affiliations": [
+            "Renmin University of China",
+            "Tsinghua University"
+          ],
+          "orcid": "https://orcid.org/0000-0001-7352-8955",
+          "openalex_id": "https://openalex.org/A5102880548",
+          "semantic_id": ""
+        },
+        {
+          "name": "Bin Wang",
+          "affiliations": [
+            "Xiaomi (China)"
+          ],
+          "orcid": "https://orcid.org/0000-0003-3213-5199",
+          "openalex_id": "https://openalex.org/A5102025141",
+          "semantic_id": ""
+        },
+        {
+          "name": "Bo An",
+          "affiliations": [
+            "Nanyang Technological University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7064-7438",
+          "openalex_id": "https://openalex.org/A5017743551",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 26,
+      "count_source": "OpenAlex",
+      "venue": "arXiv",
+      "landing": [
+        "http://arxiv.org/abs/2505.11891"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://arxiv.org/pdf/2505.11891",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4417300244"
+      ],
+      "topic": "Web Data Mining and Analysis",
+      "citation_history": {
+        "2026": 23,
+        "2025": 3
+      },
+      "citation_percentile": null,
+      "fwci": null,
+      "work_type": "preprint",
+      "metrics_retrieved_at": "2026-12-15T14:54:35+00:00",
+      "abstract": "VLM-based mobile agents are increasingly popular due to their capabilities to interact with smartphone GUIs and XML-structured texts and to complete daily tasks. However, existing online benchmarks struggle with obtaining stable reward signals due to dynamic environmental changes. Offline benchmarks evaluate the agents through single-path trajectories, which stands in contrast to the inherently multi-solution characteristics of GUI tasks. Additionally, both types of benchmarks fail to assess whether mobile agents can handle noise or engage in proactive interactions due to a lack of noisy apps or overly full instructions during the evaluation process. To address these limitations, we use a slot-based instruction generation method to construct a more realistic and comprehensive benchmark named Mobile-Bench-v2. Mobile-Bench-v2 includes a common task split, with offline multi-path evaluation to assess the agent's ability to obtain step rewards during task execution. It contains a noisy split based on pop-ups and ads apps, and a contaminated split named AITZ-Noise to formulate a real noisy environment. Furthermore, an ambiguous instruction split with preset Q\\&A interactions is released to evaluate the agent's proactive interaction capabilities. We conduct evaluations on these splits using the single-agent framework AppAgent-v1, the multi-agent framework Mobile-Agent-v2, as well as other mobile agents such as UI-Tars and OS-Atlas. Code and data are available at https://huggingface.co/datasets/xwk123/MobileBench-v2."
+    },
+    "relations": [
+      "cached cites:W4385574370 page=1 size=50",
+      "cached graph W4385574370"
+    ],
+    "document": {
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/2505.11891",
+      "sha256": "f5d6dfd9c3d30c94d78a9d35d5ccc7c305c70c6df3743cc883afa37049889057",
+      "file": "blobs/f5/f5d6dfd9c3d30c94d78a9d35d5ccc7c305c70c6df3743cc883afa37049889057"
+    },
+    "excerpts": [
+      {
+        "quote": "Subsequently, Mind2web [47] incorporates additional GUI data of varying sizes, and Meta-GUI [48] provides tasks for multi-round dialogues.",
+        "context": "As shown in Table 1, AndroidEnv [41] and MobilEnv [17] are the first to create LLM agent evaluation environments based on reinforcement learning. Mobile-Bench [16] and AppBench [42] introduce online benchmarks combining API and GUI, while MobileAgentBench [5] establishes the first fully automated multimodal benchmark for VLM-based GUI agents. More offline benchmarks [8, 9, 14] are released, which are primarily categorized into GUI understanding and task-oriented. (1) For task-oriented benchmarks, AITW [10] and AITZ [11] create large-scale benchmarks based on Google apps, while AMEX [12] supplements these benchmarks by adding data for GUI understanding with similar app types. ScreenSpot [13], Mobile3M [20], and GUIOdyssey [15] focus on more granular element grounding and task planning. (2) Rico [43] is the first non-annotated GUI corpus, followed by ScreenQA [44], Widget Caption [45], and Screen2words [46], which is for Q&A, widget understanding, and page summarization. Subsequently, Mind2web [47] incorporates additional GUI data of varying sizes, and Meta-GUI [48] provides tasks for multi-round dialogues.",
+        "page": 4,
+        "section": "2.2 Mobile Agent Benchmarks",
+        "anchor": "[48]",
+        "span_id": "S-79b4849c4975",
+        "block": 32,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          32
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-d3755daeb4de",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "Meta-GUI [48] provides tasks for multi-round dialogues.",
+        "context": "As shown in Table 1, AndroidEnv [41] and MobilEnv [17] are the first to create LLM agent evaluation environments based on reinforcement learning. Mobile-Bench [16] and AppBench [42] introduce online benchmarks combining API and GUI, while MobileAgentBench [5] establishes the first fully automated multimodal benchmark for VLM-based GUI agents. More offline benchmarks [8, 9, 14] are released, which are primarily categorized into GUI understanding and task-oriented. (1) For task-oriented benchmarks, AITW [10] and AITZ [11] create large-scale benchmarks based on Google apps, while AMEX [12] supplements these benchmarks by adding data for GUI understanding with similar app types. ScreenSpot [13], Mobile3M [20], and GUIOdyssey [15] focus on more granular element grounding and task planning. (2) Rico [43] is the first non-annotated GUI corpus, followed by ScreenQA [44], Widget Caption [45], and Screen2words [46], which is for Q&A, widget understanding, and page summarization. Subsequently, Mind2web [47] incorporates additional GUI data of varying sizes, and Meta-GUI [48] provides tasks for multi-round dialogues.",
+        "page": 4,
+        "section": "2.2 Mobile Agent Benchmarks",
+        "anchor": "[48]",
+        "span_id": "S-0f31c9537e5e",
+        "block": 32,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          32
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-d3755daeb4de",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      }
+    ],
+    "kind": "背景引用",
+    "status": "VERIFIED",
+    "reason": "META-GUI is cited as providing tasks for multi-round dialogues in an overview of mobile-agent benchmarks.",
+    "confidence": 0.9,
+    "classifier": "llm",
+    "labels": [
+      "背景引用"
+    ],
+    "support": {
+      "背景引用": [
+        "S-0f31c9537e5e"
+      ]
+    },
+    "findings": [
+      {
+        "label": "背景引用",
+        "span_id": "S-0f31c9537e5e",
+        "quote": "Meta-GUI [48] provides tasks for multi-round dialogues.",
+        "reason": "META-GUI is cited as providing tasks for multi-round dialogues in an overview of mobile-agent benchmarks.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "META-GUI is cited as providing tasks for multi-round dialogues in an overview of mobile-agent benchmarks.",
+        "citing_action": "META-GUI is cited as providing tasks for multi-round dialogues in an overview of mobile-agent benchmarks.",
+        "limitations": ""
+      }
+    ],
+    "reference": {
+      "reference_id": "R-d3755daeb4de",
+      "method": "title_author",
+      "text": "Liangtai Sun, Xingyu Chen, Lu Chen, Tianle Dai, Zichen Zhu, and Kai Yu. META-GUI: Towards multi-modal conversational agents on mobile GUI. In Yoav Goldberg, Zornitsa Kozareva, and Yue Zhang, editors, Proceedings of the 2022 Conference on Empirical Methods in Natural Language Processing, pages 6699–6712, Abu Dhabi, United Arab Emirates, 2022. Association for Computational Linguistics.",
+      "page": 14,
+      "number": 48,
+      "author_key": "sun",
+      "year_key": "2022"
+    },
+    "stage": "classified",
+    "author_overlap": "未发现作者重合线索"
+  },
+  "map": {
+    "S1": {
+      "evidence_id": "S-0f31c9537e5e",
+      "document_id": "f5d6dfd9c3d30c94d78a9d35d5ccc7c305c70c6df3743cc883afa37049889057",
+      "page": 4,
+      "section": "2.2 Mobile Agent Benchmarks",
+      "text": "Meta-GUI [48] provides tasks for multi-round dialogues.",
+      "anchor": "[48]",
+      "paragraph_id": 32,
+      "source_hash": "f5d6dfd9c3d30c94d78a9d35d5ccc7c305c70c6df3743cc883afa37049889057",
+      "grouped": false,
+      "location": "body",
+      "end_page": 4
+    },
+    "S2": {
+      "evidence_id": "S-79b4849c4975",
+      "document_id": "f5d6dfd9c3d30c94d78a9d35d5ccc7c305c70c6df3743cc883afa37049889057",
+      "page": 4,
+      "section": "2.2 Mobile Agent Benchmarks",
+      "text": "Subsequently, Mind2web [47] incorporates additional GUI data of varying sizes, and Meta-GUI [48] provides tasks for multi-round dialogues.",
+      "anchor": "[48]",
+      "paragraph_id": 32,
+      "source_hash": "f5d6dfd9c3d30c94d78a9d35d5ccc7c305c70c6df3743cc883afa37049889057",
+      "grouped": true,
+      "location": "body",
+      "end_page": 4
+    },
+    "S3": {
+      "evidence_id": "S-ff3c1ec34e6708e5efda",
+      "document_id": "f5d6dfd9c3d30c94d78a9d35d5ccc7c305c70c6df3743cc883afa37049889057",
+      "page": 4,
+      "section": "2.2 Mobile Agent Benchmarks",
+      "text": "As shown in Table 1, AndroidEnv [41] and MobilEnv [17] are the first to create LLM agent evaluation environments based on reinforcement learning. Mobile-Bench [16] and AppBench [42] introduce online benchmarks combining API and GUI, while MobileAgentBench [5] establishes the first fully automated multimodal benchmark for VLM-based GUI agents. More offline benchmarks [8, 9, 14] are released, which are primarily categorized into GUI understanding and task-oriented. (1) For task-oriented benchmarks, AITW [10] and AITZ [11] create large-scale benchmarks based on Google apps, while AMEX [12] supplements these benchmarks by adding data for GUI understanding with similar app types. ScreenSpot [13], Mobile3M [20], and GUIOdyssey [15] focus on more granular element grounding and task planning. (2) Rico [43] is the first non-annotated GUI corpus, followed by ScreenQA [44], Widget Caption [45], and Screen2words [46], which is for Q&A, widget understanding, and page summarization. Subsequently, Mind2web [47] incorporates additional GUI data of varying sizes, and Meta-GUI [48] provides tasks for multi-round dialogues.",
+      "anchor": "[48]",
+      "paragraph_id": 32,
+      "source_hash": "f5d6dfd9c3d30c94d78a9d35d5ccc7c305c70c6df3743cc883afa37049889057",
+      "grouped": false,
+      "location": "body",
+      "end_page": 4,
+      "context_of": "S-0f31c9537e5e"
+    },
+    "S4": {
+      "evidence_id": "S-8d71dc208d0f3c93140d",
+      "document_id": "f5d6dfd9c3d30c94d78a9d35d5ccc7c305c70c6df3743cc883afa37049889057",
+      "page": 4,
+      "section": "2.2 Mobile Agent Benchmarks",
+      "paragraph_id": 32,
+      "offset": 0,
+      "text": "As shown in Table 1, AndroidEnv [41] and MobilEnv [17] are the first to create LLM agent evaluation environments based on reinforcement learning.",
+      "anchor": "",
+      "source_hash": "f5d6dfd9c3d30c94d78a9d35d5ccc7c305c70c6df3743cc883afa37049889057"
+    },
+    "S5": {
+      "evidence_id": "S-21410d94f7c4e62fe7a0",
+      "document_id": "f5d6dfd9c3d30c94d78a9d35d5ccc7c305c70c6df3743cc883afa37049889057",
+      "page": 4,
+      "section": "2.2 Mobile Agent Benchmarks",
+      "paragraph_id": 32,
+      "offset": 146,
+      "text": "Mobile-Bench [16] and AppBench [42] introduce online benchmarks combining API and GUI, while MobileAgentBench [5] establishes the first fully automated multimodal benchmark for VLM-based GUI agents.",
+      "anchor": "",
+      "source_hash": "f5d6dfd9c3d30c94d78a9d35d5ccc7c305c70c6df3743cc883afa37049889057"
+    },
+    "S6": {
+      "evidence_id": "S-040d142220339f943e92",
+      "document_id": "f5d6dfd9c3d30c94d78a9d35d5ccc7c305c70c6df3743cc883afa37049889057",
+      "page": 4,
+      "section": "2.2 Mobile Agent Benchmarks",
+      "paragraph_id": 32,
+      "offset": 345,
+      "text": "More offline benchmarks [8, 9, 14] are released, which are primarily categorized into GUI understanding and task-oriented. (1) For task-oriented benchmarks, AITW [10] and AITZ [11] create large-scale benchmarks based on Google apps, while AMEX [12] supplements these benchmarks by adding data for GUI understanding with similar app types.",
+      "anchor": "",
+      "source_hash": "f5d6dfd9c3d30c94d78a9d35d5ccc7c305c70c6df3743cc883afa37049889057"
+    },
+    "S7": {
+      "evidence_id": "S-52a9f40635e526000501",
+      "document_id": "f5d6dfd9c3d30c94d78a9d35d5ccc7c305c70c6df3743cc883afa37049889057",
+      "page": 4,
+      "section": "2.2 Mobile Agent Benchmarks",
+      "paragraph_id": 32,
+      "offset": 684,
+      "text": "ScreenSpot [13], Mobile3M [20], and GUIOdyssey [15] focus on more granular element grounding and task planning. (2) Rico [43] is the first non-annotated GUI corpus, followed by ScreenQA [44], Widget Caption [45], and Screen2words [46], which is for Q&A, widget understanding, and page summarization.",
+      "anchor": "",
+      "source_hash": "f5d6dfd9c3d30c94d78a9d35d5ccc7c305c70c6df3743cc883afa37049889057"
+    },
+    "S8": {
+      "evidence_id": "S-2df5435c502c37e43420",
+      "document_id": "f5d6dfd9c3d30c94d78a9d35d5ccc7c305c70c6df3743cc883afa37049889057",
+      "page": 4,
+      "section": "2.2 Mobile Agent Benchmarks",
+      "paragraph_id": 32,
+      "offset": 984,
+      "text": "Subsequently, Mind2web [47] incorporates additional GUI data of varying sizes, and Meta-GUI [48] provides tasks for multi-round dialogues.",
+      "anchor": "",
+      "source_hash": "f5d6dfd9c3d30c94d78a9d35d5ccc7c305c70c6df3743cc883afa37049889057"
+    },
+    "S9": {
+      "evidence_id": "S-925d45630fa84afbe2ad",
+      "document_id": "f5d6dfd9c3d30c94d78a9d35d5ccc7c305c70c6df3743cc883afa37049889057",
+      "page": 4,
+      "section": "3.1 Mobile Task Formulation",
+      "paragraph_id": 33,
+      "offset": 0,
+      "text": "For mobile agents, there are four essential capabilities: (i) Overall Planning to determine the action step sequences. (ii) Action Thought to produce an action description at each step (e.g., “open the flight detail page”), (iii) Element Grounding to identify a widget (e.g., “[Click](x1,y1)”) on the GUI, (iiii) Action Reflection to determine whether the next GUI matches the expectation.",
+      "anchor": "",
+      "source_hash": "f5d6dfd9c3d30c94d78a9d35d5ccc7c305c70c6df3743cc883afa37049889057"
+    }
+  },
+  "seconds": 21.48,
+  "cost": {
+    "model": 2
+  }
+}

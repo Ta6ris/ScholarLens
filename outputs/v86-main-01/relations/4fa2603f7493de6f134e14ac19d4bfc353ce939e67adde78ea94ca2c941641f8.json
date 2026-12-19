@@ -1,0 +1,1625 @@
+{
+  "key": "F5-TTS",
+  "id": "C303",
+  "fp": "4fa2603f7493de6f134e14ac19d4bfc353ce939e67adde78ea94ca2c941641f8",
+  "title": "UmbraTTS: Adapting Text-to-Speech to Environmental Contexts with Flow Matching",
+  "eid": "E-90c90ebab109",
+  "origin": "external",
+  "stage": "classified",
+  "stop": "PARTIAL",
+  "claims": [
+    {
+      "kind": "METHOD_ADOPTION",
+      "evidence": [
+        "S1"
+      ],
+      "statement": "The UmbraTTS authors follow the F5-TTS framework as the basis for their advanced architecture for environmental conditioning.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": false,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-a86b0f3645a904d52e29",
+      "anchor_id": "S-cd7c9d83bfa5",
+      "proof": "Following the F5-TTS framework (Chen et al., 2024), which demonstrated the effectiveness of flow matching for textto-speech, we propose an advanced architecture for environmental conditioning.",
+      "page": 2,
+      "supporting_evidence_ids": [
+        "S-cd7c9d83bfa5"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-cd7c9d83bfa5",
+          "document_id": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+          "page": 2,
+          "section": "3. Proposed Method",
+          "text": "Following the F5-TTS framework (Chen et al., 2024), which demonstrated the effectiveness of flow matching for textto-speech, we propose an advanced architecture for environmental conditioning.",
+          "anchor": "Chen et al., 2024)",
+          "paragraph_id": 16,
+          "source_hash": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+          "grouped": false,
+          "location": "body",
+          "end_page": 2
+        }
+      ],
+      "attribution_scope": "unique",
+      "reason": "The UmbraTTS authors follow the F5-TTS framework as the basis for their advanced architecture for environmental conditioning.",
+      "action": "The UmbraTTS authors follow the F5-TTS framework as the basis for their advanced architecture for environmental conditioning.",
+      "contribution": "The UmbraTTS authors follow the F5-TTS framework as the basis for their advanced architecture for environmental conditioning.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2025.acl-long.313",
+      "citing_work_id": "10.48550/arxiv.2506.09874",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S1",
+            "id": "S1",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S1",
+        "behavior": "S1",
+        "qualifier": null,
+        "original_grouped": false,
+        "text": "Following the F5-TTS framework (Chen et al., 2024), which demonstrated the effectiveness of flow matching for textto-speech, we propose an advanced architecture for environmental conditioning.",
+        "page": 2,
+        "normalizations": [],
+        "per_anchor": {
+          "S1": {
+            "page": 2,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "source": "S1"
+      },
+      "finding_id": "F-19b9ecbc2519"
+    },
+    {
+      "kind": "ACTUAL_USE",
+      "evidence": [
+        "S2"
+      ],
+      "statement": "UmbraTTS uses F5-TTS to synthesize speech from text and then mixes that speech with real background recordings.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": false,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-93218e7a93bcde680976",
+      "anchor_id": "S-b7be72604b16",
+      "proof": "Specifically, we use F5-TTS (Chen et al., 2024) to synthesize speech from text and then mix it with real background recordings.",
+      "page": 4,
+      "supporting_evidence_ids": [
+        "S-b7be72604b16"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-b7be72604b16",
+          "document_id": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+          "page": 4,
+          "section": "4.2. Qualitative Human Evaluation",
+          "text": "Specifically, we use F5-TTS (Chen et al., 2024) to synthesize speech from text and then mix it with real background recordings.",
+          "anchor": "Chen et al., 2024)",
+          "paragraph_id": 61,
+          "source_hash": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+          "grouped": false,
+          "location": "body",
+          "end_page": 4
+        }
+      ],
+      "attribution_scope": "unique",
+      "reason": "UmbraTTS uses F5-TTS to synthesize speech from text and then mixes that speech with real background recordings.",
+      "action": "UmbraTTS uses F5-TTS to synthesize speech from text and then mixes that speech with real background recordings.",
+      "contribution": "UmbraTTS uses F5-TTS to synthesize speech from text and then mixes that speech with real background recordings.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2025.acl-long.313",
+      "citing_work_id": "10.48550/arxiv.2506.09874",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S2",
+            "id": "S2",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S2",
+        "behavior": "S2",
+        "qualifier": null,
+        "original_grouped": false,
+        "text": "Specifically, we use F5-TTS (Chen et al., 2024) to synthesize speech from text and then mix it with real background recordings.",
+        "page": 4,
+        "normalizations": [],
+        "per_anchor": {
+          "S2": {
+            "page": 4,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "source": "S2"
+      }
+    },
+    {
+      "kind": "POSITIVE_EVALUATION",
+      "evidence": [
+        "S1"
+      ],
+      "statement": "The UmbraTTS authors credit F5-TTS with demonstrating the effectiveness of flow matching for text-to-speech.",
+      "beneficiary": "target",
+      "advantage": "demonstrated the effectiveness of flow matching for textto-speech",
+      "modification": "",
+      "clause": "",
+      "joint": false,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-c139717b6b0960eda65c",
+      "anchor_id": "S-cd7c9d83bfa5",
+      "proof": "Following the F5-TTS framework (Chen et al., 2024), which demonstrated the effectiveness of flow matching for textto-speech, we propose an advanced architecture for environmental conditioning.",
+      "page": 2,
+      "supporting_evidence_ids": [
+        "S-cd7c9d83bfa5"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-cd7c9d83bfa5",
+          "document_id": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+          "page": 2,
+          "section": "3. Proposed Method",
+          "text": "Following the F5-TTS framework (Chen et al., 2024), which demonstrated the effectiveness of flow matching for textto-speech, we propose an advanced architecture for environmental conditioning.",
+          "anchor": "Chen et al., 2024)",
+          "paragraph_id": 16,
+          "source_hash": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+          "grouped": false,
+          "location": "body",
+          "end_page": 2
+        }
+      ],
+      "attribution_scope": "unique",
+      "reason": "The UmbraTTS authors credit F5-TTS with demonstrating the effectiveness of flow matching for text-to-speech.",
+      "action": "The UmbraTTS authors credit F5-TTS with demonstrating the effectiveness of flow matching for text-to-speech.",
+      "contribution": "The UmbraTTS authors credit F5-TTS with demonstrating the effectiveness of flow matching for text-to-speech.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2025.acl-long.313",
+      "citing_work_id": "10.48550/arxiv.2506.09874",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S1",
+            "id": "S1",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S1",
+        "behavior": "S1",
+        "qualifier": "S1",
+        "original_grouped": false,
+        "text": "Following the F5-TTS framework (Chen et al., 2024), which demonstrated the effectiveness of flow matching for textto-speech, we propose an advanced architecture for environmental conditioning.",
+        "page": 2,
+        "normalizations": [],
+        "per_anchor": {
+          "S1": {
+            "page": 2,
+            "issues": []
+          }
+        },
+        "fields": {
+          "advantage": {
+            "id": "S1",
+            "offset": 58,
+            "length": 65
+          }
+        },
+        "source": "S1"
+      },
+      "finding_id": "F-36951830576a"
+    }
+  ],
+  "shown": [
+    "S-cd7c9d83bfa5",
+    "S-b7be72604b16",
+    "S-e57d9b6c759c",
+    "S-63575c1ec16b",
+    "S-5a1f01802d820635ec52",
+    "S-4ff655fc379fcfcf2eb2",
+    "S-5745dbb294e0662f095a"
+  ],
+  "B": true,
+  "A": false,
+  "independent": false,
+  "snippets": [
+    {
+      "span_id": "S-cd7c9d83bfa5",
+      "text": "Following the F5-TTS framework (Chen et al., 2024), which demonstrated the effectiveness of flow matching for textto-speech, we propose an advanced architecture for environmental conditioning.",
+      "page": 2,
+      "section": "3. Proposed Method",
+      "marker": "Chen et al., 2024)",
+      "grouped": false,
+      "version": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "location": "body",
+      "next_sentence": "The architecture of our method is illustrated in Fig.",
+      "other_anchors": 3
+    },
+    {
+      "span_id": "S-b7be72604b16",
+      "text": "Specifically, we use F5-TTS (Chen et al., 2024) to synthesize speech from text and then mix it with real background recordings.",
+      "page": 4,
+      "section": "4.2. Qualitative Human Evaluation",
+      "marker": "Chen et al., 2024)",
+      "grouped": false,
+      "version": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "location": "body",
+      "next_sentence": "We randomly select 30 samples from the AudioSet test set and generate paired outputs: one using our method, and the other using F5-TTS with background sounds added post hoc.",
+      "other_anchors": 3
+    },
+    {
+      "span_id": "S-e57d9b6c759c",
+      "text": "We randomly select 30 samples from the AudioSet test set and generate paired outputs: one using our method, and the other using F5-TTS with background sounds added post hoc.",
+      "page": 4,
+      "section": "4.2. Qualitative Human Evaluation",
+      "marker": "F5-TTS",
+      "grouped": false,
+      "version": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "location": "body",
+      "next_sentence": "Participants were asked: In which audio is the speech more naturally and clearly integrated with the background noise?",
+      "other_anchors": 3
+    }
+  ],
+  "cases": [
+    {
+      "author_overlap": "未发现作者重合线索",
+      "case_id": "B-E-90c90ebab109-F-19b9ecbc2519",
+      "evidence_id": "E-90c90ebab109",
+      "target_paper_id": "10.18653/v1/2025.acl-long.313",
+      "citing_paper_id": "10.48550/arxiv.2506.09874",
+      "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+      "impact_types": [
+        "METHOD_ADOPTION",
+        "POSITIVE_EVALUATION"
+      ],
+      "important_person_ids": [],
+      "important_team_ids": [],
+      "identity_evidence_ids": [],
+      "supporting_finding_ids": [
+        "F-19b9ecbc2519",
+        "F-36951830576a"
+      ],
+      "span_id": "S-cd7c9d83bfa5",
+      "evidence_span": "Following the F5-TTS framework (Chen et al., 2024), which demonstrated the effectiveness of flow matching for textto-speech, we propose an advanced architecture for environmental conditioning.",
+      "context": "We introduce UmbraTTS, a flow-matching (Lipman et al., 2022) based method for environmental-aware text-to-speech. Following the F5-TTS framework (Chen et al., 2024), which demonstrated the effectiveness of flow matching for textto-speech, we propose an advanced architecture for environmental conditioning. The architecture of our method is illustrated in Fig. 1 and described below.",
+      "page": 2,
+      "section": "3. Proposed Method",
+      "pdf_sha256": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "source_url": "https://arxiv.org/pdf/2506.09874",
+      "citation_marker": "Chen et al., 2024)",
+      "attribution_scope": "PAPER_AUTHORSHIP",
+      "target_contribution": "The UmbraTTS authors follow the F5-TTS framework as the basis for their advanced architecture for environmental conditioning. / The UmbraTTS authors credit F5-TTS with demonstrating the effectiveness of flow matching for text-to-speech.",
+      "citing_action": "The UmbraTTS authors follow the F5-TTS framework as the basis for their advanced architecture for environmental conditioning. / The UmbraTTS authors credit F5-TTS with demonstrating the effectiveness of flow matching for text-to-speech.",
+      "attribution_reason": "The UmbraTTS authors follow the F5-TTS framework as the basis for their advanced architecture for environmental conditioning. The UmbraTTS authors credit F5-TTS with demonstrating the effectiveness of flow matching for text-to-speech.",
+      "confidence": 0.9,
+      "verification_status": "VERIFIED",
+      "limitations": []
+    }
+  ],
+  "status": "UNKNOWN",
+  "issues": [
+    "The saved facts cover adoption and use of F5-TTS, but the 30-sample paired human evaluation described in S3 has no visible outcome; Section 4.2 may contain a marked result sentence showing which system (UmbraTTS vs. F5-TTS with post-hoc background mixing) was preferred or how they compared.",
+    "unchanged_rejection",
+    "The comparison setup is captured, but the paired A/B result is only visible in unlinked context (87.89% preferred UmbraTTS); without a context_to_anchor link it cannot be submitted as a linked outcome. No further read is likely to yield a distinct direct-source claim, since the relevant context and section reads are exhausted.",
+    "modification_missing",
+    "unchanged_rejection",
+    "unresolved_at_close"
+  ],
+  "steps": [
+    {
+      "visible": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ],
+      "before": [],
+      "errors": [
+        "beneficiary:Input should be 'target', 'citing' or 'other'",
+        "comparison_object_missing"
+      ],
+      "added": [
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14"
+      ],
+      "reviews": [
+        [],
+        [
+          "beneficiary:Input should be 'target', 'citing' or 'other'"
+        ],
+        [],
+        [
+          "comparison_object_missing"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "METHOD_ADOPTION",
+          "source": {
+            "id": "S1"
+          },
+          "statement": "The UmbraTTS authors follow the F5-TTS framework as the basis for their advanced architecture for environmental conditioning."
+        },
+        {
+          "kind": "POSITIVE_EVALUATION",
+          "source": {
+            "id": "S1",
+            "advantage": "demonstrated the effectiveness of flow matching for text-to-speech"
+          },
+          "beneficiary": "F5-TTS",
+          "statement": "The citing authors state that F5-TTS demonstrated the effectiveness of flow matching for text-to-speech."
+        },
+        {
+          "kind": "ACTUAL_USE",
+          "source": {
+            "id": "S2"
+          },
+          "statement": "UmbraTTS uses F5-TTS to synthesize speech from text and then mixes that speech with real background recordings."
+        },
+        {
+          "kind": "BENCHMARK_COMPARISON",
+          "source": {
+            "id": "S3"
+          },
+          "statement": "In a human-evaluation setup, the UmbraTTS authors generated paired outputs from 30 randomly selected AudioSet test samples, one with UmbraTTS and the other with F5-TTS whose synthesized speech had background sounds added post hoc."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S1",
+              "id": "S1",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S1",
+          "behavior": "S1",
+          "qualifier": null,
+          "original_grouped": false,
+          "text": "Following the F5-TTS framework (Chen et al., 2024), which demonstrated the effectiveness of flow matching for textto-speech, we propose an advanced architecture for environmental conditioning.",
+          "page": 2,
+          "normalizations": [],
+          "per_anchor": {
+            "S1": {
+              "page": 2,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "source": "S1",
+          "accepted_id": "C-a86b0f3645a904d52e29"
+        },
+        {
+          "normalizations": [],
+          "per_anchor": {},
+          "fields": {},
+          "locations": {},
+          "source": "S1"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S2",
+              "id": "S2",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S2",
+          "behavior": "S2",
+          "qualifier": null,
+          "original_grouped": false,
+          "text": "Specifically, we use F5-TTS (Chen et al., 2024) to synthesize speech from text and then mix it with real background recordings.",
+          "page": 4,
+          "normalizations": [],
+          "per_anchor": {
+            "S2": {
+              "page": 4,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "source": "S2",
+          "accepted_id": "C-93218e7a93bcde680976"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S3",
+              "id": "S3",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S3": {
+              "page": 4,
+              "issues": [
+                "comparison_object_missing"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S3": 4
+          },
+          "source": "S3"
+        }
+      ],
+      "seen_saved": 0,
+      "menu_key": "read_context:S3",
+      "question": "The paired human evaluation against F5-TTS is described, but no result is visible; its context may show which system participants preferred.",
+      "where": "read_context:S3",
+      "actual": [
+        "read_context",
+        "S-e57d9b6c759c"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "METHOD_ADOPTION",
+          "source": "S1",
+          "status": "saved",
+          "id": "C-a86b0f3645a904d52e29",
+          "issues": []
+        },
+        {
+          "index": 1,
+          "kind": "POSITIVE_EVALUATION",
+          "source": "S1",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "beneficiary:Input should be 'target', 'citing' or 'other'"
+          ]
+        },
+        {
+          "index": 2,
+          "kind": "ACTUAL_USE",
+          "source": "S2",
+          "status": "saved",
+          "id": "C-93218e7a93bcde680976",
+          "issues": []
+        },
+        {
+          "index": 3,
+          "kind": "BENCHMARK_COMPARISON",
+          "source": "S3",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "comparison_object_missing"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-a86b0f3645a904d52e29",
+        "C-93218e7a93bcde680976"
+      ],
+      "after": [
+        "C-a86b0f3645a904d52e29",
+        "C-93218e7a93bcde680976"
+      ],
+      "new": [
+        "C-93218e7a93bcde680976",
+        "C-a86b0f3645a904d52e29"
+      ],
+      "revised": [],
+      "related": [],
+      "progress": "FACT",
+      "unresolved": [
+        "beneficiary:Input should be 'target', 'citing' or 'other'",
+        "comparison_object_missing"
+      ]
+    },
+    {
+      "visible": [
+        "S3",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "before": [
+        "C-a86b0f3645a904d52e29",
+        "C-93218e7a93bcde680976"
+      ],
+      "errors": [],
+      "added": [
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "details": [],
+      "seen_saved": 2,
+      "menu_key": "read_section:3. Proposed Method",
+      "question": "Section 3 may state a concrete architectural change to F5-TTS for environmental conditioning, which would support METHOD_EXTENSION beyond the saved adoption.",
+      "where": "read_section:3. Proposed Method",
+      "actual": [
+        "read_section",
+        "3. Proposed Method"
+      ],
+      "receipt": [],
+      "saved_after": [
+        "C-a86b0f3645a904d52e29",
+        "C-93218e7a93bcde680976"
+      ],
+      "after": [
+        "C-a86b0f3645a904d52e29",
+        "C-93218e7a93bcde680976"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "beneficiary:Input should be 'target', 'citing' or 'other'",
+        "comparison_object_missing",
+        "Section 3 may state a concrete architectural change to F5-TTS for environmental conditioning, which would support METHOD_EXTENSION beyond the saved adoption."
+      ]
+    },
+    {
+      "visible": [
+        "S3",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "before": [
+        "C-a86b0f3645a904d52e29",
+        "C-93218e7a93bcde680976"
+      ],
+      "errors": [],
+      "added": [
+        "S22",
+        "S23",
+        "S24",
+        "S25",
+        "S26",
+        "S27",
+        "S28"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "details": [],
+      "seen_saved": 2,
+      "menu_key": "read_section:4.2. Qualitative Human Evaluation",
+      "question": "The saved facts cover adoption and use of F5-TTS, but the 30-sample paired human evaluation described in S3 has no visible outcome; Section 4.2 may contain a marked result sentence showing which system (UmbraTTS vs. F5-TTS with post-hoc background mixing) was preferred or how they compared.",
+      "where": "read_section:4.2. Qualitative Human Evaluation",
+      "actual": [
+        "read_section",
+        "4.2. Qualitative Human Evaluation"
+      ],
+      "receipt": [],
+      "saved_after": [
+        "C-a86b0f3645a904d52e29",
+        "C-93218e7a93bcde680976"
+      ],
+      "after": [
+        "C-a86b0f3645a904d52e29",
+        "C-93218e7a93bcde680976"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "beneficiary:Input should be 'target', 'citing' or 'other'",
+        "comparison_object_missing",
+        "Section 3 may state a concrete architectural change to F5-TTS for environmental conditioning, which would support METHOD_EXTENSION beyond the saved adoption.",
+        "The saved facts cover adoption and use of F5-TTS, but the 30-sample paired human evaluation described in S3 has no visible outcome; Section 4.2 may contain a marked result sentence showing which system (UmbraTTS vs. F5-TTS with post-hoc background mixing) was preferred or how they compared."
+      ]
+    },
+    {
+      "visible": [
+        "S3",
+        "S22",
+        "S23",
+        "S24",
+        "S25",
+        "S26",
+        "S27",
+        "S28",
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "before": [
+        "C-a86b0f3645a904d52e29",
+        "C-93218e7a93bcde680976"
+      ],
+      "errors": [
+        "unchanged_rejection"
+      ],
+      "added": [],
+      "reviews": [
+        [
+          "unchanged_rejection"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "BENCHMARK_COMPARISON",
+          "source": {
+            "id": "S3"
+          },
+          "comparison_object": "F5-TTS with background sounds added post hoc",
+          "statement": "The UmbraTTS authors construct a 30-sample AudioSet A/B comparison whose paired outputs are UmbraTTS and F5-TTS with background sounds added post hoc."
+        }
+      ],
+      "executed": true,
+      "action": "review",
+      "details": [
+        {
+          "source": "S3"
+        }
+      ],
+      "seen_saved": 2,
+      "question": "The comparison setup is captured, but the paired A/B result is only visible in unlinked context (87.89% preferred UmbraTTS); without a context_to_anchor link it cannot be submitted as a linked outcome. No further read is likely to yield a distinct direct-source claim, since the relevant context and section reads are exhausted.",
+      "where": "",
+      "review_close": true,
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "BENCHMARK_COMPARISON",
+          "source": "S3",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "unchanged_rejection"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-a86b0f3645a904d52e29",
+        "C-93218e7a93bcde680976"
+      ],
+      "after": [
+        "C-a86b0f3645a904d52e29",
+        "C-93218e7a93bcde680976"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "NONE",
+      "unresolved": [
+        "beneficiary:Input should be 'target', 'citing' or 'other'",
+        "comparison_object_missing",
+        "Section 3 may state a concrete architectural change to F5-TTS for environmental conditioning, which would support METHOD_EXTENSION beyond the saved adoption.",
+        "The saved facts cover adoption and use of F5-TTS, but the 30-sample paired human evaluation described in S3 has no visible outcome; Section 4.2 may contain a marked result sentence showing which system (UmbraTTS vs. F5-TTS with post-hoc background mixing) was preferred or how they compared.",
+        "unchanged_rejection",
+        "The comparison setup is captured, but the paired A/B result is only visible in unlinked context (87.89% preferred UmbraTTS); without a context_to_anchor link it cannot be submitted as a linked outcome. No further read is likely to yield a distinct direct-source claim, since the relevant context and section reads are exhausted."
+      ]
+    },
+    {
+      "visible": [
+        "S3",
+        "S22",
+        "S23",
+        "S24",
+        "S25",
+        "S26",
+        "S27",
+        "S28",
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "before": [
+        "C-a86b0f3645a904d52e29",
+        "C-93218e7a93bcde680976"
+      ],
+      "errors": [
+        "modification_missing",
+        "unchanged_rejection",
+        "unresolved_at_close"
+      ],
+      "added": [],
+      "reviews": [
+        [],
+        [
+          "modification_missing"
+        ],
+        [
+          "unchanged_rejection"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "POSITIVE_EVALUATION",
+          "source": {
+            "id": "S1",
+            "advantage": "demonstrated the effectiveness of flow matching for textto-speech"
+          },
+          "beneficiary": "target",
+          "statement": "The UmbraTTS authors credit F5-TTS with demonstrating the effectiveness of flow matching for text-to-speech."
+        },
+        {
+          "kind": "METHOD_EXTENSION",
+          "source": {
+            "id": "S1",
+            "modification": "propose an advanced architecture for environmental conditioning"
+          },
+          "statement": "Following the F5-TTS framework, the UmbraTTS authors propose an advanced architecture for environmental conditioning."
+        },
+        {
+          "kind": "BENCHMARK_COMPARISON",
+          "source": {
+            "id": "S3"
+          },
+          "comparison_object": "F5-TTS with background sounds added post hoc",
+          "statement": "In a paired evaluation, the UmbraTTS authors compare their method with F5-TTS with background sounds added post hoc using 30 randomly selected AudioSet test samples."
+        }
+      ],
+      "executed": true,
+      "action": "finish",
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S1",
+              "id": "S1",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S1",
+          "behavior": "S1",
+          "qualifier": "S1",
+          "original_grouped": false,
+          "text": "Following the F5-TTS framework (Chen et al., 2024), which demonstrated the effectiveness of flow matching for textto-speech, we propose an advanced architecture for environmental conditioning.",
+          "page": 2,
+          "normalizations": [],
+          "per_anchor": {
+            "S1": {
+              "page": 2,
+              "issues": []
+            }
+          },
+          "fields": {
+            "advantage": {
+              "id": "S1",
+              "offset": 58,
+              "length": 65
+            }
+          },
+          "source": "S1",
+          "accepted_id": "C-c139717b6b0960eda65c"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S1",
+              "id": "S1",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S1": {
+              "page": 2,
+              "issues": [
+                "modification_missing"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S1": 2
+          },
+          "source": "S1"
+        },
+        {
+          "source": "S3"
+        }
+      ],
+      "seen_saved": 2,
+      "question": "Stopping: no further marked source remains; the A/B preference result (87.89% for UmbraTTS) is only in unlinked context, so the exact comparative outcome is left unresolved rather than attributed.",
+      "where": "",
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "POSITIVE_EVALUATION",
+          "source": "S1",
+          "status": "saved",
+          "id": "C-c139717b6b0960eda65c",
+          "issues": []
+        },
+        {
+          "index": 1,
+          "kind": "METHOD_EXTENSION",
+          "source": "S1",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "modification_missing"
+          ]
+        },
+        {
+          "index": 2,
+          "kind": "BENCHMARK_COMPARISON",
+          "source": "S3",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "unchanged_rejection"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-a86b0f3645a904d52e29",
+        "C-93218e7a93bcde680976",
+        "C-c139717b6b0960eda65c"
+      ],
+      "after": [
+        "C-a86b0f3645a904d52e29",
+        "C-93218e7a93bcde680976",
+        "C-c139717b6b0960eda65c"
+      ],
+      "new": [
+        "C-c139717b6b0960eda65c"
+      ],
+      "revised": [],
+      "related": [],
+      "progress": "FACT",
+      "unresolved": [
+        "The saved facts cover adoption and use of F5-TTS, but the 30-sample paired human evaluation described in S3 has no visible outcome; Section 4.2 may contain a marked result sentence showing which system (UmbraTTS vs. F5-TTS with post-hoc background mixing) was preferred or how they compared.",
+        "unchanged_rejection",
+        "The comparison setup is captured, but the paired A/B result is only visible in unlinked context (87.89% preferred UmbraTTS); without a context_to_anchor link it cannot be submitted as a linked outcome. No further read is likely to yield a distinct direct-source claim, since the relevant context and section reads are exhausted.",
+        "modification_missing",
+        "unchanged_rejection",
+        "unresolved_at_close"
+      ]
+    }
+  ],
+  "visible": true,
+  "profiles": [],
+  "basis": {
+    "status": "UNKNOWN",
+    "limitation": "Incomplete author identifiers or affiliations"
+  },
+  "evidence": {
+    "evidence_id": "E-90c90ebab109",
+    "target": {
+      "title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+      "year": 2025,
+      "published": "2025-01-01",
+      "doi": "10.18653/v1/2025.acl-long.313",
+      "openalex_id": "https://openalex.org/W4412945617",
+      "semantic_id": "",
+      "arxiv_id": "2410.06885",
+      "authors": [
+        {
+          "name": "Yushen Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5079946802",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zhikang Niu",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "https://orcid.org/0009-0007-1880-7434",
+          "openalex_id": "https://openalex.org/A5108896784",
+          "semantic_id": ""
+        },
+        {
+          "name": "Ziyang Ma",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-8195-3262",
+          "openalex_id": "https://openalex.org/A5100438492",
+          "semantic_id": ""
+        },
+        {
+          "name": "Keqi Deng",
+          "affiliations": [
+            "University of Cambridge"
+          ],
+          "orcid": "https://orcid.org/0000-0003-1490-963X",
+          "openalex_id": "https://openalex.org/A5068367173",
+          "semantic_id": ""
+        },
+        {
+          "name": "Chunhui Wang",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0009-0009-7178-5742",
+          "openalex_id": "https://openalex.org/A5115695439",
+          "semantic_id": ""
+        },
+        {
+          "name": "JianZhao JianZhao",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5119204549",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "openalex_id": "https://openalex.org/A5043098653",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xie Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "https://orcid.org/0000-0001-7423-617X",
+          "openalex_id": "https://openalex.org/A5100329117",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 774,
+      "count_source": "OpenAlex",
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "landing": [
+        "https://doi.org/10.18653/v1/2025.acl-long.313",
+        "http://arxiv.org/abs/2410.06885"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://aclanthology.org/2025.acl-long.313.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2410.06885",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4412945617"
+      ],
+      "topic": "Speech Recognition and Synthesis",
+      "citation_history": {
+        "2026": 571,
+        "2025": 192,
+        "2024": 11
+      },
+      "citation_percentile": 0.99954396,
+      "fwci": 99.0009,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "This paper introduces F5-TTS, a fully non-autoregressive text-to-speech system based on flow matching with Diffusion Transformer (DiT). Without requiring complex designs such as duration model, text encoder, and phoneme alignment, the text input is simply padded with filler tokens to the same length as input speech, and then the denoising is performed for speech generation, which was originally proved feasible by E2 TTS. However, the original design of E2 TTS makes it hard to follow due to its slow convergence and low robustness. To address these issues, we first model the input with ConvNeXt to refine the text representation, making it easy to align with the speech. We further propose an inference-time Sway Sampling strategy, which significantly improves our model’s performance and efficiency. This sampling strategy for flow step can be easily applied to existing flow matching based models without retraining. Our design allows faster training and achieves an inference RTF of 0.15, which is greatly improved compared to state-of-the-art diffusion-based TTS models. Trained on a public 100K hours multilingual dataset, our F5-TTS exhibits highly natural and expressive zero-shot ability, seamless code-switching capability, and speed control efficiency. We have released all codes and checkpoints to promote community development, at https://SWivid.github.io/F5-TTS/ ."
+    },
+    "citing": {
+      "title": "UmbraTTS: Adapting Text-to-Speech to Environmental Contexts with Flow Matching",
+      "year": 2025,
+      "published": "2025-06-11",
+      "doi": "10.48550/arxiv.2506.09874",
+      "openalex_id": "https://openalex.org/W4417308863",
+      "semantic_id": "",
+      "arxiv_id": "2506.09874",
+      "authors": [
+        {
+          "name": "Neta Glazer",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5047865587",
+          "semantic_id": ""
+        },
+        {
+          "name": "Aviv Navon",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5076537607",
+          "semantic_id": ""
+        },
+        {
+          "name": "Yael Segal",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0000-0003-2513-0752",
+          "openalex_id": "https://openalex.org/A5006031844",
+          "semantic_id": ""
+        },
+        {
+          "name": "Aviv Shamsian",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5040863261",
+          "semantic_id": ""
+        },
+        {
+          "name": "Hilit Segev",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5099038077",
+          "semantic_id": ""
+        },
+        {
+          "name": "Asaf Buchnick",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5120797088",
+          "semantic_id": ""
+        },
+        {
+          "name": "Menachem Pirchi",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5074687833",
+          "semantic_id": ""
+        },
+        {
+          "name": "Gil Hetz",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5018199316",
+          "semantic_id": ""
+        },
+        {
+          "name": "Joseph Keshet",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0000-0003-2332-5783",
+          "openalex_id": "https://openalex.org/A5008847407",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 5,
+      "count_source": "OpenAlex",
+      "venue": "arXiv",
+      "landing": [
+        "http://arxiv.org/abs/2506.09874"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://arxiv.org/pdf/2506.09874",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4417308863"
+      ],
+      "topic": "Speech Recognition and Synthesis",
+      "citation_history": {
+        "2026": 5
+      },
+      "citation_percentile": null,
+      "fwci": null,
+      "work_type": "preprint",
+      "metrics_retrieved_at": "",
+      "abstract": "Recent advances in Text-to-Speech (TTS) have enabled highly natural speech synthesis, yet integrating speech with complex background environments remains challenging. We introduce UmbraTTS, a flow-matching based TTS model that jointly generates both speech and environmental audio, conditioned on text and acoustic context. Our model allows fine-grained control over background volume and produces diverse, coherent, and context-aware audio scenes. A key challenge is the lack of data with speech and background audio aligned in natural context. To overcome the lack of paired training data, we propose a self-supervised framework that extracts speech, background audio, and transcripts from unannotated recordings. Extensive evaluations demonstrate that UmbraTTS significantly outperformed existing baselines, producing natural, high-quality, environmentally aware audios."
+    },
+    "relations": [
+      "OpenAlex publication_date:asc"
+    ],
+    "document": {
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/2506.09874",
+      "sha256": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "file": "blobs/08/0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2"
+    },
+    "excerpts": [
+      {
+        "quote": "Flow matching architectures (Lipman et al., 2022) have demonstrated superior synthesis quality in generative models, specifically for speech synthesis tasks (Chen et al., 2024; Navon et al., 2025).",
+        "context": "Recently, audio generation has advanced with models such as AudioLDM (Liu et al., 2023), AudioLDM2 (Liu et al., 2023), AudioGen (Kreuk et al., 2022), Make-An-Audio (Huang et al., 2023) and Fugatto (Valle et al.). These models can create high-quality audio and soundscapes from text or other inputs. A specific subset of these models is environmentally-aware TTS models, which have mostly been explored through diffusion-based approaches, such as VoiceLDM (Lee et al., 2024), VoiceDiT (Jung et al., 2024) and Speak-in-the-Scene framework (Kim et al., 2024). Flow matching architectures (Lipman et al., 2022) have demonstrated superior synthesis quality in generative models, specifically for speech synthesis tasks (Chen et al., 2024; Navon et al., 2025). Models like E2-TTS (Eskimez et al., 2024), MatCha-TTS (Mehta et al., 2024), and Voiceox (Le et al., 2024) use direct probability paths for high-fidelity generation, but with no explicit environmental conditioning.",
+        "page": 2,
+        "section": "2. Related Works",
+        "anchor": "Chen et al., 2024",
+        "span_id": "S-63575c1ec16b",
+        "block": 15,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          15
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-74aed993aa2c",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "Following the F5-TTS framework (Chen et al., 2024), which demonstrated the effectiveness of flow matching for textto-speech, we propose an advanced architecture for environmental conditioning.",
+        "context": "We introduce UmbraTTS, a flow-matching (Lipman et al., 2022) based method for environmental-aware text-to-speech. Following the F5-TTS framework (Chen et al., 2024), which demonstrated the effectiveness of flow matching for textto-speech, we propose an advanced architecture for environmental conditioning. The architecture of our method is illustrated in Fig. 1 and described below.",
+        "page": 2,
+        "section": "3. Proposed Method",
+        "anchor": "Chen et al., 2024)",
+        "span_id": "S-cd7c9d83bfa5",
+        "block": 16,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          16
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-74aed993aa2c",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "Specifically, we use F5-TTS (Chen et al., 2024) to synthesize speech from text and then mix it with real background recordings.",
+        "context": "Environmental Integration. We conducted an A/B test to compare our method with the natural and naive baseline in which background audio is simply added to clean speech. Specifically, we use F5-TTS (Chen et al., 2024) to synthesize speech from text and then mix it with real background recordings. We randomly select 30 samples from the AudioSet test set and generate paired outputs: one using our method, and the other using F5-TTS with background sounds added post hoc. Participants were asked: In which audio is the speech more naturally and clearly integrated with the background noise? Each pair was evaluated by at least 20 unique raters. Our results show that 87.89% of responses preferred UmbraTTS. This highlights the importance of generating speech and background jointly rather than combining them post hoc.",
+        "page": 4,
+        "section": "4.2. Qualitative Human Evaluation",
+        "anchor": "Chen et al., 2024)",
+        "span_id": "S-b7be72604b16",
+        "block": 61,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          61
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-74aed993aa2c",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "We randomly select 30 samples from the AudioSet test set and generate paired outputs: one using our method, and the other using F5-TTS with background sounds added post hoc.",
+        "context": "Environmental Integration. We conducted an A/B test to compare our method with the natural and naive baseline in which background audio is simply added to clean speech. Specifically, we use F5-TTS (Chen et al., 2024) to synthesize speech from text and then mix it with real background recordings. We randomly select 30 samples from the AudioSet test set and generate paired outputs: one using our method, and the other using F5-TTS with background sounds added post hoc. Participants were asked: In which audio is the speech more naturally and clearly integrated with the background noise? Each pair was evaluated by at least 20 unique raters. Our results show that 87.89% of responses preferred UmbraTTS. This highlights the importance of generating speech and background jointly rather than combining them post hoc.",
+        "page": 4,
+        "section": "4.2. Qualitative Human Evaluation",
+        "anchor": "F5-TTS",
+        "span_id": "S-e57d9b6c759c",
+        "block": 61,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          61
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-74aed993aa2c",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      }
+    ],
+    "kind": "方法采用",
+    "status": "VERIFIED",
+    "reason": "The UmbraTTS authors follow the F5-TTS framework as the basis for their advanced architecture for environmental conditioning. The UmbraTTS authors credit F5-TTS with demonstrating the effectiveness of flow matching for text-to-speech.",
+    "confidence": 0.9,
+    "classifier": "llm",
+    "labels": [
+      "方法采用",
+      "明确正面评价"
+    ],
+    "support": {
+      "方法采用": [
+        "S-cd7c9d83bfa5"
+      ],
+      "明确正面评价": [
+        "S-cd7c9d83bfa5"
+      ]
+    },
+    "findings": [
+      {
+        "label": "方法采用",
+        "span_id": "S-cd7c9d83bfa5",
+        "quote": "Following the F5-TTS framework (Chen et al., 2024), which demonstrated the effectiveness of flow matching for textto-speech, we propose an advanced architecture for environmental conditioning.",
+        "reason": "The UmbraTTS authors follow the F5-TTS framework as the basis for their advanced architecture for environmental conditioning.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "The UmbraTTS authors follow the F5-TTS framework as the basis for their advanced architecture for environmental conditioning.",
+        "citing_action": "The UmbraTTS authors follow the F5-TTS framework as the basis for their advanced architecture for environmental conditioning.",
+        "limitations": ""
+      },
+      {
+        "label": "明确正面评价",
+        "span_id": "S-cd7c9d83bfa5",
+        "quote": "Following the F5-TTS framework (Chen et al., 2024), which demonstrated the effectiveness of flow matching for textto-speech, we propose an advanced architecture for environmental conditioning.",
+        "reason": "The UmbraTTS authors credit F5-TTS with demonstrating the effectiveness of flow matching for text-to-speech.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "The UmbraTTS authors credit F5-TTS with demonstrating the effectiveness of flow matching for text-to-speech.",
+        "citing_action": "The UmbraTTS authors credit F5-TTS with demonstrating the effectiveness of flow matching for text-to-speech.",
+        "limitations": ""
+      }
+    ],
+    "reference": {
+      "reference_id": "R-74aed993aa2c",
+      "method": "arxiv_id",
+      "text": "Chen, Y., Niu, Z., Ma, Z., Deng, K., Wang, C., Zhao, J., Yu, K., and Chen, X. F5-tts: A fairytaler that fakes fluent and faithful speech with flow matching. arXiv preprint arXiv:2410.06885, 2024.",
+      "page": 5,
+      "number": null,
+      "author_key": "chen",
+      "year_key": "2024"
+    },
+    "stage": "classified",
+    "author_overlap": "未发现作者重合线索"
+  },
+  "map": {
+    "S1": {
+      "evidence_id": "S-cd7c9d83bfa5",
+      "document_id": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "page": 2,
+      "section": "3. Proposed Method",
+      "text": "Following the F5-TTS framework (Chen et al., 2024), which demonstrated the effectiveness of flow matching for textto-speech, we propose an advanced architecture for environmental conditioning.",
+      "anchor": "Chen et al., 2024)",
+      "paragraph_id": 16,
+      "source_hash": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "grouped": false,
+      "location": "body",
+      "end_page": 2
+    },
+    "S2": {
+      "evidence_id": "S-b7be72604b16",
+      "document_id": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "page": 4,
+      "section": "4.2. Qualitative Human Evaluation",
+      "text": "Specifically, we use F5-TTS (Chen et al., 2024) to synthesize speech from text and then mix it with real background recordings.",
+      "anchor": "Chen et al., 2024)",
+      "paragraph_id": 61,
+      "source_hash": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "grouped": false,
+      "location": "body",
+      "end_page": 4
+    },
+    "S3": {
+      "evidence_id": "S-e57d9b6c759c",
+      "document_id": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "page": 4,
+      "section": "4.2. Qualitative Human Evaluation",
+      "text": "We randomly select 30 samples from the AudioSet test set and generate paired outputs: one using our method, and the other using F5-TTS with background sounds added post hoc.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 61,
+      "source_hash": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "grouped": false,
+      "location": "body",
+      "end_page": 4
+    },
+    "S4": {
+      "evidence_id": "S-63575c1ec16b",
+      "document_id": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "page": 2,
+      "section": "2. Related Works",
+      "text": "Flow matching architectures (Lipman et al., 2022) have demonstrated superior synthesis quality in generative models, specifically for speech synthesis tasks (Chen et al., 2024; Navon et al., 2025).",
+      "anchor": "Chen et al., 2024",
+      "paragraph_id": 15,
+      "source_hash": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "grouped": true,
+      "location": "body",
+      "end_page": 2
+    },
+    "S5": {
+      "evidence_id": "S-5a1f01802d820635ec52",
+      "document_id": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "page": 2,
+      "section": "3. Proposed Method",
+      "text": "Following the F5-TTS framework (Chen et al., 2024), which demonstrated the effectiveness of flow matching for textto-speech, we propose an advanced architecture for environmental conditioning. The architecture of our method is illustrated in Fig.",
+      "anchor": "Chen et al., 2024)",
+      "paragraph_id": 16,
+      "source_hash": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "grouped": false,
+      "location": "body",
+      "end_page": 2,
+      "context_of": "S-cd7c9d83bfa5",
+      "same_block": true
+    },
+    "S6": {
+      "evidence_id": "S-4ff655fc379fcfcf2eb2",
+      "document_id": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "page": 4,
+      "section": "4.2. Qualitative Human Evaluation",
+      "text": "Specifically, we use F5-TTS (Chen et al., 2024) to synthesize speech from text and then mix it with real background recordings. We randomly select 30 samples from the AudioSet test set and generate paired outputs: one using our method, and the other using F5-TTS with background sounds added post hoc.",
+      "anchor": "Chen et al., 2024)",
+      "paragraph_id": 61,
+      "source_hash": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "grouped": false,
+      "location": "body",
+      "end_page": 4,
+      "context_of": "S-b7be72604b16",
+      "same_block": true
+    },
+    "S7": {
+      "evidence_id": "S-5745dbb294e0662f095a",
+      "document_id": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "page": 4,
+      "section": "4.2. Qualitative Human Evaluation",
+      "text": "We randomly select 30 samples from the AudioSet test set and generate paired outputs: one using our method, and the other using F5-TTS with background sounds added post hoc. Participants were asked: In which audio is the speech more naturally and clearly integrated with the background noise?",
+      "anchor": "F5-TTS",
+      "paragraph_id": 61,
+      "source_hash": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "grouped": false,
+      "location": "body",
+      "end_page": 4,
+      "context_of": "S-e57d9b6c759c",
+      "same_block": true
+    },
+    "S8": {
+      "evidence_id": "S-5eec148d88e43e2caba2",
+      "document_id": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "page": 4,
+      "section": "4.2. Qualitative Human Evaluation",
+      "text": "Environmental Integration. We conducted an A/B test to compare our method with the natural and naive baseline in which background audio is simply added to clean speech. Specifically, we use F5-TTS (Chen et al., 2024) to synthesize speech from text and then mix it with real background recordings. We randomly select 30 samples from the AudioSet test set and generate paired outputs: one using our method, and the other using F5-TTS with background sounds added post hoc. Participants were asked: In which audio is the speech more naturally and clearly integrated with the background noise? Each pair was evaluated by at least 20 unique raters. Our results show that 87.89% of responses preferred UmbraTTS. This highlights the importance of generating speech and background jointly rather than combining them post hoc.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 61,
+      "source_hash": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "grouped": false,
+      "location": "body",
+      "end_page": 4,
+      "context_of": "S-e57d9b6c759c"
+    },
+    "S9": {
+      "evidence_id": "S-736a89e1698123b77470",
+      "document_id": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "page": 4,
+      "section": "4.1. Quantitative Evaluation",
+      "paragraph_id": 59,
+      "offset": 0,
+      "text": "UmbraTTS 0.619 1.87 2.65 0.77 0.939 3.11",
+      "anchor": "",
+      "source_hash": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2"
+    },
+    "S10": {
+      "evidence_id": "S-45269379017347502898",
+      "document_id": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "page": 4,
+      "section": "4.1. Quantitative Evaluation",
+      "paragraph_id": 60,
+      "offset": 0,
+      "text": "compared to commonly used baselines.",
+      "anchor": "",
+      "source_hash": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2"
+    },
+    "S11": {
+      "evidence_id": "S-8709108244f0032e05ca",
+      "document_id": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "page": 4,
+      "section": "4.1. Quantitative Evaluation",
+      "paragraph_id": 60,
+      "offset": 37,
+      "text": "Next, we evaluated our model’s audio-to-audio capabilities.",
+      "anchor": "",
+      "source_hash": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2"
+    },
+    "S12": {
+      "evidence_id": "S-aab218d8b47792b6093d",
+      "document_id": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "page": 4,
+      "section": "4.1. Quantitative Evaluation",
+      "paragraph_id": 60,
+      "offset": 97,
+      "text": "In this experiment, we conditioned our model only on the environmental target audio.",
+      "anchor": "",
+      "source_hash": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2"
+    },
+    "S13": {
+      "evidence_id": "S-3c26d1c441b3e1e85a56",
+      "document_id": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "page": 4,
+      "section": "4.1. Quantitative Evaluation",
+      "paragraph_id": 60,
+      "offset": 182,
+      "text": "The results are present in Table 2 for both the Audio-Caps and MusicCaps.",
+      "anchor": "",
+      "source_hash": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2"
+    },
+    "S14": {
+      "evidence_id": "S-ca2d81935596061653a6",
+      "document_id": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "page": 4,
+      "section": "4.1. Quantitative Evaluation",
+      "paragraph_id": 60,
+      "offset": 256,
+      "text": "Again, our method achieves SOTA results across all evaluation metrics except for the FAD on AudioCaps, where it remains competitive.",
+      "anchor": "",
+      "source_hash": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2"
+    },
+    "S15": {
+      "evidence_id": "S-bcf7882e676f1e7e263d",
+      "document_id": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "page": 2,
+      "section": "3. Proposed Method",
+      "paragraph_id": 16,
+      "offset": 0,
+      "text": "We introduce UmbraTTS, a flow-matching (Lipman et al., 2022) based method for environmental-aware text-to-speech.",
+      "anchor": "",
+      "source_hash": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2"
+    },
+    "S16": {
+      "evidence_id": "S-dd1becb50bdc39e27595",
+      "document_id": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "page": 2,
+      "section": "3. Proposed Method",
+      "paragraph_id": 16,
+      "offset": 114,
+      "text": "Following the F5-TTS framework (Chen et al., 2024), which demonstrated the effectiveness of flow matching for textto-speech, we propose an advanced architecture for environmental conditioning.",
+      "anchor": "",
+      "source_hash": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2"
+    },
+    "S17": {
+      "evidence_id": "S-e5258347d0b0a79dda68",
+      "document_id": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "page": 2,
+      "section": "3. Proposed Method",
+      "paragraph_id": 16,
+      "offset": 307,
+      "text": "The architecture of our method is illustrated in Fig.",
+      "anchor": "",
+      "source_hash": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2"
+    },
+    "S18": {
+      "evidence_id": "S-66be8c72db48e54bb4fe",
+      "document_id": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "page": 2,
+      "section": "3. Proposed Method",
+      "paragraph_id": 16,
+      "offset": 361,
+      "text": "1 and described below.",
+      "anchor": "",
+      "source_hash": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2"
+    },
+    "S19": {
+      "evidence_id": "S-9e7f9b961f9d58a3adca",
+      "document_id": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "page": 2,
+      "section": "3. Proposed Method",
+      "paragraph_id": 17,
+      "offset": 0,
+      "text": "Flow Matching.",
+      "anchor": "",
+      "source_hash": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2"
+    },
+    "S20": {
+      "evidence_id": "S-d1a7321e0a716e3ac82a",
+      "document_id": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "page": 2,
+      "section": "3. Proposed Method",
+      "paragraph_id": 17,
+      "offset": 15,
+      "text": "The flow matching objective is to match a time-dependent probability path pt (0≤t≤1) from a simple source distribution p0 = p, e.g., the standard normal distribution N(0, I), to p1 which approximates the data distribution q.",
+      "anchor": "",
+      "source_hash": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2"
+    },
+    "S21": {
+      "evidence_id": "S-05fd72cd568f411f1061",
+      "document_id": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "page": 2,
+      "section": "3. Proposed Method",
+      "paragraph_id": 17,
+      "offset": 240,
+      "text": "The transformation of the probability path is modeled by a neural network vt parameterized by θ, which is trained to estimate a time-dependent vector field ut : [0, 1] × Rd →Rd.",
+      "anchor": "",
+      "source_hash": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2"
+    },
+    "S22": {
+      "evidence_id": "S-f32d246bc242185ceceb",
+      "document_id": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "page": 4,
+      "section": "4.2. Qualitative Human Evaluation",
+      "paragraph_id": 61,
+      "offset": 0,
+      "text": "Environmental Integration.",
+      "anchor": "",
+      "source_hash": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2"
+    },
+    "S23": {
+      "evidence_id": "S-30d8de7a8de436545250",
+      "document_id": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "page": 4,
+      "section": "4.2. Qualitative Human Evaluation",
+      "paragraph_id": 61,
+      "offset": 27,
+      "text": "We conducted an A/B test to compare our method with the natural and naive baseline in which background audio is simply added to clean speech.",
+      "anchor": "",
+      "source_hash": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2"
+    },
+    "S24": {
+      "evidence_id": "S-767cc9155b00a01cd15d",
+      "document_id": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "page": 4,
+      "section": "4.2. Qualitative Human Evaluation",
+      "paragraph_id": 61,
+      "offset": 169,
+      "text": "Specifically, we use F5-TTS (Chen et al., 2024) to synthesize speech from text and then mix it with real background recordings.",
+      "anchor": "",
+      "source_hash": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2"
+    },
+    "S25": {
+      "evidence_id": "S-e62f96f74134b4f5ae07",
+      "document_id": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "page": 4,
+      "section": "4.2. Qualitative Human Evaluation",
+      "paragraph_id": 61,
+      "offset": 297,
+      "text": "We randomly select 30 samples from the AudioSet test set and generate paired outputs: one using our method, and the other using F5-TTS with background sounds added post hoc.",
+      "anchor": "",
+      "source_hash": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2"
+    },
+    "S26": {
+      "evidence_id": "S-aca1fafcb90ddf4d1fac",
+      "document_id": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "page": 4,
+      "section": "4.2. Qualitative Human Evaluation",
+      "paragraph_id": 61,
+      "offset": 471,
+      "text": "Participants were asked: In which audio is the speech more naturally and clearly integrated with the background noise?",
+      "anchor": "",
+      "source_hash": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2"
+    },
+    "S27": {
+      "evidence_id": "S-8170b4eea6e1be7aab56",
+      "document_id": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "page": 4,
+      "section": "4.2. Qualitative Human Evaluation",
+      "paragraph_id": 61,
+      "offset": 590,
+      "text": "Each pair was evaluated by at least 20 unique raters.",
+      "anchor": "",
+      "source_hash": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2"
+    },
+    "S28": {
+      "evidence_id": "S-80dc2ca881b57ef029c6",
+      "document_id": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+      "page": 4,
+      "section": "4.2. Qualitative Human Evaluation",
+      "paragraph_id": 61,
+      "offset": 644,
+      "text": "Our results show that 87.89% of responses preferred UmbraTTS.",
+      "anchor": "",
+      "source_hash": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2"
+    }
+  },
+  "seconds": 186.07,
+  "cost": {
+    "model": 5
+  }
+}

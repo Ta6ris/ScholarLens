@@ -1,0 +1,2008 @@
+{
+  "key": "F5-TTS",
+  "id": "C226",
+  "fp": "59de5e5c85fe02338c7276dcea0c8bc1eb152a99258994381965d9073137ec63",
+  "title": "Transcript-Free Flow-Matching Text-to-Speech via Speech Feature Conditioning",
+  "eid": "E-5a55ad2e6a76",
+  "origin": "external",
+  "stage": "classified",
+  "stop": "FINISHED",
+  "claims": [
+    {
+      "kind": "METHOD_EXTENSION",
+      "evidence": [
+        "S2"
+      ],
+      "statement": "The authors propose RTFree-F5 as an extension of F5-TTS that replaces its text-based reference.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "by replacing its text-based reference",
+      "clause": "",
+      "joint": false,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-889bd012d0b23c40ccc6",
+      "anchor_id": "S-1ce5071d6404",
+      "proof": "We propose RTFree-F5 (Reference Transcript-Free F5-TTS), which extends F5-TTS [6] by replacing its text-based reference",
+      "page": 1,
+      "supporting_evidence_ids": [
+        "S-1ce5071d6404"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-1ce5071d6404",
+          "document_id": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+          "page": 1,
+          "section": "2. Method",
+          "text": "We propose RTFree-F5 (Reference Transcript-Free F5-TTS), which extends F5-TTS [6] by replacing its text-based reference",
+          "anchor": "[6]",
+          "paragraph_id": 14,
+          "source_hash": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+          "grouped": false,
+          "location": "body",
+          "end_page": 1
+        }
+      ],
+      "attribution_scope": "unique",
+      "reason": "The authors propose RTFree-F5 as an extension of F5-TTS that replaces its text-based reference.",
+      "action": "The authors propose RTFree-F5 as an extension of F5-TTS that replaces its text-based reference.",
+      "contribution": "The authors propose RTFree-F5 as an extension of F5-TTS that replaces its text-based reference.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2025.acl-long.313",
+      "citing_work_id": "10.21437/interspeech.2026-3190",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S2",
+            "id": "S2",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S2",
+        "behavior": "S2",
+        "qualifier": "S2",
+        "original_grouped": false,
+        "text": "We propose RTFree-F5 (Reference Transcript-Free F5-TTS), which extends F5-TTS [6] by replacing its text-based reference",
+        "page": 1,
+        "normalizations": [],
+        "per_anchor": {
+          "S2": {
+            "page": 1,
+            "issues": []
+          }
+        },
+        "fields": {
+          "modification": {
+            "id": "S2",
+            "offset": 82,
+            "length": 37
+          }
+        },
+        "source": "S2"
+      },
+      "finding_id": "F-04f4ec2f38bc"
+    },
+    {
+      "kind": "POSITIVE_EVALUATION",
+      "evidence": [
+        "S1"
+      ],
+      "statement": "F5-TTS is credited with further improving text-speech alignment by refining the padded character sequence with an additional text encoder.",
+      "beneficiary": "target",
+      "advantage": "further improves text-speech alignment",
+      "modification": "",
+      "clause": "",
+      "joint": false,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-47ea4a4f07b33fe80950",
+      "anchor_id": "S-fcddeeee68a5",
+      "proof": "F5-TTS further improves text-speech alignment by refining the padded character sequence with an additional text encoder.",
+      "page": 1,
+      "supporting_evidence_ids": [
+        "S-fcddeeee68a5"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-fcddeeee68a5",
+          "document_id": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+          "page": 1,
+          "section": "1. Introduction",
+          "text": "F5-TTS further improves text-speech alignment by refining the padded character sequence with an additional text encoder.",
+          "anchor": "F5-TTS",
+          "paragraph_id": 10,
+          "source_hash": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+          "grouped": false,
+          "location": "body",
+          "end_page": 1
+        }
+      ],
+      "attribution_scope": "unique",
+      "reason": "F5-TTS is credited with further improving text-speech alignment by refining the padded character sequence with an additional text encoder.",
+      "action": "F5-TTS is credited with further improving text-speech alignment by refining the padded character sequence with an additional text encoder.",
+      "contribution": "F5-TTS is credited with further improving text-speech alignment by refining the padded character sequence with an additional text encoder.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2025.acl-long.313",
+      "citing_work_id": "10.21437/interspeech.2026-3190",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S1",
+            "id": "S1",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S1",
+        "behavior": "S1",
+        "qualifier": "S1",
+        "original_grouped": false,
+        "text": "F5-TTS further improves text-speech alignment by refining the padded character sequence with an additional text encoder.",
+        "page": 1,
+        "normalizations": [],
+        "per_anchor": {
+          "S1": {
+            "page": 1,
+            "issues": []
+          }
+        },
+        "fields": {
+          "advantage": {
+            "id": "S1",
+            "offset": 7,
+            "length": 38
+          }
+        },
+        "source": "S1"
+      },
+      "finding_id": "F-3a7acae9e51e"
+    },
+    {
+      "kind": "PROTOCOL_REUSE",
+      "evidence": [
+        "S9"
+      ],
+      "statement": "The authors follow F5-TTS's CFG dropout protocol for training RTFree-F5, setting the audio-drop probability to 0.3 and the joint-drop probability to 0.2.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": false,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-450710aeae076d577720",
+      "anchor_id": "S-33a6dcabb1a5",
+      "proof": "Following F5-TTS, we apply CFG dropout with an audio-drop probability of 0.3 and a joint-drop probability of 0.2 [6].",
+      "page": 3,
+      "supporting_evidence_ids": [
+        "S-33a6dcabb1a5"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-33a6dcabb1a5",
+          "document_id": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+          "page": 3,
+          "section": "3.2. Training",
+          "text": "Following F5-TTS, we apply CFG dropout with an audio-drop probability of 0.3 and a joint-drop probability of 0.2 [6].",
+          "anchor": "[6]",
+          "paragraph_id": 105,
+          "source_hash": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+          "grouped": false,
+          "location": "body",
+          "end_page": 3
+        }
+      ],
+      "attribution_scope": "unique",
+      "reason": "The authors follow F5-TTS's CFG dropout protocol for training RTFree-F5, setting the audio-drop probability to 0.3 and the joint-drop probability to 0.2.",
+      "action": "The authors follow F5-TTS's CFG dropout protocol for training RTFree-F5, setting the audio-drop probability to 0.3 and the joint-drop probability to 0.2.",
+      "contribution": "The authors follow F5-TTS's CFG dropout protocol for training RTFree-F5, setting the audio-drop probability to 0.3 and the joint-drop probability to 0.2.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2025.acl-long.313",
+      "citing_work_id": "10.21437/interspeech.2026-3190",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S9",
+            "id": "S9",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S9",
+        "behavior": "S9",
+        "qualifier": null,
+        "original_grouped": false,
+        "text": "Following F5-TTS, we apply CFG dropout with an audio-drop probability of 0.3 and a joint-drop probability of 0.2 [6].",
+        "page": 3,
+        "normalizations": [],
+        "per_anchor": {
+          "S9": {
+            "page": 3,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "source": "S9"
+      }
+    },
+    {
+      "kind": "PROTOCOL_REUSE",
+      "evidence": [
+        "S10"
+      ],
+      "statement": "The authors follow F5-TTS's default inference settings for RTFree-F5, using the Euler ODE solver with 32 function evaluations, a sway sampling coefficient of -1, and a CFG strength of 2.0.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": false,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-28d60383444756dc8eb0",
+      "anchor_id": "S-5161b496a614",
+      "proof": "we use the Euler ODE solver with 32 function evaluations (NFE), a sway sampling coefficient of −1, and a CFG strength of 2.0 [6].",
+      "page": 3,
+      "supporting_evidence_ids": [
+        "S-5161b496a614"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-5161b496a614",
+          "document_id": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+          "page": 3,
+          "section": "3.3. Inference",
+          "text": "Following the default settings from F5-TTS, we use the Euler ODE solver with 32 function evaluations (NFE), a sway sampling coefficient of −1, and a CFG strength of 2.0 [6].",
+          "anchor": "[6]",
+          "paragraph_id": 106,
+          "source_hash": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+          "grouped": false,
+          "location": "body",
+          "end_page": 3
+        }
+      ],
+      "attribution_scope": "unique",
+      "reason": "The authors follow F5-TTS's default inference settings for RTFree-F5, using the Euler ODE solver with 32 function evaluations, a sway sampling coefficient of -1, and a CFG strength of 2.0.",
+      "action": "The authors follow F5-TTS's default inference settings for RTFree-F5, using the Euler ODE solver with 32 function evaluations, a sway sampling coefficient of -1, and a CFG strength of 2.0.",
+      "contribution": "The authors follow F5-TTS's default inference settings for RTFree-F5, using the Euler ODE solver with 32 function evaluations, a sway sampling coefficient of -1, and a CFG strength of 2.0.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2025.acl-long.313",
+      "citing_work_id": "10.21437/interspeech.2026-3190",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S10",
+            "id": "S10",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S10",
+        "behavior": "S10",
+        "qualifier": null,
+        "original_grouped": false,
+        "text": "Following the default settings from F5-TTS, we use the Euler ODE solver with 32 function evaluations (NFE), a sway sampling coefficient of −1, and a CFG strength of 2.0 [6].",
+        "page": 3,
+        "normalizations": [],
+        "per_anchor": {
+          "S10": {
+            "page": 3,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "source": "S10"
+      }
+    }
+  ],
+  "shown": [
+    "S-1ce5071d6404",
+    "S-9314dcd4c96e",
+    "S-3075d447ccc6",
+    "S-cb5e7260c402",
+    "S-401e0aae00ab3df1733a",
+    "S-340fc7c641f85a6a884a",
+    "S-0ffe927c00a482991d48",
+    "S-fcddeeee68a5"
+  ],
+  "B": true,
+  "A": true,
+  "independent": false,
+  "snippets": [
+    {
+      "span_id": "S-fcddeeee68a5",
+      "text": "F5-TTS further improves text-speech alignment by refining the padded character sequence with an additional text encoder.",
+      "page": 1,
+      "section": "1. Introduction",
+      "marker": "F5-TTS",
+      "grouped": false,
+      "version": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+      "location": "body",
+      "next_sentence": "",
+      "other_anchors": 32
+    },
+    {
+      "span_id": "S-1ce5071d6404",
+      "text": "We propose RTFree-F5 (Reference Transcript-Free F5-TTS), which extends F5-TTS [6] by replacing its text-based reference",
+      "page": 1,
+      "section": "2. Method",
+      "marker": "[6]",
+      "grouped": false,
+      "version": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+      "location": "body",
+      "next_sentence": "",
+      "other_anchors": 32
+    },
+    {
+      "span_id": "S-9314dcd4c96e",
+      "text": "Figure 1: Comparison between F5-TTS (left) and RTFree-F5 (right).",
+      "page": 2,
+      "section": "2. Method",
+      "marker": "F5-TTS",
+      "grouped": false,
+      "version": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+      "location": "body",
+      "next_sentence": "F5-TTS conditions on the concatenated reference and target transcripts [tref; ttgt] via a shared text encoder Etext.",
+      "other_anchors": 32
+    }
+  ],
+  "cases": [
+    {
+      "author_overlap": "未发现作者重合线索",
+      "case_id": "B-E-5a55ad2e6a76-F-04f4ec2f38bc",
+      "evidence_id": "E-5a55ad2e6a76",
+      "target_paper_id": "10.18653/v1/2025.acl-long.313",
+      "citing_paper_id": "10.21437/interspeech.2026-3190",
+      "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+      "impact_types": [
+        "METHOD_EXTENSION"
+      ],
+      "important_person_ids": [],
+      "important_team_ids": [],
+      "identity_evidence_ids": [],
+      "supporting_finding_ids": [
+        "F-04f4ec2f38bc"
+      ],
+      "span_id": "S-1ce5071d6404",
+      "evidence_span": "We propose RTFree-F5 (Reference Transcript-Free F5-TTS), which extends F5-TTS [6] by replacing its text-based reference",
+      "context": "We propose RTFree-F5 (Reference Transcript-Free F5-TTS), which extends F5-TTS [6] by replacing its text-based reference",
+      "page": 1,
+      "section": "2. Method",
+      "pdf_sha256": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+      "source_url": "https://www.isca-archive.org/interspeech_2026/eom26_interspeech.pdf",
+      "citation_marker": "[6]",
+      "attribution_scope": "PAPER_AUTHORSHIP",
+      "target_contribution": "The authors propose RTFree-F5 as an extension of F5-TTS that replaces its text-based reference.",
+      "citing_action": "The authors propose RTFree-F5 as an extension of F5-TTS that replaces its text-based reference.",
+      "attribution_reason": "The authors propose RTFree-F5 as an extension of F5-TTS that replaces its text-based reference.",
+      "confidence": 0.9,
+      "verification_status": "VERIFIED",
+      "limitations": []
+    },
+    {
+      "author_overlap": "未发现作者重合线索",
+      "case_id": "A-E-5a55ad2e6a76-F-04f4ec2f38bc",
+      "evidence_id": "E-5a55ad2e6a76",
+      "target_paper_id": "10.18653/v1/2025.acl-long.313",
+      "citing_paper_id": "10.21437/interspeech.2026-3190",
+      "evidence_type": "DISTINGUISHED_CITER_POSITIVE",
+      "impact_types": [
+        "METHOD_EXTENSION"
+      ],
+      "important_person_ids": [
+        "P-049d993107d5"
+      ],
+      "important_team_ids": [],
+      "identity_evidence_ids": [
+        "I-8484bdecb100"
+      ],
+      "supporting_finding_ids": [
+        "F-04f4ec2f38bc"
+      ],
+      "span_id": "S-1ce5071d6404",
+      "evidence_span": "We propose RTFree-F5 (Reference Transcript-Free F5-TTS), which extends F5-TTS [6] by replacing its text-based reference",
+      "context": "We propose RTFree-F5 (Reference Transcript-Free F5-TTS), which extends F5-TTS [6] by replacing its text-based reference",
+      "page": 1,
+      "section": "2. Method",
+      "pdf_sha256": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+      "source_url": "https://www.isca-archive.org/interspeech_2026/eom26_interspeech.pdf",
+      "citation_marker": "[6]",
+      "attribution_scope": "PAPER_AUTHORSHIP",
+      "target_contribution": "The authors propose RTFree-F5 as an extension of F5-TTS that replaces its text-based reference.",
+      "citing_action": "The authors propose RTFree-F5 as an extension of F5-TTS that replaces its text-based reference.",
+      "attribution_reason": "The authors propose RTFree-F5 as an extension of F5-TTS that replaces its text-based reference.",
+      "confidence": 0.9,
+      "verification_status": "VERIFIED",
+      "limitations": [
+        "评价与行动归于论文作者集体，署名只用于确认参与。"
+      ]
+    },
+    {
+      "author_overlap": "未发现作者重合线索",
+      "case_id": "B-E-5a55ad2e6a76-F-3a7acae9e51e",
+      "evidence_id": "E-5a55ad2e6a76",
+      "target_paper_id": "10.18653/v1/2025.acl-long.313",
+      "citing_paper_id": "10.21437/interspeech.2026-3190",
+      "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+      "impact_types": [
+        "POSITIVE_EVALUATION"
+      ],
+      "important_person_ids": [],
+      "important_team_ids": [],
+      "identity_evidence_ids": [],
+      "supporting_finding_ids": [
+        "F-3a7acae9e51e"
+      ],
+      "span_id": "S-fcddeeee68a5",
+      "evidence_span": "F5-TTS further improves text-speech alignment by refining the padded character sequence with an additional text encoder.",
+      "context": "E2-TTS [5] and F5-TTS [6] sidestep these components by operating directly on character sequences padded with filler tokens to match the mel length. E2-TTS demonstrated that simple character-level conditioning with filler tokens can already achieve human-level zero-shot TTS. F5-TTS further improves text-speech alignment by refining the padded character sequence with an additional text encoder.",
+      "page": 1,
+      "section": "1. Introduction",
+      "pdf_sha256": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+      "source_url": "https://www.isca-archive.org/interspeech_2026/eom26_interspeech.pdf",
+      "citation_marker": "F5-TTS",
+      "attribution_scope": "PAPER_AUTHORSHIP",
+      "target_contribution": "F5-TTS is credited with further improving text-speech alignment by refining the padded character sequence with an additional text encoder.",
+      "citing_action": "F5-TTS is credited with further improving text-speech alignment by refining the padded character sequence with an additional text encoder.",
+      "attribution_reason": "F5-TTS is credited with further improving text-speech alignment by refining the padded character sequence with an additional text encoder.",
+      "confidence": 0.9,
+      "verification_status": "VERIFIED",
+      "limitations": []
+    },
+    {
+      "author_overlap": "未发现作者重合线索",
+      "case_id": "A-E-5a55ad2e6a76-F-3a7acae9e51e",
+      "evidence_id": "E-5a55ad2e6a76",
+      "target_paper_id": "10.18653/v1/2025.acl-long.313",
+      "citing_paper_id": "10.21437/interspeech.2026-3190",
+      "evidence_type": "DISTINGUISHED_CITER_POSITIVE",
+      "impact_types": [
+        "POSITIVE_EVALUATION"
+      ],
+      "important_person_ids": [
+        "P-049d993107d5"
+      ],
+      "important_team_ids": [],
+      "identity_evidence_ids": [
+        "I-8484bdecb100"
+      ],
+      "supporting_finding_ids": [
+        "F-3a7acae9e51e"
+      ],
+      "span_id": "S-fcddeeee68a5",
+      "evidence_span": "F5-TTS further improves text-speech alignment by refining the padded character sequence with an additional text encoder.",
+      "context": "E2-TTS [5] and F5-TTS [6] sidestep these components by operating directly on character sequences padded with filler tokens to match the mel length. E2-TTS demonstrated that simple character-level conditioning with filler tokens can already achieve human-level zero-shot TTS. F5-TTS further improves text-speech alignment by refining the padded character sequence with an additional text encoder.",
+      "page": 1,
+      "section": "1. Introduction",
+      "pdf_sha256": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+      "source_url": "https://www.isca-archive.org/interspeech_2026/eom26_interspeech.pdf",
+      "citation_marker": "F5-TTS",
+      "attribution_scope": "PAPER_AUTHORSHIP",
+      "target_contribution": "F5-TTS is credited with further improving text-speech alignment by refining the padded character sequence with an additional text encoder.",
+      "citing_action": "F5-TTS is credited with further improving text-speech alignment by refining the padded character sequence with an additional text encoder.",
+      "attribution_reason": "F5-TTS is credited with further improving text-speech alignment by refining the padded character sequence with an additional text encoder.",
+      "confidence": 0.9,
+      "verification_status": "VERIFIED",
+      "limitations": [
+        "评价与行动归于论文作者集体，署名只用于确认参与。"
+      ]
+    }
+  ],
+  "status": "UNKNOWN",
+  "issues": [
+    "use_action_missing"
+  ],
+  "steps": [
+    {
+      "visible": [
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S1"
+      ],
+      "before": [],
+      "errors": [
+        "use_action_missing"
+      ],
+      "added": [
+        "S9"
+      ],
+      "reviews": [
+        [],
+        [],
+        [
+          "use_action_missing"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "METHOD_EXTENSION",
+          "source": {
+            "id": "S2",
+            "modification": "by replacing its text-based reference"
+          },
+          "statement": "The authors propose RTFree-F5 as an extension of F5-TTS that replaces its text-based reference."
+        },
+        {
+          "kind": "POSITIVE_EVALUATION",
+          "beneficiary": "target",
+          "source": {
+            "id": "S1",
+            "advantage": "further improves text-speech alignment"
+          },
+          "statement": "F5-TTS is credited with further improving text-speech alignment by refining the padded character sequence with an additional text encoder."
+        },
+        {
+          "kind": "ACTUAL_USE",
+          "source": {
+            "id": "S4"
+          },
+          "statement": "The authors train RTFree-F5 in a two-stage strategy that first aligns a projector to the frozen F5-TTS conditioning space and then jointly fine-tunes the projector and flow-matching backbone."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S2",
+              "id": "S2",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S2",
+          "behavior": "S2",
+          "qualifier": "S2",
+          "original_grouped": false,
+          "text": "We propose RTFree-F5 (Reference Transcript-Free F5-TTS), which extends F5-TTS [6] by replacing its text-based reference",
+          "page": 1,
+          "normalizations": [],
+          "per_anchor": {
+            "S2": {
+              "page": 1,
+              "issues": []
+            }
+          },
+          "fields": {
+            "modification": {
+              "id": "S2",
+              "offset": 82,
+              "length": 37
+            }
+          },
+          "source": "S2",
+          "accepted_id": "C-889bd012d0b23c40ccc6"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S1",
+              "id": "S1",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S1",
+          "behavior": "S1",
+          "qualifier": "S1",
+          "original_grouped": false,
+          "text": "F5-TTS further improves text-speech alignment by refining the padded character sequence with an additional text encoder.",
+          "page": 1,
+          "normalizations": [],
+          "per_anchor": {
+            "S1": {
+              "page": 1,
+              "issues": []
+            }
+          },
+          "fields": {
+            "advantage": {
+              "id": "S1",
+              "offset": 7,
+              "length": 38
+            }
+          },
+          "source": "S1",
+          "accepted_id": "C-47ea4a4f07b33fe80950"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S4",
+              "id": "S4",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S4": {
+              "page": 1,
+              "issues": [
+                "use_action_missing"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S4": 1
+          },
+          "source": "S4"
+        }
+      ],
+      "seen_saved": 0,
+      "menu_key": "anchor:29",
+      "question": "What exact F5-TTS CFG-dropout setting does the paper explicitly reuse, and does it attribute that protocol to F5-TTS?",
+      "where": "anchor:29",
+      "actual": [
+        "anchor",
+        "S-33a6dcabb1a5"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "METHOD_EXTENSION",
+          "source": "S2",
+          "status": "saved",
+          "id": "C-889bd012d0b23c40ccc6",
+          "issues": []
+        },
+        {
+          "index": 1,
+          "kind": "POSITIVE_EVALUATION",
+          "source": "S1",
+          "status": "saved",
+          "id": "C-47ea4a4f07b33fe80950",
+          "issues": []
+        },
+        {
+          "index": 2,
+          "kind": "ACTUAL_USE",
+          "source": "S4",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "use_action_missing"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-889bd012d0b23c40ccc6",
+        "C-47ea4a4f07b33fe80950"
+      ],
+      "after": [
+        "C-889bd012d0b23c40ccc6",
+        "C-47ea4a4f07b33fe80950"
+      ],
+      "new": [
+        "C-47ea4a4f07b33fe80950",
+        "C-889bd012d0b23c40ccc6"
+      ],
+      "revised": [],
+      "related": [
+        "S9"
+      ],
+      "progress": "FACT",
+      "unresolved": [
+        "use_action_missing"
+      ]
+    },
+    {
+      "visible": [
+        "S4",
+        "S3",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S1",
+        "S2"
+      ],
+      "before": [
+        "C-889bd012d0b23c40ccc6",
+        "C-47ea4a4f07b33fe80950"
+      ],
+      "errors": [],
+      "added": [
+        "S10",
+        "S11"
+      ],
+      "reviews": [
+        []
+      ],
+      "proposals": [
+        {
+          "kind": "PROTOCOL_REUSE",
+          "source": {
+            "id": "S9"
+          },
+          "statement": "The authors follow F5-TTS's CFG dropout protocol for training RTFree-F5, setting the audio-drop probability to 0.3 and the joint-drop probability to 0.2."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S9",
+              "id": "S9",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S9",
+          "behavior": "S9",
+          "qualifier": null,
+          "original_grouped": false,
+          "text": "Following F5-TTS, we apply CFG dropout with an audio-drop probability of 0.3 and a joint-drop probability of 0.2 [6].",
+          "page": 3,
+          "normalizations": [],
+          "per_anchor": {
+            "S9": {
+              "page": 3,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "source": "S9",
+          "accepted_id": "C-450710aeae076d577720"
+        }
+      ],
+      "seen_saved": 2,
+      "menu_key": "anchor:30",
+      "question": "Does the paper's inference configuration explicitly reuse F5-TTS defaults, and if so which settings?",
+      "where": "anchor:30",
+      "actual": [
+        "anchor",
+        "S-5161b496a614"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "PROTOCOL_REUSE",
+          "source": "S9",
+          "status": "saved",
+          "id": "C-450710aeae076d577720",
+          "issues": []
+        }
+      ],
+      "saved_after": [
+        "C-889bd012d0b23c40ccc6",
+        "C-47ea4a4f07b33fe80950",
+        "C-450710aeae076d577720"
+      ],
+      "after": [
+        "C-889bd012d0b23c40ccc6",
+        "C-47ea4a4f07b33fe80950",
+        "C-450710aeae076d577720"
+      ],
+      "new": [
+        "C-450710aeae076d577720"
+      ],
+      "revised": [],
+      "related": [
+        "S10"
+      ],
+      "progress": "FACT",
+      "unresolved": [
+        "use_action_missing"
+      ]
+    },
+    {
+      "visible": [
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "before": [
+        "C-889bd012d0b23c40ccc6",
+        "C-47ea4a4f07b33fe80950",
+        "C-450710aeae076d577720"
+      ],
+      "errors": [],
+      "added": [],
+      "reviews": [
+        []
+      ],
+      "proposals": [
+        {
+          "kind": "PROTOCOL_REUSE",
+          "source": {
+            "id": "S10"
+          },
+          "statement": "The authors follow F5-TTS's default inference settings for RTFree-F5, using the Euler ODE solver with 32 function evaluations, a sway sampling coefficient of -1, and a CFG strength of 2.0."
+        }
+      ],
+      "executed": true,
+      "action": "finish",
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S10",
+              "id": "S10",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S10",
+          "behavior": "S10",
+          "qualifier": null,
+          "original_grouped": false,
+          "text": "Following the default settings from F5-TTS, we use the Euler ODE solver with 32 function evaluations (NFE), a sway sampling coefficient of −1, and a CFG strength of 2.0 [6].",
+          "page": 3,
+          "normalizations": [],
+          "per_anchor": {
+            "S10": {
+              "page": 3,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "source": "S10",
+          "accepted_id": "C-28d60383444756dc8eb0"
+        }
+      ],
+      "seen_saved": 3,
+      "question": "No material evidence gap remains beyond a distinct inference-protocol reuse; an explicit F5-TTS-attributed outcome or code-reuse statement would be needed to change the conclusion.",
+      "where": "",
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "PROTOCOL_REUSE",
+          "source": "S10",
+          "status": "saved",
+          "id": "C-28d60383444756dc8eb0",
+          "issues": []
+        }
+      ],
+      "saved_after": [
+        "C-889bd012d0b23c40ccc6",
+        "C-47ea4a4f07b33fe80950",
+        "C-450710aeae076d577720",
+        "C-28d60383444756dc8eb0"
+      ],
+      "after": [
+        "C-889bd012d0b23c40ccc6",
+        "C-47ea4a4f07b33fe80950",
+        "C-450710aeae076d577720",
+        "C-28d60383444756dc8eb0"
+      ],
+      "new": [
+        "C-28d60383444756dc8eb0"
+      ],
+      "revised": [],
+      "related": [],
+      "progress": "FACT",
+      "unresolved": [
+        "use_action_missing"
+      ]
+    }
+  ],
+  "visible": true,
+  "profiles": [
+    {
+      "author_position": 4,
+      "name": "Mark Hasegawa‐Johnson",
+      "status": "VERIFIED",
+      "person_id": "P-049d993107d5",
+      "evidence_id": "E-5a55ad2e6a76",
+      "identifiers": [
+        "https://openalex.org/A5004778663",
+        "https://orcid.org/0000-0002-5631-2893"
+      ],
+      "affiliations": [
+        "University of Illinois Urbana-Champaign"
+      ],
+      "byline_page": 1,
+      "byline_hash": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+      "binding": "affiliation marker 2",
+      "bibliographic_link": null,
+      "distinctions": [
+        {
+          "source": "https://ece.illinois.edu/news/54579",
+          "snapshot": "blobs/a3/a3c5145f86531a87f50ad815ecd9b1e0d8db7efdd34650a5b97ea365b3fd1590",
+          "retrieved_at": "2026-12-19T12:22:13+00:00",
+          "name": "Mark Hasegawa-Johnson",
+          "affiliation": "University of Illinois Urbana-Champaign",
+          "title": "ISCA Fellow",
+          "raw": "Mark Hasegawa-Johnson has been elected as a Fellow of the International Speech Communication Association (ISCA)",
+          "year": "2023",
+          "time_basis": "election year",
+          "roster": {
+            "name": "Mark Hasegawa-Johnson",
+            "year": "2023",
+            "affiliation": "",
+            "title": "ISCA Fellow",
+            "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+            "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+            "raw": "Hasegawa-Johnson Mark    2023  For contributions to knowledge-constrained signal generation",
+            "retrieved_at": "2026-12-19T09:00:58+00:00",
+            "time_basis": "election year"
+          },
+          "after_publication": false
+        }
+      ],
+      "identity_evidence_id": "I-8484bdecb100"
+    }
+  ],
+  "basis": {
+    "status": "UNKNOWN",
+    "limitation": "Incomplete author identifiers or affiliations"
+  },
+  "evidence": {
+    "evidence_id": "E-5a55ad2e6a76",
+    "target": {
+      "title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+      "year": 2025,
+      "published": "2025-01-01",
+      "doi": "10.18653/v1/2025.acl-long.313",
+      "openalex_id": "https://openalex.org/W4412945617",
+      "semantic_id": "",
+      "arxiv_id": "2410.06885",
+      "authors": [
+        {
+          "name": "Yushen Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5079946802",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zhikang Niu",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "https://orcid.org/0009-0007-1880-7434",
+          "openalex_id": "https://openalex.org/A5108896784",
+          "semantic_id": ""
+        },
+        {
+          "name": "Ziyang Ma",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-8195-3262",
+          "openalex_id": "https://openalex.org/A5100438492",
+          "semantic_id": ""
+        },
+        {
+          "name": "Keqi Deng",
+          "affiliations": [
+            "University of Cambridge"
+          ],
+          "orcid": "https://orcid.org/0000-0003-1490-963X",
+          "openalex_id": "https://openalex.org/A5068367173",
+          "semantic_id": ""
+        },
+        {
+          "name": "Chunhui Wang",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0009-0009-7178-5742",
+          "openalex_id": "https://openalex.org/A5115695439",
+          "semantic_id": ""
+        },
+        {
+          "name": "JianZhao JianZhao",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5119204549",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "openalex_id": "https://openalex.org/A5043098653",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xie Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "https://orcid.org/0000-0001-7423-617X",
+          "openalex_id": "https://openalex.org/A5100329117",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 774,
+      "count_source": "OpenAlex",
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "landing": [
+        "https://doi.org/10.18653/v1/2025.acl-long.313",
+        "http://arxiv.org/abs/2410.06885"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://aclanthology.org/2025.acl-long.313.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2410.06885",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4412945617"
+      ],
+      "topic": "Speech Recognition and Synthesis",
+      "citation_history": {
+        "2026": 571,
+        "2025": 192,
+        "2024": 11
+      },
+      "citation_percentile": 0.99954396,
+      "fwci": 99.0009,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "This paper introduces F5-TTS, a fully non-autoregressive text-to-speech system based on flow matching with Diffusion Transformer (DiT). Without requiring complex designs such as duration model, text encoder, and phoneme alignment, the text input is simply padded with filler tokens to the same length as input speech, and then the denoising is performed for speech generation, which was originally proved feasible by E2 TTS. However, the original design of E2 TTS makes it hard to follow due to its slow convergence and low robustness. To address these issues, we first model the input with ConvNeXt to refine the text representation, making it easy to align with the speech. We further propose an inference-time Sway Sampling strategy, which significantly improves our model’s performance and efficiency. This sampling strategy for flow step can be easily applied to existing flow matching based models without retraining. Our design allows faster training and achieves an inference RTF of 0.15, which is greatly improved compared to state-of-the-art diffusion-based TTS models. Trained on a public 100K hours multilingual dataset, our F5-TTS exhibits highly natural and expressive zero-shot ability, seamless code-switching capability, and speed control efficiency. We have released all codes and checkpoints to promote community development, at https://SWivid.github.io/F5-TTS/ ."
+    },
+    "citing": {
+      "title": "Transcript-Free Flow-Matching Text-to-Speech via Speech Feature Conditioning",
+      "year": 2026,
+      "published": "2026-09-27",
+      "doi": "10.21437/interspeech.2026-3190",
+      "openalex_id": "https://openalex.org/W7165358348",
+      "semantic_id": "",
+      "arxiv_id": "2606.20266",
+      "authors": [
+        {
+          "name": "SooHwan Eom",
+          "affiliations": [
+            "Korea Advanced Institute of Science and Technology"
+          ],
+          "orcid": "https://orcid.org/0009-0007-7076-9471",
+          "openalex_id": "https://openalex.org/A5112980303",
+          "semantic_id": ""
+        },
+        {
+          "name": "Hee Suk Yoon",
+          "affiliations": [
+            "Korea Advanced Institute of Science and Technology"
+          ],
+          "orcid": "https://orcid.org/0000-0003-2115-8459",
+          "openalex_id": "https://openalex.org/A5103277375",
+          "semantic_id": ""
+        },
+        {
+          "name": "Eunseop Yoon",
+          "affiliations": [
+            "Korea Advanced Institute of Science and Technology"
+          ],
+          "orcid": "https://orcid.org/0000-0002-5580-5354",
+          "openalex_id": "https://openalex.org/A5031585399",
+          "semantic_id": ""
+        },
+        {
+          "name": "Mark Hasegawa‐Johnson",
+          "affiliations": [
+            "University of Illinois Urbana-Champaign"
+          ],
+          "orcid": "https://orcid.org/0000-0002-5631-2893",
+          "openalex_id": "https://openalex.org/A5004778663",
+          "semantic_id": ""
+        },
+        {
+          "name": "Chang D. Yoo",
+          "affiliations": [
+            "Korea Advanced Institute of Science and Technology"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5129682344",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 1,
+      "count_source": "OpenAlex",
+      "venue": "Interspeech (USB)",
+      "landing": [
+        "https://doi.org/10.21437/interspeech.2026-3190",
+        "https://arxiv.org/abs/2606.20266",
+        "http://hdl.handle.net/10203/347343"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://www.isca-archive.org/interspeech_2026/eom26_interspeech.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2606.20266",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W7165358348"
+      ],
+      "topic": "Speech Recognition and Synthesis",
+      "citation_history": {
+        "2026": 1
+      },
+      "citation_percentile": 0.67814591,
+      "fwci": 0.4231,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "Recent flow-matching text-to-speech (TTS) models, such as F5-TTS, rely on a reference transcript at inference time, obtained from an external ASR system. This dependency makes zero-shot TTS brittle for accented or dysarthric speakers, precisely the scenarios where it is most needed. Moreover, we find that text-based reference conditioning can propagate atypical acoustic patterns from atypical speech into synthesis, even when ground-truth transcripts are available. To address this, we propose RTFree-F5, which replaces the reference transcript with continuous self-supervised speech representations mapped into F5-TTS's text-conditioning space via a lightweight adapter, while reusing the pretrained checkpoint. On dysarthric speech, RTFree-F5 reduces WER from 24.6% to 10.4%, surpassing even the ground-truth reference transcript baselines, while improving naturalness and remaining competitive on standard benchmarks without requiring any reference transcript."
+    },
+    "relations": [
+      "OpenAlex publication_date:desc",
+      "arXiv recent lead"
+    ],
+    "document": {
+      "source": "OpenAlex OA",
+      "url": "https://www.isca-archive.org/interspeech_2026/eom26_interspeech.pdf",
+      "sha256": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+      "file": "blobs/c4/c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c"
+    },
+    "excerpts": [
+      {
+        "quote": "Recent flow-matching text-to-speech (TTS) models, such as F5-TTS, rely on a reference transcript at inference time, obtained from an external ASR system.",
+        "context": "Recent flow-matching text-to-speech (TTS) models, such as F5-TTS, rely on a reference transcript at inference time, obtained from an external ASR system. This dependency makes zero-shot TTS brittle for accented or dysarthric speakers, precisely the scenarios where it is most needed. Moreover, we find that text-based reference conditioning can propagate atypical acoustic patterns from atypical speech into synthesis, even when ground-truth transcripts are available. To address this, we propose RTFree-F5, which replaces the reference transcript with continuous self-supervised speech representations mapped into F5-TTS’s text-conditioning space via a lightweight adapter, while reusing the pretrained checkpoint. On dysarthric speech, RTFree-F5 reduces WER from 24.6% to 10.4%, surpassing even the ground-truth reference transcript baselines, while improving naturalness and remaining competitive on standard benchmarks without requiring any reference transcript. Index Terms: text-to-speech, flow-matching, self-supervised learning, dysarthric speech, zero-shot voice cloning",
+        "page": 1,
+        "section": "Abstract",
+        "anchor": "F5-TTS",
+        "span_id": "S-e75d203cb3f2",
+        "block": 5,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          5
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6fb3e9386e6f",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "To address this, we propose RTFree-F5, which replaces the reference transcript with continuous self-supervised speech representations mapped into F5-TTS’s text-conditioning space via a lightweight adapter, while reusing the pretrained checkpoint.",
+        "context": "Recent flow-matching text-to-speech (TTS) models, such as F5-TTS, rely on a reference transcript at inference time, obtained from an external ASR system. This dependency makes zero-shot TTS brittle for accented or dysarthric speakers, precisely the scenarios where it is most needed. Moreover, we find that text-based reference conditioning can propagate atypical acoustic patterns from atypical speech into synthesis, even when ground-truth transcripts are available. To address this, we propose RTFree-F5, which replaces the reference transcript with continuous self-supervised speech representations mapped into F5-TTS’s text-conditioning space via a lightweight adapter, while reusing the pretrained checkpoint. On dysarthric speech, RTFree-F5 reduces WER from 24.6% to 10.4%, surpassing even the ground-truth reference transcript baselines, while improving naturalness and remaining competitive on standard benchmarks without requiring any reference transcript. Index Terms: text-to-speech, flow-matching, self-supervised learning, dysarthric speech, zero-shot voice cloning",
+        "page": 1,
+        "section": "Abstract",
+        "anchor": "F5-TTS",
+        "span_id": "S-aabadc9b17dc",
+        "block": 5,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          5
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6fb3e9386e6f",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Zero-shot text-to-speech (TTS) aims to synthesize natural speech for speakers unseen during training, imitating an arbitrary speaker’s voice from a short reference sample without further training [1, 2, 3, 4, 5, 6].",
+        "context": "Zero-shot text-to-speech (TTS) aims to synthesize natural speech for speakers unseen during training, imitating an arbitrary speaker’s voice from a short reference sample without further training [1, 2, 3, 4, 5, 6]. A particularly compelling application is atypical speech reconstruction: synthesizing intelligible, natural-sounding speech that preserves the identity of speakers with dysarthria, strong accents, or other non-standard speech patterns [7, 8, 9]. For these speakers, zero-shot TTS could substantially improve communication; yet, they are precisely the cases where current systems are most fragile.",
+        "page": 1,
+        "section": "1. Introduction",
+        "anchor": "[1, 2, 3, 4, 5, 6]",
+        "span_id": "S-15838332386d",
+        "block": 6,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          6
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-6fb3e9386e6f",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "E2-TTS [5] and F5-TTS [6] sidestep these components by operating directly on character sequences padded with filler tokens to match the mel length.",
+        "context": "E2-TTS [5] and F5-TTS [6] sidestep these components by operating directly on character sequences padded with filler tokens to match the mel length. E2-TTS demonstrated that simple character-level conditioning with filler tokens can already achieve human-level zero-shot TTS. F5-TTS further improves text-speech alignment by refining the padded character sequence with an additional text encoder.",
+        "page": 1,
+        "section": "1. Introduction",
+        "anchor": "[6]",
+        "span_id": "S-a229f9bb361b",
+        "block": 10,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          10
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-6fb3e9386e6f",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "F5-TTS further improves text-speech alignment by refining the padded character sequence with an additional text encoder.",
+        "context": "E2-TTS [5] and F5-TTS [6] sidestep these components by operating directly on character sequences padded with filler tokens to match the mel length. E2-TTS demonstrated that simple character-level conditioning with filler tokens can already achieve human-level zero-shot TTS. F5-TTS further improves text-speech alignment by refining the padded character sequence with an additional text encoder.",
+        "page": 1,
+        "section": "1. Introduction",
+        "anchor": "F5-TTS",
+        "span_id": "S-fcddeeee68a5",
+        "block": 10,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          10
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6fb3e9386e6f",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Recent work [16] proposed a textless, zero-shot voice conversion framework that reuses the F5-TTS architecture and conditions it on discrete self-supervised speech units rather than text.",
+        "context": "However, both models rely on in-context infilling and thus require a transcript of the reference audio at inference time, typically obtained via an external ASR system. For speech with poor articulation, strong accents, or dysarthria, ASR errors directly degrade the reference conditioning. More fundamentally, we show that even with perfect oracle transcripts, text-based reference conditioning can struggle on atypical speech because the infilling mechanism may propagate atypical acoustic patterns from the reference mel-spectrogram into the generated output. Recent work [16] proposed a textless, zero-shot voice conversion framework that reuses the F5-TTS architecture and conditions it on discrete self-supervised speech units rather than text. However, because the input space is no longer characters but unit IDs, the original character-based F5-TTS checkpoint cannot be reused and must be trained from scratch.",
+        "page": 1,
+        "section": "1. Introduction",
+        "anchor": "F5-TTS",
+        "span_id": "S-58fff120b19e",
+        "block": 11,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          11
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6fb3e9386e6f",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "However, because the input space is no longer characters but unit IDs, the original character-based F5-TTS checkpoint cannot be reused and must be trained from scratch.",
+        "context": "However, both models rely on in-context infilling and thus require a transcript of the reference audio at inference time, typically obtained via an external ASR system. For speech with poor articulation, strong accents, or dysarthria, ASR errors directly degrade the reference conditioning. More fundamentally, we show that even with perfect oracle transcripts, text-based reference conditioning can struggle on atypical speech because the infilling mechanism may propagate atypical acoustic patterns from the reference mel-spectrogram into the generated output. Recent work [16] proposed a textless, zero-shot voice conversion framework that reuses the F5-TTS architecture and conditions it on discrete self-supervised speech units rather than text. However, because the input space is no longer characters but unit IDs, the original character-based F5-TTS checkpoint cannot be reused and must be trained from scratch.",
+        "page": 1,
+        "section": "1. Introduction",
+        "anchor": "F5-TTS",
+        "span_id": "S-b57327ce6f92",
+        "block": 11,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          11
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6fb3e9386e6f",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "To address these limitations, we propose RTFree-F5, a reference-guided TTS framework that (1) removes the dependence on reference transcripts by conditioning on continuous self-supervised speech features, while (2) fully reusing the pretrained F5-TTS checkpoint.",
+        "context": "To address these limitations, we propose RTFree-F5, a reference-guided TTS framework that (1) removes the dependence on reference transcripts by conditioning on continuous self-supervised speech features, while (2) fully reusing the pretrained F5-TTS checkpoint. Rather than discretizing speech features into new tokens, RTFree-F5 maps continuous speech representations into the existing F5-TTS conditioning space via a lightweight projector. The frozen speech encoder and projector together produce “latent text” features from the reference audio without its transcript, while the original text encoder still conditions on the target transcript. This speech-text condition alignment removes the need for reference transcripts at inference time, preserves text-based content control, and fully reuses the pretrained checkpoint.",
+        "page": 1,
+        "section": "1. Introduction",
+        "anchor": "F5-TTS",
+        "span_id": "S-44f97e88be0e",
+        "block": 12,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          12
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6fb3e9386e6f",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Rather than discretizing speech features into new tokens, RTFree-F5 maps continuous speech representations into the existing F5-TTS conditioning space via a lightweight projector.",
+        "context": "To address these limitations, we propose RTFree-F5, a reference-guided TTS framework that (1) removes the dependence on reference transcripts by conditioning on continuous self-supervised speech features, while (2) fully reusing the pretrained F5-TTS checkpoint. Rather than discretizing speech features into new tokens, RTFree-F5 maps continuous speech representations into the existing F5-TTS conditioning space via a lightweight projector. The frozen speech encoder and projector together produce “latent text” features from the reference audio without its transcript, while the original text encoder still conditions on the target transcript. This speech-text condition alignment removes the need for reference transcripts at inference time, preserves text-based content control, and fully reuses the pretrained checkpoint.",
+        "page": 1,
+        "section": "1. Introduction",
+        "anchor": "F5-TTS",
+        "span_id": "S-fa66cae624e6",
+        "block": 12,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          12
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6fb3e9386e6f",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "We train RTFree-F5 on cross-utterance pairs from the same speaker in a two-stage strategy: first aligning the projector to the frozen F5-TTS conditioning space, then jointly fine-tuning the projector and flow-matching backbone.",
+        "context": "We train RTFree-F5 on cross-utterance pairs from the same speaker in a two-stage strategy: first aligning the projector to the frozen F5-TTS conditioning space, then jointly fine-tuning the projector and flow-matching backbone. We validate our framework on standard zero-shot TTS benchmarks as well as more challenging non-native TTS and identity-preserving dysarthric speech reconstruction scenarios, demonstrating that SSL-based conditioning substantially outperforms text-based conditioning for atypical speakers.",
+        "page": 1,
+        "section": "1. Introduction",
+        "anchor": "F5-TTS",
+        "span_id": "S-3075d447ccc6",
+        "block": 13,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          13
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6fb3e9386e6f",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "We propose RTFree-F5 (Reference Transcript-Free F5-TTS), which extends F5-TTS [6] by replacing its text-based reference",
+        "context": "We propose RTFree-F5 (Reference Transcript-Free F5-TTS), which extends F5-TTS [6] by replacing its text-based reference",
+        "page": 1,
+        "section": "2. Method",
+        "anchor": "[6]",
+        "span_id": "S-1ce5071d6404",
+        "block": 14,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          14
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6fb3e9386e6f",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "(Fine-tuned) F5-TTS",
+        "context": "(Fine-tuned) F5-TTS",
+        "page": 2,
+        "section": "2. Method",
+        "anchor": "F5-TTS",
+        "span_id": "S-c09ebfe3de73",
+        "block": 27,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          27
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6fb3e9386e6f",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "(a) F5-TTS (b) RTFree-F5 (Ours)",
+        "context": "(a) F5-TTS (b) RTFree-F5 (Ours)",
+        "page": 2,
+        "section": "2. Method",
+        "anchor": "F5-TTS",
+        "span_id": "S-cd3d1de972be",
+        "block": 39,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          39
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6fb3e9386e6f",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Figure 1: Comparison between F5-TTS (left) and RTFree-F5 (right).",
+        "context": "Figure 1: Comparison between F5-TTS (left) and RTFree-F5 (right). F5-TTS conditions on the concatenated reference and target transcripts [tref; ttgt] via a shared text encoder Etext. RTFree-F5 replaces the reference transcript with self-supervised speech features extracted by Essl and projected into the text-conditioning space via gψ, eliminating the need for a reference transcript at inference.",
+        "page": 2,
+        "section": "2. Method",
+        "anchor": "F5-TTS",
+        "span_id": "S-9314dcd4c96e",
+        "block": 42,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          42
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6fb3e9386e6f",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "F5-TTS conditions on the concatenated reference and target transcripts [tref; ttgt] via a shared text encoder Etext.",
+        "context": "Figure 1: Comparison between F5-TTS (left) and RTFree-F5 (right). F5-TTS conditions on the concatenated reference and target transcripts [tref; ttgt] via a shared text encoder Etext. RTFree-F5 replaces the reference transcript with self-supervised speech features extracted by Essl and projected into the text-conditioning space via gψ, eliminating the need for a reference transcript at inference.",
+        "page": 2,
+        "section": "2. Method",
+        "anchor": "F5-TTS",
+        "span_id": "S-41f58bf93f5d",
+        "block": 42,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          42
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6fb3e9386e6f",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "We first review the F5-TTS conditioning mechanism, then describe our approach.",
+        "context": "conditioning with self-supervised speech representations, eliminating the need for a reference transcript at inference time. Figure 1 illustrates the overall architecture. We first review the F5-TTS conditioning mechanism, then describe our approach.",
+        "page": 2,
+        "section": "2. Method",
+        "anchor": "F5-TTS",
+        "span_id": "S-a85289c4d6cd",
+        "block": 43,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          43
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6fb3e9386e6f",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "F5-TTS [6] is a non-autoregressive TTS model that uses flowmatching with a Diffusion Transformer (DiT) [17] backbone.",
+        "context": "F5-TTS [6] is a non-autoregressive TTS model that uses flowmatching with a Diffusion Transformer (DiT) [17] backbone. It eliminates conventional TTS components (G2P, duration prediction, forced alignment) by tokenizing input text at the character level and padding with filler tokens to match the target melspectrogram length. A ConvNeXt V2 [18] text encoder Etext processes these tokens into conditioning features. The model is trained with an infilling objective: a contiguous segment of the mel-spectrogram is masked, and the DiT learns to reconstruct it conditioned on the unmasked speech context and the full transcription. At inference time, the unmasked portion serves as the acoustic prompt for zero-shot voice cloning.",
+        "page": 2,
+        "section": "2.1. Background: F5-TTS Conditioning",
+        "anchor": "[6]",
+        "span_id": "S-b97399384346",
+        "block": 44,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          44
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-6fb3e9386e6f",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "Since the SSL representations reside in a different embedding space than the F5-TTS text features, we introduce a projection module gψ to bridge these two modalities.",
+        "context": "Since the SSL representations reside in a different embedding space than the F5-TTS text features, we introduce a projection module gψ to bridge these two modalities. We employ a multi-layer perceptron (MLP) that maps SSL features to the text-conditioning space:",
+        "page": 2,
+        "section": "2.3. Modality Bridging via Projection",
+        "anchor": "F5-TTS",
+        "span_id": "S-b172d168fc9c",
+        "block": 55,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          55
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6fb3e9386e6f",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "The projected reference features Href replace the text-encoded reference representations in the original F5-TTS conditioning.",
+        "context": "The projected reference features Href replace the text-encoded reference representations in the original F5-TTS conditioning. The target text is still processed through the text encoder:",
+        "page": 2,
+        "section": "2.4. Conditioning Mechanism",
+        "anchor": "F5-TTS",
+        "span_id": "S-fa48f1e0817b",
+        "block": 60,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          60
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6fb3e9386e6f",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "This formulation maintains compatibility with the original F5-TTS architecture, where the DiT backbone receives the concatenated conditioning alongside the masked mel-spectrogram input.",
+        "context": "This formulation maintains compatibility with the original F5-TTS architecture, where the DiT backbone receives the concatenated conditioning alongside the masked mel-spectrogram input. Crucially, only the conditioning channel changes from the original F5-TTS: the reference mel-spectrogram remains the unmasked acoustic context, as in the original pipeline.",
+        "page": 2,
+        "section": "2.4. Conditioning Mechanism",
+        "anchor": "F5-TTS",
+        "span_id": "S-cb5e7260c402",
+        "block": 67,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          67
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6fb3e9386e6f",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Crucially, only the conditioning channel changes from the original F5-TTS: the reference mel-spectrogram remains the unmasked acoustic context, as in the original pipeline.",
+        "context": "This formulation maintains compatibility with the original F5-TTS architecture, where the DiT backbone receives the concatenated conditioning alongside the masked mel-spectrogram input. Crucially, only the conditioning channel changes from the original F5-TTS: the reference mel-spectrogram remains the unmasked acoustic context, as in the original pipeline.",
+        "page": 2,
+        "section": "2.4. Conditioning Mechanism",
+        "anchor": "F5-TTS",
+        "span_id": "S-a443499bb18e",
+        "block": 67,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          67
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6fb3e9386e6f",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Unlike the original F5-TTS infilling setup, which partitions a single utterance into (unmasked) reference and (masked) target segments, we train on cross-utterance pairs: the reference and target are distinct utterances from the same speaker.",
+        "context": "We adopt a two-stage training strategy, progressively adapting the model from cross-modal alignment to joint generative finetuning. Unlike the original F5-TTS infilling setup, which partitions a single utterance into (unmasked) reference and (masked) target segments, we train on cross-utterance pairs: the reference and target are distinct utterances from the same speaker. This resembles the inference scenario and encourages the model to learn task-specific, robust speaker representations rather than relying on local acoustic continuity.",
+        "page": 3,
+        "section": "2.5. Training",
+        "anchor": "F5-TTS",
+        "span_id": "S-e9b78eb8a58b",
+        "block": 68,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          68
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6fb3e9386e6f",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "In the first stage, we train only the projection module gψ while keeping both the SSL encoder Essl and the entire F5-TTS model frozen.",
+        "context": "In the first stage, we train only the projection module gψ while keeping both the SSL encoder Essl and the entire F5-TTS model frozen. The goal is to learn an initial alignment between SSL speech representations and the F5-TTS text-conditioning space.",
+        "page": 3,
+        "section": "2.5.1. Stage 1: Cross-Modal Alignment",
+        "anchor": "F5-TTS",
+        "span_id": "S-1a48e1ade35b",
+        "block": 69,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          69
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6fb3e9386e6f",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "The goal is to learn an initial alignment between SSL speech representations and the F5-TTS text-conditioning space.",
+        "context": "In the first stage, we train only the projection module gψ while keeping both the SSL encoder Essl and the entire F5-TTS model frozen. The goal is to learn an initial alignment between SSL speech representations and the F5-TTS text-conditioning space.",
+        "page": 3,
+        "section": "2.5.1. Stage 1: Cross-Modal Alignment",
+        "anchor": "F5-TTS",
+        "span_id": "S-de549351f829",
+        "block": 69,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          69
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6fb3e9386e6f",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "The conditioning for F5-TTS is constructed as: h",
+        "context": "is the target transcription. The reference and target are sampled from different utterances of the same speaker. The conditioning for F5-TTS is constructed as: h",
+        "page": 3,
+        "section": "2.5.1. Stage 1: Cross-Modal Alignment",
+        "anchor": "F5-TTS",
+        "span_id": "S-6310d696494a",
+        "block": 71,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          71,
+          72
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6fb3e9386e6f",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "We build RTFree-F5 upon the pretrained F5-TTS v1 Base checkpoint1.",
+        "context": "We build RTFree-F5 upon the pretrained F5-TTS v1 Base checkpoint1. The SSL speech encoder is WavLM-Large2, which remains frozen throughout training. The cross-modal projector is a two-layer MLP that maps 1024-dimensional WavLM features to the 512-dimensional F5-TTS conditioning space, with the hidden dimension also set to 512, resulting in 0.8M trainable parameters. For training stability, we initialize the final projection layer with a weight scaling factor of 0.1.",
+        "page": 3,
+        "section": "3.1. Implementation Details",
+        "anchor": "F5-TTS",
+        "span_id": "S-c28909cc33fa",
+        "block": 102,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          102
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6fb3e9386e6f",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "The cross-modal projector is a two-layer MLP that maps 1024-dimensional WavLM features to the 512-dimensional F5-TTS conditioning space, with the hidden dimension also set to 512, resulting in 0.8M trainable parameters.",
+        "context": "We build RTFree-F5 upon the pretrained F5-TTS v1 Base checkpoint1. The SSL speech encoder is WavLM-Large2, which remains frozen throughout training. The cross-modal projector is a two-layer MLP that maps 1024-dimensional WavLM features to the 512-dimensional F5-TTS conditioning space, with the hidden dimension also set to 512, resulting in 0.8M trainable parameters. For training stability, we initialize the final projection layer with a weight scaling factor of 0.1.",
+        "page": 3,
+        "section": "3.1. Implementation Details",
+        "anchor": "F5-TTS",
+        "span_id": "S-b50c465ccf1e",
+        "block": 102,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          102
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6fb3e9386e6f",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Since WavLM operates at 50 Hz while F5-TTS melspectrograms use 24 kHz audio with 256-sample hop length (≈93.75 Hz), we apply linear interpolation to upsample the projected speech features to the mel-spectrogram frame rate.",
+        "context": "Since WavLM operates at 50 Hz while F5-TTS melspectrograms use 24 kHz audio with 256-sample hop length (≈93.75 Hz), we apply linear interpolation to upsample the projected speech features to the mel-spectrogram frame rate.",
+        "page": 3,
+        "section": "3.1. Implementation Details",
+        "anchor": "F5-TTS",
+        "span_id": "S-1ac55c12dec2",
+        "block": 103,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          103
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6fb3e9386e6f",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Following F5-TTS, we apply CFG dropout with an audio-drop probability of 0.3 and a joint-drop probability of 0.2 [6].",
+        "context": "For training data construction, we sample cross-utterance pairs from the same speaker in the LibriTTS [23] training set. We filter samples to have durations between 0.3 and 30 seconds. Following F5-TTS, we apply CFG dropout with an audio-drop probability of 0.3 and a joint-drop probability of 0.2 [6].",
+        "page": 3,
+        "section": "3.2. Training",
+        "anchor": "[6]",
+        "span_id": "S-33a6dcabb1a5",
+        "block": 105,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          105
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6fb3e9386e6f",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "Following the default settings from F5-TTS, we use the Euler ODE solver with 32 function evaluations (NFE), a sway sampling coefficient of −1, and a CFG strength of 2.0 [6].",
+        "context": "Following the default settings from F5-TTS, we use the Euler ODE solver with 32 function evaluations (NFE), a sway sampling coefficient of −1, and a CFG strength of 2.0 [6]. We use the Vocos [24] vocoder to convert generated mel-spectrograms to waveforms at 24 kHz.",
+        "page": 3,
+        "section": "3.3. Inference",
+        "anchor": "[6]",
+        "span_id": "S-5161b496a614",
+        "block": 106,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          106
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6fb3e9386e6f",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "We compare against F5-TTS baselines using oracle transcripts and Whisper large-v3 ASR transcripts.",
+        "context": "We evaluate three metrics for synthesis quality: word error rate (WER) of Whisper large-v3 [29] transcripts for intelligibility, speaker similarity (SIM) via ECAPA-TDNN [30] feature cosine similarity for speaker identity, and predicted naturalness (MOS) via UTMOS [31]. We compare against F5-TTS baselines using oracle transcripts and Whisper large-v3 ASR transcripts. For atypical speakers, we additionally report the WER, SIM, and MOS of the original speech as a reference point, with SIM computed against utterances from the same speaker.",
+        "page": 3,
+        "section": "3.5. Metrics and Baselines",
+        "anchor": "F5-TTS",
+        "span_id": "S-deb508fb45b7",
+        "block": 108,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          108
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6fb3e9386e6f",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "1https://huggingface.co/SWivid/F5-TTS 2https://huggingface.co/microsoft/wavlm-large",
+        "context": "1https://huggingface.co/SWivid/F5-TTS 2https://huggingface.co/microsoft/wavlm-large",
+        "page": 3,
+        "section": "3.5. Metrics and Baselines",
+        "anchor": "F5-TTS",
+        "span_id": "S-4cf71e056897",
+        "block": 109,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          109
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6fb3e9386e6f",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "We presented RTFree-F5, a framework that eliminates reference transcript dependency in flow-matching TTS by projecting continuous WavLM features into the text-conditioning space of a pretrained F5-TTS model via a lightweight MLP projector.",
+        "context": "We presented RTFree-F5, a framework that eliminates reference transcript dependency in flow-matching TTS by projecting continuous WavLM features into the text-conditioning space of a pretrained F5-TTS model via a lightweight MLP projector. Our experiments reveal that text-based reference conditioning struggles with atypical speech, due to a mismatch between normative text features and pathological acoustic content. RTFree-F5 reduces dysarthric speech WER from 24.6% to 10.4% with substantial naturalness gains, demonstrating the efficacy of SSL-based conditioning for atypical speakers.",
+        "page": 4,
+        "section": "5. Conclusion",
+        "anchor": "F5-TTS",
+        "span_id": "S-1105aebe83cb",
+        "block": 128,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          128
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6fb3e9386e6f",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      }
+    ],
+    "kind": "方法扩展",
+    "status": "VERIFIED",
+    "reason": "The authors propose RTFree-F5 as an extension of F5-TTS that replaces its text-based reference. F5-TTS is credited with further improving text-speech alignment by refining the padded character sequence with an additional text encoder.",
+    "confidence": 0.9,
+    "classifier": "llm",
+    "labels": [
+      "方法扩展",
+      "明确正面评价"
+    ],
+    "support": {
+      "方法扩展": [
+        "S-1ce5071d6404"
+      ],
+      "明确正面评价": [
+        "S-fcddeeee68a5"
+      ]
+    },
+    "findings": [
+      {
+        "label": "方法扩展",
+        "span_id": "S-1ce5071d6404",
+        "quote": "We propose RTFree-F5 (Reference Transcript-Free F5-TTS), which extends F5-TTS [6] by replacing its text-based reference",
+        "reason": "The authors propose RTFree-F5 as an extension of F5-TTS that replaces its text-based reference.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "The authors propose RTFree-F5 as an extension of F5-TTS that replaces its text-based reference.",
+        "citing_action": "The authors propose RTFree-F5 as an extension of F5-TTS that replaces its text-based reference.",
+        "limitations": ""
+      },
+      {
+        "label": "明确正面评价",
+        "span_id": "S-fcddeeee68a5",
+        "quote": "F5-TTS further improves text-speech alignment by refining the padded character sequence with an additional text encoder.",
+        "reason": "F5-TTS is credited with further improving text-speech alignment by refining the padded character sequence with an additional text encoder.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "F5-TTS is credited with further improving text-speech alignment by refining the padded character sequence with an additional text encoder.",
+        "citing_action": "F5-TTS is credited with further improving text-speech alignment by refining the padded character sequence with an additional text encoder.",
+        "limitations": ""
+      }
+    ],
+    "reference": {
+      "reference_id": "R-6fb3e9386e6f",
+      "method": "title_author",
+      "text": "Y. Chen, Z. Niu, Z. Ma, K. Deng, C. Wang, J. JianZhao, K. Yu, and X. Chen, “F5-tts: A fairytaler that fakes fluent and faithful speech with flow matching,” in Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), 2025, pp. 6255–6271.",
+      "page": 5,
+      "number": 6,
+      "author_key": "chen",
+      "year_key": ""
+    },
+    "stage": "classified",
+    "author_overlap": "未发现作者重合线索"
+  },
+  "map": {
+    "S1": {
+      "evidence_id": "S-fcddeeee68a5",
+      "document_id": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+      "page": 1,
+      "section": "1. Introduction",
+      "text": "F5-TTS further improves text-speech alignment by refining the padded character sequence with an additional text encoder.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 10,
+      "source_hash": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+      "grouped": false,
+      "location": "body",
+      "end_page": 1
+    },
+    "S2": {
+      "evidence_id": "S-1ce5071d6404",
+      "document_id": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+      "page": 1,
+      "section": "2. Method",
+      "text": "We propose RTFree-F5 (Reference Transcript-Free F5-TTS), which extends F5-TTS [6] by replacing its text-based reference",
+      "anchor": "[6]",
+      "paragraph_id": 14,
+      "source_hash": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+      "grouped": false,
+      "location": "body",
+      "end_page": 1
+    },
+    "S3": {
+      "evidence_id": "S-9314dcd4c96e",
+      "document_id": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+      "page": 2,
+      "section": "2. Method",
+      "text": "Figure 1: Comparison between F5-TTS (left) and RTFree-F5 (right).",
+      "anchor": "F5-TTS",
+      "paragraph_id": 42,
+      "source_hash": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+      "grouped": false,
+      "location": "body",
+      "end_page": 2
+    },
+    "S4": {
+      "evidence_id": "S-3075d447ccc6",
+      "document_id": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+      "page": 1,
+      "section": "1. Introduction",
+      "text": "We train RTFree-F5 on cross-utterance pairs from the same speaker in a two-stage strategy: first aligning the projector to the frozen F5-TTS conditioning space, then jointly fine-tuning the projector and flow-matching backbone.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 13,
+      "source_hash": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+      "grouped": false,
+      "location": "body",
+      "end_page": 1
+    },
+    "S5": {
+      "evidence_id": "S-cb5e7260c402",
+      "document_id": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+      "page": 2,
+      "section": "2.4. Conditioning Mechanism",
+      "text": "This formulation maintains compatibility with the original F5-TTS architecture, where the DiT backbone receives the concatenated conditioning alongside the masked mel-spectrogram input.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 67,
+      "source_hash": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+      "grouped": false,
+      "location": "body",
+      "end_page": 2
+    },
+    "S6": {
+      "evidence_id": "S-401e0aae00ab3df1733a",
+      "document_id": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+      "page": 2,
+      "section": "2. Method",
+      "text": "Figure 1: Comparison between F5-TTS (left) and RTFree-F5 (right). F5-TTS conditions on the concatenated reference and target transcripts [tref; ttgt] via a shared text encoder Etext.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 42,
+      "source_hash": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+      "grouped": false,
+      "location": "body",
+      "end_page": 2,
+      "context_of": "S-9314dcd4c96e",
+      "same_block": true
+    },
+    "S7": {
+      "evidence_id": "S-340fc7c641f85a6a884a",
+      "document_id": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+      "page": 1,
+      "section": "1. Introduction",
+      "text": "We train RTFree-F5 on cross-utterance pairs from the same speaker in a two-stage strategy: first aligning the projector to the frozen F5-TTS conditioning space, then jointly fine-tuning the projector and flow-matching backbone. We validate our framework on standard zero-shot TTS benchmarks as well as more challenging non-native TTS and identity-preserving dysarthric speech reconstruction scenarios, demonstrating that SSL-based conditioning substantially outperforms text-based conditioning for atypical speakers.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 13,
+      "source_hash": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+      "grouped": false,
+      "location": "body",
+      "end_page": 1,
+      "context_of": "S-3075d447ccc6",
+      "same_block": true
+    },
+    "S8": {
+      "evidence_id": "S-0ffe927c00a482991d48",
+      "document_id": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+      "page": 2,
+      "section": "2.4. Conditioning Mechanism",
+      "text": "This formulation maintains compatibility with the original F5-TTS architecture, where the DiT backbone receives the concatenated conditioning alongside the masked mel-spectrogram input. Crucially, only the conditioning channel changes from the original F5-TTS: the reference mel-spectrogram remains the unmasked acoustic context, as in the original pipeline.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 67,
+      "source_hash": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+      "grouped": false,
+      "location": "body",
+      "end_page": 2,
+      "context_of": "S-cb5e7260c402",
+      "same_block": true
+    },
+    "S9": {
+      "evidence_id": "S-33a6dcabb1a5",
+      "document_id": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+      "page": 3,
+      "section": "3.2. Training",
+      "text": "Following F5-TTS, we apply CFG dropout with an audio-drop probability of 0.3 and a joint-drop probability of 0.2 [6].",
+      "anchor": "[6]",
+      "paragraph_id": 105,
+      "source_hash": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+      "grouped": false,
+      "location": "body",
+      "end_page": 3
+    },
+    "S10": {
+      "evidence_id": "S-5161b496a614",
+      "document_id": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+      "page": 3,
+      "section": "3.3. Inference",
+      "text": "Following the default settings from F5-TTS, we use the Euler ODE solver with 32 function evaluations (NFE), a sway sampling coefficient of −1, and a CFG strength of 2.0 [6].",
+      "anchor": "[6]",
+      "paragraph_id": 106,
+      "source_hash": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+      "grouped": false,
+      "location": "body",
+      "end_page": 3
+    },
+    "S11": {
+      "evidence_id": "S-cb5827551eca8de99e44",
+      "document_id": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+      "page": 3,
+      "section": "3.3. Inference",
+      "text": "Following the default settings from F5-TTS, we use the Euler ODE solver with 32 function evaluations (NFE), a sway sampling coefficient of −1, and a CFG strength of 2.0 [6]. We use the Vocos [24] vocoder to convert generated mel-spectrograms to waveforms at 24 kHz.",
+      "anchor": "[6]",
+      "paragraph_id": 106,
+      "source_hash": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+      "grouped": false,
+      "location": "body",
+      "end_page": 3,
+      "context_of": "S-5161b496a614",
+      "same_block": true
+    }
+  },
+  "seconds": 106.33,
+  "cost": {
+    "model": 3
+  }
+}

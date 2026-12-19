@@ -1,0 +1,1126 @@
+{
+  "key": "StateNet",
+  "id": "C38",
+  "fp": "4045f287c7816edd5696204ed8de6cbe0d8bf0a5acd27459a6d9088d6443aadd",
+  "title": "A Contextual Hierarchical Attention Network with Adaptive Objective for Dialogue State Tracking",
+  "eid": "E-5d2145d86208",
+  "origin": "initial",
+  "stage": "classified",
+  "stop": "PARTIAL",
+  "claims": [
+    {
+      "kind": "METHOD_ADOPTION",
+      "evidence": [
+        "S1"
+      ],
+      "statement": "The citing authors follow Ren et al. (2018) to adopt L2 norm to compute the distance in their model.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": false,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-6a5069ea70bedcc13b0f",
+      "anchor_id": "S-71e1e3b89436",
+      "proof": "We follow Ren et al. (2018) to adopt L2 norm to compute the distance.",
+      "page": 4,
+      "supporting_evidence_ids": [
+        "S-71e1e3b89436"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-71e1e3b89436",
+          "document_id": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b",
+          "page": 4,
+          "section": "2.1 Problem Statement",
+          "text": "We follow Ren et al. (2018) to adopt L2 norm to compute the distance.",
+          "anchor": "Ren et al. (2018)",
+          "paragraph_id": 106,
+          "source_hash": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b",
+          "grouped": false,
+          "location": "body",
+          "end_page": 4
+        }
+      ],
+      "attribution_scope": "unique",
+      "reason": "The citing authors follow Ren et al. (2018) to adopt L2 norm to compute the distance in their model.",
+      "action": "The citing authors follow Ren et al. (2018) to adopt L2 norm to compute the distance in their model.",
+      "contribution": "The citing authors follow Ren et al. (2018) to adopt L2 norm to compute the distance in their model.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/d18-1299",
+      "citing_work_id": "10.18653/v1/2020.acl-main.563",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S1",
+            "id": "S1",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S1",
+        "behavior": "S1",
+        "qualifier": null,
+        "original_grouped": false,
+        "text": "We follow Ren et al. (2018) to adopt L2 norm to compute the distance.",
+        "page": 4,
+        "normalizations": [],
+        "per_anchor": {
+          "S1": {
+            "page": 4,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "source": "S1"
+      },
+      "finding_id": "F-b25e5f857afd"
+    },
+    {
+      "kind": "BACKGROUND_MENTION",
+      "evidence": [
+        "S4"
+      ],
+      "statement": "The citing authors characterize Ren et al. (2018) together with Lee et al. (2019) as using an RNN to encode the slot-related information of each turn, so that slots cannot directly attend to relevant information from past turns.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": true,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-370362ec37e65306d1bc",
+      "anchor_id": "S-6e09cd9e10c7",
+      "proof": "Ren et al. (2018) and Lee et al. (2019) use an RNN to encode the slot-related information of each turn, where slots can not attend to relevant information of past turns directly.",
+      "page": 8,
+      "supporting_evidence_ids": [
+        "S-6e09cd9e10c7"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-6e09cd9e10c7",
+          "document_id": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b",
+          "page": 8,
+          "section": "5 Related Work",
+          "text": "Ren et al. (2018) and Lee et al. (2019) use an RNN to encode the slot-related information of each turn, where slots can not attend to relevant information of past turns directly.",
+          "anchor": "Ren et al. (2018)",
+          "paragraph_id": 292,
+          "source_hash": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b",
+          "grouped": true,
+          "location": "body",
+          "end_page": 8
+        }
+      ],
+      "attribution_scope": "joint",
+      "reason": "The citing authors characterize Ren et al. (2018) together with Lee et al. (2019) as using an RNN to encode the slot-related information of each turn, so that slots cannot directly attend to relevant information from past turns.",
+      "action": "The citing authors characterize Ren et al. (2018) together with Lee et al. (2019) as using an RNN to encode the slot-related information of each turn, so that slots cannot directly attend to relevant information from past turns.",
+      "contribution": "The citing authors characterize Ren et al. (2018) together with Lee et al. (2019) as using an RNN to encode the slot-related information of each turn, so that slots cannot directly attend to relevant information from past turns.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/d18-1299",
+      "citing_work_id": "10.18653/v1/2020.acl-main.563",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S4",
+            "id": "S4",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S4",
+        "behavior": "S4",
+        "qualifier": null,
+        "original_grouped": true,
+        "text": "Ren et al. (2018) and Lee et al. (2019) use an RNN to encode the slot-related information of each turn, where slots can not attend to relevant information of past turns directly.",
+        "page": 8,
+        "normalizations": [],
+        "per_anchor": {
+          "S4": {
+            "page": 8,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "source": "S4"
+      },
+      "finding_id": "F-40dfe1193f75"
+    }
+  ],
+  "shown": [
+    "S-71e1e3b89436",
+    "S-5b9994613a7a",
+    "S-4494c6ddecf1",
+    "S-6e09cd9e10c7"
+  ],
+  "B": true,
+  "A": false,
+  "independent": false,
+  "snippets": [
+    {
+      "span_id": "S-71e1e3b89436",
+      "text": "We follow Ren et al. (2018) to adopt L2 norm to compute the distance.",
+      "page": 4,
+      "section": "2.1 Problem Statement",
+      "marker": "Ren et al. (2018)",
+      "grouped": false,
+      "version": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b",
+      "location": "body",
+      "next_sentence": "",
+      "other_anchors": 3
+    },
+    {
+      "span_id": "S-5b9994613a7a",
+      "text": "Most of them leverage a naive attention between slots and concatenated historical utterances (Wu et al., 2019; Zhou and Small, 2019; Gao et al., 2019b; Zhang et al., 2019; Le et al., 2020a,b) or only utilize partial history (Ren et al., 2019; Kim et al., 2019; Sharma et al., 2019) or lack direct interactions between slots and history (Ren et al., 2018; Lee et al., 2019; Goel et al., 2019).",
+      "page": 1,
+      "section": "1 Introduction",
+      "marker": "Ren et al., 2018",
+      "grouped": true,
+      "version": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b",
+      "location": "body",
+      "next_sentence": "Briefly, these methods are deficient in exploiting relevant context from dialogue history.",
+      "other_anchors": 3
+    },
+    {
+      "span_id": "S-4494c6ddecf1",
+      "text": "Similar to (Ren et al., 2018; Lee et al., 2019), we decompose the dialogue state tracking to a multilabel classification problem where we score each value with slot-related features in a non-parametric way and then choose the best candidate.",
+      "page": 2,
+      "section": "2.1 Problem Statement",
+      "marker": "Ren et al., 2018",
+      "grouped": true,
+      "version": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b",
+      "location": "body",
+      "next_sentence": "We also add a literally “none” into the value set of each slot to represent that no corresponding value is tracked.",
+      "other_anchors": 3
+    }
+  ],
+  "cases": [
+    {
+      "author_overlap": "未发现作者重合线索",
+      "case_id": "B-E-5d2145d86208-F-b25e5f857afd",
+      "evidence_id": "E-5d2145d86208",
+      "target_paper_id": "10.18653/v1/d18-1299",
+      "citing_paper_id": "10.18653/v1/2020.acl-main.563",
+      "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+      "impact_types": [
+        "METHOD_ADOPTION"
+      ],
+      "important_person_ids": [],
+      "important_team_ids": [],
+      "identity_evidence_ids": [],
+      "supporting_finding_ids": [
+        "F-b25e5f857afd"
+      ],
+      "span_id": "S-71e1e3b89436",
+      "evidence_span": "We follow Ren et al. (2018) to adopt L2 norm to compute the distance.",
+      "context": "We follow Ren et al. (2018) to adopt L2 norm to compute the distance. Therefore, the probability distribution of value vt and the training objective can be defined as: p(vt|U≤t, R≤t, s) = exp(−∥os,t−hv",
+      "page": 4,
+      "section": "2.1 Problem Statement",
+      "pdf_sha256": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b",
+      "source_url": "https://arxiv.org/pdf/2006.01554v1",
+      "citation_marker": "Ren et al. (2018)",
+      "attribution_scope": "PAPER_AUTHORSHIP",
+      "target_contribution": "The citing authors follow Ren et al. (2018) to adopt L2 norm to compute the distance in their model.",
+      "citing_action": "The citing authors follow Ren et al. (2018) to adopt L2 norm to compute the distance in their model.",
+      "attribution_reason": "The citing authors follow Ren et al. (2018) to adopt L2 norm to compute the distance in their model.",
+      "confidence": 0.9,
+      "verification_status": "VERIFIED",
+      "limitations": []
+    }
+  ],
+  "status": "UNKNOWN",
+  "issues": [
+    "Does the baseline section identify Ren et al. (2018)/StateNet as a baseline and state how it is used or evaluated?",
+    "need_independent_anchor_or_joint",
+    "No material gap remains: the only unmined anchors (S2, S4) credit Ren et al. (2018) jointly with Lee et al. (2019) for a slot-history interaction limitation, so no additional claim attributable to the target alone can be supported.",
+    "unresolved_at_close"
+  ],
+  "steps": [
+    {
+      "visible": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "before": [],
+      "errors": [],
+      "added": [
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11"
+      ],
+      "reviews": [
+        []
+      ],
+      "proposals": [
+        {
+          "kind": "METHOD_ADOPTION",
+          "source": {
+            "id": "S1"
+          },
+          "statement": "The citing authors follow Ren et al. (2018) to adopt L2 norm to compute the distance in their model."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S1",
+              "id": "S1",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S1",
+          "behavior": "S1",
+          "qualifier": null,
+          "original_grouped": false,
+          "text": "We follow Ren et al. (2018) to adopt L2 norm to compute the distance.",
+          "page": 4,
+          "normalizations": [],
+          "per_anchor": {
+            "S1": {
+              "page": 4,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "source": "S1",
+          "accepted_id": "C-6a5069ea70bedcc13b0f"
+        }
+      ],
+      "seen_saved": 0,
+      "menu_key": "read_context:S1",
+      "question": "Does the sentence following S1 give an explicit outcome, parameter, or qualification for the adopted L2-norm distance computation?",
+      "where": "read_context:S1",
+      "actual": [
+        "read_context",
+        "S-71e1e3b89436"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "METHOD_ADOPTION",
+          "source": "S1",
+          "status": "saved",
+          "id": "C-6a5069ea70bedcc13b0f",
+          "issues": []
+        }
+      ],
+      "saved_after": [
+        "C-6a5069ea70bedcc13b0f"
+      ],
+      "after": [
+        "C-6a5069ea70bedcc13b0f"
+      ],
+      "new": [
+        "C-6a5069ea70bedcc13b0f"
+      ],
+      "revised": [],
+      "related": [],
+      "progress": "FACT",
+      "unresolved": []
+    },
+    {
+      "visible": [
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "before": [
+        "C-6a5069ea70bedcc13b0f"
+      ],
+      "errors": [],
+      "added": [
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "details": [],
+      "seen_saved": 1,
+      "menu_key": "read_section:3.2 Baseline Models",
+      "question": "Does the baseline section identify Ren et al. (2018)/StateNet as a baseline and state how it is used or evaluated?",
+      "where": "read_section:3.2 Baseline Models",
+      "actual": [
+        "read_section",
+        "3.2 Baseline Models"
+      ],
+      "receipt": [],
+      "saved_after": [
+        "C-6a5069ea70bedcc13b0f"
+      ],
+      "after": [
+        "C-6a5069ea70bedcc13b0f"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "Does the baseline section identify Ren et al. (2018)/StateNet as a baseline and state how it is used or evaluated?"
+      ]
+    },
+    {
+      "visible": [
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "before": [
+        "C-6a5069ea70bedcc13b0f"
+      ],
+      "errors": [
+        "need_independent_anchor_or_joint"
+      ],
+      "added": [],
+      "reviews": [
+        [
+          "need_independent_anchor_or_joint"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "METHOD_ADOPTION",
+          "source": {
+            "id": "S3"
+          },
+          "statement": "The citing authors state that, similar to Ren et al. (2018) and Lee et al. (2019), they decompose dialogue state tracking into a multilabel classification problem, scoring each value with slot-related features in a non-parametric way and then choosing the best candidate."
+        }
+      ],
+      "executed": true,
+      "action": "review",
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S3",
+              "id": "S3",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S3": {
+              "page": 2,
+              "issues": [
+                "need_independent_anchor_or_joint"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S3": 2
+          },
+          "source": "S3"
+        }
+      ],
+      "seen_saved": 1,
+      "question": "No material gap remains: the only unmined anchors (S2, S4) credit Ren et al. (2018) jointly with Lee et al. (2019) for a slot-history interaction limitation, so no additional claim attributable to the target alone can be supported.",
+      "where": "",
+      "review_close": true,
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "METHOD_ADOPTION",
+          "source": "S3",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "need_independent_anchor_or_joint"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-6a5069ea70bedcc13b0f"
+      ],
+      "after": [
+        "C-6a5069ea70bedcc13b0f"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "NONE",
+      "unresolved": [
+        "Does the baseline section identify Ren et al. (2018)/StateNet as a baseline and state how it is used or evaluated?",
+        "need_independent_anchor_or_joint",
+        "No material gap remains: the only unmined anchors (S2, S4) credit Ren et al. (2018) jointly with Lee et al. (2019) for a slot-history interaction limitation, so no additional claim attributable to the target alone can be supported."
+      ]
+    },
+    {
+      "visible": [
+        "S3",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "before": [
+        "C-6a5069ea70bedcc13b0f"
+      ],
+      "errors": [
+        "unresolved_at_close"
+      ],
+      "added": [],
+      "reviews": [
+        []
+      ],
+      "proposals": [
+        {
+          "kind": "BACKGROUND_MENTION",
+          "source": {
+            "id": "S4"
+          },
+          "joint": true,
+          "statement": "The citing authors characterize Ren et al. (2018) together with Lee et al. (2019) as using an RNN to encode the slot-related information of each turn, so that slots cannot directly attend to relevant information from past turns."
+        }
+      ],
+      "executed": true,
+      "action": "finish",
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S4",
+              "id": "S4",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S4",
+          "behavior": "S4",
+          "qualifier": null,
+          "original_grouped": true,
+          "text": "Ren et al. (2018) and Lee et al. (2019) use an RNN to encode the slot-related information of each turn, where slots can not attend to relevant information of past turns directly.",
+          "page": 8,
+          "normalizations": [],
+          "per_anchor": {
+            "S4": {
+              "page": 8,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "source": "S4",
+          "accepted_id": "C-370362ec37e65306d1bc"
+        }
+      ],
+      "seen_saved": 1,
+      "question": "Remaining gap: the multilabel-classification formulation in S3 is credited jointly to Ren et al. (2018) and Lee et al. (2019), so a target-specific METHOD_ADOPTION claim cannot be attributed from that grouped anchor and is left unresolved; the S4 limitation is likewise inseparable from Lee et al. (2019) and is recorded only as a joint background characterization, not as a target-specific assessment.",
+      "where": "",
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "BACKGROUND_MENTION",
+          "source": "S4",
+          "status": "saved",
+          "id": "C-370362ec37e65306d1bc",
+          "issues": []
+        }
+      ],
+      "saved_after": [
+        "C-6a5069ea70bedcc13b0f",
+        "C-370362ec37e65306d1bc"
+      ],
+      "after": [
+        "C-6a5069ea70bedcc13b0f",
+        "C-370362ec37e65306d1bc"
+      ],
+      "new": [
+        "C-370362ec37e65306d1bc"
+      ],
+      "revised": [],
+      "related": [],
+      "progress": "FACT",
+      "unresolved": [
+        "Does the baseline section identify Ren et al. (2018)/StateNet as a baseline and state how it is used or evaluated?",
+        "need_independent_anchor_or_joint",
+        "No material gap remains: the only unmined anchors (S2, S4) credit Ren et al. (2018) jointly with Lee et al. (2019) for a slot-history interaction limitation, so no additional claim attributable to the target alone can be supported.",
+        "unresolved_at_close"
+      ]
+    }
+  ],
+  "visible": true,
+  "profiles": [],
+  "basis": {
+    "status": "UNKNOWN",
+    "limitation": "Incomplete author identifiers or affiliations"
+  },
+  "evidence": {
+    "evidence_id": "E-5d2145d86208",
+    "target": {
+      "title": "Towards Universal Dialogue State Tracking",
+      "year": 2018,
+      "published": "2018-01-01",
+      "doi": "10.18653/v1/d18-1299",
+      "openalex_id": "https://openalex.org/W2963641152",
+      "semantic_id": "",
+      "arxiv_id": "1810.09587",
+      "authors": [
+        {
+          "name": "Liliang Ren",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5055976235",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kaige Xie",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5032594507",
+          "semantic_id": ""
+        },
+        {
+          "name": "Chen Lü",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0003-1927-2391",
+          "openalex_id": "https://openalex.org/A5100605099",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "openalex_id": "https://openalex.org/A5043098653",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 170,
+      "count_source": "OpenAlex",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "landing": [
+        "https://doi.org/10.18653/v1/d18-1299",
+        "http://arxiv.org/abs/1810.09587"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://www.aclweb.org/anthology/D18-1299.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1810.09587",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W2963641152"
+      ],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2026": 4,
+        "2025": 12,
+        "2024": 11,
+        "2023": 26,
+        "2022": 27,
+        "2021": 26,
+        "2020": 35,
+        "2019": 29
+      },
+      "citation_percentile": 0.97121787,
+      "fwci": 6.4019,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "Dialogue state tracker is the core part of a spoken dialogue system. It estimates the beliefs of possible user’s goals at every dialogue turn. However, for most current approaches, it’s difficult to scale to large dialogue domains. They have one or more of following limitations: (a) Some models don’t work in the situation where slot values in ontology changes dynamically; (b) The number of model parameters is proportional to the number of slots; (c) Some models extract features based on hand-crafted lexicons. To tackle these challenges, we propose StateNet, a universal dialogue state tracker. It is independent of the number of values, shares parameters across all slots, and uses pre-trained word vectors instead of explicit semantic dictionaries. Our experiments on two datasets show that our approach not only overcomes the limitations, but also significantly outperforms the performance of state-of-the-art approaches."
+    },
+    "citing": {
+      "title": "A Contextual Hierarchical Attention Network with Adaptive Objective for Dialogue State Tracking",
+      "year": 2020,
+      "published": "2020-01-01",
+      "doi": "10.18653/v1/2020.acl-main.563",
+      "openalex_id": "https://openalex.org/W3035633461",
+      "semantic_id": "",
+      "arxiv_id": "2006.01554",
+      "authors": [
+        {
+          "name": "Yong Shan",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zekang Li",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0000-0002-3318-5975",
+          "openalex_id": "https://openalex.org/A5035214368",
+          "semantic_id": ""
+        },
+        {
+          "name": "Jinchao Zhang",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0000-0002-5279-0468",
+          "openalex_id": "https://openalex.org/A5076799733",
+          "semantic_id": ""
+        },
+        {
+          "name": "Fandong Meng",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0000-0002-8158-2377",
+          "openalex_id": "https://openalex.org/A5024849044",
+          "semantic_id": ""
+        },
+        {
+          "name": "Yang Feng",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0000-0002-1898-3784",
+          "openalex_id": "https://openalex.org/A5000232528",
+          "semantic_id": ""
+        },
+        {
+          "name": "Cheng Niu",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5111632482",
+          "semantic_id": ""
+        },
+        {
+          "name": "Jie Zhou",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0000-0002-5899-5165",
+          "openalex_id": "https://openalex.org/A5100770464",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 65,
+      "count_source": "OpenAlex",
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "landing": [
+        "https://doi.org/10.18653/v1/2020.acl-main.563",
+        "http://arxiv.org/abs/2006.01554"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://arxiv.org/pdf/2006.01554v1",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W3035633461"
+      ],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2026": 1,
+        "2025": 4,
+        "2024": 9,
+        "2023": 12,
+        "2022": 12,
+        "2021": 23,
+        "2020": 3,
+        "2019": 1
+      },
+      "citation_percentile": 0.92068224,
+      "fwci": 2.5385,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "Recent studies in dialogue state tracking (DST) leverage historical information to determine states which are generally represented as slot-value pairs. However, most of them have limitations to efficiently exploit relevant context due to the lack of a powerful mechanism for modeling interactions between the slot and the dialogue history. Besides, existing methods usually ignore the slot imbalance problem and treat all slots indiscriminately, which limits the learning of hard slots and eventually hurts overall performance. In this paper, we propose to enhance the DST through employing a contextual hierarchical attention network to not only discern relevant information at both word level and turn level but also learn contextual representations. We further propose an adaptive objective to alleviate the slot imbalance problem by dynamically adjust weights of different slots during training. Experimental results show that our approach reaches 52.68% and 58.55% joint accuracy on MultiWOZ 2.0 and MultiWOZ 2.1 datasets respectively and achieves new state-of-the-art performance with considerable improvements (+1.24% and +5.98%)."
+    },
+    "relations": [
+      "OpenAlex cites:W2963641152 page=1",
+      "OpenAlex publication_date:desc",
+      "OpenAlex publication_date:asc",
+      "OpenAlex cited_by_count:desc",
+      "cached graph W2963641152"
+    ],
+    "document": {
+      "source": "OpenAlex OA",
+      "url": "https://arxiv.org/pdf/2006.01554v1",
+      "sha256": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b",
+      "file": "blobs/f0/f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b"
+    },
+    "excerpts": [
+      {
+        "quote": "Most of them leverage a naive attention between slots and concatenated historical utterances (Wu et al., 2019; Zhou and Small, 2019; Gao et al., 2019b; Zhang et al., 2019; Le et al., 2020a,b) or only utilize partial history (Ren et al., 2019; Kim et al., 2019; Sharma et al., 2019) or lack direct interactions between slots and history (Ren et al., 2018; Lee et al., 2019; Goel et al., 2019).",
+        "context": "As Table 1 shows, the dialogue state is usually dependent on relevant context in the dialogue history, which is proven in previous studies (Sharma et al., 2019; Wu et al., 2019). However, traditional DST models usually determine dialogue states by considering only utterances at current turn (Henderson et al., 2014b; Mrkˇsi ́c et al., 2017; Zhong et al., 2018; Chao and Lane, 2019) which neglects the use of dialogue history. Recent researches attempt to address this problem through introducing historical dialogue information into the prediction of slot-value pairs. Most of them leverage a naive attention between slots and concatenated historical utterances (Wu et al., 2019; Zhou and Small, 2019; Gao et al., 2019b; Zhang et al., 2019; Le et al., 2020a,b) or only utilize partial history (Ren et al., 2019; Kim et al., 2019; Sharma et al., 2019) or lack direct interactions between slots and history (Ren et al., 2018; Lee et al., 2019; Goel et al., 2019). Briefly, these methods are deficient in exploiting relevant context from dialogue history.",
+        "page": 1,
+        "section": "1 Introduction",
+        "anchor": "Ren et al., 2018",
+        "span_id": "S-5b9994613a7a",
+        "block": 15,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          15
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-a207ccafcbde",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "Similar to (Ren et al., 2018; Lee et al., 2019), we decompose the dialogue state tracking to a multilabel classification problem where we score each value with slot-related features in a non-parametric way and then choose the best candidate.",
+        "context": "Given a dialogue X = {(U1, R1), ..., (UT , RT )} of T turns where Ut represents user utterance and Rt represents system response of turn t, we define the dialogue state at each turn t as Bt = {(s, vt), s ∈S} where S is a set of slots and vt is the corresponding value of the slot s. Following Lee et al. (2019), we use the term “slot” to refer to the concatenation of a domain name and a slot name in order to represent both domain and slot information. For example, “restaurant-food”. Similar to (Ren et al., 2018; Lee et al., 2019), we decompose the dialogue state tracking to a multilabel classification problem where we score each value with slot-related features in a non-parametric way and then choose the best candidate. We also add a literally “none” into the value set of each slot to represent that no corresponding value is tracked.",
+        "page": 2,
+        "section": "2.1 Problem Statement",
+        "anchor": "Ren et al., 2018",
+        "span_id": "S-4494c6ddecf1",
+        "block": 24,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          24
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-a207ccafcbde",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "We follow Ren et al. (2018) to adopt L2 norm to compute the distance.",
+        "context": "We follow Ren et al. (2018) to adopt L2 norm to compute the distance. Therefore, the probability distribution of value vt and the training objective can be defined as: p(vt|U≤t, R≤t, s) = exp(−∥os,t−hv",
+        "page": 4,
+        "section": "2.1 Problem Statement",
+        "anchor": "Ren et al. (2018)",
+        "span_id": "S-71e1e3b89436",
+        "block": 106,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          106
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-a207ccafcbde",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "Ren et al. (2018) and Lee et al. (2019) use an RNN to encode the slot-related information of each turn, where slots can not attend to relevant information of past turns directly.",
+        "context": "standing (Henderson et al., 2014b; Zilka and Jurcicek, 2015; Wen et al., 2017). One drawback is that they rely on hand-crafted features and complex domain-specific lexicons besides the ontology, and they are hard to extend and scale to new domains. Recent neural network models are proposed for further improvements (Mrkˇsi ́c et al., 2015; Hori et al., 2016; Mrkˇsi ́c et al., 2017; Lei et al., 2018; Xu and Hu, 2018; Zhong et al., 2018; Nouri and Hosseini-Asl, 2018; Wu et al., 2019; Ren et al., 2019; Balaraman and Magnini, 2019). Ren et al. (2018) and Lee et al. (2019) use an RNN to encode the slot-related information of each turn, where slots can not attend to relevant information of past turns directly. Sharma et al. (2019) employ a heuristic rule to extract partial dialogue history and then integrate the historical information into prediction in a coarse manner. Goel et al. (2019) encode the dialogue history into a hidden state and then simply combine it with the slot to make decisions. These models are deficient in fully exploiting the relevant context in dialogue history.",
+        "page": 8,
+        "section": "5 Related Work",
+        "anchor": "Ren et al. (2018)",
+        "span_id": "S-6e09cd9e10c7",
+        "block": 292,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 8,
+        "blocks": [
+          292
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-a207ccafcbde",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      }
+    ],
+    "kind": "方法采用",
+    "status": "VERIFIED",
+    "reason": "The citing authors follow Ren et al. (2018) to adopt L2 norm to compute the distance in their model. The citing authors characterize Ren et al. (2018) together with Lee et al. (2019) as using an RNN to encode the slot-related information of each turn, so that slots cannot directly attend to relevant information from past turns.",
+    "confidence": 0.9,
+    "classifier": "llm",
+    "labels": [
+      "方法采用",
+      "背景引用"
+    ],
+    "support": {
+      "方法采用": [
+        "S-71e1e3b89436"
+      ],
+      "背景引用": [
+        "S-6e09cd9e10c7"
+      ]
+    },
+    "findings": [
+      {
+        "label": "方法采用",
+        "span_id": "S-71e1e3b89436",
+        "quote": "We follow Ren et al. (2018) to adopt L2 norm to compute the distance.",
+        "reason": "The citing authors follow Ren et al. (2018) to adopt L2 norm to compute the distance in their model.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "The citing authors follow Ren et al. (2018) to adopt L2 norm to compute the distance in their model.",
+        "citing_action": "The citing authors follow Ren et al. (2018) to adopt L2 norm to compute the distance in their model.",
+        "limitations": ""
+      },
+      {
+        "label": "背景引用",
+        "span_id": "S-6e09cd9e10c7",
+        "quote": "Ren et al. (2018) and Lee et al. (2019) use an RNN to encode the slot-related information of each turn, where slots can not attend to relevant information of past turns directly.",
+        "reason": "The citing authors characterize Ren et al. (2018) together with Lee et al. (2019) as using an RNN to encode the slot-related information of each turn, so that slots cannot directly attend to relevant information from past turns.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "The citing authors characterize Ren et al. (2018) together with Lee et al. (2019) as using an RNN to encode the slot-related information of each turn, so that slots cannot directly attend to relevant information from past turns.",
+        "citing_action": "The citing authors characterize Ren et al. (2018) together with Lee et al. (2019) as using an RNN to encode the slot-related information of each turn, so that slots cannot directly attend to relevant information from past turns.",
+        "limitations": ""
+      }
+    ],
+    "reference": {
+      "reference_id": "R-a207ccafcbde",
+      "method": "title_author",
+      "text": "Liliang Ren, Kaige Xie, Lu Chen, and Kai Yu. 2018. Towards universal dialogue state tracking. In Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing, pages 2780– 2786.",
+      "page": 10,
+      "number": null,
+      "author_key": "ren",
+      "year_key": "2018"
+    },
+    "stage": "classified",
+    "author_overlap": "未发现作者重合线索"
+  },
+  "map": {
+    "S1": {
+      "evidence_id": "S-71e1e3b89436",
+      "document_id": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b",
+      "page": 4,
+      "section": "2.1 Problem Statement",
+      "text": "We follow Ren et al. (2018) to adopt L2 norm to compute the distance.",
+      "anchor": "Ren et al. (2018)",
+      "paragraph_id": 106,
+      "source_hash": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b",
+      "grouped": false,
+      "location": "body",
+      "end_page": 4
+    },
+    "S2": {
+      "evidence_id": "S-5b9994613a7a",
+      "document_id": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b",
+      "page": 1,
+      "section": "1 Introduction",
+      "text": "Most of them leverage a naive attention between slots and concatenated historical utterances (Wu et al., 2019; Zhou and Small, 2019; Gao et al., 2019b; Zhang et al., 2019; Le et al., 2020a,b) or only utilize partial history (Ren et al., 2019; Kim et al., 2019; Sharma et al., 2019) or lack direct interactions between slots and history (Ren et al., 2018; Lee et al., 2019; Goel et al., 2019).",
+      "anchor": "Ren et al., 2018",
+      "paragraph_id": 15,
+      "source_hash": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b",
+      "grouped": true,
+      "location": "body",
+      "end_page": 1
+    },
+    "S3": {
+      "evidence_id": "S-4494c6ddecf1",
+      "document_id": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b",
+      "page": 2,
+      "section": "2.1 Problem Statement",
+      "text": "Similar to (Ren et al., 2018; Lee et al., 2019), we decompose the dialogue state tracking to a multilabel classification problem where we score each value with slot-related features in a non-parametric way and then choose the best candidate.",
+      "anchor": "Ren et al., 2018",
+      "paragraph_id": 24,
+      "source_hash": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b",
+      "grouped": true,
+      "location": "body",
+      "end_page": 2
+    },
+    "S4": {
+      "evidence_id": "S-6e09cd9e10c7",
+      "document_id": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b",
+      "page": 8,
+      "section": "5 Related Work",
+      "text": "Ren et al. (2018) and Lee et al. (2019) use an RNN to encode the slot-related information of each turn, where slots can not attend to relevant information of past turns directly.",
+      "anchor": "Ren et al. (2018)",
+      "paragraph_id": 292,
+      "source_hash": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b",
+      "grouped": true,
+      "location": "body",
+      "end_page": 8
+    },
+    "S5": {
+      "evidence_id": "S-193ce2cfa235cd37e30f",
+      "document_id": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b",
+      "page": 4,
+      "section": "2.1 Problem Statement",
+      "text": "We follow Ren et al. (2018) to adopt L2 norm to compute the distance. Therefore, the probability distribution of value vt and the training objective can be defined as: p(vt|U≤t, R≤t, s) = exp(−∥os,t−hv",
+      "anchor": "Ren et al. (2018)",
+      "paragraph_id": 106,
+      "source_hash": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b",
+      "grouped": false,
+      "location": "body",
+      "end_page": 4,
+      "context_of": "S-71e1e3b89436"
+    },
+    "S6": {
+      "evidence_id": "S-89f727e7557bc5cb1dfe",
+      "document_id": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b",
+      "page": 4,
+      "section": "2.1 Problem Statement",
+      "paragraph_id": 104,
+      "offset": 0,
+      "text": "os,t =LayerNorm(Linear(Dropout(cgate",
+      "anchor": "",
+      "source_hash": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b"
+    },
+    "S7": {
+      "evidence_id": "S-e820f1d9fbce0bd1e776",
+      "document_id": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b",
+      "page": 4,
+      "section": "2.1 Problem Statement",
+      "paragraph_id": 105,
+      "offset": 0,
+      "text": "s,t )))(8)",
+      "anchor": "",
+      "source_hash": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b"
+    },
+    "S8": {
+      "evidence_id": "S-78f97bda022f80c53285",
+      "document_id": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b",
+      "page": 4,
+      "section": "2.1 Problem Statement",
+      "paragraph_id": 106,
+      "offset": 0,
+      "text": "We follow Ren et al. (2018) to adopt L2 norm to compute the distance.",
+      "anchor": "",
+      "source_hash": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b"
+    },
+    "S9": {
+      "evidence_id": "S-ab94119e676e29397168",
+      "document_id": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b",
+      "page": 4,
+      "section": "2.1 Problem Statement",
+      "paragraph_id": 106,
+      "offset": 70,
+      "text": "Therefore, the probability distribution of value vt and the training objective can be defined as:",
+      "anchor": "",
+      "source_hash": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b"
+    },
+    "S10": {
+      "evidence_id": "S-c87368c290ad935ed657",
+      "document_id": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b",
+      "page": 4,
+      "section": "2.1 Problem Statement",
+      "paragraph_id": 107,
+      "offset": 0,
+      "text": "p(vt|U≤t, R≤t, s) = exp(−∥os,t−hv",
+      "anchor": "",
+      "source_hash": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b"
+    },
+    "S11": {
+      "evidence_id": "S-cf50b997726422b4c8c8",
+      "document_id": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b",
+      "page": 4,
+      "section": "2.1 Problem Statement",
+      "paragraph_id": 108,
+      "offset": 0,
+      "text": "t ∥2) P",
+      "anchor": "",
+      "source_hash": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b"
+    },
+    "S12": {
+      "evidence_id": "S-57e87e4b70025dd5fe26",
+      "document_id": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b",
+      "page": 5,
+      "section": "3.2 Baseline Models",
+      "paragraph_id": 197,
+      "offset": 0,
+      "text": "We compare our results with the following compet-",
+      "anchor": "",
+      "source_hash": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b"
+    },
+    "S13": {
+      "evidence_id": "S-a079204c6a70f3927dbe",
+      "document_id": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b",
+      "page": 5,
+      "section": "3.2 Baseline Models",
+      "paragraph_id": 198,
+      "offset": 0,
+      "text": "itive baselines: DSTreader proposes to model DST as a machine reading comprehension task and extract spans from dialogue history (Gao et al., 2019b).",
+      "anchor": "",
+      "source_hash": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b"
+    },
+    "S14": {
+      "evidence_id": "S-d3a514bc1daeb9c0ab0b",
+      "document_id": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b",
+      "page": 5,
+      "section": "3.2 Baseline Models",
+      "paragraph_id": 198,
+      "offset": 150,
+      "text": "GLAD-RCFS uses a heuristic rule to extract relevant turns and lets slot-value pairs to query relevant context from them (Sharma et al., 2019).",
+      "anchor": "",
+      "source_hash": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b"
+    },
+    "S15": {
+      "evidence_id": "S-fb9b1987952172195f6b",
+      "document_id": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b",
+      "page": 5,
+      "section": "3.2 Baseline Models",
+      "paragraph_id": 198,
+      "offset": 293,
+      "text": "HyST employs a hierarchical encoder and takes a hybrid way combining both predefined-ontology and open-vocabulary settings (Goel et al., 2019).",
+      "anchor": "",
+      "source_hash": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b"
+    },
+    "S16": {
+      "evidence_id": "S-fa666163eeb373964f3f",
+      "document_id": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b",
+      "page": 5,
+      "section": "3.2 Baseline Models",
+      "paragraph_id": 198,
+      "offset": 437,
+      "text": "TRADE encodes the whole dialogue context and decodes the value for every slot using a copyaugmented decoder (Wu et al., 2019).",
+      "anchor": "",
+      "source_hash": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b"
+    },
+    "S17": {
+      "evidence_id": "S-50abe3f96c805604744f",
+      "document_id": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b",
+      "page": 5,
+      "section": "3.2 Baseline Models",
+      "paragraph_id": 198,
+      "offset": 564,
+      "text": "DST-QA proposes to model DST as a question answering problem and uses a dynamically-evolving knowledge graph to learn relationships between slot pairs (Zhou and Small, 2019).",
+      "anchor": "",
+      "source_hash": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b"
+    },
+    "S18": {
+      "evidence_id": "S-73bc70ab04cf9d945495",
+      "document_id": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b",
+      "page": 5,
+      "section": "3.2 Baseline Models",
+      "paragraph_id": 198,
+      "offset": 739,
+      "text": "SOM-DST considers the dialogue state as an explicit fixed-size memory and proposes a selectively overwriting mechanism (Kim et al., 2019).",
+      "anchor": "",
+      "source_hash": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b"
+    }
+  },
+  "seconds": 82.4,
+  "cost": {
+    "model": 4
+  }
+}

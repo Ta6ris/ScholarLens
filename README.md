@@ -4,6 +4,8 @@
 
 [自主调研模式与小样本评测](RESEARCH_AGENT.md)
 
+[V7 选文与单 Agent 调查实验](V7_RUNBOOK.md) 提供独立的题录预检、固定池对照、正式自主入口和离线复盘命令。V7 复用 V6.7 关系阅读器，保留原命令行默认版本。
+
 ## 当前主版本 V6.7
 
 命令行未指定 `HARNESS_VERSION` 时使用 V6.7。已配置的环境变量优先，旧版运行请显式指定原版本。主流程由单个 Agent 选择调查动作，程序核对原文、记录提交回执并生成已确认事实清单。以 `research_traces.jsonl` 中的 `confirmed` 和 `high_value_evidence.json` 为准，结束理由可能早于最后一次裁决。

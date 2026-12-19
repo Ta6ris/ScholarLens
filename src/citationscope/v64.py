@@ -38,10 +38,11 @@ def support(f,row,edge):
 
 def review(raw,st,visible,idx,ref,edge):
     item = raw.copy() if isinstance(raw,dict) else {}
+    reason=item.pop("reason","") if st.get("v87") else ""
     links = item.pop("bindings",{})
     if not isinstance(links,dict) or set(links)-{"advantage","modification","clause","object"}:
         return ["bindings:field_to_visible_id_required"],{}
-    key = v6.digest([v63.fingerprint(item),links])
+    key = v6.digest([v63.fingerprint(item),links,reason] if st.get("v87") else [v63.fingerprint(item),links])
     if key in st["rejected"]:
         return ["unchanged_rejection"],{}
     checks = {}
@@ -63,9 +64,34 @@ def review(raw,st,visible,idx,ref,edge):
             else:
                 fields[field]=dict(id=k,offset=row["text"].index(value),length=len(value))
         problem = support(f,row,edge)
+        if st.get("contributions"):
+            from .v84 import shared_use
+            if shared_use(f,row,edge):
+                problem=None
+                sources["shared_predicate"]=dict(id=k,quote=row["text"])
+        if st.get("version")=="V7.2" and row.get("following"):
+            from .v72 import linked
+            from .v83 import linked_behavior
+            from .v84 import adjacent_use
+            if (linked(f,row,edge,problem) or (st.get("close_review") and linked_behavior(f,row,edge,problem))
+                    or (st.get("contributions") and adjacent_use(f,row,edge,problem))):
+                sources["action"]=dict(id=f.evidence[1],quote=row["following"])
+                problem=None
+        if st.get("semantic_review"):
+            from .v81 import semantic as check_comparative
+            problem=check_comparative(f,row,edge,problem)
+        if st.get("direct_inheritance"):
+            from .v82 import inheritance
+            problem=inheritance(f,row,edge,problem)
+        if st.get("evidence_chain") and problem:
+            from .v85 import explicit_action
+            problem=explicit_action(f,row,edge,problem)
         if st.get("version")=="V6.8":
             from .v68 import semantic
             problem=semantic(f,row,edge,problem)
+        if st.get("v87"):
+            from .v87 import check as grounded
+            problem=grounded(f,row,edge,problem,reason)
         if problem:
             errors.append(problem)
         checks[k]=dict(page=row["page"],issues=errors)
@@ -81,6 +107,11 @@ def review(raw,st,visible,idx,ref,edge):
     else:
         record=list(st["records"].values())[-1]
         record["verification_method"]="v64_local"
+        if st.get("v87"):
+            d["attribution"]=reason
+            text=idx.bound[record["anchor_id"]].quote
+            if len(text)<=950:
+                record["proof"]=text
         record["roles"]=d
     return errors,d
 

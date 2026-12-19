@@ -1,0 +1,1965 @@
+{
+  "key": "F5-TTS",
+  "id": "C474",
+  "fp": "f17ac25192571a847b90f9189e790e6ec84bfba3cf78d346ce04cd8c77ffaaff",
+  "title": "DAIEN-TTS: Disentangled Audio Infilling for Environment-Aware Text-to-Speech Synthesis",
+  "eid": "E-a6fb6ef3237c",
+  "origin": "external",
+  "stage": "located_unknown",
+  "stop": "PARTIAL",
+  "claims": [
+    {
+      "kind": "ACTUAL_USE",
+      "evidence": [
+        "S10"
+      ],
+      "statement": "For their baseline systems, the authors employed F5-TTS and trained it on the LibriTTS dataset for 600k steps, using it as a comparison baseline.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": false,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-b6eee591295e8520ded7",
+      "anchor_id": "S-714546078801",
+      "proof": "For baseline systems, we employed F5-TTS and trained it on the LibriTTS dataset for 600k steps.",
+      "page": 3,
+      "supporting_evidence_ids": [
+        "S-714546078801"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-714546078801",
+          "document_id": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+          "page": 3,
+          "section": "3.2. Baselines and Evaluation Metrics",
+          "text": "For baseline systems, we employed F5-TTS and trained it on the LibriTTS dataset for 600k steps.",
+          "anchor": "F5-TTS",
+          "paragraph_id": 164,
+          "source_hash": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+          "grouped": false,
+          "location": "body",
+          "end_page": 3
+        }
+      ],
+      "attribution_scope": "unique",
+      "reason": "For their baseline systems, the authors employed F5-TTS and trained it on the LibriTTS dataset for 600k steps, using it as a comparison baseline.",
+      "action": "For their baseline systems, the authors employed F5-TTS and trained it on the LibriTTS dataset for 600k steps, using it as a comparison baseline.",
+      "contribution": "For their baseline systems, the authors employed F5-TTS and trained it on the LibriTTS dataset for 600k steps, using it as a comparison baseline.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2025.acl-long.313",
+      "citing_work_id": "10.1109/icassp55912.2026.11460953",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S10",
+            "id": "S10",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S10",
+        "behavior": "S10",
+        "qualifier": null,
+        "original_grouped": false,
+        "text": "For baseline systems, we employed F5-TTS and trained it on the LibriTTS dataset for 600k steps.",
+        "page": 3,
+        "normalizations": [],
+        "per_anchor": {
+          "S10": {
+            "page": 3,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "source": "S10"
+      }
+    },
+    {
+      "kind": "PROTOCOL_REUSE",
+      "evidence": [
+        "S19"
+      ],
+      "statement": "The authors trained both DAIEN-TTS modules for 600k steps with a batch size of 102,800 audio frames on 24 NVIDIA V100 32G GPUs, following the same training strategy as F5-TTS.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": false,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-ee7e80d04adedd255760",
+      "anchor_id": "S-44a6065e613b",
+      "proof": "for 600k steps with a batch size of 102,800 audio frames on 24 NVIDIA V100 32G GPUs, following the same training strategy as F5-TTS.",
+      "page": 3,
+      "supporting_evidence_ids": [
+        "S-44a6065e613b"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-44a6065e613b",
+          "document_id": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+          "page": 3,
+          "section": "3.1. Dataset and Experimental Setup",
+          "text": "Both the SES module and the TTS module were trained for 600k steps with a batch size of 102,800 audio frames on 24 NVIDIA V100 32G GPUs, following the same training strategy as F5-TTS.",
+          "anchor": "F5-TTS",
+          "paragraph_id": 163,
+          "source_hash": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+          "grouped": false,
+          "location": "body",
+          "end_page": 3
+        }
+      ],
+      "attribution_scope": "unique",
+      "reason": "The authors trained both DAIEN-TTS modules for 600k steps with a batch size of 102,800 audio frames on 24 NVIDIA V100 32G GPUs, following the same training strategy as F5-TTS.",
+      "action": "The authors trained both DAIEN-TTS modules for 600k steps with a batch size of 102,800 audio frames on 24 NVIDIA V100 32G GPUs, following the same training strategy as F5-TTS.",
+      "contribution": "The authors trained both DAIEN-TTS modules for 600k steps with a batch size of 102,800 audio frames on 24 NVIDIA V100 32G GPUs, following the same training strategy as F5-TTS.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2025.acl-long.313",
+      "citing_work_id": "10.1109/icassp55912.2026.11460953",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S19",
+            "id": "S19",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S19",
+        "behavior": "S19",
+        "qualifier": null,
+        "original_grouped": false,
+        "text": "Both the SES module and the TTS module were trained for 600k steps with a batch size of 102,800 audio frames on 24 NVIDIA V100 32G GPUs, following the same training strategy as F5-TTS.",
+        "page": 3,
+        "normalizations": [],
+        "per_anchor": {
+          "S19": {
+            "page": 3,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "source": "S19"
+      }
+    }
+  ],
+  "shown": [
+    "S-1f6041e140d9",
+    "S-acdbe3eeaddf",
+    "S-950681e56318",
+    "S-29f6259256b8f0302884",
+    "S-f1b8d66d91df54bf88c1",
+    "S-3f3196097dbb3600970b",
+    "S-b78a4b824a47277e5b74",
+    "S-9337d41f4097",
+    "S-0a2e47254dac"
+  ],
+  "B": false,
+  "A": false,
+  "independent": false,
+  "snippets": [
+    {
+      "span_id": "S-9337d41f4097",
+      "text": "In contrast, the proposed DAIEN-TTS and its variant significantly outperformed F5-TTS under environmental speaker prompts across all the metrics.",
+      "page": 4,
+      "section": "4.1. Evaluation with Silence Environment Prompts",
+      "marker": "F5-TTS",
+      "grouped": false,
+      "version": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "location": "body",
+      "next_sentence": "These results suggested that the SES module effectively disentangled the background environment from the environmental speaker prompt while maintaining high fidelity in the separated speech component.",
+      "other_anchors": 13
+    },
+    {
+      "span_id": "S-0a2e47254dac",
+      "text": "Built upon F5-TTS [4], which formulates zero-shot pfVfiZrAIurAkIuqy4MZlBfuAKjFJRw1NMiGZiKUd+7ErT/gVj9H/AP9C+MEXwgOiHJmXPvOTP3XjcO/FSa5nPBGBkdG58oTpampmdm58rzC81UZInHG54IRNJ2nZQHfsQb0pcBb8cJd0I34C23t6firQuepL6IDmU/5sehcxb5p7nSKLs8lJoD9K4N2RHoiskW7u0LbBLm1z3S5XzKqpF/sJrBxUkK+6KD/hCF0IeMgQgiOCJBzAQUpPBxZMxMQdY0BcQsjXcY4hSqTNKItThkNsj75ntOvkbER75ZlqtUenBPQmpGRYJY2gvISwOo3peKadFfub90B7qrv16e/mXiGxEufE/qX7yPyvTtUicYpdXYNPNcWaUdV5uUumu6Juzj5VJckhJk7hLsUTwp5WfvSZaU2qa1e9dXT8RWcqVu29PDfDq7olDdj6Ps6foLlZtbar2wdblVotH3URy1jBGs1zBzXso4GeV/hHg94NE6Ma+PGuH1PNQq5ZhFflnH3BlWbmGA=</latexit>mspk →(x1 ↑x0)",
+      "page": 1,
+      "section": "2. METHODOLOGY",
+      "marker": "[4]",
+      "grouped": false,
+      "version": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "location": "body",
+      "next_sentence": "",
+      "other_anchors": 13
+    },
+    {
+      "span_id": "S-1f6041e140d9",
+      "text": "Similar to F5-TTS, we train our model on a textguided audio infilling task, which aims to predict a masked segment of environmental speech, conditioned on the full text (including the transcriptions of the surrounding part and the part to generate), as well as its surrounding clean speech and background environment audio disentangled by the SES module.",
+      "page": 2,
+      "section": "2.2. Training",
+      "marker": "F5-TTS",
+      "grouped": false,
+      "version": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "location": "body",
+      "next_sentence": "To enable the model to handle speaker and environment prompts of varying lengths during inference, we apply random span masks of different lengths to the disentangled speech mel-spectrogram cspk and environment melspectrogram cenv.",
+      "other_anchors": 13
+    }
+  ],
+  "cases": [],
+  "status": "UNKNOWN",
+  "issues": [
+    "Need the exact marked sentence at anchor:14 to decide whether the clean-speaker-prompt comparison against F5-TTS is a distinct, explicitly attributed result; S21/S22 already covers the clean-to-environmental-prompt tradeoff.",
+    "advantage_unresolved",
+    "No material gap remains that further reading could resolve without repeating declined claims: F5-TTS's clean-prompt quality and its environmental-prompt limitation are captured in one fact, and the comparative results against F5-TTS (S1, S23) were already declined/unsupported as target-favorable evidence.",
+    "negated_or_hypothetical",
+    "unresolved_at_close",
+    "Submitting the unused direct clean-prompt comparison from S23. No material evidence gap remains for a distinct conclusion; exact numeric margins in the tables are the only detail that could further refine it."
+  ],
+  "steps": [
+    {
+      "visible": [
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S1",
+        "S2"
+      ],
+      "before": [],
+      "errors": [
+        "current_actor_required",
+        "use_action_missing",
+        "current_actor_required"
+      ],
+      "added": [
+        "S10",
+        "S11"
+      ],
+      "reviews": [
+        [
+          "current_actor_required"
+        ],
+        [
+          "use_action_missing"
+        ],
+        [
+          "current_actor_required"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "METHOD_EXTENSION",
+          "source": {
+            "id": "S5",
+            "modification": "incorporates a pretrained speech–environment separation (SES) module to extract clean speech and environment mel-spectrograms from environmental speech"
+          },
+          "statement": "DAIEN-TTS is built upon the flow-matching-based F5-TTS framework and extends it by incorporating a pretrained speech–environment separation (SES) module to extract clean-speech and environment mel-spectrograms from environmental speech."
+        },
+        {
+          "kind": "PROTOCOL_REUSE",
+          "source": {
+            "id": "S3"
+          },
+          "statement": "DAIEN-TTS trains its model on a text-guided audio infilling task similar to F5-TTS, predicting a masked segment of environmental speech conditioned on full text, surrounding clean speech, and background environment audio disentangled by the SES module."
+        },
+        {
+          "kind": "BENCHMARK_COMPARISON",
+          "source": {
+            "id": "S1"
+          },
+          "joint": true,
+          "statement": "Under environmental speaker prompts, DAIEN-TTS and its variant significantly outperformed F5-TTS across all metrics."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S5",
+              "id": "S5",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S5": {
+              "page": 1,
+              "issues": [
+                "current_actor_required"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S5": 1
+          },
+          "source": "S5"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S3",
+              "id": "S3",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S3": {
+              "page": 2,
+              "issues": [
+                "use_action_missing"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S3": 2
+          },
+          "source": "S3"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S1",
+              "id": "S1",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S1": {
+              "page": 4,
+              "issues": [
+                "current_actor_required"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S1": 4
+          },
+          "source": "S1"
+        }
+      ],
+      "seen_saved": 0,
+      "menu_key": "anchor:8",
+      "question": "What exact baseline retraining protocol and result are reported for F5-TTS on LibriTTS?",
+      "where": "anchor:8",
+      "actual": [
+        "anchor",
+        "S-714546078801"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "METHOD_EXTENSION",
+          "source": "S5",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "current_actor_required"
+          ]
+        },
+        {
+          "index": 1,
+          "kind": "PROTOCOL_REUSE",
+          "source": "S3",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "use_action_missing"
+          ]
+        },
+        {
+          "index": 2,
+          "kind": "BENCHMARK_COMPARISON",
+          "source": "S1",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "current_actor_required"
+          ]
+        }
+      ],
+      "saved_after": [],
+      "after": [],
+      "new": [],
+      "revised": [],
+      "related": [
+        "S10"
+      ],
+      "progress": "ANCHOR",
+      "unresolved": [
+        "current_actor_required",
+        "use_action_missing",
+        "current_actor_required",
+        "What exact baseline retraining protocol and result are reported for F5-TTS on LibriTTS?"
+      ]
+    },
+    {
+      "visible": [
+        "S5",
+        "S3",
+        "S1",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S2",
+        "S4"
+      ],
+      "before": [],
+      "errors": [
+        "current_actor_required",
+        "training_action_missing"
+      ],
+      "added": [
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18"
+      ],
+      "reviews": [
+        [
+          "current_actor_required"
+        ],
+        [
+          "training_action_missing"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "METHOD_ADOPTION",
+          "source": {
+            "id": "S4"
+          },
+          "statement": "The proposed DAIEN-TTS is built upon F5-TTS, adding a pretrained speech-environment separation (SES) module on top of the F5-TTS framework."
+        },
+        {
+          "kind": "BASELINE_RETRAINING",
+          "source": {
+            "id": "S10"
+          },
+          "statement": "The authors employed F5-TTS as a baseline system and trained it on the LibriTTS dataset for 600k steps."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S4",
+              "id": "S4",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S4": {
+              "page": 1,
+              "issues": [
+                "current_actor_required"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S4": 1
+          },
+          "source": "S4"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S10",
+              "id": "S10",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S10": {
+              "page": 3,
+              "issues": [
+                "training_action_missing"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S10": 3
+          },
+          "source": "S10"
+        }
+      ],
+      "seen_saved": 0,
+      "menu_key": "read_section:4.1. Evaluation with Silence Environment Prompts",
+      "question": "Need a marked sentence reporting the observed limitation that F5-TTS is sensitive to background environment under environmental speaker prompts (anchor:12) to record a distinct negative finding; reading section 4.1 should confirm whether that limitation is explicitly stated by the citing authors.",
+      "where": "read_section:4.1. Evaluation with Silence Environment Prompts",
+      "actual": [
+        "read_section",
+        "4.1. Evaluation with Silence Environment Prompts"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "METHOD_ADOPTION",
+          "source": "S4",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "current_actor_required"
+          ]
+        },
+        {
+          "index": 1,
+          "kind": "BASELINE_RETRAINING",
+          "source": "S10",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "training_action_missing"
+          ]
+        }
+      ],
+      "saved_after": [],
+      "after": [],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "use_action_missing",
+        "current_actor_required",
+        "What exact baseline retraining protocol and result are reported for F5-TTS on LibriTTS?",
+        "current_actor_required",
+        "training_action_missing",
+        "Need a marked sentence reporting the observed limitation that F5-TTS is sensitive to background environment under environmental speaker prompts (anchor:12) to record a distinct negative finding; reading section 4.1 should confirm whether that limitation is explicitly stated by the citing authors."
+      ]
+    },
+    {
+      "visible": [
+        "S3",
+        "S1",
+        "S4",
+        "S10",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S2",
+        "S5"
+      ],
+      "before": [],
+      "errors": [
+        "current_actor_required"
+      ],
+      "added": [
+        "S19",
+        "S20"
+      ],
+      "reviews": [
+        [
+          "current_actor_required"
+        ],
+        []
+      ],
+      "proposals": [
+        {
+          "kind": "METHOD_EXTENSION",
+          "source": {
+            "id": "S4",
+            "modification": "incorporates a pretrained speech-environment separation (SES) module to disentangle the environmental speech into mel-spectrograms of clean speech and environment audio"
+          },
+          "statement": "The proposed DAIEN-TTS is built upon F5-TTS and extends it by incorporating a pretrained speech-environment separation (SES) module to disentangle environmental speech into mel-spectrograms of clean speech and environment audio."
+        },
+        {
+          "kind": "ACTUAL_USE",
+          "source": {
+            "id": "S10"
+          },
+          "statement": "For their baseline systems, the authors employed F5-TTS and trained it on the LibriTTS dataset for 600k steps, using it as a comparison baseline."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S4",
+              "id": "S4",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S4": {
+              "page": 1,
+              "issues": [
+                "current_actor_required"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S4": 1
+          },
+          "source": "S4"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S10",
+              "id": "S10",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S10",
+          "behavior": "S10",
+          "qualifier": null,
+          "original_grouped": false,
+          "text": "For baseline systems, we employed F5-TTS and trained it on the LibriTTS dataset for 600k steps.",
+          "page": 3,
+          "normalizations": [],
+          "per_anchor": {
+            "S10": {
+              "page": 3,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "source": "S10",
+          "accepted_id": "C-b6eee591295e8520ded7"
+        }
+      ],
+      "seen_saved": 0,
+      "menu_key": "anchor:7",
+      "question": "Read anchor:7 to confirm whether DAIEN-TTS explicitly follows F5-TTS's training strategy (600k steps, same setup), which would support a distinct PROTOCOL_REUSE fact; if not stated as a direct current-actor claim, stop with that gap.",
+      "where": "anchor:7",
+      "actual": [
+        "anchor",
+        "S-44a6065e613b"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "METHOD_EXTENSION",
+          "source": "S4",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "current_actor_required"
+          ]
+        },
+        {
+          "index": 1,
+          "kind": "ACTUAL_USE",
+          "source": "S10",
+          "status": "saved",
+          "id": "C-b6eee591295e8520ded7",
+          "issues": []
+        }
+      ],
+      "saved_after": [
+        "C-b6eee591295e8520ded7"
+      ],
+      "after": [
+        "C-b6eee591295e8520ded7"
+      ],
+      "new": [
+        "C-b6eee591295e8520ded7"
+      ],
+      "revised": [],
+      "related": [
+        "S19"
+      ],
+      "progress": "FACT",
+      "unresolved": [
+        "current_actor_required",
+        "What exact baseline retraining protocol and result are reported for F5-TTS on LibriTTS?",
+        "current_actor_required",
+        "training_action_missing",
+        "Need a marked sentence reporting the observed limitation that F5-TTS is sensitive to background environment under environmental speaker prompts (anchor:12) to record a distinct negative finding; reading section 4.1 should confirm whether that limitation is explicitly stated by the citing authors.",
+        "current_actor_required"
+      ]
+    },
+    {
+      "visible": [
+        "S1",
+        "S4",
+        "S10",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S2",
+        "S3",
+        "S5"
+      ],
+      "before": [
+        "C-b6eee591295e8520ded7"
+      ],
+      "errors": [],
+      "added": [
+        "S21",
+        "S22"
+      ],
+      "reviews": [
+        []
+      ],
+      "proposals": [
+        {
+          "kind": "PROTOCOL_REUSE",
+          "source": {
+            "id": "S19"
+          },
+          "statement": "The authors trained both DAIEN-TTS modules for 600k steps with a batch size of 102,800 audio frames on 24 NVIDIA V100 32G GPUs, following the same training strategy as F5-TTS."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S19",
+              "id": "S19",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S19",
+          "behavior": "S19",
+          "qualifier": null,
+          "original_grouped": false,
+          "text": "Both the SES module and the TTS module were trained for 600k steps with a batch size of 102,800 audio frames on 24 NVIDIA V100 32G GPUs, following the same training strategy as F5-TTS.",
+          "page": 3,
+          "normalizations": [],
+          "per_anchor": {
+            "S19": {
+              "page": 3,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "source": "S19",
+          "accepted_id": "C-ee7e80d04adedd255760"
+        }
+      ],
+      "seen_saved": 1,
+      "menu_key": "anchor:11",
+      "question": "Need the marked clean-speaker-prompt assessment of F5-TTS to record a distinct positive evaluation; the environmental-prompt limitation remains for anchor:12.",
+      "where": "anchor:11",
+      "actual": [
+        "anchor",
+        "S-c6208214c7a5"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "PROTOCOL_REUSE",
+          "source": "S19",
+          "status": "saved",
+          "id": "C-ee7e80d04adedd255760",
+          "issues": []
+        }
+      ],
+      "saved_after": [
+        "C-b6eee591295e8520ded7",
+        "C-ee7e80d04adedd255760"
+      ],
+      "after": [
+        "C-b6eee591295e8520ded7",
+        "C-ee7e80d04adedd255760"
+      ],
+      "new": [
+        "C-ee7e80d04adedd255760"
+      ],
+      "revised": [],
+      "related": [
+        "S21"
+      ],
+      "progress": "FACT",
+      "unresolved": [
+        "current_actor_required",
+        "What exact baseline retraining protocol and result are reported for F5-TTS on LibriTTS?",
+        "current_actor_required",
+        "training_action_missing",
+        "Need a marked sentence reporting the observed limitation that F5-TTS is sensitive to background environment under environmental speaker prompts (anchor:12) to record a distinct negative finding; reading section 4.1 should confirm whether that limitation is explicitly stated by the citing authors.",
+        "current_actor_required"
+      ]
+    },
+    {
+      "visible": [
+        "S1",
+        "S4",
+        "S10",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S2",
+        "S3",
+        "S5"
+      ],
+      "before": [
+        "C-b6eee591295e8520ded7",
+        "C-ee7e80d04adedd255760"
+      ],
+      "errors": [
+        "beneficiary:Input should be 'target', 'citing' or 'other'"
+      ],
+      "added": [
+        "S23",
+        "S24"
+      ],
+      "reviews": [
+        [
+          "beneficiary:Input should be 'target', 'citing' or 'other'"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "POSITIVE_EVALUATION",
+          "source": {
+            "id": "S21",
+            "advantage": "high naturalness, intelligibility, and speaker similarity"
+          },
+          "beneficiary": "F5-TTS",
+          "outcome": {
+            "id": "S22",
+            "quote": "However, a noticeable drop in both objective and subjective metrics was observed when environmental speaker prompts were conditioned, indicating that F5-TTS was sensitive to background environment."
+          },
+          "statement": "The authors report that F5-TTS, trained on clean speech data as a baseline, synthesized speech with high naturalness, intelligibility, and speaker similarity under clean speaker prompts, but observed a noticeable drop in objective and subjective metrics under environmental speaker prompts, indicating sensitivity to background environment."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "details": [
+        {
+          "normalizations": [],
+          "per_anchor": {},
+          "fields": {},
+          "locations": {},
+          "source": "S21"
+        }
+      ],
+      "seen_saved": 2,
+      "menu_key": "anchor:14",
+      "question": "Need the exact marked sentence at anchor:14 to decide whether the clean-speaker-prompt comparison against F5-TTS is a distinct, explicitly attributed result; S21/S22 already covers the clean-to-environmental-prompt tradeoff.",
+      "where": "anchor:14",
+      "actual": [
+        "anchor",
+        "S-48627e425436"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "POSITIVE_EVALUATION",
+          "source": "S21",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "beneficiary:Input should be 'target', 'citing' or 'other'"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-b6eee591295e8520ded7",
+        "C-ee7e80d04adedd255760"
+      ],
+      "after": [
+        "C-b6eee591295e8520ded7",
+        "C-ee7e80d04adedd255760"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [
+        "S23"
+      ],
+      "progress": "ANCHOR",
+      "unresolved": [
+        "current_actor_required",
+        "training_action_missing",
+        "Need a marked sentence reporting the observed limitation that F5-TTS is sensitive to background environment under environmental speaker prompts (anchor:12) to record a distinct negative finding; reading section 4.1 should confirm whether that limitation is explicitly stated by the citing authors.",
+        "current_actor_required",
+        "beneficiary:Input should be 'target', 'citing' or 'other'",
+        "Need the exact marked sentence at anchor:14 to decide whether the clean-speaker-prompt comparison against F5-TTS is a distinct, explicitly attributed result; S21/S22 already covers the clean-to-environmental-prompt tradeoff."
+      ]
+    },
+    {
+      "visible": [
+        "S1",
+        "S4",
+        "S10",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S2",
+        "S3",
+        "S5"
+      ],
+      "before": [
+        "C-b6eee591295e8520ded7",
+        "C-ee7e80d04adedd255760"
+      ],
+      "errors": [
+        "advantage_unresolved"
+      ],
+      "added": [],
+      "reviews": [
+        [
+          "advantage_unresolved"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "POSITIVE_EVALUATION",
+          "source": {
+            "id": "S21",
+            "advantage": "high naturalness, intelligibility, and speaker similarity"
+          },
+          "beneficiary": "target",
+          "outcome": {
+            "id": "S22",
+            "quote": "However, a noticeable drop in both objective and subjective metrics was observed when environmental speaker prompts were conditioned, indicating that F5-TTS was sensitive to background environment."
+          },
+          "statement": "With clean speaker prompts, the authors report that the F5-TTS baseline trained on clean speech exhibited high naturalness, intelligibility, and speaker similarity, but both its objective and subjective metrics dropped noticeably under environmental speaker prompts, indicating sensitivity to background environment."
+        }
+      ],
+      "executed": true,
+      "action": "review",
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S21",
+              "id": "S21",
+              "offset": 0,
+              "method": "exact"
+            },
+            {
+              "raw": "S22",
+              "id": "S22",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S21": {
+              "page": 4,
+              "issues": [
+                "advantage_unresolved"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S21": 4,
+            "S22": 4
+          },
+          "source": "S21"
+        }
+      ],
+      "seen_saved": 2,
+      "question": "No material gap remains that further reading could resolve without repeating declined claims: F5-TTS's clean-prompt quality and its environmental-prompt limitation are captured in one fact, and the comparative results against F5-TTS (S1, S23) were already declined/unsupported as target-favorable evidence.",
+      "where": "",
+      "review_close": true,
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "POSITIVE_EVALUATION",
+          "source": "S21",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "advantage_unresolved"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-b6eee591295e8520ded7",
+        "C-ee7e80d04adedd255760"
+      ],
+      "after": [
+        "C-b6eee591295e8520ded7",
+        "C-ee7e80d04adedd255760"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "NONE",
+      "unresolved": [
+        "Need a marked sentence reporting the observed limitation that F5-TTS is sensitive to background environment under environmental speaker prompts (anchor:12) to record a distinct negative finding; reading section 4.1 should confirm whether that limitation is explicitly stated by the citing authors.",
+        "current_actor_required",
+        "beneficiary:Input should be 'target', 'citing' or 'other'",
+        "Need the exact marked sentence at anchor:14 to decide whether the clean-speaker-prompt comparison against F5-TTS is a distinct, explicitly attributed result; S21/S22 already covers the clean-to-environmental-prompt tradeoff.",
+        "advantage_unresolved",
+        "No material gap remains that further reading could resolve without repeating declined claims: F5-TTS's clean-prompt quality and its environmental-prompt limitation are captured in one fact, and the comparative results against F5-TTS (S1, S23) were already declined/unsupported as target-favorable evidence."
+      ]
+    },
+    {
+      "visible": [
+        "S10",
+        "S4",
+        "S21",
+        "S22",
+        "S18",
+        "S19",
+        "S20",
+        "S23",
+        "S24",
+        "S1",
+        "S2",
+        "S3",
+        "S5"
+      ],
+      "before": [
+        "C-b6eee591295e8520ded7",
+        "C-ee7e80d04adedd255760"
+      ],
+      "errors": [
+        "negated_or_hypothetical",
+        "unresolved_at_close"
+      ],
+      "added": [],
+      "reviews": [
+        [
+          "negated_or_hypothetical"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "BENCHMARK_COMPARISON",
+          "source": {
+            "id": "S23"
+          },
+          "statement": "Under clean speaker prompts, DAIEN-TTS variants even slightly surpassed F5-TTS in all evaluation metrics, which the authors suggest may stem from data augmentation from paired clean-environmental speech training."
+        }
+      ],
+      "executed": true,
+      "action": "finish",
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S23",
+              "id": "S23",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S23": {
+              "page": 4,
+              "issues": [
+                "negated_or_hypothetical"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S23": 4
+          },
+          "source": "S23"
+        }
+      ],
+      "seen_saved": 2,
+      "question": "Submitting the unused direct clean-prompt comparison from S23. No material evidence gap remains for a distinct conclusion; exact numeric margins in the tables are the only detail that could further refine it.",
+      "where": "",
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "BENCHMARK_COMPARISON",
+          "source": "S23",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "negated_or_hypothetical"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-b6eee591295e8520ded7",
+        "C-ee7e80d04adedd255760"
+      ],
+      "after": [
+        "C-b6eee591295e8520ded7",
+        "C-ee7e80d04adedd255760"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "NONE",
+      "unresolved": [
+        "Need the exact marked sentence at anchor:14 to decide whether the clean-speaker-prompt comparison against F5-TTS is a distinct, explicitly attributed result; S21/S22 already covers the clean-to-environmental-prompt tradeoff.",
+        "advantage_unresolved",
+        "No material gap remains that further reading could resolve without repeating declined claims: F5-TTS's clean-prompt quality and its environmental-prompt limitation are captured in one fact, and the comparative results against F5-TTS (S1, S23) were already declined/unsupported as target-favorable evidence.",
+        "negated_or_hypothetical",
+        "unresolved_at_close",
+        "Submitting the unused direct clean-prompt comparison from S23. No material evidence gap remains for a distinct conclusion; exact numeric margins in the tables are the only detail that could further refine it."
+      ]
+    }
+  ],
+  "visible": true,
+  "profiles": [],
+  "basis": {
+    "status": "UNKNOWN",
+    "limitation": "Incomplete author identifiers or affiliations"
+  },
+  "evidence": {
+    "evidence_id": "E-a6fb6ef3237c",
+    "target": {
+      "title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+      "year": 2025,
+      "published": "2025-01-01",
+      "doi": "10.18653/v1/2025.acl-long.313",
+      "openalex_id": "https://openalex.org/W4412945617",
+      "semantic_id": "",
+      "arxiv_id": "2410.06885",
+      "authors": [
+        {
+          "name": "Yushen Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5079946802",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zhikang Niu",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "https://orcid.org/0009-0007-1880-7434",
+          "openalex_id": "https://openalex.org/A5108896784",
+          "semantic_id": ""
+        },
+        {
+          "name": "Ziyang Ma",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-8195-3262",
+          "openalex_id": "https://openalex.org/A5100438492",
+          "semantic_id": ""
+        },
+        {
+          "name": "Keqi Deng",
+          "affiliations": [
+            "University of Cambridge"
+          ],
+          "orcid": "https://orcid.org/0000-0003-1490-963X",
+          "openalex_id": "https://openalex.org/A5068367173",
+          "semantic_id": ""
+        },
+        {
+          "name": "Chunhui Wang",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0009-0009-7178-5742",
+          "openalex_id": "https://openalex.org/A5115695439",
+          "semantic_id": ""
+        },
+        {
+          "name": "JianZhao JianZhao",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5119204549",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "openalex_id": "https://openalex.org/A5043098653",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xie Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "https://orcid.org/0000-0001-7423-617X",
+          "openalex_id": "https://openalex.org/A5100329117",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 774,
+      "count_source": "OpenAlex",
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "landing": [
+        "https://doi.org/10.18653/v1/2025.acl-long.313",
+        "http://arxiv.org/abs/2410.06885"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://aclanthology.org/2025.acl-long.313.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2410.06885",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4412945617"
+      ],
+      "topic": "Speech Recognition and Synthesis",
+      "citation_history": {
+        "2026": 571,
+        "2025": 192,
+        "2024": 11
+      },
+      "citation_percentile": 0.99954396,
+      "fwci": 99.0009,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "This paper introduces F5-TTS, a fully non-autoregressive text-to-speech system based on flow matching with Diffusion Transformer (DiT). Without requiring complex designs such as duration model, text encoder, and phoneme alignment, the text input is simply padded with filler tokens to the same length as input speech, and then the denoising is performed for speech generation, which was originally proved feasible by E2 TTS. However, the original design of E2 TTS makes it hard to follow due to its slow convergence and low robustness. To address these issues, we first model the input with ConvNeXt to refine the text representation, making it easy to align with the speech. We further propose an inference-time Sway Sampling strategy, which significantly improves our model’s performance and efficiency. This sampling strategy for flow step can be easily applied to existing flow matching based models without retraining. Our design allows faster training and achieves an inference RTF of 0.15, which is greatly improved compared to state-of-the-art diffusion-based TTS models. Trained on a public 100K hours multilingual dataset, our F5-TTS exhibits highly natural and expressive zero-shot ability, seamless code-switching capability, and speed control efficiency. We have released all codes and checkpoints to promote community development, at https://SWivid.github.io/F5-TTS/ ."
+    },
+    "citing": {
+      "title": "DAIEN-TTS: Disentangled Audio Infilling for Environment-Aware Text-to-Speech Synthesis",
+      "year": 2026,
+      "published": "2026-04-21",
+      "doi": "10.1109/icassp55912.2026.11460953",
+      "openalex_id": "https://openalex.org/W4417081749",
+      "semantic_id": "",
+      "arxiv_id": "2509.14684",
+      "authors": [
+        {
+          "name": "Ye-Xin Lu",
+          "affiliations": [
+            "University of Science and Technology of China"
+          ],
+          "orcid": "https://orcid.org/0009-0009-8026-0702",
+          "openalex_id": "https://openalex.org/A5072371384",
+          "semantic_id": ""
+        },
+        {
+          "name": "Yu Gu",
+          "affiliations": [
+            "University of Science and Technology of China"
+          ],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kun Wei",
+          "affiliations": [
+            "University of Science and Technology of China"
+          ],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Hui-Peng Du",
+          "affiliations": [
+            "University of Science and Technology of China"
+          ],
+          "orcid": "https://orcid.org/0009-0000-9831-6086",
+          "openalex_id": "https://openalex.org/A5067982618",
+          "semantic_id": ""
+        },
+        {
+          "name": "Yang Ai",
+          "affiliations": [
+            "University of Science and Technology of China"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5113242639",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zhen-Hua Ling",
+          "affiliations": [
+            "University of Science and Technology of China"
+          ],
+          "orcid": "https://orcid.org/0000-0001-7853-5273",
+          "openalex_id": "https://openalex.org/A5059767940",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 6,
+      "count_source": "OpenAlex",
+      "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+      "landing": [
+        "https://doi.org/10.1109/icassp55912.2026.11460953",
+        "http://arxiv.org/abs/2509.14684"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://arxiv.org/pdf/2509.14684",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4417081749"
+      ],
+      "topic": "Speech Recognition and Synthesis",
+      "citation_history": {
+        "2026": 6
+      },
+      "citation_percentile": 0.90957741,
+      "fwci": 2.5385,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "This paper presents DAIEN-TTS, a zero-shot text-to-speech (TTS) framework that enables ENvironment-aware synthesis through Disentangled Audio Infilling. By leveraging separate speaker and environment prompts, DAIEN-TTS allows independent control over the timbre and background environment of the synthesized speech. Built upon F5-TTS, the proposed DAIEN-TTS first incorporates a pre-trained speech-environment separation (SES) module to disentangle the environmental speech into mel-spectrograms of clean speech and environment audio. Two random span masks of varying lengths are then applied to both mel-spectrograms, which, together with the text embedding, serve as conditions for infilling the masked environmental mel-spectrogram, enabling the simultaneous continuation of personalized speech and time-varying environmental audio. To further enhance controllability during inference, we adopt dual classifier-free guidance (DCFG) for the speech and environment components and introduce a signal-to-noise ratio (SNR) adaptation strategy to align the synthesized speech with the environment prompt. Experimental results demonstrate that DAIEN-TTS generates environmental personalized speech with high naturalness, strong speaker similarity, and high environmental fidelity."
+    },
+    "relations": [
+      "OpenAlex cited_by_count:desc",
+      "arXiv recent lead"
+    ],
+    "document": {
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/2509.14684",
+      "sha256": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "file": "blobs/c4/c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f"
+    },
+    "excerpts": [
+      {
+        "quote": "Built upon F5-TTS, the proposed DAIEN-TTS first incorporates a pretrained speech-environment separation (SES) module to disentangle the environmental speech into mel-spectrograms of clean speech and environment audio.",
+        "context": "This paper presents DAIEN-TTS, a zero-shot text-to-speech (TTS) framework that enables ENvironment-aware synthesis through Disentangled Audio Infilling. By leveraging separate speaker and environment prompts, DAIEN-TTS allows independent control over the timbre and background environment of the synthesized speech. Built upon F5-TTS, the proposed DAIEN-TTS first incorporates a pretrained speech-environment separation (SES) module to disentangle the environmental speech into mel-spectrograms of clean speech and environment audio. Two random span masks of varying lengths are then applied to both mel-spectrograms, which, together with the text embedding, serve as conditions for infilling the masked environmental mel-spectrogram, enabling the simultaneous continuation of personalized speech and time-varying environmental audio. To further enhance controllability during inference, we adopt dual classifierfree guidance (DCFG) for the speech and environment components and introduce a signal-to-noise ratio (SNR) adaptation strategy to align the synthesized speech with the environment prompt. Experimental results demonstrate that DAIEN-TTS generates environmental personalized speech with high naturalness, strong speaker similarity, and high environmental fidelity.",
+        "page": 1,
+        "section": "ABSTRACT",
+        "anchor": "F5-TTS",
+        "span_id": "S-acdbe3eeaddf",
+        "block": 5,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          5
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6ed3cb3be764",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Recently, advanced zero-shot TTS methods have adopted the in-context learning paradigm, such as neural-codec-based language modeling [1, 2], flow-matching-based speech infilling [3, 4], and their hybrids [5–7], which have achieved substantial improvements in speech naturalness and speaker similarity.",
+        "context": "Zero-shot text-to-speech (TTS) refers to synthesizing speech for unseen speakers conditioned on a short speech prompt from the speaker. Recently, advanced zero-shot TTS methods have adopted the in-context learning paradigm, such as neural-codec-based language modeling [1, 2], flow-matching-based speech infilling [3, 4], and their hybrids [5–7], which have achieved substantial improvements in speech naturalness and speaker similarity. Typically, zeroshot TTS systems are expected to produce high-quality personalized speech, while in-context-learning-based models tend to preserve the acoustic environment characteristics of the speech prompt, motivating the development of noise-robust zero-shot TTS methods [8–10]. However, in scenarios such as audiobooks and virtual reality, there is often a need to synthesize speech with background environments. Although some existing methods [9, 11] can effectively preserve the background environment of the speech prompt, they still fail to disentangle the environment for independent control.",
+        "page": 1,
+        "section": "1. INTRODUCTION",
+        "anchor": "[3, 4]",
+        "span_id": "S-32f20e9f6521",
+        "block": 7,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          7
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-6ed3cb3be764",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "Built upon the flowmatching-based F5-TTS framework [4], DAIEN-TTS incorporates a pretrained speech–environment separation (SES) module to extract clean speech and environment mel-spectrograms from environmental speech.",
+        "context": "In this paper, we propose DAIEN-TTS, an ENvironment-ware zero-shot TTS framework based on Disentangled Audio Infilling, enabling independent control of timbre and background environment via speaker and environment prompts. Built upon the flowmatching-based F5-TTS framework [4], DAIEN-TTS incorporates a pretrained speech–environment separation (SES) module to extract clean speech and environment mel-spectrograms from environmental speech. During training, we apply random span masks of varying lengths to simulate diverse prompt durations. The unmasked environment mel-spectrogram is integrated into the Diffusion Transformer (DiT) block [17] via cross-attention, alongside the concatenation of the unmasked speech mel-spectrogram and text embedding, enabling the simultaneous infilling of speech and background environment. During inference, we employ dual classifier-free guidance (DCFG) to enhance the controllability of the speech and environment components and further introduce an SNR adaptation strategy to align the synthesized speech with the environment prompt. Our main contributions are as follows:",
+        "page": 1,
+        "section": "1. INTRODUCTION",
+        "anchor": "[4]",
+        "span_id": "S-950681e56318",
+        "block": 11,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          11
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6ed3cb3be764",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "Built upon F5-TTS [4], which formulates zero-shot pfVfiZrAIurAkIuqy4MZlBfuAKjFJRw1NMiGZiKUd+7ErT/gVj9H/AP9C+MEXwgOiHJmXPvOTP3XjcO/FSa5nPBGBkdG58oTpampmdm58rzC81UZInHG54IRNJ2nZQHfsQb0pcBb8cJd0I34C23t6firQuepL6IDmU/5sehcxb5p7nSKLs8lJoD9K4N2RHoiskW7u0LbBLm1z3S5XzKqpF/sJrBxUkK+6KD/hCF0IeMgQgiOCJBzAQUpPBxZMxMQdY0BcQsjXcY4hSqTNKItThkNsj75ntOvkbER75ZlqtUenBPQmpGRYJY2gvISwOo3peKadFfub90B7qrv16e/mXiGxEufE/qX7yPyvTtUicYpdXYNPNcWaUdV5uUumu6Juzj5VJckhJk7hLsUTwp5WfvSZaU2qa1e9dXT8RWcqVu29PDfDq7olDdj6Ps6foLlZtbar2wdblVotH3URy1jBGs1zBzXso4GeV/hHg94NE6Ma+PGuH1PNQq5ZhFflnH3BlWbmGA=</latexit>mspk →(x1 ↑x0)",
+        "context": "The overall structure of the proposed DAIEN-TTS is illustrated in Fig. 1. Built upon F5-TTS [4], which formulates zero-shot pfVfiZrAIurAkIuqy4MZlBfuAKjFJRw1NMiGZiKUd+7ErT/gVj9H/AP9C+MEXwgOiHJmXPvOTP3XjcO/FSa5nPBGBkdG58oTpampmdm58rzC81UZInHG54IRNJ2nZQHfsQb0pcBb8cJd0I34C23t6firQuepL6IDmU/5sehcxb5p7nSKLs8lJoD9K4N2RHoiskW7u0LbBLm1z3S5XzKqpF/sJrBxUkK+6KD/hCF0IeMgQgiOCJBzAQUpPBxZMxMQdY0BcQsjXcY4hSqTNKItThkNsj75ntOvkbER75ZlqtUenBPQmpGRYJY2gvISwOo3peKadFfub90B7qrv16e/mXiGxEufE/qX7yPyvTtUicYpdXYNPNcWaUdV5uUumu6Juzj5VJckhJk7hLsUTwp5WfvSZaU2qa1e9dXT8RWcqVu29PDfDq7olDdj6Ps6foLlZtbar2wdblVotH3URy1jBGs1zBzXso4GeV/hHg94NE6Ma+PGuH1PNQq5ZhFflnH3BlWbmGA=</latexit>mspk →(x1 ↑x0)",
+        "page": 1,
+        "section": "2. METHODOLOGY",
+        "anchor": "[4]",
+        "span_id": "S-0a2e47254dac",
+        "block": 15,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          15,
+          16
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6ed3cb3be764",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "Similar to F5-TTS, we train our model on a textguided audio infilling task, which aims to predict a masked segment of environmental speech, conditioned on the full text (including the transcriptions of the surrounding part and the part to generate), as well as its surrounding clean speech and background environment audio disentangled by the SES module.",
+        "context": "The training process of the proposed DAIEN-TTS is illustrated in the left part of Fig. 1. Similar to F5-TTS, we train our model on a textguided audio infilling task, which aims to predict a masked segment of environmental speech, conditioned on the full text (including the transcriptions of the surrounding part and the part to generate), as well as its surrounding clean speech and background environment audio disentangled by the SES module. To enable the model to handle speaker and environment prompts of varying lengths during inference, we apply random span masks of different lengths to the disentangled speech mel-spectrogram cspk and environment melspectrogram cenv. Based on the conditional flow matching (CFM) mechanism, we feed the noisy environmental speech ψt(x0) = (1− t)x0 + tx1 as the model input, where x0 is the sampled Gaussian noise and t is the randomly sampled flow step. In contrast to UmbraTTS [16], which directly concatenates all conditions with the noisy input to the DiT block, we insert a multi-head cross-attention layer into each DiT block to introduce (1 −menv) ⊙cenv and inject environment information [7,15]. Finally, the model is trained to reconstruct mspk ⊙x1 with the conditions of (1 −mspk) ⊙cspk, (1 −menv) ⊙cenv, and the extended text z using the following training objective:",
+        "page": 2,
+        "section": "2.2. Training",
+        "anchor": "F5-TTS",
+        "span_id": "S-1f6041e140d9",
+        "block": 106,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          106
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6ed3cb3be764",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "F5-TTS employs CFG [18] to achieve a trade-off between generation fidelity and diversity.",
+        "context": "F5-TTS employs CFG [18] to achieve a trade-off between generation fidelity and diversity. Although DAIEN-TTS is conditioned on three items, the text and speaker information are jointly embedded in the speech signal and independent of the background environment. Therefore, we treat them as a unified guidance term during inference. Based on this, we adopt a DCFG mechanism [14] to enhance the controllability of the speech and background environment component of the synthesized environmental speech: vt,DCFG =vt(ψt(x0), z, cspk, cenv)",
+        "page": 3,
+        "section": "2.3.1. Dual Classifier-Free Guidance",
+        "anchor": "F5-TTS",
+        "span_id": "S-4200d6a4a8f8",
+        "block": 118,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          118
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6ed3cb3be764",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Both the SES module and the TTS module were trained for 600k steps with a batch size of 102,800 audio frames on 24 NVIDIA V100 32G GPUs, following the same training strategy as F5-TTS.",
+        "context": "In the SES module, we set the number of Transformer layers K to 8, with 16 attention heads, an embedding dimension of 1024, and a feed-forward network (FFN) dimension of 2048. In the TTS module, each DiT block is augmented with a cross-attention layer, also configured with 16 attention heads. During training, we adopted a dynamic mixing strategy to construct clean–environmental speech pairs. For pretraining the SES module, all speech data was mixed with environment audio to ensure robust separation learning. For TTS training, we applied a probabilistic augmentation strategy, where each speech sample was mixed with environmental audio with a probability of 50%, and with silent segments otherwise, in order to encourage better alignment learning between text and speech. Both the SES module and the TTS module were trained for 600k steps with a batch size of 102,800 audio frames on 24 NVIDIA V100 32G GPUs, following the same training strategy as F5-TTS. For inference, we set the DCFG strength αspeech and αenv to 2.0. Audio samples can be accessed at https://yxlu-0102.github.io/DAIEN-TTS.",
+        "page": 3,
+        "section": "3.1. Dataset and Experimental Setup",
+        "anchor": "F5-TTS",
+        "span_id": "S-44a6065e613b",
+        "block": 163,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          163
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6ed3cb3be764",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "For baseline systems, we employed F5-TTS and trained it on the LibriTTS dataset for 600k steps.",
+        "context": "Since the core of environment-aware TTS lies in the disentanglement and reconstruction of the background environment, we evaluate our proposed DAIEN-TTS under two scenarios: 1) We first use silence as the environment prompt to synthesize clean personalized speech, in order to evaluate the model’s ability to disentangle the environment component from the speech component. For baseline systems, we employed F5-TTS and trained it on the LibriTTS dataset for 600k steps. Furthermore, we implemented an ablated version of DAIEN-TTS, referred to as DAIEN-TTS (w/o CA), in which the cross-attention layers in the DiT blocks are removed, and the environment, speaker, and text conditions are directly concatenated, following UmbraTTS. 2) Based on the first scenario, we further used background environment prompts to evaluate the model’s ability to reconstruct the environment component in the synthesized environmental speech. Since there were no existing baselines for time-varying environment-aware TTS, we solely compared DAIEN-TTS with its ablated variant DAIEN-TTS (w/o CA).",
+        "page": 3,
+        "section": "3.2. Baselines and Evaluation Metrics",
+        "anchor": "F5-TTS",
+        "span_id": "S-714546078801",
+        "block": 164,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          164
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6ed3cb3be764",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Human 2.14 0.73 3.91 (± 0.09) 3.72 (± 0.09) - Vocoder 2.18 0.70 - - - F5-TTS (Clean Spk.",
+        "context": "Human 2.14 0.73 3.91 (± 0.09) 3.72 (± 0.09) - Vocoder 2.18 0.70 - - - F5-TTS (Clean Spk. Prompt) 2.30 0.58 3.80 (± 0.09) 3.60 (± 0.09) -",
+        "page": 4,
+        "section": "3.2. Baselines and Evaluation Metrics",
+        "anchor": "F5-TTS",
+        "span_id": "S-9349eac47802",
+        "block": 170,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          170
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6ed3cb3be764",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "F5-TTS 2.87 0.49 3.09 (± 0.11) 2.92 (± 0.11) - DAIEN-TTS (w/o CA) 2.03 0.59 3.81 (± 0.08) 3.60 (± 0.09) - DAIEN-TTS 1.93 0.60 3.84 (± 0.09) 3.64 (± 0.09) -",
+        "context": "F5-TTS 2.87 0.49 3.09 (± 0.11) 2.92 (± 0.11) - DAIEN-TTS (w/o CA) 2.03 0.59 3.81 (± 0.08) 3.60 (± 0.09) - DAIEN-TTS 1.93 0.60 3.84 (± 0.09) 3.64 (± 0.09) -",
+        "page": 4,
+        "section": "3.2. Baselines and Evaluation Metrics",
+        "anchor": "F5-TTS",
+        "span_id": "S-004cbc9d6e4a",
+        "block": 171,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          171
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6ed3cb3be764",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "For the F5-TTS baseline trained on clean speech data, the synthesized speech exhibited high naturalness, intelligibility, and speaker similarity when provided clean speaker prompts.",
+        "context": "The results of environment-aware TTS with silence environment prompts are shown in the upper part of Table 1. We first took the human recordings from the Seed-TTS test-en set as the ground truth (denoted as “Human”), and resynthesized them with the vocoder (denoted as “Vocoder”). Experimental results demonstrated that the vocoder resynthesized ground truth exhibited slight degradations in SIM-o and WER, which can serve as the upper bound for clean synthesized speech in terms of objective metrics. For the F5-TTS baseline trained on clean speech data, the synthesized speech exhibited high naturalness, intelligibility, and speaker similarity when provided clean speaker prompts. However, a noticeable drop in both objective and subjective metrics was observed when environmental speaker prompts were conditioned, indicating that F5-TTS was sensitive to background environment.",
+        "page": 4,
+        "section": "4.1. Evaluation with Silence Environment Prompts",
+        "anchor": "F5-TTS",
+        "span_id": "S-c6208214c7a5",
+        "block": 176,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          176
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6ed3cb3be764",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "However, a noticeable drop in both objective and subjective metrics was observed when environmental speaker prompts were conditioned, indicating that F5-TTS was sensitive to background environment.",
+        "context": "The results of environment-aware TTS with silence environment prompts are shown in the upper part of Table 1. We first took the human recordings from the Seed-TTS test-en set as the ground truth (denoted as “Human”), and resynthesized them with the vocoder (denoted as “Vocoder”). Experimental results demonstrated that the vocoder resynthesized ground truth exhibited slight degradations in SIM-o and WER, which can serve as the upper bound for clean synthesized speech in terms of objective metrics. For the F5-TTS baseline trained on clean speech data, the synthesized speech exhibited high naturalness, intelligibility, and speaker similarity when provided clean speaker prompts. However, a noticeable drop in both objective and subjective metrics was observed when environmental speaker prompts were conditioned, indicating that F5-TTS was sensitive to background environment.",
+        "page": 4,
+        "section": "4.1. Evaluation with Silence Environment Prompts",
+        "anchor": "F5-TTS",
+        "span_id": "S-41a5024b9ba1",
+        "block": 176,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          176
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6ed3cb3be764",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "In contrast, the proposed DAIEN-TTS and its variant significantly outperformed F5-TTS under environmental speaker prompts across all the metrics.",
+        "context": "In contrast, the proposed DAIEN-TTS and its variant significantly outperformed F5-TTS under environmental speaker prompts across all the metrics. These results suggested that the SES module effectively disentangled the background environment from the environmental speaker prompt while maintaining high fidelity in the separated speech component. Moreover, the DAIEN-TTS variants even slightly surpassed F5-TTS with clean speaker prompts in all metrics, which may be attributed to the data augmentation effect introduced by training on paired clean–environmental speech data. Finally, within the DAIEN-TTS variants, comparable performance was observed, suggesting that removing the cross-attention layer did not significantly impact synthesis quality when the environment condition is silent. This further implied that the cross-attention layers primarily contributed to modeling the background environment.",
+        "page": 4,
+        "section": "4.1. Evaluation with Silence Environment Prompts",
+        "anchor": "F5-TTS",
+        "span_id": "S-9337d41f4097",
+        "block": 177,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          177
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6ed3cb3be764",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Moreover, the DAIEN-TTS variants even slightly surpassed F5-TTS with clean speaker prompts in all metrics, which may be attributed to the data augmentation effect introduced by training on paired clean–environmental speech data.",
+        "context": "In contrast, the proposed DAIEN-TTS and its variant significantly outperformed F5-TTS under environmental speaker prompts across all the metrics. These results suggested that the SES module effectively disentangled the background environment from the environmental speaker prompt while maintaining high fidelity in the separated speech component. Moreover, the DAIEN-TTS variants even slightly surpassed F5-TTS with clean speaker prompts in all metrics, which may be attributed to the data augmentation effect introduced by training on paired clean–environmental speech data. Finally, within the DAIEN-TTS variants, comparable performance was observed, suggesting that removing the cross-attention layer did not significantly impact synthesis quality when the environment condition is silent. This further implied that the cross-attention layers primarily contributed to modeling the background environment.",
+        "page": 4,
+        "section": "4.1. Evaluation with Silence Environment Prompts",
+        "anchor": "F5-TTS",
+        "span_id": "S-48627e425436",
+        "block": 177,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          177
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-6ed3cb3be764",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      }
+    ],
+    "kind": "无法判断",
+    "status": "NEEDS_REVIEW",
+    "reason": "PARTIAL",
+    "confidence": 0.0,
+    "classifier": "llm",
+    "labels": [],
+    "support": {},
+    "findings": [],
+    "reference": {
+      "reference_id": "R-6ed3cb3be764",
+      "method": "title_author",
+      "text": "Yushen Chen, Zhikang Niu, Ziyang Ma, Keqi Deng, Chunhui Wang, Jian Zhao, Kai Yu, and Xie Chen, “F5-TTS: A fairytaler that fakes fluent and faithful speech with flow matching,” in Proc. ACL, 2025.",
+      "page": 5,
+      "number": 4,
+      "author_key": "chen",
+      "year_key": "2025"
+    },
+    "stage": "located_unknown",
+    "author_overlap": "未发现作者重合线索"
+  },
+  "map": {
+    "S1": {
+      "evidence_id": "S-9337d41f4097",
+      "document_id": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "page": 4,
+      "section": "4.1. Evaluation with Silence Environment Prompts",
+      "text": "In contrast, the proposed DAIEN-TTS and its variant significantly outperformed F5-TTS under environmental speaker prompts across all the metrics.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 177,
+      "source_hash": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "grouped": false,
+      "location": "body",
+      "end_page": 4
+    },
+    "S2": {
+      "evidence_id": "S-0a2e47254dac",
+      "document_id": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "page": 1,
+      "section": "2. METHODOLOGY",
+      "text": "Built upon F5-TTS [4], which formulates zero-shot pfVfiZrAIurAkIuqy4MZlBfuAKjFJRw1NMiGZiKUd+7ErT/gVj9H/AP9C+MEXwgOiHJmXPvOTP3XjcO/FSa5nPBGBkdG58oTpampmdm58rzC81UZInHG54IRNJ2nZQHfsQb0pcBb8cJd0I34C23t6firQuepL6IDmU/5sehcxb5p7nSKLs8lJoD9K4N2RHoiskW7u0LbBLm1z3S5XzKqpF/sJrBxUkK+6KD/hCF0IeMgQgiOCJBzAQUpPBxZMxMQdY0BcQsjXcY4hSqTNKItThkNsj75ntOvkbER75ZlqtUenBPQmpGRYJY2gvISwOo3peKadFfub90B7qrv16e/mXiGxEufE/qX7yPyvTtUicYpdXYNPNcWaUdV5uUumu6Juzj5VJckhJk7hLsUTwp5WfvSZaU2qa1e9dXT8RWcqVu29PDfDq7olDdj6Ps6foLlZtbar2wdblVotH3URy1jBGs1zBzXso4GeV/hHg94NE6Ma+PGuH1PNQq5ZhFflnH3BlWbmGA=</latexit>mspk →(x1 ↑x0)",
+      "anchor": "[4]",
+      "paragraph_id": 15,
+      "source_hash": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "grouped": false,
+      "location": "body",
+      "end_page": 2
+    },
+    "S3": {
+      "evidence_id": "S-1f6041e140d9",
+      "document_id": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "page": 2,
+      "section": "2.2. Training",
+      "text": "Similar to F5-TTS, we train our model on a textguided audio infilling task, which aims to predict a masked segment of environmental speech, conditioned on the full text (including the transcriptions of the surrounding part and the part to generate), as well as its surrounding clean speech and background environment audio disentangled by the SES module.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 106,
+      "source_hash": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "grouped": false,
+      "location": "body",
+      "end_page": 2
+    },
+    "S4": {
+      "evidence_id": "S-acdbe3eeaddf",
+      "document_id": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "page": 1,
+      "section": "ABSTRACT",
+      "text": "Built upon F5-TTS, the proposed DAIEN-TTS first incorporates a pretrained speech-environment separation (SES) module to disentangle the environmental speech into mel-spectrograms of clean speech and environment audio.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 5,
+      "source_hash": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "grouped": false,
+      "location": "body",
+      "end_page": 1
+    },
+    "S5": {
+      "evidence_id": "S-950681e56318",
+      "document_id": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "page": 1,
+      "section": "1. INTRODUCTION",
+      "text": "Built upon the flowmatching-based F5-TTS framework [4], DAIEN-TTS incorporates a pretrained speech–environment separation (SES) module to extract clean speech and environment mel-spectrograms from environmental speech.",
+      "anchor": "[4]",
+      "paragraph_id": 11,
+      "source_hash": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "grouped": false,
+      "location": "body",
+      "end_page": 1
+    },
+    "S6": {
+      "evidence_id": "S-29f6259256b8f0302884",
+      "document_id": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "page": 4,
+      "section": "4.1. Evaluation with Silence Environment Prompts",
+      "text": "In contrast, the proposed DAIEN-TTS and its variant significantly outperformed F5-TTS under environmental speaker prompts across all the metrics. These results suggested that the SES module effectively disentangled the background environment from the environmental speaker prompt while maintaining high fidelity in the separated speech component.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 177,
+      "source_hash": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "grouped": false,
+      "location": "body",
+      "end_page": 4,
+      "context_of": "S-9337d41f4097",
+      "same_block": true
+    },
+    "S7": {
+      "evidence_id": "S-f1b8d66d91df54bf88c1",
+      "document_id": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "page": 2,
+      "section": "2.2. Training",
+      "text": "Similar to F5-TTS, we train our model on a textguided audio infilling task, which aims to predict a masked segment of environmental speech, conditioned on the full text (including the transcriptions of the surrounding part and the part to generate), as well as its surrounding clean speech and background environment audio disentangled by the SES module. To enable the model to handle speaker and environment prompts of varying lengths during inference, we apply random span masks of different lengths to the disentangled speech mel-spectrogram cspk and environment melspectrogram cenv.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 106,
+      "source_hash": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "grouped": false,
+      "location": "body",
+      "end_page": 2,
+      "context_of": "S-1f6041e140d9",
+      "same_block": true
+    },
+    "S8": {
+      "evidence_id": "S-3f3196097dbb3600970b",
+      "document_id": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "page": 1,
+      "section": "ABSTRACT",
+      "text": "Built upon F5-TTS, the proposed DAIEN-TTS first incorporates a pretrained speech-environment separation (SES) module to disentangle the environmental speech into mel-spectrograms of clean speech and environment audio. Two random span masks of varying lengths are then applied to both mel-spectrograms, which, together with the text embedding, serve as conditions for infilling the masked environmental mel-spectrogram, enabling the simultaneous continuation of personalized speech and time-varying environmental audio.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 5,
+      "source_hash": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "grouped": false,
+      "location": "body",
+      "end_page": 1,
+      "context_of": "S-acdbe3eeaddf",
+      "same_block": true
+    },
+    "S9": {
+      "evidence_id": "S-b78a4b824a47277e5b74",
+      "document_id": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "page": 1,
+      "section": "1. INTRODUCTION",
+      "text": "Built upon the flowmatching-based F5-TTS framework [4], DAIEN-TTS incorporates a pretrained speech–environment separation (SES) module to extract clean speech and environment mel-spectrograms from environmental speech. During training, we apply random span masks of varying lengths to simulate diverse prompt durations.",
+      "anchor": "[4]",
+      "paragraph_id": 11,
+      "source_hash": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "grouped": false,
+      "location": "body",
+      "end_page": 1,
+      "context_of": "S-950681e56318",
+      "same_block": true
+    },
+    "S10": {
+      "evidence_id": "S-714546078801",
+      "document_id": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "page": 3,
+      "section": "3.2. Baselines and Evaluation Metrics",
+      "text": "For baseline systems, we employed F5-TTS and trained it on the LibriTTS dataset for 600k steps.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 164,
+      "source_hash": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "grouped": false,
+      "location": "body",
+      "end_page": 3
+    },
+    "S11": {
+      "evidence_id": "S-14d3e77e3eca557e56fe",
+      "document_id": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "page": 3,
+      "section": "3.2. Baselines and Evaluation Metrics",
+      "text": "For baseline systems, we employed F5-TTS and trained it on the LibriTTS dataset for 600k steps. Furthermore, we implemented an ablated version of DAIEN-TTS, referred to as DAIEN-TTS (w/o CA), in which the cross-attention layers in the DiT blocks are removed, and the environment, speaker, and text conditions are directly concatenated, following UmbraTTS.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 164,
+      "source_hash": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "grouped": false,
+      "location": "body",
+      "end_page": 3,
+      "context_of": "S-714546078801",
+      "same_block": true
+    },
+    "S12": {
+      "evidence_id": "S-30eec8dbdb85dbad41df",
+      "document_id": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "page": 4,
+      "section": "4.1. Evaluation with Silence Environment Prompts",
+      "paragraph_id": 176,
+      "offset": 0,
+      "text": "The results of environment-aware TTS with silence environment prompts are shown in the upper part of Table 1.",
+      "anchor": "",
+      "source_hash": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f"
+    },
+    "S13": {
+      "evidence_id": "S-70aacfc58eee0820d134",
+      "document_id": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "page": 4,
+      "section": "4.1. Evaluation with Silence Environment Prompts",
+      "paragraph_id": 176,
+      "offset": 110,
+      "text": "We first took the human recordings from the Seed-TTS test-en set as the ground truth (denoted as “Human”), and resynthesized them with the vocoder (denoted as “Vocoder”).",
+      "anchor": "",
+      "source_hash": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f"
+    },
+    "S14": {
+      "evidence_id": "S-17f3a87059cea79548b4",
+      "document_id": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "page": 4,
+      "section": "4.1. Evaluation with Silence Environment Prompts",
+      "paragraph_id": 176,
+      "offset": 281,
+      "text": "Experimental results demonstrated that the vocoder resynthesized ground truth exhibited slight degradations in SIM-o and WER, which can serve as the upper bound for clean synthesized speech in terms of objective metrics.",
+      "anchor": "",
+      "source_hash": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f"
+    },
+    "S15": {
+      "evidence_id": "S-184f65a3273d8e597ade",
+      "document_id": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "page": 4,
+      "section": "4.1. Evaluation with Silence Environment Prompts",
+      "paragraph_id": 176,
+      "offset": 502,
+      "text": "For the F5-TTS baseline trained on clean speech data, the synthesized speech exhibited high naturalness, intelligibility, and speaker similarity when provided clean speaker prompts.",
+      "anchor": "",
+      "source_hash": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f"
+    },
+    "S16": {
+      "evidence_id": "S-c86ba4bbf768c2cc4c61",
+      "document_id": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "page": 4,
+      "section": "4.1. Evaluation with Silence Environment Prompts",
+      "paragraph_id": 176,
+      "offset": 684,
+      "text": "However, a noticeable drop in both objective and subjective metrics was observed when environmental speaker prompts were conditioned, indicating that F5-TTS was sensitive to background environment.",
+      "anchor": "",
+      "source_hash": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f"
+    },
+    "S17": {
+      "evidence_id": "S-64df00005f57ec7493db",
+      "document_id": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "page": 4,
+      "section": "4.1. Evaluation with Silence Environment Prompts",
+      "paragraph_id": 177,
+      "offset": 0,
+      "text": "In contrast, the proposed DAIEN-TTS and its variant significantly outperformed F5-TTS under environmental speaker prompts across all the metrics.",
+      "anchor": "",
+      "source_hash": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f"
+    },
+    "S18": {
+      "evidence_id": "S-bbb190fbcf57791d0021",
+      "document_id": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "page": 4,
+      "section": "4.1. Evaluation with Silence Environment Prompts",
+      "paragraph_id": 177,
+      "offset": 146,
+      "text": "These results suggested that the SES module effectively disentangled the background environment from the environmental speaker prompt while maintaining high fidelity in the separated speech component.",
+      "anchor": "",
+      "source_hash": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f"
+    },
+    "S19": {
+      "evidence_id": "S-44a6065e613b",
+      "document_id": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "page": 3,
+      "section": "3.1. Dataset and Experimental Setup",
+      "text": "Both the SES module and the TTS module were trained for 600k steps with a batch size of 102,800 audio frames on 24 NVIDIA V100 32G GPUs, following the same training strategy as F5-TTS.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 163,
+      "source_hash": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "grouped": false,
+      "location": "body",
+      "end_page": 3
+    },
+    "S20": {
+      "evidence_id": "S-8c227f23b30b06426c00",
+      "document_id": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "page": 3,
+      "section": "3.1. Dataset and Experimental Setup",
+      "text": "Both the SES module and the TTS module were trained for 600k steps with a batch size of 102,800 audio frames on 24 NVIDIA V100 32G GPUs, following the same training strategy as F5-TTS. For inference, we set the DCFG strength αspeech and αenv to 2.0.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 163,
+      "source_hash": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "grouped": false,
+      "location": "body",
+      "end_page": 3,
+      "context_of": "S-44a6065e613b",
+      "same_block": true
+    },
+    "S21": {
+      "evidence_id": "S-c6208214c7a5",
+      "document_id": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "page": 4,
+      "section": "4.1. Evaluation with Silence Environment Prompts",
+      "text": "For the F5-TTS baseline trained on clean speech data, the synthesized speech exhibited high naturalness, intelligibility, and speaker similarity when provided clean speaker prompts.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 176,
+      "source_hash": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "grouped": false,
+      "location": "body",
+      "end_page": 4
+    },
+    "S22": {
+      "evidence_id": "S-32971b55fcf37cb9459e",
+      "document_id": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "page": 4,
+      "section": "4.1. Evaluation with Silence Environment Prompts",
+      "text": "For the F5-TTS baseline trained on clean speech data, the synthesized speech exhibited high naturalness, intelligibility, and speaker similarity when provided clean speaker prompts. However, a noticeable drop in both objective and subjective metrics was observed when environmental speaker prompts were conditioned, indicating that F5-TTS was sensitive to background environment.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 176,
+      "source_hash": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "grouped": false,
+      "location": "body",
+      "end_page": 4,
+      "context_of": "S-c6208214c7a5",
+      "same_block": true
+    },
+    "S23": {
+      "evidence_id": "S-48627e425436",
+      "document_id": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "page": 4,
+      "section": "4.1. Evaluation with Silence Environment Prompts",
+      "text": "Moreover, the DAIEN-TTS variants even slightly surpassed F5-TTS with clean speaker prompts in all metrics, which may be attributed to the data augmentation effect introduced by training on paired clean–environmental speech data.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 177,
+      "source_hash": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "grouped": false,
+      "location": "body",
+      "end_page": 4
+    },
+    "S24": {
+      "evidence_id": "S-30c0199db8ce24d971d7",
+      "document_id": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "page": 4,
+      "section": "4.1. Evaluation with Silence Environment Prompts",
+      "text": "Moreover, the DAIEN-TTS variants even slightly surpassed F5-TTS with clean speaker prompts in all metrics, which may be attributed to the data augmentation effect introduced by training on paired clean–environmental speech data. Finally, within the DAIEN-TTS variants, comparable performance was observed, suggesting that removing the cross-attention layer did not significantly impact synthesis quality when the environment condition is silent.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 177,
+      "source_hash": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+      "grouped": false,
+      "location": "body",
+      "end_page": 4,
+      "context_of": "S-48627e425436",
+      "same_block": true
+    }
+  },
+  "seconds": 289.1,
+  "cost": {
+    "model": 7
+  }
+}

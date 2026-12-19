@@ -1,0 +1,601 @@
+{
+  "key": "StateNet",
+  "id": "C13",
+  "fp": "c970f5a529a086872fae21631188c233d67e1ae7436138d030398e2ed7ffa60d",
+  "title": "Neural Approaches to Conversational AI",
+  "eid": "E-b3e1b5948879",
+  "origin": "initial",
+  "stage": "classified",
+  "stop": "FINISHED",
+  "claims": [
+    {
+      "kind": "POSITIVE_EVALUATION",
+      "evidence": [
+        "S1"
+      ],
+      "statement": "The survey characterizes Ren et al.'s StateNet tracker as more scalable with domain size, specifically the number of slots and number of slot values.",
+      "beneficiary": "target",
+      "advantage": "more scalable with the domain size (number of slots and number of slot values)",
+      "modification": "",
+      "clause": "",
+      "joint": false,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-83e9e9b8cb92ef1484c9",
+      "anchor_id": "S-e67b9704a764",
+      "proof": "the StateNet tracker of Ren et al. (2018b) that is more scalable with the domain size (number of slots and number of slot values).",
+      "page": 43,
+      "supporting_evidence_ids": [
+        "S-e67b9704a764"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-e67b9704a764",
+          "document_id": "315dfbb56839d898a958d239f73acde9c7aba38ae3bac915240b2c99c5cccc7d",
+          "page": 43,
+          "section": "4.3.2 Dialogue State Tracking",
+          "text": "the StateNet tracker of Ren et al. (2018b) that is more scalable with the domain size (number of slots and number of slot values).",
+          "anchor": "Ren et al. (2018b)",
+          "paragraph_id": 641,
+          "source_hash": "315dfbb56839d898a958d239f73acde9c7aba38ae3bac915240b2c99c5cccc7d",
+          "grouped": false,
+          "location": "body",
+          "end_page": 43
+        }
+      ],
+      "attribution_scope": "unique",
+      "reason": "The survey characterizes Ren et al.'s StateNet tracker as more scalable with domain size, specifically the number of slots and number of slot values.",
+      "action": "The survey characterizes Ren et al.'s StateNet tracker as more scalable with domain size, specifically the number of slots and number of slot values.",
+      "contribution": "The survey characterizes Ren et al.'s StateNet tracker as more scalable with domain size, specifically the number of slots and number of slot values.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/d18-1299",
+      "citing_work_id": "10.1561/1500000074",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S1",
+            "id": "S1",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S1",
+        "behavior": "S1",
+        "qualifier": "S1",
+        "original_grouped": false,
+        "text": "the StateNet tracker of Ren et al. (2018b) that is more scalable with the domain size (number of slots and number of slot values).",
+        "page": 43,
+        "normalizations": [],
+        "per_anchor": {
+          "S1": {
+            "page": 43,
+            "issues": []
+          }
+        },
+        "fields": {
+          "advantage": {
+            "id": "S1",
+            "offset": 51,
+            "length": 78
+          }
+        },
+        "source": "S1"
+      },
+      "finding_id": "F-104239db9f19"
+    }
+  ],
+  "shown": [
+    "S-e67b9704a764",
+    "S-8e19aae61419"
+  ],
+  "B": true,
+  "A": true,
+  "independent": true,
+  "snippets": [
+    {
+      "span_id": "S-e67b9704a764",
+      "text": "the StateNet tracker of Ren et al. (2018b) that is more scalable with the domain size (number of slots and number of slot values).",
+      "page": 43,
+      "section": "4.3.2 Dialogue State Tracking",
+      "marker": "Ren et al. (2018b)",
+      "grouped": false,
+      "version": "315dfbb56839d898a958d239f73acde9c7aba38ae3bac915240b2c99c5cccc7d",
+      "location": "body",
+      "next_sentence": "",
+      "other_anchors": 1
+    },
+    {
+      "span_id": "S-8e19aae61419",
+      "text": "Many alternatives have also been used in the literature, such as a compact, binary representation recently proposed by Kotti et al. (2018), and the StateNet tracker of Ren et al. (2018b) that is more scalable with the domain size (number of slots and number of slot values).",
+      "page": 43,
+      "section": "4.3.2 Dialogue State Tracking",
+      "marker": "Ren et al. (2018b)",
+      "grouped": true,
+      "version": "315dfbb56839d898a958d239f73acde9c7aba38ae3bac915240b2c99c5cccc7d",
+      "location": "body",
+      "next_sentence": "",
+      "other_anchors": 1
+    }
+  ],
+  "cases": [
+    {
+      "author_overlap": "未发现作者重合线索",
+      "case_id": "B-E-b3e1b5948879-F-104239db9f19",
+      "evidence_id": "E-b3e1b5948879",
+      "target_paper_id": "10.18653/v1/d18-1299",
+      "citing_paper_id": "10.1561/1500000074",
+      "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+      "impact_types": [
+        "POSITIVE_EVALUATION"
+      ],
+      "important_person_ids": [],
+      "important_team_ids": [],
+      "identity_evidence_ids": [],
+      "supporting_finding_ids": [
+        "F-104239db9f19"
+      ],
+      "span_id": "S-e67b9704a764",
+      "evidence_span": "the StateNet tracker of Ren et al. (2018b) that is more scalable with the domain size (number of slots and number of slot values).",
+      "context": "Many alternatives have also been used in the literature, such as a compact, binary representation recently proposed by Kotti et al. (2018), and the StateNet tracker of Ren et al. (2018b) that is more scalable with the domain size (number of slots and number of slot values).",
+      "page": 43,
+      "section": "4.3.2 Dialogue State Tracking",
+      "pdf_sha256": "315dfbb56839d898a958d239f73acde9c7aba38ae3bac915240b2c99c5cccc7d",
+      "source_url": "https://arxiv.org/pdf/1809.08267",
+      "citation_marker": "Ren et al. (2018b)",
+      "attribution_scope": "PAPER_AUTHORSHIP",
+      "target_contribution": "The survey characterizes Ren et al.'s StateNet tracker as more scalable with domain size, specifically the number of slots and number of slot values.",
+      "citing_action": "The survey characterizes Ren et al.'s StateNet tracker as more scalable with domain size, specifically the number of slots and number of slot values.",
+      "attribution_reason": "The survey characterizes Ren et al.'s StateNet tracker as more scalable with domain size, specifically the number of slots and number of slot values.",
+      "confidence": 0.9,
+      "verification_status": "VERIFIED",
+      "limitations": []
+    },
+    {
+      "author_overlap": "未发现作者重合线索",
+      "case_id": "A-E-b3e1b5948879-F-104239db9f19",
+      "evidence_id": "E-b3e1b5948879",
+      "target_paper_id": "10.18653/v1/d18-1299",
+      "citing_paper_id": "10.1561/1500000074",
+      "evidence_type": "DISTINGUISHED_CITER_POSITIVE",
+      "impact_types": [
+        "POSITIVE_EVALUATION"
+      ],
+      "important_person_ids": [
+        "P-04794f849609"
+      ],
+      "important_team_ids": [],
+      "identity_evidence_ids": [
+        "I-7291e5f198c7"
+      ],
+      "supporting_finding_ids": [
+        "F-104239db9f19"
+      ],
+      "span_id": "S-e67b9704a764",
+      "evidence_span": "the StateNet tracker of Ren et al. (2018b) that is more scalable with the domain size (number of slots and number of slot values).",
+      "context": "Many alternatives have also been used in the literature, such as a compact, binary representation recently proposed by Kotti et al. (2018), and the StateNet tracker of Ren et al. (2018b) that is more scalable with the domain size (number of slots and number of slot values).",
+      "page": 43,
+      "section": "4.3.2 Dialogue State Tracking",
+      "pdf_sha256": "315dfbb56839d898a958d239f73acde9c7aba38ae3bac915240b2c99c5cccc7d",
+      "source_url": "https://arxiv.org/pdf/1809.08267",
+      "citation_marker": "Ren et al. (2018b)",
+      "attribution_scope": "PAPER_AUTHORSHIP",
+      "target_contribution": "The survey characterizes Ren et al.'s StateNet tracker as more scalable with domain size, specifically the number of slots and number of slot values.",
+      "citing_action": "The survey characterizes Ren et al.'s StateNet tracker as more scalable with domain size, specifically the number of slots and number of slot values.",
+      "attribution_reason": "The survey characterizes Ren et al.'s StateNet tracker as more scalable with domain size, specifically the number of slots and number of slot values.",
+      "confidence": 0.9,
+      "verification_status": "VERIFIED",
+      "limitations": [
+        "评价与行动归于论文作者集体，署名只用于确认参与。"
+      ]
+    }
+  ],
+  "status": "INDEPENDENT",
+  "issues": [],
+  "steps": [
+    {
+      "visible": [
+        "S1",
+        "S2"
+      ],
+      "before": [],
+      "errors": [],
+      "added": [],
+      "reviews": [
+        []
+      ],
+      "proposals": [
+        {
+          "kind": "POSITIVE_EVALUATION",
+          "beneficiary": "target",
+          "source": {
+            "id": "S1",
+            "advantage": "more scalable with the domain size (number of slots and number of slot values)"
+          },
+          "statement": "The survey characterizes Ren et al.'s StateNet tracker as more scalable with domain size, specifically the number of slots and number of slot values."
+        }
+      ],
+      "executed": true,
+      "action": "finish",
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S1",
+              "id": "S1",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S1",
+          "behavior": "S1",
+          "qualifier": "S1",
+          "original_grouped": false,
+          "text": "the StateNet tracker of Ren et al. (2018b) that is more scalable with the domain size (number of slots and number of slot values).",
+          "page": 43,
+          "normalizations": [],
+          "per_anchor": {
+            "S1": {
+              "page": 43,
+              "issues": []
+            }
+          },
+          "fields": {
+            "advantage": {
+              "id": "S1",
+              "offset": 51,
+              "length": 78
+            }
+          },
+          "source": "S1",
+          "accepted_id": "C-83e9e9b8cb92ef1484c9"
+        }
+      ],
+      "seen_saved": 0,
+      "question": "No material gap remains: S1 explicitly gives the target-specific scalability assessment, and no linked experimental result, first-party adoption, or qualification is available in the visible evidence.",
+      "where": "",
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "POSITIVE_EVALUATION",
+          "source": "S1",
+          "status": "saved",
+          "id": "C-83e9e9b8cb92ef1484c9",
+          "issues": []
+        }
+      ],
+      "saved_after": [
+        "C-83e9e9b8cb92ef1484c9"
+      ],
+      "after": [
+        "C-83e9e9b8cb92ef1484c9"
+      ],
+      "new": [
+        "C-83e9e9b8cb92ef1484c9"
+      ],
+      "revised": [],
+      "related": [],
+      "progress": "FACT",
+      "unresolved": []
+    }
+  ],
+  "visible": true,
+  "profiles": [
+    {
+      "author_position": 1,
+      "name": "Jianfeng Gao",
+      "status": "VERIFIED",
+      "person_id": "P-04794f849609",
+      "evidence_id": "E-b3e1b5948879",
+      "identifiers": [
+        "https://openalex.org/A5114910293",
+        "https://orcid.org/0000-0002-5702-6143"
+      ],
+      "affiliations": [
+        "Microsoft (United States)"
+      ],
+      "byline_page": 1,
+      "byline_hash": "315dfbb56839d898a958d239f73acde9c7aba38ae3bac915240b2c99c5cccc7d",
+      "distinctions": [
+        {
+          "name": "Jianfeng Gao",
+          "year": "2024",
+          "affiliation": "Microsoft",
+          "title": "ACL Fellow",
+          "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+          "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+          "raw": "Jianfeng Gao Microsoft For significant contributions to machine learning for web search, natural language processing and conversational systems.",
+          "retrieved_at": "2026-12-19T09:00:55+00:00",
+          "time_basis": "election year",
+          "after_publication": true
+        }
+      ],
+      "identity_evidence_id": "I-7291e5f198c7"
+    }
+  ],
+  "basis": {
+    "status": "INDEPENDENT",
+    "basis": "Disjoint stable author identifiers and publication affiliations"
+  },
+  "evidence": {
+    "evidence_id": "E-b3e1b5948879",
+    "target": {
+      "title": "Towards Universal Dialogue State Tracking",
+      "year": 2018,
+      "published": "2018-01-01",
+      "doi": "10.18653/v1/d18-1299",
+      "openalex_id": "https://openalex.org/W2963641152",
+      "semantic_id": "",
+      "arxiv_id": "1810.09587",
+      "authors": [
+        {
+          "name": "Liliang Ren",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5055976235",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kaige Xie",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5032594507",
+          "semantic_id": ""
+        },
+        {
+          "name": "Chen Lü",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0003-1927-2391",
+          "openalex_id": "https://openalex.org/A5100605099",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "openalex_id": "https://openalex.org/A5043098653",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 170,
+      "count_source": "OpenAlex",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "landing": [
+        "https://doi.org/10.18653/v1/d18-1299",
+        "http://arxiv.org/abs/1810.09587"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://www.aclweb.org/anthology/D18-1299.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1810.09587",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W2963641152"
+      ],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2026": 4,
+        "2025": 12,
+        "2024": 11,
+        "2023": 26,
+        "2022": 27,
+        "2021": 26,
+        "2020": 35,
+        "2019": 29
+      },
+      "citation_percentile": 0.97121787,
+      "fwci": 6.4019,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "Dialogue state tracker is the core part of a spoken dialogue system. It estimates the beliefs of possible user’s goals at every dialogue turn. However, for most current approaches, it’s difficult to scale to large dialogue domains. They have one or more of following limitations: (a) Some models don’t work in the situation where slot values in ontology changes dynamically; (b) The number of model parameters is proportional to the number of slots; (c) Some models extract features based on hand-crafted lexicons. To tackle these challenges, we propose StateNet, a universal dialogue state tracker. It is independent of the number of values, shares parameters across all slots, and uses pre-trained word vectors instead of explicit semantic dictionaries. Our experiments on two datasets show that our approach not only overcomes the limitations, but also significantly outperforms the performance of state-of-the-art approaches."
+    },
+    "citing": {
+      "title": "Neural Approaches to Conversational AI",
+      "year": 2019,
+      "published": "2019-02-21",
+      "doi": "10.1561/1500000074",
+      "openalex_id": "https://openalex.org/W4205671217",
+      "semantic_id": "",
+      "arxiv_id": "1809.08267",
+      "authors": [
+        {
+          "name": "Jianfeng Gao",
+          "affiliations": [
+            "Microsoft (United States)"
+          ],
+          "orcid": "https://orcid.org/0000-0002-5702-6143",
+          "openalex_id": "https://openalex.org/A5114910293",
+          "semantic_id": ""
+        },
+        {
+          "name": "Michel Galley",
+          "affiliations": [
+            "Microsoft (United States)"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5107838508",
+          "semantic_id": ""
+        },
+        {
+          "name": "Lihong Li",
+          "affiliations": [
+            "Google (United States)"
+          ],
+          "orcid": "https://orcid.org/0000-0002-1264-8483",
+          "openalex_id": "https://openalex.org/A5107006279",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 490,
+      "count_source": "OpenAlex",
+      "venue": "Foundations and Trends® in Information Retrieval",
+      "landing": [
+        "https://doi.org/10.1561/1500000074",
+        "http://arxiv.org/abs/1809.08267"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://arxiv.org/pdf/1809.08267",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4205671217"
+      ],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2026": 45,
+        "2025": 49,
+        "2024": 43,
+        "2023": 46,
+        "2022": 58,
+        "2021": 70,
+        "2020": 107,
+        "2019": 68,
+        "2018": 3,
+        "2016": 1
+      },
+      "citation_percentile": 0.99761402,
+      "fwci": 26.8895,
+      "work_type": "article",
+      "metrics_retrieved_at": "",
+      "abstract": "The present paper surveys neural approaches to conversational AI that have been developed in the last few years. We group conversational systems into three categories: (1) question answering agents, (2) task-oriented dialogue agents, and (3) chatbots. For each category, we present a review of state-of-the-art neural approaches, draw the connection between them and traditional approaches, and discuss the progress that has been made and challenges still being faced, using specific systems and models as case studies."
+    },
+    "relations": [
+      "OpenAlex cites:W2963641152 page=1",
+      "OpenAlex publication_date:desc",
+      "OpenAlex publication_date:asc",
+      "OpenAlex cited_by_count:desc",
+      "cached graph W2963641152"
+    ],
+    "document": {
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/1809.08267",
+      "sha256": "315dfbb56839d898a958d239f73acde9c7aba38ae3bac915240b2c99c5cccc7d",
+      "file": "blobs/31/315dfbb56839d898a958d239f73acde9c7aba38ae3bac915240b2c99c5cccc7d"
+    },
+    "excerpts": [
+      {
+        "quote": "Many alternatives have also been used in the literature, such as a compact, binary representation recently proposed by Kotti et al. (2018), and the StateNet tracker of Ren et al. (2018b) that is more scalable with the domain size (number of slots and number of slot values).",
+        "context": "Many alternatives have also been used in the literature, such as a compact, binary representation recently proposed by Kotti et al. (2018), and the StateNet tracker of Ren et al. (2018b) that is more scalable with the domain size (number of slots and number of slot values).",
+        "page": 43,
+        "section": "4.3.2 Dialogue State Tracking",
+        "anchor": "Ren et al. (2018b)",
+        "span_id": "S-8e19aae61419",
+        "block": 641,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 43,
+        "blocks": [
+          641
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-752038397b82",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "the StateNet tracker of Ren et al. (2018b) that is more scalable with the domain size (number of slots and number of slot values).",
+        "context": "Many alternatives have also been used in the literature, such as a compact, binary representation recently proposed by Kotti et al. (2018), and the StateNet tracker of Ren et al. (2018b) that is more scalable with the domain size (number of slots and number of slot values).",
+        "page": 43,
+        "section": "4.3.2 Dialogue State Tracking",
+        "anchor": "Ren et al. (2018b)",
+        "span_id": "S-e67b9704a764",
+        "block": 641,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 43,
+        "blocks": [
+          641
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-752038397b82",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      }
+    ],
+    "kind": "明确正面评价",
+    "status": "VERIFIED",
+    "reason": "The survey characterizes Ren et al.'s StateNet tracker as more scalable with domain size, specifically the number of slots and number of slot values.",
+    "confidence": 0.9,
+    "classifier": "llm",
+    "labels": [
+      "明确正面评价"
+    ],
+    "support": {
+      "明确正面评价": [
+        "S-e67b9704a764"
+      ]
+    },
+    "findings": [
+      {
+        "label": "明确正面评价",
+        "span_id": "S-e67b9704a764",
+        "quote": "the StateNet tracker of Ren et al. (2018b) that is more scalable with the domain size (number of slots and number of slot values).",
+        "reason": "The survey characterizes Ren et al.'s StateNet tracker as more scalable with domain size, specifically the number of slots and number of slot values.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "The survey characterizes Ren et al.'s StateNet tracker as more scalable with domain size, specifically the number of slots and number of slot values.",
+        "citing_action": "The survey characterizes Ren et al.'s StateNet tracker as more scalable with domain size, specifically the number of slots and number of slot values.",
+        "limitations": ""
+      }
+    ],
+    "reference": {
+      "reference_id": "R-752038397b82",
+      "method": "title_author",
+      "text": "Ren, L., Xie, K., Chen, L., and Yu, K. (2018b). Towards universal dialogue state tracking. In Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing (EMNLP), pages 2780–2786.",
+      "page": 87,
+      "number": null,
+      "author_key": "ren",
+      "year_key": "2018b"
+    },
+    "stage": "classified",
+    "author_overlap": "未发现作者重合线索"
+  },
+  "map": {
+    "S1": {
+      "evidence_id": "S-e67b9704a764",
+      "document_id": "315dfbb56839d898a958d239f73acde9c7aba38ae3bac915240b2c99c5cccc7d",
+      "page": 43,
+      "section": "4.3.2 Dialogue State Tracking",
+      "text": "the StateNet tracker of Ren et al. (2018b) that is more scalable with the domain size (number of slots and number of slot values).",
+      "anchor": "Ren et al. (2018b)",
+      "paragraph_id": 641,
+      "source_hash": "315dfbb56839d898a958d239f73acde9c7aba38ae3bac915240b2c99c5cccc7d",
+      "grouped": false,
+      "location": "body",
+      "end_page": 43
+    },
+    "S2": {
+      "evidence_id": "S-8e19aae61419",
+      "document_id": "315dfbb56839d898a958d239f73acde9c7aba38ae3bac915240b2c99c5cccc7d",
+      "page": 43,
+      "section": "4.3.2 Dialogue State Tracking",
+      "text": "Many alternatives have also been used in the literature, such as a compact, binary representation recently proposed by Kotti et al. (2018), and the StateNet tracker of Ren et al. (2018b) that is more scalable with the domain size (number of slots and number of slot values).",
+      "anchor": "Ren et al. (2018b)",
+      "paragraph_id": 641,
+      "source_hash": "315dfbb56839d898a958d239f73acde9c7aba38ae3bac915240b2c99c5cccc7d",
+      "grouped": true,
+      "location": "body",
+      "end_page": 43
+    }
+  },
+  "seconds": 26.67,
+  "cost": {
+    "model": 1
+  }
+}

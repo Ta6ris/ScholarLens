@@ -1,0 +1,593 @@
+{
+  "key": "META-GUI",
+  "id": "C18",
+  "fp": "d14ac590d9b17fcad37348b751506f7abf70227d6b19bb13a322f8521a1b97a7",
+  "title": "Large Language Models Empowered Personalized Web Agents",
+  "eid": "E-d95d633ebc6a",
+  "origin": "initial",
+  "stage": "classified",
+  "stop": "FINISHED",
+  "claims": [
+    {
+      "kind": "BACKGROUND_MENTION",
+      "evidence": [
+        "S1"
+      ],
+      "statement": "META-GUI introduced a dataset focused on automating actions in mobile apps following conversational user instructions.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": false,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-d0573d3b4c6f3a140fa5",
+      "anchor_id": "S-51bfe919891e",
+      "proof": "META-GUI [46] introduced a dataset focused on automating actions in mobile apps following conversational user instructions.",
+      "page": 3,
+      "supporting_evidence_ids": [
+        "S-51bfe919891e"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-51bfe919891e",
+          "document_id": "c3e6d415f53f7d94074088e5ba865ead683c1a3e928523d780a3efb1d27cc484",
+          "page": 3,
+          "section": "2 Related Work",
+          "text": "META-GUI [46] introduced a dataset focused on automating actions in mobile apps following conversational user instructions.",
+          "anchor": "[46]",
+          "paragraph_id": 79,
+          "source_hash": "c3e6d415f53f7d94074088e5ba865ead683c1a3e928523d780a3efb1d27cc484",
+          "grouped": false,
+          "location": "body",
+          "end_page": 3
+        }
+      ],
+      "attribution_scope": "unique",
+      "reason": "META-GUI introduced a dataset focused on automating actions in mobile apps following conversational user instructions.",
+      "action": "META-GUI introduced a dataset focused on automating actions in mobile apps following conversational user instructions.",
+      "contribution": "META-GUI introduced a dataset focused on automating actions in mobile apps following conversational user instructions.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2022.emnlp-main.449",
+      "citing_work_id": "10.1145/3696410.3714842",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S1",
+            "id": "S1",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S1",
+        "behavior": "S1",
+        "qualifier": null,
+        "original_grouped": false,
+        "text": "META-GUI [46] introduced a dataset focused on automating actions in mobile apps following conversational user instructions.",
+        "page": 3,
+        "normalizations": [],
+        "per_anchor": {
+          "S1": {
+            "page": 3,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "source": "S1"
+      },
+      "finding_id": "F-90ade4299f80"
+    }
+  ],
+  "shown": [
+    "S-51bfe919891e",
+    "S-bc40b7dadeb5",
+    "S-8e3bf43a7970",
+    "S-5b087625c1232e3b09bf"
+  ],
+  "B": false,
+  "A": false,
+  "independent": false,
+  "snippets": [
+    {
+      "span_id": "S-51bfe919891e",
+      "text": "META-GUI [46] introduced a dataset focused on automating actions in mobile apps following conversational user instructions.",
+      "page": 3,
+      "section": "2 Related Work",
+      "marker": "[46]",
+      "grouped": false,
+      "version": "c3e6d415f53f7d94074088e5ba865ead683c1a3e928523d780a3efb1d27cc484",
+      "location": "body",
+      "next_sentence": "RUSS [54] designed a dataset to boost dialogue-centric Web navigation.",
+      "other_anchors": 2
+    },
+    {
+      "span_id": "S-bc40b7dadeb5",
+      "text": "Notably, in addition to single-turn user instructions, some studies have explored utilizing the powerful interactive capabilities of LLMs to enable multi-turn interactions with users, facilitating conversational Web navigation and task execution [7, 29, 46].",
+      "page": 2,
+      "section": "1 Introduction",
+      "marker": "[7, 29, 46]",
+      "grouped": true,
+      "version": "c3e6d415f53f7d94074088e5ba865ead683c1a3e928523d780a3efb1d27cc484",
+      "location": "body",
+      "next_sentence": "",
+      "other_anchors": 2
+    },
+    {
+      "span_id": "S-8e3bf43a7970",
+      "text": "META-GUI [46]",
+      "page": 2,
+      "section": "1 Introduction",
+      "marker": "[46]",
+      "grouped": false,
+      "version": "c3e6d415f53f7d94074088e5ba865ead683c1a3e928523d780a3efb1d27cc484",
+      "location": "table",
+      "next_sentence": "",
+      "other_anchors": 2
+    }
+  ],
+  "cases": [],
+  "status": "UNKNOWN",
+  "issues": [],
+  "steps": [
+    {
+      "visible": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "before": [],
+      "errors": [],
+      "added": [],
+      "reviews": [
+        []
+      ],
+      "proposals": [
+        {
+          "kind": "BACKGROUND_MENTION",
+          "source": {
+            "id": "S1"
+          },
+          "statement": "META-GUI introduced a dataset focused on automating actions in mobile apps following conversational user instructions."
+        }
+      ],
+      "executed": true,
+      "action": "finish",
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S1",
+              "id": "S1",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S1",
+          "behavior": "S1",
+          "qualifier": null,
+          "original_grouped": false,
+          "text": "META-GUI [46] introduced a dataset focused on automating actions in mobile apps following conversational user instructions.",
+          "page": 3,
+          "normalizations": [],
+          "per_anchor": {
+            "S1": {
+              "page": 3,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "source": "S1",
+          "accepted_id": "C-d0573d3b4c6f3a140fa5"
+        }
+      ],
+      "seen_saved": 0,
+      "question": "The visible evidence only describes META-GUI's dataset in related work; no citing-paper-specific use, benchmark comparison, or evaluation of META-GUI is supported. A later passage explicitly reporting such use or results could change the conclusion.",
+      "where": "",
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "BACKGROUND_MENTION",
+          "source": "S1",
+          "status": "saved",
+          "id": "C-d0573d3b4c6f3a140fa5",
+          "issues": []
+        }
+      ],
+      "saved_after": [
+        "C-d0573d3b4c6f3a140fa5"
+      ],
+      "after": [
+        "C-d0573d3b4c6f3a140fa5"
+      ],
+      "new": [
+        "C-d0573d3b4c6f3a140fa5"
+      ],
+      "revised": [],
+      "related": [],
+      "progress": "FACT",
+      "unresolved": []
+    }
+  ],
+  "visible": true,
+  "profiles": [],
+  "basis": {
+    "status": "UNKNOWN",
+    "limitation": "Incomplete author identifiers or affiliations"
+  },
+  "evidence": {
+    "evidence_id": "E-d95d633ebc6a",
+    "target": {
+      "title": "META-GUI: Towards Multi-modal Conversational Agents on Mobile GUI",
+      "year": 2022,
+      "published": "2022-01-01",
+      "doi": "10.18653/v1/2022.emnlp-main.449",
+      "openalex_id": "https://openalex.org/W4385574370",
+      "semantic_id": "",
+      "arxiv_id": "2205.11029",
+      "authors": [
+        {
+          "name": "Liangtai Sun",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5111220718",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xingyu Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-6729-2277",
+          "openalex_id": "https://openalex.org/A5100387346",
+          "semantic_id": ""
+        },
+        {
+          "name": "Lu Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-5685-7017",
+          "openalex_id": "https://openalex.org/A5100432093",
+          "semantic_id": ""
+        },
+        {
+          "name": "Tianle Dai",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zichen Zhu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-9321-5662",
+          "openalex_id": "https://openalex.org/A5067207088",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "openalex_id": "https://openalex.org/A5043098653",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 130,
+      "count_source": "OpenAlex",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "landing": [
+        "https://doi.org/10.18653/v1/2022.emnlp-main.449",
+        "http://arxiv.org/abs/2205.11029"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://aclanthology.org/2022.emnlp-main.449.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2205.11029",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4385574370"
+      ],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2026": 40,
+        "2025": 56,
+        "2024": 30,
+        "2023": 3,
+        "2022": 1
+      },
+      "citation_percentile": 0.96998877,
+      "fwci": 5.1337,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "Task-oriented dialogue (TOD) systems have been widely used by mobile phone intelligent assistants to accomplish tasks such as calendar scheduling or hotel reservation. Current TOD systems usually focus on multi-turn text/speech interaction, then they would call back-end APIs designed for TODs to perform the task. However, this API-based architecture greatly limits the information-searching capability of intelligent assistants and may even lead to task failure if TOD-specific APIs are not available or the task is too complicated to be executed by the provided APIs. In this paper, we propose a new TOD architecture: GUI-based task-oriented dialogue system (GUI-TOD). A GUI-TOD system can directly perform GUI operations on real APPs and execute tasks without invoking TOD-specific backend APIs. Furthermore, we release META-GUI, a dataset for training a Multi-modal convErsaTional Agent on mobile GUI. We also propose a multi-model action prediction and response model, which show promising results on META-GUI. The dataset, codes and leaderboard are publicly available."
+    },
+    "citing": {
+      "title": "Large Language Models Empowered Personalized Web Agents",
+      "year": 2025,
+      "published": "2025-04-22",
+      "doi": "10.1145/3696410.3714842",
+      "openalex_id": "https://openalex.org/W4409657290",
+      "semantic_id": "",
+      "arxiv_id": "2410.17236",
+      "authors": [
+        {
+          "name": "Hongru Cai",
+          "affiliations": [
+            "National University of Singapore"
+          ],
+          "orcid": "https://orcid.org/0009-0007-9857-6639",
+          "openalex_id": "https://openalex.org/A5043285342",
+          "semantic_id": ""
+        },
+        {
+          "name": "Yongqi Li",
+          "affiliations": [
+            "Hong Kong Polytechnic University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-6932-4228",
+          "openalex_id": "https://openalex.org/A5101599249",
+          "semantic_id": ""
+        },
+        {
+          "name": "Wenjie Wang",
+          "affiliations": [
+            "University of Science and Technology of China"
+          ],
+          "orcid": "https://orcid.org/0000-0002-5199-1428",
+          "openalex_id": "https://openalex.org/A5100368524",
+          "semantic_id": ""
+        },
+        {
+          "name": "Fengbin Zhu",
+          "affiliations": [
+            "National University of Singapore"
+          ],
+          "orcid": "https://orcid.org/0000-0001-6776-2040",
+          "openalex_id": "https://openalex.org/A5029052244",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xiaoyu Shen",
+          "affiliations": [
+            "Eastern Institute of Technology, Ningbo"
+          ],
+          "orcid": "https://orcid.org/0000-0002-0217-2469",
+          "openalex_id": "https://openalex.org/A5103000631",
+          "semantic_id": ""
+        },
+        {
+          "name": "Wenjie Li",
+          "affiliations": [
+            "Hong Kong Polytechnic University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7360-8864",
+          "openalex_id": "https://openalex.org/A5100408983",
+          "semantic_id": ""
+        },
+        {
+          "name": "Tat‐Seng Chua",
+          "affiliations": [
+            "National University of Singapore"
+          ],
+          "orcid": "https://orcid.org/0000-0001-6097-7807",
+          "openalex_id": "https://openalex.org/A5089404640",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 124,
+      "count_source": "OpenAlex",
+      "venue": "International World Wide Web Conference (WWW)",
+      "landing": [
+        "https://doi.org/10.1145/3696410.3714842",
+        "http://arxiv.org/abs/2410.17236"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://dl.acm.org/doi/pdf/10.1145/3696410.3714842",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2410.17236",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4409657290"
+      ],
+      "topic": "Web Data Mining and Analysis",
+      "citation_history": {
+        "2026": 83,
+        "2025": 39,
+        "2024": 2
+      },
+      "citation_percentile": 0.99756425,
+      "fwci": 35.2065,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "2026-12-15T14:54:35+00:00",
+      "abstract": "Web agents have emerged as a promising direction to automate Web task completion based on user instructions, significantly enhancing user experience. Recently, Web agents have evolved from traditional agents to Large Language Models (LLMs)-based Web agents. Despite their success, existing LLM-based Web agents overlook the importance of personalized data ( e.g. , user profiles and historical Web behaviors) in assisting the understanding of users' personalized instructions and executing customized actions. To overcome the limitation, we first formulate the task of LLM-empowered personalized Web agents, which integrate personalized data and user instructions to personalize instruction comprehension and action execution. To address the absence of a comprehensive evaluation benchmark, we construct a Personal ized W eb A gent Benchmark (PersonalWAB), featuring user instructions, personalized user data, Web functions, and two evaluation paradigms across three personalized Web tasks. Moreover, we propose a P ersonalized U ser M emory-enhanced A lignment (PUMA) framework to adapt LLMs to the personalized Web agent task. PUMA utilizes a memory bank with a task-specific retrieval strategy to filter relevant historical Web behaviors. Based on the behaviors, PUMA then aligns LLMs for personalized action execution through fine-tuning and direct preference optimization. Extensive experiments validate the superiority of PUMA over existing Web agents on PersonalWAB."
+    },
+    "relations": [
+      "cached cites:W4385574370 page=1 size=50",
+      "cached cites:W4385574370 page=1 size=44",
+      "cached graph W4385574370"
+    ],
+    "document": {
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/2410.17236",
+      "sha256": "c3e6d415f53f7d94074088e5ba865ead683c1a3e928523d780a3efb1d27cc484",
+      "file": "blobs/c3/c3e6d415f53f7d94074088e5ba865ead683c1a3e928523d780a3efb1d27cc484"
+    },
+    "excerpts": [
+      {
+        "quote": "Notably, in addition to single-turn user instructions, some studies have explored utilizing the powerful interactive capabilities of LLMs to enable multi-turn interactions with users, facilitating conversational Web navigation and task execution [7, 29, 46].",
+        "context": "capabilities of LLMs in various Web agent tasks. Notably, in addition to single-turn user instructions, some studies have explored utilizing the powerful interactive capabilities of LLMs to enable multi-turn interactions with users, facilitating conversational Web navigation and task execution [7, 29, 46].",
+        "page": 2,
+        "section": "1 Introduction",
+        "anchor": "[7, 29, 46]",
+        "span_id": "S-bc40b7dadeb5",
+        "block": 62,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          62
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-08f5026158c5",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "META-GUI [46]",
+        "context": "Table 1: Comparison between existing benchmarks and PersonalWAB from three key aspects: interaction type with users, Web environment type for agent interactions, and utilization of personalized data.\nMETA-GUI [46]",
+        "page": 2,
+        "section": "1 Introduction",
+        "anchor": "[46]",
+        "span_id": "S-8e3bf43a7970",
+        "block": 71,
+        "table_comparison": false,
+        "location": "table",
+        "end_page": 2,
+        "blocks": [
+          71
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-08f5026158c5",
+        "table_caption": "Table 1: Comparison between existing benchmarks and PersonalWAB from three key aspects: interaction type with users, Web environment type for agent interactions, and utilization of personalized data.",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "META-GUI [46] introduced a dataset focused on automating actions in mobile apps following conversational user instructions.",
+        "context": "• Web agents. Web agents are designed to automate a variety of complex Web-based tasks. Some studies focus on directly responding to users’ instructions in a single turn. MiniWoB++ [27] established a platform of website widgets where agents can complete online tasks through keyboard and mouse. Webshop [55] introduced a simulated e-commerce environment with human-written task instructions. Recent studies investigate automating Web tasks under more practical and complex settings, including multi-domain [6], multi-hop [58], real-time interactions with Web [62], and visual UI understanding [14, 22]. Numerous efforts have been made to solve these problems, including fine-tuning [11, 13, 32] and prompting LLMs [42, 56, 59]. 2) Another research direction involves integrating user interactions into the agent’s execution process. META-GUI [46] introduced a dataset focused on automating actions in mobile apps following conversational user instructions. RUSS [54] designed a dataset to boost dialogue-centric Web navigation. Recent works also focus on conversational Web navigation [7, 29] and interactive information-seeking problems [4].",
+        "page": 3,
+        "section": "2 Related Work",
+        "anchor": "[46]",
+        "span_id": "S-51bfe919891e",
+        "block": 79,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          79
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-08f5026158c5",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      }
+    ],
+    "kind": "背景引用",
+    "status": "VERIFIED",
+    "reason": "META-GUI introduced a dataset focused on automating actions in mobile apps following conversational user instructions.",
+    "confidence": 0.9,
+    "classifier": "llm",
+    "labels": [
+      "背景引用"
+    ],
+    "support": {
+      "背景引用": [
+        "S-51bfe919891e"
+      ]
+    },
+    "findings": [
+      {
+        "label": "背景引用",
+        "span_id": "S-51bfe919891e",
+        "quote": "META-GUI [46] introduced a dataset focused on automating actions in mobile apps following conversational user instructions.",
+        "reason": "META-GUI introduced a dataset focused on automating actions in mobile apps following conversational user instructions.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "META-GUI introduced a dataset focused on automating actions in mobile apps following conversational user instructions.",
+        "citing_action": "META-GUI introduced a dataset focused on automating actions in mobile apps following conversational user instructions.",
+        "limitations": ""
+      }
+    ],
+    "reference": {
+      "reference_id": "R-08f5026158c5",
+      "method": "title_author",
+      "text": "Liangtai Sun, Xingyu Chen, Lu Chen, Tianle Dai, Zichen Zhu, and Kai Yu. 2022. META-GUI: Towards Multi-modal Conversational Agents on Mobile GUI. In Proceedings of the 2022 Conference on Empirical Methods in Natural Language Processing. Association for Computational Linguistics, 6699–6712.",
+      "page": 10,
+      "number": 46,
+      "author_key": "sun",
+      "year_key": "2022"
+    },
+    "stage": "classified",
+    "author_overlap": "未发现作者重合线索"
+  },
+  "map": {
+    "S1": {
+      "evidence_id": "S-51bfe919891e",
+      "document_id": "c3e6d415f53f7d94074088e5ba865ead683c1a3e928523d780a3efb1d27cc484",
+      "page": 3,
+      "section": "2 Related Work",
+      "text": "META-GUI [46] introduced a dataset focused on automating actions in mobile apps following conversational user instructions.",
+      "anchor": "[46]",
+      "paragraph_id": 79,
+      "source_hash": "c3e6d415f53f7d94074088e5ba865ead683c1a3e928523d780a3efb1d27cc484",
+      "grouped": false,
+      "location": "body",
+      "end_page": 3
+    },
+    "S2": {
+      "evidence_id": "S-bc40b7dadeb5",
+      "document_id": "c3e6d415f53f7d94074088e5ba865ead683c1a3e928523d780a3efb1d27cc484",
+      "page": 2,
+      "section": "1 Introduction",
+      "text": "Notably, in addition to single-turn user instructions, some studies have explored utilizing the powerful interactive capabilities of LLMs to enable multi-turn interactions with users, facilitating conversational Web navigation and task execution [7, 29, 46].",
+      "anchor": "[7, 29, 46]",
+      "paragraph_id": 62,
+      "source_hash": "c3e6d415f53f7d94074088e5ba865ead683c1a3e928523d780a3efb1d27cc484",
+      "grouped": true,
+      "location": "body",
+      "end_page": 2
+    },
+    "S3": {
+      "evidence_id": "S-8e3bf43a7970",
+      "document_id": "c3e6d415f53f7d94074088e5ba865ead683c1a3e928523d780a3efb1d27cc484",
+      "page": 2,
+      "section": "1 Introduction",
+      "text": "META-GUI [46]",
+      "anchor": "[46]",
+      "paragraph_id": 71,
+      "source_hash": "c3e6d415f53f7d94074088e5ba865ead683c1a3e928523d780a3efb1d27cc484",
+      "grouped": false,
+      "location": "table",
+      "end_page": 2
+    },
+    "S4": {
+      "evidence_id": "S-5b087625c1232e3b09bf",
+      "document_id": "c3e6d415f53f7d94074088e5ba865ead683c1a3e928523d780a3efb1d27cc484",
+      "page": 3,
+      "section": "2 Related Work",
+      "text": "META-GUI [46] introduced a dataset focused on automating actions in mobile apps following conversational user instructions. RUSS [54] designed a dataset to boost dialogue-centric Web navigation.",
+      "anchor": "[46]",
+      "paragraph_id": 79,
+      "source_hash": "c3e6d415f53f7d94074088e5ba865ead683c1a3e928523d780a3efb1d27cc484",
+      "grouped": false,
+      "location": "body",
+      "end_page": 3,
+      "context_of": "S-51bfe919891e",
+      "same_block": true
+    }
+  },
+  "seconds": 22.32,
+  "cost": {
+    "model": 1
+  }
+}

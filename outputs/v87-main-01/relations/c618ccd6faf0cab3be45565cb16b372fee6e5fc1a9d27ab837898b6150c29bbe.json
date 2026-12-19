@@ -1,0 +1,1766 @@
+{
+  "key": "META-GUI",
+  "id": "C21",
+  "fp": "c618ccd6faf0cab3be45565cb16b372fee6e5fc1a9d27ab837898b6150c29bbe",
+  "title": "CoCo-Agent: A Comprehensive Cognitive MLLM Agent for Smartphone GUI Automation",
+  "eid": "E-61d6789e817d",
+  "origin": "initial",
+  "stage": "classified",
+  "stop": "PARTIAL",
+  "claims": [
+    {
+      "kind": "DATASET_REUSE",
+      "evidence": [
+        "S2"
+      ],
+      "statement": "CoCo-Agent evaluates on META-GUI and follows the dataset's original splits.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": false,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-fb5ee2e2c8fd5284b1b3",
+      "anchor_id": "S-fb254244808e",
+      "proof": "For META-GUI, we follow the original dataset splits.",
+      "page": 12,
+      "supporting_evidence_ids": [
+        "S-fb254244808e"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-fb254244808e",
+          "document_id": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+          "page": 12,
+          "section": "A Implementation Details",
+          "text": "For META-GUI, we follow the original dataset splits.",
+          "anchor": "META-GUI",
+          "paragraph_id": 265,
+          "source_hash": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+          "grouped": false,
+          "location": "body",
+          "end_page": 12
+        }
+      ],
+      "attribution_scope": "unique",
+      "reason": "CoCo-Agent evaluates on META-GUI and follows the dataset's original splits.",
+      "action": "CoCo-Agent evaluates on META-GUI and follows the dataset's original splits.",
+      "contribution": "CoCo-Agent evaluates on META-GUI and follows the dataset's original splits.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2022.emnlp-main.449",
+      "citing_work_id": "10.18653/v1/2024.findings-acl.539",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S2",
+            "id": "S2",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S2",
+        "behavior": "S2",
+        "qualifier": null,
+        "original_grouped": false,
+        "text": "For META-GUI, we follow the original dataset splits.",
+        "page": 12,
+        "normalizations": [],
+        "per_anchor": {
+          "S2": {
+            "page": 12,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "attribution": "",
+        "source": "S2"
+      },
+      "finding_id": "F-530039d95de8"
+    },
+    {
+      "kind": "BACKGROUND_MENTION",
+      "evidence": [
+        "S5"
+      ],
+      "statement": "META-GUI is based on the SMCalFlow task-oriented dialogue dataset and was crowdsourced on Amazon Mechanical Turk.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": false,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-25f377e30c267423329b",
+      "anchor_id": "S-3a479e5cab46",
+      "proof": "The META-GUI is based on a taskoriented dialogue dataset, SMCalFlow (Andreas et al., 2020), crowdsourced on Amazon Mechanical Turk with qualification requirements.",
+      "page": 9,
+      "supporting_evidence_ids": [
+        "S-3a479e5cab46"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-3a479e5cab46",
+          "document_id": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+          "page": 9,
+          "section": "Limitations",
+          "text": "The META-GUI is based on a taskoriented dialogue dataset, SMCalFlow (Andreas et al., 2020), crowdsourced on Amazon Mechanical Turk with qualification requirements.",
+          "anchor": "META-GUI",
+          "paragraph_id": 165,
+          "source_hash": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+          "grouped": false,
+          "location": "body",
+          "end_page": 9
+        }
+      ],
+      "attribution_scope": "unique",
+      "reason": "META-GUI is based on the SMCalFlow task-oriented dialogue dataset and was crowdsourced on Amazon Mechanical Turk.",
+      "action": "META-GUI is based on the SMCalFlow task-oriented dialogue dataset and was crowdsourced on Amazon Mechanical Turk.",
+      "contribution": "META-GUI is based on the SMCalFlow task-oriented dialogue dataset and was crowdsourced on Amazon Mechanical Turk.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2022.emnlp-main.449",
+      "citing_work_id": "10.18653/v1/2024.findings-acl.539",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S5",
+            "id": "S5",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S5",
+        "behavior": "S5",
+        "qualifier": null,
+        "original_grouped": false,
+        "text": "The META-GUI is based on a taskoriented dialogue dataset, SMCalFlow (Andreas et al., 2020), crowdsourced on Amazon Mechanical Turk with qualification requirements.",
+        "page": 9,
+        "normalizations": [],
+        "per_anchor": {
+          "S5": {
+            "page": 9,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "attribution": "",
+        "source": "S5"
+      },
+      "finding_id": "F-5c514e176e35"
+    }
+  ],
+  "shown": [
+    "S-bcb9e7c216072506",
+    "S-af7f5e1c0694cd01",
+    "S-51812f5de3ddf7ff",
+    "S-4c03d1cd913fb2c68598",
+    "S-d41136f50bcf48abc964",
+    "S-7a03ff449eccdbc3a128",
+    "S-b713a344f7cf95bad897",
+    "S-bea8ebaff907",
+    "S-fb254244808e",
+    "S-3f59dd5e199d",
+    "S-cabb1b1c0a2c",
+    "S-3a479e5cab46"
+  ],
+  "B": false,
+  "A": false,
+  "independent": false,
+  "snippets": [
+    {
+      "span_id": "S-bea8ebaff907",
+      "text": "On META-GUI, we can also observe a significant improvement in action accuracy (12%).",
+      "page": 6,
+      "section": "4.4 Main Results",
+      "marker": "META-GUI",
+      "grouped": false,
+      "version": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "location": "body",
+      "next_sentence": "The accuracy of the item increases by a very large margin, while the action type and swipe direction accuracy is close to the perfect score.",
+      "other_anchors": 13
+    },
+    {
+      "span_id": "S-fb254244808e",
+      "text": "For META-GUI, we follow the original dataset splits.",
+      "page": 12,
+      "section": "A Implementation Details",
+      "marker": "META-GUI",
+      "grouped": false,
+      "version": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "location": "body",
+      "next_sentence": "The maximum length of action history is 8-lastest action.",
+      "other_anchors": 13
+    },
+    {
+      "span_id": "S-3f59dd5e199d",
+      "text": "Thus, another research line turns to training methods for open-source language models. m-BASH (Sun et al., 2022b) adopted ROI pooling to present GUI icons in a BERT-based multi-task system.",
+      "page": 2,
+      "section": "2.1 Autonomous Language Agents",
+      "marker": "Sun et al., 2022b)",
+      "grouped": false,
+      "version": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "location": "body",
+      "next_sentence": "The Auto-GUI (Zhang and Zhang, 2023) was trained on a multimodal T5 (Raffel et al., 2020), formulating the GUI interaction to a first-principal form.",
+      "other_anchors": 13
+    }
+  ],
+  "cases": [],
+  "status": "UNKNOWN",
+  "issues": [
+    "negated_or_hypothetical",
+    "Stopping because coverage of META-GUI reuse (original splits), its SMCalFlow/AMT origin, and CoCo-Agent's reported META-GUI performance numbers is adequate; the only residual gap is that the exact metric definition behind the 88.27% META-GUI figure and the 12% action-accuracy improvement is not stated in the visible submit sentences (context read of S4 yielded no clearer anchor), so these are reported-author figures rather than independently verified measurements.",
+    "use_original_anchor",
+    "open_claims",
+    "material_gap",
+    "Stopping because the remaining META-GUI performance figures lack a directly usable anchor defining their metric or comparison basis; the baseline sentences also cite Sun et al. (2022b) rather than the target reference Sun et al. (2022a), so target-specific protocol reuse cannot be safely inferred."
+  ],
+  "steps": [
+    {
+      "visible": [
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "before": [],
+      "errors": [],
+      "added": [
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "details": [],
+      "seen_saved": 0,
+      "menu_key": "read_context:S4",
+      "question": "The metric and meaning behind the reported 88.27% META-GUI figure are unclear; reading its context could establish whether it is a performance result or a limitation.",
+      "where": "read_context:S4",
+      "actual": [
+        "read_context",
+        "S-cabb1b1c0a2c"
+      ],
+      "receipt": [],
+      "saved_after": [],
+      "after": [],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "The metric and meaning behind the reported 88.27% META-GUI figure are unclear; reading its context could establish whether it is a performance result or a limitation."
+      ]
+    },
+    {
+      "visible": [
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "before": [],
+      "errors": [],
+      "added": [
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S25",
+        "S26"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "details": [],
+      "seen_saved": 0,
+      "menu_key": "read_page:5",
+      "question": "Need direct sources for META-GUI baseline and metric setup on page 5; current submit IDs lack the baseline-following and F1/BLEU sentences.",
+      "where": "read_page:5",
+      "actual": [
+        "read_page",
+        "5"
+      ],
+      "receipt": [],
+      "saved_after": [],
+      "after": [],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "The metric and meaning behind the reported 88.27% META-GUI figure are unclear; reading its context could establish whether it is a performance result or a limitation.",
+        "Need direct sources for META-GUI baseline and metric setup on page 5; current submit IDs lack the baseline-following and F1/BLEU sentences."
+      ]
+    },
+    {
+      "visible": [
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S25",
+        "S26",
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "before": [],
+      "errors": [
+        "use_original_anchor",
+        "use_original_anchor"
+      ],
+      "added": [
+        "S27"
+      ],
+      "reviews": [
+        [],
+        [
+          "use_original_anchor"
+        ],
+        [
+          "use_original_anchor"
+        ],
+        []
+      ],
+      "proposals": [
+        {
+          "kind": "DATASET_REUSE",
+          "source": {
+            "id": "S2"
+          },
+          "statement": "CoCo-Agent evaluates on META-GUI and follows the dataset's original splits."
+        },
+        {
+          "kind": "BACKGROUND_MENTION",
+          "source": {
+            "id": "S6"
+          },
+          "statement": "META-GUI contains 1k episodes and 18k steps across 11 applications spanning 6 domains."
+        },
+        {
+          "kind": "PERFORMANCE_VALIDATION",
+          "source": {
+            "id": "S7"
+          },
+          "statement": "On META-GUI, CoCo-Agent reports a 12% improvement in action accuracy, with item accuracy increasing by a large margin and action-type and swipe-direction accuracy close to perfect."
+        },
+        {
+          "kind": "BACKGROUND_MENTION",
+          "source": {
+            "id": "S5"
+          },
+          "statement": "META-GUI is based on the SMCalFlow task-oriented dialogue dataset and was crowdsourced on Amazon Mechanical Turk."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S2",
+              "id": "S2",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S2",
+          "behavior": "S2",
+          "qualifier": null,
+          "original_grouped": false,
+          "text": "For META-GUI, we follow the original dataset splits.",
+          "page": 12,
+          "normalizations": [],
+          "per_anchor": {
+            "S2": {
+              "page": 12,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "attribution": "",
+          "source": "S2",
+          "accepted_id": "C-fb5ee2e2c8fd5284b1b3"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S6",
+              "id": "S6",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S6": {
+              "page": 5,
+              "issues": [
+                "use_original_anchor"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S6": 5
+          },
+          "source": "S6"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S7",
+              "id": "S7",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S7": {
+              "page": 6,
+              "issues": [
+                "use_original_anchor"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S7": 6
+          },
+          "source": "S7"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S5",
+              "id": "S5",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S5",
+          "behavior": "S5",
+          "qualifier": null,
+          "original_grouped": false,
+          "text": "The META-GUI is based on a taskoriented dialogue dataset, SMCalFlow (Andreas et al., 2020), crowdsourced on Amazon Mechanical Turk with qualification requirements.",
+          "page": 9,
+          "normalizations": [],
+          "per_anchor": {
+            "S5": {
+              "page": 9,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "attribution": "",
+          "source": "S5",
+          "accepted_id": "C-25f377e30c267423329b"
+        }
+      ],
+      "seen_saved": 0,
+      "menu_key": "anchor:7",
+      "question": "Need the exact META-GUI baseline and metric setup: anchor:7 may show whether CoCo-Agent explicitly follows Sun et al.'s baseline protocol, adding a distinct protocol-reuse finding.",
+      "where": "anchor:7",
+      "actual": [
+        "anchor",
+        "S-fcb1f1f2fe78"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "DATASET_REUSE",
+          "source": "S2",
+          "status": "saved",
+          "id": "C-fb5ee2e2c8fd5284b1b3",
+          "issues": []
+        },
+        {
+          "index": 1,
+          "kind": "BACKGROUND_MENTION",
+          "source": "S6",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "use_original_anchor"
+          ]
+        },
+        {
+          "index": 2,
+          "kind": "PERFORMANCE_VALIDATION",
+          "source": "S7",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "use_original_anchor"
+          ]
+        },
+        {
+          "index": 3,
+          "kind": "BACKGROUND_MENTION",
+          "source": "S5",
+          "status": "saved",
+          "id": "C-25f377e30c267423329b",
+          "issues": []
+        }
+      ],
+      "saved_after": [
+        "C-fb5ee2e2c8fd5284b1b3",
+        "C-25f377e30c267423329b"
+      ],
+      "after": [
+        "C-fb5ee2e2c8fd5284b1b3",
+        "C-25f377e30c267423329b"
+      ],
+      "new": [
+        "C-25f377e30c267423329b",
+        "C-fb5ee2e2c8fd5284b1b3"
+      ],
+      "revised": [],
+      "related": [
+        "S27"
+      ],
+      "progress": "FACT",
+      "unresolved": [
+        "The metric and meaning behind the reported 88.27% META-GUI figure are unclear; reading its context could establish whether it is a performance result or a limitation.",
+        "Need direct sources for META-GUI baseline and metric setup on page 5; current submit IDs lack the baseline-following and F1/BLEU sentences.",
+        "use_original_anchor",
+        "use_original_anchor"
+      ]
+    },
+    {
+      "visible": [
+        "S6",
+        "S7",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S25",
+        "S26",
+        "S27",
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S8"
+      ],
+      "before": [
+        "C-fb5ee2e2c8fd5284b1b3",
+        "C-25f377e30c267423329b"
+      ],
+      "errors": [
+        "validation_missing",
+        "negated_or_hypothetical"
+      ],
+      "added": [],
+      "reviews": [
+        [
+          "validation_missing"
+        ],
+        [
+          "negated_or_hypothetical"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "PERFORMANCE_VALIDATION",
+          "source": {
+            "id": "S1"
+          },
+          "statement": "CoCo-Agent reports observing a significant improvement in action accuracy of 12% on the META-GUI benchmark."
+        },
+        {
+          "kind": "PERFORMANCE_VALIDATION",
+          "source": {
+            "id": "S4"
+          },
+          "statement": "CoCo-Agent reports performance figures of 79.05% for AITW and 88.27% for META-GUI, while noting future action reasoning and planning for full-episode prediction as a remaining direction."
+        }
+      ],
+      "executed": true,
+      "action": "review",
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S1",
+              "id": "S1",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S1": {
+              "page": 6,
+              "issues": [
+                "validation_missing"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S1": 6
+          },
+          "source": "S1"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S4",
+              "id": "S4",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S4": {
+              "page": 9,
+              "issues": [
+                "negated_or_hypothetical"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S4": 9
+          },
+          "source": "S4"
+        }
+      ],
+      "seen_saved": 2,
+      "question": "Stopping because coverage of META-GUI reuse (original splits), its SMCalFlow/AMT origin, and CoCo-Agent's reported META-GUI performance numbers is adequate; the only residual gap is that the exact metric definition behind the 88.27% META-GUI figure and the 12% action-accuracy improvement is not stated in the visible submit sentences (context read of S4 yielded no clearer anchor), so these are reported-author figures rather than independently verified measurements.",
+      "where": "",
+      "review_close": true,
+      "pending": {
+        "P4.0": {
+          "kind": "PERFORMANCE_VALIDATION",
+          "source": {
+            "id": "S1"
+          },
+          "statement": "CoCo-Agent reports observing a significant improvement in action accuracy of 12% on the META-GUI benchmark.",
+          "error": "validation_missing"
+        },
+        "P4.1": {
+          "kind": "PERFORMANCE_VALIDATION",
+          "source": {
+            "id": "S4"
+          },
+          "statement": "CoCo-Agent reports performance figures of 79.05% for AITW and 88.27% for META-GUI, while noting future action reasoning and planning for full-episode prediction as a remaining direction.",
+          "error": "negated_or_hypothetical"
+        }
+      },
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "PERFORMANCE_VALIDATION",
+          "source": "S1",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "validation_missing"
+          ]
+        },
+        {
+          "index": 1,
+          "kind": "PERFORMANCE_VALIDATION",
+          "source": "S4",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "negated_or_hypothetical"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-fb5ee2e2c8fd5284b1b3",
+        "C-25f377e30c267423329b"
+      ],
+      "after": [
+        "C-fb5ee2e2c8fd5284b1b3",
+        "C-25f377e30c267423329b"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "NONE",
+      "unresolved": [
+        "Need direct sources for META-GUI baseline and metric setup on page 5; current submit IDs lack the baseline-following and F1/BLEU sentences.",
+        "use_original_anchor",
+        "use_original_anchor",
+        "validation_missing",
+        "negated_or_hypothetical",
+        "Stopping because coverage of META-GUI reuse (original splits), its SMCalFlow/AMT origin, and CoCo-Agent's reported META-GUI performance numbers is adequate; the only residual gap is that the exact metric definition behind the 88.27% META-GUI figure and the 12% action-accuracy improvement is not stated in the visible submit sentences (context read of S4 yielded no clearer anchor), so these are reported-author figures rather than independently verified measurements."
+      ]
+    },
+    {
+      "visible": [
+        "S6",
+        "S7",
+        "S1",
+        "S4",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S25",
+        "S26",
+        "S27",
+        "S2",
+        "S3",
+        "S5",
+        "S8"
+      ],
+      "before": [
+        "C-fb5ee2e2c8fd5284b1b3",
+        "C-25f377e30c267423329b"
+      ],
+      "errors": [
+        "use_original_anchor",
+        "open_claims",
+        "material_gap"
+      ],
+      "added": [],
+      "reviews": [
+        [
+          "use_original_anchor"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "BACKGROUND_MENTION",
+          "source": {
+            "id": "S6"
+          },
+          "statement": "META-GUI consists of 1k episodes with 18k steps and covers 11 applications across 6 domains.",
+          "reason": "S6 directly describes the META-GUI dataset's episode/step counts and application-domain diversity."
+        }
+      ],
+      "executed": true,
+      "action": "finish",
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S6",
+              "id": "S6",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S6": {
+              "page": 5,
+              "issues": [
+                "use_original_anchor"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S6": 5
+          },
+          "source": "S6"
+        }
+      ],
+      "seen_saved": 2,
+      "question": "Stopping because the remaining META-GUI performance figures lack a directly usable anchor defining their metric or comparison basis; the baseline sentences also cite Sun et al. (2022b) rather than the target reference Sun et al. (2022a), so target-specific protocol reuse cannot be safely inferred.",
+      "where": "",
+      "legacy_errors": [
+        "use_original_anchor",
+        "unresolved_at_close"
+      ],
+      "resolved": {
+        "P4.0": {
+          "decision": "withdraw",
+          "reason": "S1 reports an observed 12% action-accuracy improvement on META-GUI but provides no independent validation or comparison baseline, so PERFORMANCE_VALIDATION is unsupported."
+        },
+        "P4.1": {
+          "decision": "withdraw",
+          "reason": "S4 is a fragment from the Limitations section and was already rejected as negated/hypothetical; it cannot support a standalone performance validation."
+        }
+      },
+      "open_gaps": [
+        "The exact metric and comparison basis for the reported 12% action-accuracy improvement and 88.27% META-GUI figure are not defined in a directly usable submit anchor.",
+        "The baseline sentences refer to Sun et al. (2022b), which is ambiguous relative to the target reference Sun et al. (2022a), preventing safe attribution of target-specific protocol reuse."
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "BACKGROUND_MENTION",
+          "source": "S6",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "use_original_anchor"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-fb5ee2e2c8fd5284b1b3",
+        "C-25f377e30c267423329b"
+      ],
+      "after": [
+        "C-fb5ee2e2c8fd5284b1b3",
+        "C-25f377e30c267423329b"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "NONE",
+      "unresolved": [
+        "negated_or_hypothetical",
+        "Stopping because coverage of META-GUI reuse (original splits), its SMCalFlow/AMT origin, and CoCo-Agent's reported META-GUI performance numbers is adequate; the only residual gap is that the exact metric definition behind the 88.27% META-GUI figure and the 12% action-accuracy improvement is not stated in the visible submit sentences (context read of S4 yielded no clearer anchor), so these are reported-author figures rather than independently verified measurements.",
+        "use_original_anchor",
+        "open_claims",
+        "material_gap",
+        "Stopping because the remaining META-GUI performance figures lack a directly usable anchor defining their metric or comparison basis; the baseline sentences also cite Sun et al. (2022b) rather than the target reference Sun et al. (2022a), so target-specific protocol reuse cannot be safely inferred."
+      ]
+    }
+  ],
+  "visible": true,
+  "profiles": [],
+  "basis": {
+    "status": "UNKNOWN",
+    "limitation": "Shared institutional affiliation warrants team investigation."
+  },
+  "evidence": {
+    "evidence_id": "E-61d6789e817d",
+    "target": {
+      "title": "META-GUI: Towards Multi-modal Conversational Agents on Mobile GUI",
+      "year": 2022,
+      "published": "2022-01-01",
+      "doi": "10.18653/v1/2022.emnlp-main.449",
+      "openalex_id": "https://openalex.org/W4385574370",
+      "semantic_id": "",
+      "arxiv_id": "2205.11029",
+      "authors": [
+        {
+          "name": "Liangtai Sun",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5111220718",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xingyu Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-6729-2277",
+          "openalex_id": "https://openalex.org/A5100387346",
+          "semantic_id": ""
+        },
+        {
+          "name": "Lu Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-5685-7017",
+          "openalex_id": "https://openalex.org/A5100432093",
+          "semantic_id": ""
+        },
+        {
+          "name": "Tianle Dai",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zichen Zhu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-9321-5662",
+          "openalex_id": "https://openalex.org/A5067207088",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "openalex_id": "https://openalex.org/A5043098653",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 130,
+      "count_source": "OpenAlex",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "landing": [
+        "https://doi.org/10.18653/v1/2022.emnlp-main.449",
+        "http://arxiv.org/abs/2205.11029"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://aclanthology.org/2022.emnlp-main.449.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2205.11029",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4385574370"
+      ],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2026": 40,
+        "2025": 56,
+        "2024": 30,
+        "2023": 3,
+        "2022": 1
+      },
+      "citation_percentile": 0.96998877,
+      "fwci": 5.1337,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "Task-oriented dialogue (TOD) systems have been widely used by mobile phone intelligent assistants to accomplish tasks such as calendar scheduling or hotel reservation. Current TOD systems usually focus on multi-turn text/speech interaction, then they would call back-end APIs designed for TODs to perform the task. However, this API-based architecture greatly limits the information-searching capability of intelligent assistants and may even lead to task failure if TOD-specific APIs are not available or the task is too complicated to be executed by the provided APIs. In this paper, we propose a new TOD architecture: GUI-based task-oriented dialogue system (GUI-TOD). A GUI-TOD system can directly perform GUI operations on real APPs and execute tasks without invoking TOD-specific backend APIs. Furthermore, we release META-GUI, a dataset for training a Multi-modal convErsaTional Agent on mobile GUI. We also propose a multi-model action prediction and response model, which show promising results on META-GUI. The dataset, codes and leaderboard are publicly available."
+    },
+    "citing": {
+      "title": "CoCo-Agent: A Comprehensive Cognitive MLLM Agent for Smartphone GUI Automation",
+      "year": 2024,
+      "published": "2024-01-01",
+      "doi": "10.18653/v1/2024.findings-acl.539",
+      "openalex_id": "https://openalex.org/W4402683864",
+      "semantic_id": "",
+      "arxiv_id": "2402.11941",
+      "authors": [
+        {
+          "name": "Xinbei Ma",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0000-0003-1505-8603",
+          "openalex_id": "https://openalex.org/A5012003354",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zhuosheng Zhang",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0003-4073-5864",
+          "openalex_id": "https://openalex.org/A5110375914",
+          "semantic_id": ""
+        },
+        {
+          "name": "Hai Zhao",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0000-0002-3392-2584",
+          "openalex_id": "https://openalex.org/A5100457332",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 115,
+      "count_source": "OpenAlex",
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+      "landing": [
+        "https://doi.org/10.18653/v1/2024.findings-acl.539",
+        "http://arxiv.org/abs/2402.11941",
+        "http://arxiv.org/abs/2402.11941v3"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://arxiv.org/pdf/2402.11941",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://aclanthology.org/2024.findings-acl.539.pdf",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4402683864",
+        "https://export.arxiv.org/api/query?search_query=all%3A%22META-GUI%22&max_results=10"
+      ],
+      "topic": "Software Testing and Debugging Techniques",
+      "citation_history": {
+        "2026": 40,
+        "2025": 63,
+        "2024": 12
+      },
+      "citation_percentile": 0.99506128,
+      "fwci": 18.0836,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "2026-12-15T14:54:35+00:00",
+      "abstract": "Multimodal large language models (MLLMs) have shown remarkable potential as human-like autonomous language agents to interact with real-world environments, especially for graphical user interface (GUI) automation. However, those GUI agents require comprehensive cognition including exhaustive perception and reliable action response. We propose a Comprehensive Cognitive LLM Agent, CoCo-Agent, with two novel approaches, comprehensive environment perception (CEP) and conditional action prediction (CAP), to systematically improve the GUI automation performance. First, CEP facilitates the GUI perception through different aspects and granularity, including screenshots and complementary detailed layouts for the visual channel and historical actions for the textual channel. Second, CAP decomposes the action prediction into sub-problems: determining the action type and then identifying the action target conditioned on the action type. With our technical design, our agent achieves state-of-the-art performance on AITW and META-GUI benchmarks, showing promising abilities in realistic scenarios. Code is available at https://github.com/xbmxb/CoCo-Agent ."
+    },
+    "relations": [
+      "cached cites:W4385574370 page=1 size=50",
+      "cached cites:W4385574370 page=1 size=44",
+      "arxiv search lead",
+      "cached graph W4385574370",
+      "arXiv recent lead"
+    ],
+    "document": {
+      "source": "OpenAlex OA",
+      "url": "https://aclanthology.org/2024.findings-acl.539.pdf",
+      "sha256": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "file": "blobs/79/7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a"
+    },
+    "excerpts": [
+      {
+        "quote": "With our technical design, our agent achieves state-ofthe-art performance on AITW and META-GUI benchmarks, showing promising abilities in realistic scenarios.",
+        "context": "Multimodal large language models (MLLMs) have shown remarkable potential as human-like autonomous language agents to interact with real-world environments, especially for graphical user interface (GUI) automation. However, those GUI agents require comprehensive cognition including exhaustive perception and reliable action response. We propose a Comprehensive Cognitive LLM Agent, CoCo-Agent, with two novel approaches, comprehensive environment perception (CEP) and conditional action prediction (CAP), to systematically improve the GUI automation performance. First, CEP facilitates the GUI perception through different aspects and granularity, including screenshots and complementary detailed layouts for the visual channel and historical actions for the textual channel. Second, CAP decomposes the action prediction into sub-problems: determining the action type and then identifying the action target conditioned on the action type. With our technical design, our agent achieves state-ofthe-art performance on AITW and META-GUI benchmarks, showing promising abilities in realistic scenarios. Code is available at https: //github.com/xbmxb/CoCo-Agent.",
+        "page": 1,
+        "section": "Abstract",
+        "anchor": "META-GUI",
+        "span_id": "S-6942130d59cf",
+        "block": 4,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          4
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-11b188c33757",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Our experiments cover diverse tasks in two GUI benchmarks, AITW (Rawles et al., 2023) and META-GUI (Sun et al., 2022a), including application manipulation, web operation, and dialogues.",
+        "context": "This work proposes CoCo-Agent, a Comprehensive Cognitive MLLM Agent, to address the challenges above for smartphone GUI automation. CoCo-Agent adopts a multimodal backbone of LLaVA (Liu et al., 2023) and further enhances comprehensive cognition, respectively for exhaustive perception and reliable action response. The two proposed approaches are comprehensive environment perception (CEP) and conditional action prediction (CAP). Specifically, CEP integrates GUI perception elements of textual goal, historical action, and high-level and detailed description of the vision channel. CAP decomposes the complex and redundant GUI action commands into sub-problems following a top-down order. Our experiments cover diverse tasks in two GUI benchmarks, AITW (Rawles et al., 2023) and META-GUI (Sun et al., 2022a), including application manipulation, web operation, and dialogues. CoCo-Agent achieves SOTA performance with a limited parameter size. Subsequently, we present deep analyses including element ablation, visual module selection, and future action prediction. We show the significant effect of each perception element and the favorable choice of visual module. We also analyze the limitations of existing datasets and illustrate the additional potential of CoCo-Agent for realistic scenarios.",
+        "page": 2,
+        "section": "1 Introduction",
+        "anchor": "Sun et al., 2022a)",
+        "span_id": "S-b54ae3b2504c",
+        "block": 16,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          16
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-11b188c33757",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "META-GUI (Sun et al., 2022b) smartphone dataset is originally released for multimodal dialogue generation.",
+        "context": "META-GUI (Sun et al., 2022b) smartphone dataset is originally released for multimodal dialogue generation. Differently, the agent is enabled to communicate with the user to verify the present state or further operation, e.g., “Is this good?”. Eq. 1 is expanded with optional utterances,",
+        "page": 5,
+        "section": "4.1 Dataset",
+        "anchor": "META-GUI",
+        "span_id": "S-46fa526c4b97",
+        "block": 79,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 5,
+        "blocks": [
+          79
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-11b188c33757",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "META-GUI consists of 1k episodes with 18k steps.",
+        "context": "where utterances from the agent and the user are denoted as uagent and uuser. These utterances cut an episode into several dialogue turns. META-GUI consists of 1k episodes with 18k steps. The data diversity lies in 11 applications of 6 domains including weather, calendar, search, etc.",
+        "page": 5,
+        "section": "4.1 Dataset",
+        "anchor": "META-GUI",
+        "span_id": "S-73ccd93efd4c",
+        "block": 83,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 5,
+        "blocks": [
+          83
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-11b188c33757",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "META-GUI Episode Dial. turn Screen",
+        "context": "META-GUI Episode Dial. turn Screen",
+        "page": 5,
+        "section": "4.1 Dataset",
+        "anchor": "META-GUI",
+        "span_id": "S-ce583d9944af",
+        "block": 86,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 5,
+        "blocks": [
+          86
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-11b188c33757",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "For META-GUI, F1 is computed for input text, and BLEU is computed for response generation.",
+        "context": "is compared to the action label following existing work (Rawles et al., 2023). The predicted coordinate is considered correct if it falls in the same element bounding box as the labeled one or falls within a 14% screen distance from the labeled one. A scroll action is correct if its main direction is correct. The accuracy of other parameters are exact match except for typed_text or dialogue responses. The typed text of AITW is correct if the label is in the predicted text. For META-GUI, F1 is computed for input text, and BLEU is computed for response generation. One action is regarded as correct if all the JSON fields are correctly predicted.",
+        "page": 5,
+        "section": "4.2 Implementation",
+        "anchor": "META-GUI",
+        "span_id": "S-783fbdba087b",
+        "block": 92,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 5,
+        "blocks": [
+          92
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-11b188c33757",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "For META-GUI, we present baselines following Sun et al. (2022b) including LayoutLMs (Xu et al., 2020, 2021), BERT, and m-BASH (Sun et al., 2022b).",
+        "context": "For META-GUI, we present baselines following Sun et al. (2022b) including LayoutLMs (Xu et al., 2020, 2021), BERT, and m-BASH (Sun et al., 2022b). All of those need training. m-BASH achieves SOTA which is a multi-task Transformer with Faster R-CNN (Ren et al., 2015) and ROI pooling for vision modeling.",
+        "page": 5,
+        "section": "4.3 Baselines",
+        "anchor": "META-GUI",
+        "span_id": "S-fcb1f1f2fe78",
+        "block": 97,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 5,
+        "blocks": [
+          97
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-11b188c33757",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "META-GUI API Modality Action Act. type Item Direction Input (F1) Utter.",
+        "context": "META-GUI API Modality Action Act. type Item Direction Input (F1) Utter. (BLEU)",
+        "page": 6,
+        "section": "4.4 Main Results",
+        "anchor": "META-GUI",
+        "span_id": "S-8154aef2f2d1",
+        "block": 108,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 6,
+        "blocks": [
+          108
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-11b188c33757",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "On META-GUI, we can also observe a significant improvement in action accuracy (12%).",
+        "context": "On META-GUI, we can also observe a significant improvement in action accuracy (12%). The accuracy of the item increases by a very large margin, while the action type and swipe direction accuracy is close to the perfect score. The input and utterance predictions are relatively consistent.",
+        "page": 6,
+        "section": "4.4 Main Results",
+        "anchor": "META-GUI",
+        "span_id": "S-bea8ebaff907",
+        "block": 115,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 6,
+        "blocks": [
+          115
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-11b188c33757",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "performance improvement (79.05% for AITW and 88.27% for META-GUI) and future action reasoning and planning for full-episode prediction.",
+        "context": "performance improvement (79.05% for AITW and 88.27% for META-GUI) and future action reasoning and planning for full-episode prediction.",
+        "page": 9,
+        "section": "Limitations",
+        "anchor": "META-GUI",
+        "span_id": "S-cabb1b1c0a2c",
+        "block": 163,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 9,
+        "blocks": [
+          163
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-11b188c33757",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "The META-GUI is based on a taskoriented dialogue dataset, SMCalFlow (Andreas et al., 2020), crowdsourced on Amazon Mechanical Turk with qualification requirements.",
+        "context": "This section presents ethics statements in the following aspects. (i) Data Privacy. The research dataset AITW (Rawles et al., 2023) has declared control over Personal Identifiable Information. The instructions contain no toxic, biased, or misleading content. The META-GUI is based on a taskoriented dialogue dataset, SMCalFlow (Andreas et al., 2020), crowdsourced on Amazon Mechanical Turk with qualification requirements. CoCo-Agent does not rely on LLM APIs, preserving privacy data from leakage to LLM companies. (ii) System security. Compared to the command-line interface (CLI), the GUI is more interpretable and controllable. Since GUI actions follow human behavior, security considerations can better align with human-oriented mechanisms, which are already implemented in existing GUIs for operating systems. However, the potential risks of GUI agents have yet to be well explored (Yuan et al., 2024; Yang et al., 2024). (iii) Potential social impacts. On the one hand, GUI automation can facilitate efficiency and save human resources for more high-level work. On the other hand, malicious actors could abuse GUI agents to achieve undesirable purposes. For practical applications of GUI agents, platforms may need to update detection, authorization, and governance mechanisms to control potential risks for social impacts.",
+        "page": 9,
+        "section": "Limitations",
+        "anchor": "META-GUI",
+        "span_id": "S-3a479e5cab46",
+        "block": 165,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 9,
+        "blocks": [
+          165
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-11b188c33757",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "For META-GUI, we follow the original dataset splits.",
+        "context": "Experiment Details. For AITW, we follow the training and test set splits on General, Install, Google Apps, and Web shopping of Rawles et al. (2023), and use the splits on Single of (Zhang and Zhang, 2023), which is more available. Each subset is split for training, validation, and test sets by 8:1:1. The first 1000 samples of the test set are used as the validation sets. The reported scores are the results of the full test sets. For META-GUI, we follow the original dataset splits. The maximum length of action history is 8-lastest action. The model is trained for {8,10,12} epochs, with a learning rate of 2e-5. The batch size is set to {12,16} per device. All experiments are conducted on 4 Nvidia A800 GPUs.",
+        "page": 12,
+        "section": "A Implementation Details",
+        "anchor": "META-GUI",
+        "span_id": "S-fb254244808e",
+        "block": 265,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 12,
+        "blocks": [
+          265
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-11b188c33757",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Thus, another research line turns to training methods for open-source language models. m-BASH (Sun et al., 2022b) adopted ROI pooling to present GUI icons in a BERT-based multi-task system.",
+        "context": "However, when we expect practicality and reliability, we pursue the trainable language agent that can be customized and privatized to align with given environments (Shao et al., 2023). Thus, another research line turns to training methods for open-source language models. m-BASH (Sun et al., 2022b) adopted ROI pooling to present GUI icons in a BERT-based multi-task system. The Auto-GUI (Zhang and Zhang, 2023) was trained on a multimodal T5 (Raffel et al., 2020), formulating the GUI interaction to a first-principal form. CogAgent (Hong et al., 2023) integrated an extra attentionbased high-resolution visual module with alignment pre-training. This paper follows the second research line to discuss the trainable, open-source language agent.",
+        "page": 2,
+        "section": "2.1 Autonomous Language Agents",
+        "anchor": "Sun et al., 2022b)",
+        "span_id": "S-3f59dd5e199d",
+        "block": 25,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          25
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-c548b8cf8ca3",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "m-BASH (Sun et al., 2022b).",
+        "context": "For META-GUI, we present baselines following Sun et al. (2022b) including LayoutLMs (Xu et al., 2020, 2021), BERT, and m-BASH (Sun et al., 2022b). All of those need training. m-BASH achieves SOTA which is a multi-task Transformer with Faster R-CNN (Ren et al., 2015) and ROI pooling for vision modeling.",
+        "page": 5,
+        "section": "4.3 Baselines",
+        "anchor": "Sun et al., 2022b)",
+        "span_id": "S-f2de08cc8a04",
+        "block": 97,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 5,
+        "blocks": [
+          97
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-c548b8cf8ca3",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "META-GUI consists of 1k episodes with 18k steps. The data diversity lies in 11 applications of 6 domains including weather, calendar, search, etc.",
+        "context": "META-GUI consists of 1k episodes with 18k steps. The data diversity lies in 11 applications of 6 domains including weather, calendar, search, etc.",
+        "page": 5,
+        "section": "4.1 Dataset",
+        "anchor": "META-GUI",
+        "span_id": "S-bcb9e7c216072506",
+        "block": 83,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 5,
+        "blocks": [
+          83
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-11b188c33757",
+        "table_caption": "",
+        "probe_source": "continuation:S-73ccd93efd4c"
+      },
+      {
+        "quote": "On META-GUI, we can also observe a significant improvement in action accuracy (12%). The accuracy of the item increases by a very large margin, while the action type and swipe direction accuracy is close to the perfect score. The input and utterance predictions are relatively consistent.",
+        "context": "On META-GUI, we can also observe a significant improvement in action accuracy (12%). The accuracy of the item increases by a very large margin, while the action type and swipe direction accuracy is close to the perfect score. The input and utterance predictions are relatively consistent.",
+        "page": 6,
+        "section": "4.4 Main Results",
+        "anchor": "META-GUI",
+        "span_id": "S-af7f5e1c0694cd01",
+        "block": 115,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 6,
+        "blocks": [
+          115
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-11b188c33757",
+        "table_caption": "",
+        "probe_source": "continuation:S-bea8ebaff907"
+      },
+      {
+        "quote": "For META-GUI, we follow the original dataset splits. The maximum length of action history is 8-lastest action. The model is trained for {8,10,12} epochs, with a learning rate of 2e-5.",
+        "context": "For META-GUI, we follow the original dataset splits. The maximum length of action history is 8-lastest action. The model is trained for {8,10,12} epochs, with a learning rate of 2e-5.",
+        "page": 12,
+        "section": "A Implementation Details",
+        "anchor": "META-GUI",
+        "span_id": "S-51812f5de3ddf7ff",
+        "block": 265,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 12,
+        "blocks": [
+          265
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-11b188c33757",
+        "table_caption": "",
+        "probe_source": "continuation:S-fb254244808e"
+      }
+    ],
+    "kind": "数据集复用",
+    "status": "VERIFIED",
+    "reason": "CoCo-Agent evaluates on META-GUI and follows the dataset's original splits. META-GUI is based on the SMCalFlow task-oriented dialogue dataset and was crowdsourced on Amazon Mechanical Turk.",
+    "confidence": 0.9,
+    "classifier": "llm",
+    "labels": [
+      "数据集复用",
+      "背景引用"
+    ],
+    "support": {
+      "数据集复用": [
+        "S-fb254244808e"
+      ],
+      "背景引用": [
+        "S-3a479e5cab46"
+      ]
+    },
+    "findings": [
+      {
+        "label": "数据集复用",
+        "span_id": "S-fb254244808e",
+        "quote": "For META-GUI, we follow the original dataset splits.",
+        "reason": "CoCo-Agent evaluates on META-GUI and follows the dataset's original splits.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "CoCo-Agent evaluates on META-GUI and follows the dataset's original splits.",
+        "citing_action": "CoCo-Agent evaluates on META-GUI and follows the dataset's original splits.",
+        "limitations": ""
+      },
+      {
+        "label": "背景引用",
+        "span_id": "S-3a479e5cab46",
+        "quote": "The META-GUI is based on a taskoriented dialogue dataset, SMCalFlow (Andreas et al., 2020), crowdsourced on Amazon Mechanical Turk with qualification requirements.",
+        "reason": "META-GUI is based on the SMCalFlow task-oriented dialogue dataset and was crowdsourced on Amazon Mechanical Turk.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "META-GUI is based on the SMCalFlow task-oriented dialogue dataset and was crowdsourced on Amazon Mechanical Turk.",
+        "citing_action": "META-GUI is based on the SMCalFlow task-oriented dialogue dataset and was crowdsourced on Amazon Mechanical Turk.",
+        "limitations": ""
+      }
+    ],
+    "reference": {
+      "reference_id": "R-11b188c33757",
+      "method": "title_author",
+      "text": "Liangtai Sun, Xingyu Chen, Lu Chen, Tianle Dai, Zichen Zhu, and Kai Yu. 2022a. META-GUI: Towards multi-modal conversational agents on mobile GUI. In Proceedings of the 2022 Conference on Empirical Methods in Natural Language Processing, pages 6699–6712, Abu Dhabi, United Arab Emirates. Association for Computational Linguistics.",
+      "page": 10,
+      "number": null,
+      "author_key": "sun",
+      "year_key": "2022a"
+    },
+    "stage": "classified",
+    "author_overlap": "未发现作者重合线索"
+  },
+  "map": {
+    "S1": {
+      "evidence_id": "S-bea8ebaff907",
+      "document_id": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "page": 6,
+      "section": "4.4 Main Results",
+      "text": "On META-GUI, we can also observe a significant improvement in action accuracy (12%).",
+      "anchor": "META-GUI",
+      "paragraph_id": 115,
+      "source_hash": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "grouped": false,
+      "location": "body",
+      "end_page": 6
+    },
+    "S2": {
+      "evidence_id": "S-fb254244808e",
+      "document_id": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "page": 12,
+      "section": "A Implementation Details",
+      "text": "For META-GUI, we follow the original dataset splits.",
+      "anchor": "META-GUI",
+      "paragraph_id": 265,
+      "source_hash": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "grouped": false,
+      "location": "body",
+      "end_page": 12
+    },
+    "S3": {
+      "evidence_id": "S-3f59dd5e199d",
+      "document_id": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "page": 2,
+      "section": "2.1 Autonomous Language Agents",
+      "text": "Thus, another research line turns to training methods for open-source language models. m-BASH (Sun et al., 2022b) adopted ROI pooling to present GUI icons in a BERT-based multi-task system.",
+      "anchor": "Sun et al., 2022b)",
+      "paragraph_id": 25,
+      "source_hash": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "grouped": false,
+      "location": "body",
+      "end_page": 2
+    },
+    "S4": {
+      "evidence_id": "S-cabb1b1c0a2c",
+      "document_id": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "page": 9,
+      "section": "Limitations",
+      "text": "performance improvement (79.05% for AITW and 88.27% for META-GUI) and future action reasoning and planning for full-episode prediction.",
+      "anchor": "META-GUI",
+      "paragraph_id": 163,
+      "source_hash": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "grouped": false,
+      "location": "body",
+      "end_page": 9
+    },
+    "S5": {
+      "evidence_id": "S-3a479e5cab46",
+      "document_id": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "page": 9,
+      "section": "Limitations",
+      "text": "The META-GUI is based on a taskoriented dialogue dataset, SMCalFlow (Andreas et al., 2020), crowdsourced on Amazon Mechanical Turk with qualification requirements.",
+      "anchor": "META-GUI",
+      "paragraph_id": 165,
+      "source_hash": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "grouped": false,
+      "location": "body",
+      "end_page": 9
+    },
+    "S6": {
+      "evidence_id": "S-bcb9e7c216072506",
+      "document_id": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "page": 5,
+      "section": "4.1 Dataset",
+      "text": "META-GUI consists of 1k episodes with 18k steps. The data diversity lies in 11 applications of 6 domains including weather, calendar, search, etc.",
+      "anchor": "META-GUI",
+      "paragraph_id": 83,
+      "source_hash": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "grouped": false,
+      "location": "body",
+      "end_page": 5,
+      "link": "continuation:S-73ccd93efd4c"
+    },
+    "S7": {
+      "evidence_id": "S-af7f5e1c0694cd01",
+      "document_id": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "page": 6,
+      "section": "4.4 Main Results",
+      "text": "On META-GUI, we can also observe a significant improvement in action accuracy (12%). The accuracy of the item increases by a very large margin, while the action type and swipe direction accuracy is close to the perfect score. The input and utterance predictions are relatively consistent.",
+      "anchor": "META-GUI",
+      "paragraph_id": 115,
+      "source_hash": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "grouped": false,
+      "location": "body",
+      "end_page": 6,
+      "link": "continuation:S-bea8ebaff907"
+    },
+    "S8": {
+      "evidence_id": "S-51812f5de3ddf7ff",
+      "document_id": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "page": 12,
+      "section": "A Implementation Details",
+      "text": "For META-GUI, we follow the original dataset splits. The maximum length of action history is 8-lastest action. The model is trained for {8,10,12} epochs, with a learning rate of 2e-5.",
+      "anchor": "META-GUI",
+      "paragraph_id": 265,
+      "source_hash": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "grouped": false,
+      "location": "body",
+      "end_page": 12,
+      "link": "continuation:S-fb254244808e"
+    },
+    "S9": {
+      "evidence_id": "S-4c03d1cd913fb2c68598",
+      "document_id": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "page": 6,
+      "section": "4.4 Main Results",
+      "text": "On META-GUI, we can also observe a significant improvement in action accuracy (12%). The accuracy of the item increases by a very large margin, while the action type and swipe direction accuracy is close to the perfect score.",
+      "anchor": "META-GUI",
+      "paragraph_id": 115,
+      "source_hash": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "grouped": false,
+      "location": "body",
+      "end_page": 6,
+      "context_of": "S-bea8ebaff907",
+      "same_block": true
+    },
+    "S10": {
+      "evidence_id": "S-d41136f50bcf48abc964",
+      "document_id": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "page": 12,
+      "section": "A Implementation Details",
+      "text": "For META-GUI, we follow the original dataset splits. The maximum length of action history is 8-lastest action.",
+      "anchor": "META-GUI",
+      "paragraph_id": 265,
+      "source_hash": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "grouped": false,
+      "location": "body",
+      "end_page": 12,
+      "context_of": "S-fb254244808e",
+      "same_block": true
+    },
+    "S11": {
+      "evidence_id": "S-7a03ff449eccdbc3a128",
+      "document_id": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "page": 2,
+      "section": "2.1 Autonomous Language Agents",
+      "text": "Thus, another research line turns to training methods for open-source language models. m-BASH (Sun et al., 2022b) adopted ROI pooling to present GUI icons in a BERT-based multi-task system. The Auto-GUI (Zhang and Zhang, 2023) was trained on a multimodal T5 (Raffel et al., 2020), formulating the GUI interaction to a first-principal form.",
+      "anchor": "Sun et al., 2022b)",
+      "paragraph_id": 25,
+      "source_hash": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "grouped": false,
+      "location": "body",
+      "end_page": 2,
+      "context_of": "S-3f59dd5e199d",
+      "same_block": true
+    },
+    "S12": {
+      "evidence_id": "S-b713a344f7cf95bad897",
+      "document_id": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "page": 9,
+      "section": "Limitations",
+      "text": "The META-GUI is based on a taskoriented dialogue dataset, SMCalFlow (Andreas et al., 2020), crowdsourced on Amazon Mechanical Turk with qualification requirements. CoCo-Agent does not rely on LLM APIs, preserving privacy data from leakage to LLM companies.",
+      "anchor": "META-GUI",
+      "paragraph_id": 165,
+      "source_hash": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "grouped": false,
+      "location": "body",
+      "end_page": 9,
+      "context_of": "S-3a479e5cab46",
+      "same_block": true
+    },
+    "S13": {
+      "evidence_id": "S-197654d7c4ad504a6b5e",
+      "document_id": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "page": 9,
+      "section": "Limitations",
+      "paragraph_id": 161,
+      "offset": 0,
+      "text": "The following directions for future work are proposed based on our study.",
+      "anchor": "",
+      "source_hash": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a"
+    },
+    "S14": {
+      "evidence_id": "S-8a219d2a53a718377f2d",
+      "document_id": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "page": 9,
+      "section": "Limitations",
+      "paragraph_id": 161,
+      "offset": 74,
+      "text": "First, GUI agents require generalization ability to support new instructions, new applications, or even new operating systems.",
+      "anchor": "",
+      "source_hash": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a"
+    },
+    "S15": {
+      "evidence_id": "S-d786aeb93c9a28885df6",
+      "document_id": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "page": 9,
+      "section": "Limitations",
+      "paragraph_id": 161,
+      "offset": 201,
+      "text": "The effectiveness of CoCo-Agent in task adaptation across domains of AITW has been preliminarily validated.",
+      "anchor": "",
+      "source_hash": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a"
+    },
+    "S16": {
+      "evidence_id": "S-52856666d7b153d5805c",
+      "document_id": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "page": 9,
+      "section": "Limitations",
+      "paragraph_id": 161,
+      "offset": 309,
+      "text": "Second, GUI agents require improved multimodal training strategies.",
+      "anchor": "",
+      "source_hash": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a"
+    },
+    "S17": {
+      "evidence_id": "S-9dc4fab2ee06d2dd4545",
+      "document_id": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "page": 9,
+      "section": "Limitations",
+      "paragraph_id": 161,
+      "offset": 377,
+      "text": "Multimodal LLMs can be strengthened by integrating GUI perception into vision-language pre-training or instruction tuning.",
+      "anchor": "",
+      "source_hash": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a"
+    },
+    "S18": {
+      "evidence_id": "S-fc156a7a4748ed37e6d2",
+      "document_id": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "page": 9,
+      "section": "Limitations",
+      "paragraph_id": 161,
+      "offset": 500,
+      "text": "Third, GUI agents require comprehensive measurements.",
+      "anchor": "",
+      "source_hash": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a"
+    },
+    "S19": {
+      "evidence_id": "S-d7b48f530b7e36200f1c",
+      "document_id": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "page": 9,
+      "section": "Limitations",
+      "paragraph_id": 161,
+      "offset": 554,
+      "text": "The measurements can be improved to reflect different paths for the same goal in practical scenarios.",
+      "anchor": "",
+      "source_hash": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a"
+    },
+    "S20": {
+      "evidence_id": "S-b79c33136f041e556fb5",
+      "document_id": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "page": 5,
+      "section": "4.1 Dataset",
+      "paragraph_id": 77,
+      "offset": 0,
+      "text": "The following benchmarks of GUI automation are considered in the empirical evaluation.",
+      "anchor": "",
+      "source_hash": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a"
+    },
+    "S21": {
+      "evidence_id": "S-c67a15fdf8ba3ffcff3d",
+      "document_id": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "page": 5,
+      "section": "4.1 Dataset",
+      "paragraph_id": 77,
+      "offset": 87,
+      "text": "The dataset statistics are presented in Table 2.",
+      "anchor": "",
+      "source_hash": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a"
+    },
+    "S22": {
+      "evidence_id": "S-61271803f74d09316795",
+      "document_id": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "page": 5,
+      "section": "4.1 Dataset",
+      "paragraph_id": 78,
+      "offset": 0,
+      "text": "AITW (Rawles et al., 2023) is a benchmark for smartphone GUI, containing 715K operation episodes under 30K reality intentions.",
+      "anchor": "",
+      "source_hash": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a"
+    },
+    "S23": {
+      "evidence_id": "S-1faf6b35b04f022220ec",
+      "document_id": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "page": 5,
+      "section": "4.1 Dataset",
+      "paragraph_id": 78,
+      "offset": 127,
+      "text": "Each entry includes a goal in natural language, screenshots, and actions as Eq.",
+      "anchor": "",
+      "source_hash": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a"
+    },
+    "S24": {
+      "evidence_id": "S-8b129c103334cfaa02d7",
+      "document_id": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "page": 5,
+      "section": "4.1 Dataset",
+      "paragraph_id": 78,
+      "offset": 207,
+      "text": "1.",
+      "anchor": "",
+      "source_hash": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a"
+    },
+    "S25": {
+      "evidence_id": "S-726b52234a08cf7c7afb",
+      "document_id": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "page": 5,
+      "section": "4.1 Dataset",
+      "paragraph_id": 78,
+      "offset": 210,
+      "text": "Humans collect the data on various devices and operation systems in various screen resolutions.",
+      "anchor": "",
+      "source_hash": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a"
+    },
+    "S26": {
+      "evidence_id": "S-54ab1fcc5c67a609f680",
+      "document_id": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "page": 5,
+      "section": "4.1 Dataset",
+      "paragraph_id": 78,
+      "offset": 306,
+      "text": "According to the applications domain, AITW consists of five subsets: General, Install, GoogleApps, Single, and WebShopping.",
+      "anchor": "",
+      "source_hash": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a"
+    },
+    "S27": {
+      "evidence_id": "S-fcb1f1f2fe78",
+      "document_id": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "page": 5,
+      "section": "4.3 Baselines",
+      "text": "For META-GUI, we present baselines following Sun et al. (2022b) including LayoutLMs (Xu et al., 2020, 2021), BERT, and m-BASH (Sun et al., 2022b).",
+      "anchor": "META-GUI",
+      "paragraph_id": 97,
+      "source_hash": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+      "grouped": true,
+      "location": "body",
+      "end_page": 5
+    }
+  },
+  "seconds": 210.1,
+  "cost": {
+    "model": 5
+  }
+}

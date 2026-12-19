@@ -1,0 +1,509 @@
+{
+  "E-d12241379e78": {
+    "pdf": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+    "people": []
+  },
+  "E-5a55ad2e6a76": {
+    "pdf": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+    "people": [
+      {
+        "author_position": 4,
+        "name": "Mark Hasegawa‐Johnson",
+        "status": "VERIFIED",
+        "person_id": "P-049d993107d5",
+        "evidence_id": "E-5a55ad2e6a76",
+        "identifiers": [
+          "https://openalex.org/A5004778663",
+          "https://orcid.org/0000-0002-5631-2893"
+        ],
+        "affiliations": [
+          "University of Illinois Urbana-Champaign"
+        ],
+        "byline_page": 1,
+        "byline_hash": "c4ef0f4de6924443fa40d763cd82cb1ed62bb4206033b155e11b47edff72f20c",
+        "binding": "affiliation marker 2",
+        "bibliographic_link": null,
+        "distinctions": [
+          {
+            "source": "https://ece.illinois.edu/news/54579",
+            "snapshot": "blobs/a3/a3c5145f86531a87f50ad815ecd9b1e0d8db7efdd34650a5b97ea365b3fd1590",
+            "retrieved_at": "2026-12-19T12:22:13+00:00",
+            "name": "Mark Hasegawa-Johnson",
+            "affiliation": "University of Illinois Urbana-Champaign",
+            "title": "ISCA Fellow",
+            "raw": "Mark Hasegawa-Johnson has been elected as a Fellow of the International Speech Communication Association (ISCA)",
+            "year": "2023",
+            "time_basis": "election year",
+            "roster": {
+              "name": "Mark Hasegawa-Johnson",
+              "year": "2023",
+              "affiliation": "",
+              "title": "ISCA Fellow",
+              "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+              "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+              "raw": "Hasegawa-Johnson Mark    2023  For contributions to knowledge-constrained signal generation",
+              "retrieved_at": "2026-12-19T09:00:58+00:00",
+              "time_basis": "election year"
+            },
+            "after_publication": false
+          }
+        ],
+        "identity_evidence_id": "I-8484bdecb100"
+      }
+    ]
+  },
+  "E-8e05b8dec7af": {
+    "pdf": "4aca9e537e1a01d184c476ef3c5d23b3f7d2beac1a49602b7211f33d230c5a5d",
+    "people": []
+  },
+  "E-d052194d2158": {
+    "pdf": "792c3905f512cfb9a58a61e73d89785d71cb8371fd75e2e6c3a1f7797abcea5e",
+    "people": []
+  },
+  "E-dff4c7f63b21": {
+    "pdf": "82370283d10fa520c1fcafcc33ce4193387d60a7608e29e1721992c67193663a",
+    "people": []
+  },
+  "E-8f05c3574af2": {
+    "pdf": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+    "people": []
+  },
+  "E-fb2ac797f8ea": {
+    "pdf": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+    "people": []
+  },
+  "E-1607cb20e490": {
+    "pdf": "7870e2b1406a8ead1908e4dee84f67de75a9801dc6e04838917d253cf6dbe1f2",
+    "people": []
+  },
+  "E-c0b8b575b8fc": {
+    "pdf": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+    "people": []
+  },
+  "E-1cd85882aae4": {
+    "pdf": "1f4c309d9613a1bca277b33df540cadab65ba7f48021737870487a863e45abbf",
+    "people": []
+  },
+  "E-ff4906b63aad": {
+    "pdf": "621849f2bbe4b803a60ddd7a37ca2c8560e36a23ad4daf22e27aa122c9f73d02",
+    "people": []
+  },
+  "E-082ae0cf1eb2": {
+    "pdf": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+    "people": []
+  },
+  "E-905abb432ed7": {
+    "pdf": "28ea2f6f28839f83a4946a31bb4a4240a55d5bb90a399539efd845c6b1247eba",
+    "people": []
+  },
+  "E-edb109723151": {
+    "pdf": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+    "people": []
+  },
+  "E-90c90ebab109": {
+    "pdf": "0898100e23a2851304e52f28be2d9feebdd4ce44a0f5ea4d5494af9a563328e2",
+    "people": []
+  },
+  "E-a6fb6ef3237c": {
+    "pdf": "c4a17267bf300a577e22a56507facc60f8377bec86bc49146f5e40291ca4119f",
+    "people": []
+  },
+  "E-112f917d5c22": {
+    "pdf": "85d3bb789cad4cc1fda23ec94883b19551b5f3829d4b9a97cf87120d73e0b7aa",
+    "people": [
+      {
+        "author_position": 4,
+        "name": "Dong Yu",
+        "status": "VERIFIED",
+        "person_id": "P-7e808b8508f1",
+        "evidence_id": "E-112f917d5c22",
+        "identifiers": [
+          "https://dblp.org/pid/71/4598-1.html"
+        ],
+        "affiliations": [
+          "Tencent AI Lab"
+        ],
+        "byline_page": 1,
+        "byline_hash": "85d3bb789cad4cc1fda23ec94883b19551b5f3829d4b9a97cf87120d73e0b7aa",
+        "binding": "affiliation marker 2",
+        "bibliographic_link": {
+          "work": "EmoSteer-TTS: Fine-Grained and Training-Free Emotion-Controllable Text-to-Speech via Activation Steering",
+          "author": "Dong Yu",
+          "position": 4,
+          "affiliation": "Tencent AI Lab",
+          "source": "https://dblp.org/rec/journals/corr/abs-2508-03543.html",
+          "identifier": "https://dblp.org/pid/71/4598-1.html",
+          "arxiv": "2508.03543",
+          "method": "manually checked work-to-author hyperlink and profile affiliation"
+        },
+        "distinctions": [
+          {
+            "source": "https://www.apsipa.org/asc_web/apsipa2022/index.html_10657.html",
+            "snapshot": "blobs/35/357516d77afe4c77a84022660a404eab5a9c442d736b9635c5bc99875d54169f",
+            "retrieved_at": "2026-12-19T12:22:13+00:00",
+            "name": "Dong Yu",
+            "affiliation": "Tencent AI Lab",
+            "title": "ISCA Fellow",
+            "raw": "Dong Yu is an IEEE Fellow, an ISCA Fellow",
+            "year": "2021",
+            "time_basis": "election year",
+            "roster": {
+              "name": "Dong Yu",
+              "year": "2021",
+              "affiliation": "",
+              "title": "ISCA Fellow",
+              "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+              "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+              "raw": "Yu Dong    2021  For research and development in deep learning-based automatic speech recognition",
+              "retrieved_at": "2026-12-19T09:00:58+00:00",
+              "time_basis": "election year"
+            },
+            "after_publication": false
+          }
+        ],
+        "identity_evidence_id": "I-fda44ea7925e"
+      }
+    ]
+  },
+  "E-3ff775c448de": {
+    "pdf": "fd60931fd009685f3eb374890dfaf73edc1e4934311c2327ba94e382028d6e78",
+    "people": []
+  },
+  "E-5c5215e8ab14": {
+    "pdf": "2a71e16359b2af2612a3f7535d882295ae4bb1686915ae2a03502845173292c4",
+    "people": []
+  },
+  "E-8af3dec2e998": {
+    "pdf": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+    "people": []
+  },
+  "E-959d172f860e": {
+    "pdf": "be88954275322bfccf14a40fa1dccf28ec29ec8d87285c3c154d624adaf1e9d9",
+    "people": [
+      {
+        "author_position": 9,
+        "name": "Ido Dagan",
+        "status": "VERIFIED",
+        "person_id": "P-cbd7285a4817",
+        "evidence_id": "E-959d172f860e",
+        "identifiers": [
+          "https://openalex.org/A5033006575",
+          "https://orcid.org/0009-0007-0165-606X"
+        ],
+        "affiliations": [
+          "Google (United States)",
+          "Bar-Ilan University"
+        ],
+        "byline_page": 1,
+        "byline_hash": "be88954275322bfccf14a40fa1dccf28ec29ec8d87285c3c154d624adaf1e9d9",
+        "binding": "local byline",
+        "bibliographic_link": null,
+        "distinctions": [
+          {
+            "name": "Ido Dagan",
+            "affiliation": "University of Bar-Ilan (BIU)",
+            "title": "ELLIS Fellow",
+            "year": "",
+            "raw": "Ido Dagan, Fellow at University of Bar-Ilan (BIU).",
+            "time_basis": "current directory only",
+            "source": "https://ellis.eu/person/ido-dagan",
+            "snapshot": "blobs/0d/0d81a59dafba29f540707c36a5d8512a18ee55967fb9314409b37d7299cf21f4",
+            "retrieved_at": "2026-12-19T09:55:42+00:00",
+            "after_publication": null
+          }
+        ],
+        "identity_evidence_id": "I-ce0749721238"
+      }
+    ]
+  },
+  "E-67a915854fc7": {
+    "pdf": "2000821dbb0be9083c281ee7b58f9f7b61f064be34b5aa7827480494148f71ef",
+    "people": [
+      {
+        "author_position": 19,
+        "name": "Jianfeng Gao",
+        "status": "VERIFIED",
+        "person_id": "P-04794f849609",
+        "evidence_id": "E-67a915854fc7",
+        "identifiers": [
+          "https://openalex.org/A5114910293",
+          "https://orcid.org/0000-0002-5702-6143"
+        ],
+        "affiliations": [
+          "Microsoft (United States)"
+        ],
+        "byline_page": 1,
+        "byline_hash": "2000821dbb0be9083c281ee7b58f9f7b61f064be34b5aa7827480494148f71ef",
+        "binding": "affiliation marker 5",
+        "bibliographic_link": null,
+        "distinctions": [
+          {
+            "name": "Jianfeng Gao",
+            "year": "2024",
+            "affiliation": "Microsoft",
+            "title": "ACL Fellow",
+            "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+            "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+            "raw": "Jianfeng Gao Microsoft For significant contributions to machine learning for web search, natural language processing and conversational systems.",
+            "retrieved_at": "2026-12-19T09:00:55+00:00",
+            "time_basis": "election year",
+            "after_publication": false
+          }
+        ],
+        "identity_evidence_id": "I-e3376d8e5031"
+      }
+    ]
+  },
+  "E-a4e7181aed1f": {
+    "pdf": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea",
+    "people": []
+  },
+  "E-dd30f04e7119": {
+    "pdf": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+    "people": []
+  },
+  "E-cf4acbf444ec": {
+    "pdf": "80be04414fcfe3e74ccd6cae94f538e99c437192d4e01f8cc8dae049b6a1d19a",
+    "people": []
+  },
+  "E-61d6789e817d": {
+    "pdf": "7968ce43fb8b73ab0cceae08708041e5b129c737fbb02a128150fde99237960a",
+    "people": []
+  },
+  "E-bc14f311a123": {
+    "pdf": "05ee052f7d2de4dfa84a2b9bd501d975d4b62ebf2d634b583d3b1afa2862b05e",
+    "people": []
+  },
+  "E-02b74c7c79bd": {
+    "pdf": "368106ee63ef2f28394398edbc9d459c4762e56934eb2ede1e7dc147328e5d02",
+    "people": []
+  },
+  "E-4ebbe69c218b": {
+    "pdf": "9b6c256c43d8157adb5979f640829fe17839f2940065f0426153e85ea6889efa",
+    "people": []
+  },
+  "E-1b3ad1b86c28": {
+    "pdf": "45b41317e978359e03af9eb7b72a7e2685ec8b99faade5de198c124d97d805c9",
+    "people": []
+  },
+  "E-88f509e7cded": {
+    "pdf": "be206ed0a451905bfd5e126e765d856e271464f7ac358f86f1c725eb81f7ca01",
+    "people": []
+  },
+  "E-2df3674c052a": {
+    "pdf": "e1f2378a6deabb41ad636a6abb72b25470bcd176f209cfd4b10070ee34dd1644",
+    "people": []
+  },
+  "E-23ac78a4b15e": {
+    "pdf": "9d7bfe800330ee9911ac64f1e85e48f839058e9df389a76851aa9d4c42a30604",
+    "people": []
+  },
+  "E-d95d633ebc6a": {
+    "pdf": "c3e6d415f53f7d94074088e5ba865ead683c1a3e928523d780a3efb1d27cc484",
+    "people": []
+  },
+  "E-ba4d6ef33530": {
+    "pdf": "f5d6dfd9c3d30c94d78a9d35d5ccc7c305c70c6df3743cc883afa37049889057",
+    "people": [
+      {
+        "author_position": 8,
+        "name": "Yunxin Liu",
+        "status": "VERIFIED",
+        "person_id": "P-3d65ea8b0138",
+        "evidence_id": "E-ba4d6ef33530",
+        "identifiers": [
+          "https://openalex.org/A5102880548",
+          "https://orcid.org/0000-0001-7352-8955"
+        ],
+        "affiliations": [
+          "Renmin University of China",
+          "Tsinghua University"
+        ],
+        "byline_page": 1,
+        "byline_hash": "f5d6dfd9c3d30c94d78a9d35d5ccc7c305c70c6df3743cc883afa37049889057",
+        "binding": "affiliation marker 5",
+        "bibliographic_link": null,
+        "distinctions": [
+          {
+            "source": "https://air.tsinghua.edu.cn/en/info/1046/1193.htm",
+            "snapshot": "blobs/68/68903730c4a17ddb083dcf0e7b00dcc2e340eb0d6605f170da9c66ac650b1e6f",
+            "retrieved_at": "2026-12-19T12:22:15+00:00",
+            "name": "Yunxin Liu",
+            "affiliation": "Tsinghua University",
+            "title": "IEEE Fellow",
+            "raw": "Tsinghua University, IEEE Fellow",
+            "year": "",
+            "time_basis": "profile only",
+            "after_publication": null
+          }
+        ],
+        "identity_evidence_id": "I-20e6624b1c61"
+      },
+      {
+        "author_position": 10,
+        "name": "Bo An",
+        "status": "VERIFIED",
+        "person_id": "P-745b75be7a27",
+        "evidence_id": "E-ba4d6ef33530",
+        "identifiers": [
+          "https://openalex.org/A5017743551",
+          "https://orcid.org/0000-0002-7064-7438"
+        ],
+        "affiliations": [
+          "Nanyang Technological University"
+        ],
+        "byline_page": 1,
+        "byline_hash": "f5d6dfd9c3d30c94d78a9d35d5ccc7c305c70c6df3743cc883afa37049889057",
+        "binding": "affiliation marker 1",
+        "bibliographic_link": null,
+        "distinctions": [
+          {
+            "source": "https://personal.ntu.edu.sg/boan/index.html",
+            "snapshot": "blobs/ee/eec454ca205526c90097440de636f77b72de7072843b5961cda521d22bfa9f53",
+            "retrieved_at": "2026-12-19T12:22:17+00:00",
+            "name": "Bo An",
+            "affiliation": "Nanyang Technological University",
+            "title": "AAAI Fellow",
+            "raw": "He is a fellow of AAAI.",
+            "year": "",
+            "time_basis": "profile only",
+            "after_publication": null
+          }
+        ],
+        "identity_evidence_id": "I-fc07ceda848d"
+      }
+    ]
+  },
+  "E-de3a07121634": {
+    "pdf": "17d42e15c1b73476abbac4777745d8b1512dbd81a267aa9aabb647b93114809f",
+    "people": []
+  },
+  "E-a744f6c09bd9": {
+    "pdf": "ba019f4e09f2499075b946d2951940c99c259a94e55fe2e1f2d1e106e7b3fd0f",
+    "people": []
+  },
+  "E-1f146a757a98": {
+    "pdf": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+    "people": [
+      {
+        "author_position": 8,
+        "name": "Yunhao Liu",
+        "status": "VERIFIED",
+        "person_id": "P-3d091e3c19f8",
+        "evidence_id": "E-1f146a757a98",
+        "identifiers": [
+          "https://openalex.org/A5101877973",
+          "https://orcid.org/0000-0001-8052-9200"
+        ],
+        "affiliations": [
+          "Tsinghua University"
+        ],
+        "byline_page": 1,
+        "byline_hash": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+        "binding": "affiliation marker 5",
+        "bibliographic_link": null,
+        "distinctions": [
+          {
+            "source": "https://people.gix.tsinghua.edu.cn/yunhao/en.html",
+            "snapshot": "blobs/c8/c869311e93fedeca1ead2efdabc24fb7c9e3de8c99d8cd4dcfb0dd025249b153",
+            "retrieved_at": "2026-12-19T12:22:15+00:00",
+            "name": "Yunhao Liu",
+            "affiliation": "Tsinghua University",
+            "title": "ACM Fellow",
+            "raw": "ACM Fellow, IEEE Fellow",
+            "year": "",
+            "time_basis": "profile only",
+            "after_publication": null
+          },
+          {
+            "source": "https://people.gix.tsinghua.edu.cn/yunhao/en.html",
+            "snapshot": "blobs/c8/c869311e93fedeca1ead2efdabc24fb7c9e3de8c99d8cd4dcfb0dd025249b153",
+            "retrieved_at": "2026-12-19T12:22:15+00:00",
+            "name": "Yunhao Liu",
+            "affiliation": "Tsinghua University",
+            "title": "IEEE Fellow",
+            "raw": "ACM Fellow, IEEE Fellow",
+            "year": "",
+            "time_basis": "profile only",
+            "after_publication": null
+          }
+        ],
+        "identity_evidence_id": "I-674e27d6a246"
+      },
+      {
+        "author_position": 9,
+        "name": "Ya-Qin Zhang",
+        "status": "VERIFIED",
+        "person_id": "P-143f1f3a7ebd",
+        "evidence_id": "E-1f146a757a98",
+        "identifiers": [
+          "https://openalex.org/A5107228559",
+          "https://orcid.org/0000-0003-4515-6212"
+        ],
+        "affiliations": [
+          "Tsinghua University"
+        ],
+        "byline_page": 1,
+        "byline_hash": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+        "binding": "affiliation marker 1",
+        "bibliographic_link": null,
+        "distinctions": [
+          {
+            "source": "https://air.tsinghua.edu.cn/en/info/1044/1172.htm",
+            "snapshot": "blobs/5a/5abe8089ca3a4c403f7115b1cd49418e899b3cebcc6f7a4405185261363036c4",
+            "retrieved_at": "2026-12-19T12:22:15+00:00",
+            "name": "Ya-Qin Zhang",
+            "affiliation": "Tsinghua University",
+            "title": "IEEE Fellow",
+            "raw": "He is a Fellow of IEEE and CAAI.",
+            "year": "",
+            "time_basis": "profile only",
+            "after_publication": null
+          }
+        ],
+        "identity_evidence_id": "I-bbde67b13c1d"
+      },
+      {
+        "author_position": 10,
+        "name": "Yunxin Liu",
+        "status": "VERIFIED",
+        "person_id": "P-3d65ea8b0138",
+        "evidence_id": "E-1f146a757a98",
+        "identifiers": [
+          "https://openalex.org/A5102880548",
+          "https://orcid.org/0000-0001-7352-8955"
+        ],
+        "affiliations": [
+          "Tsinghua University"
+        ],
+        "byline_page": 1,
+        "byline_hash": "a09ac91037fb4df367c556e05a4568ebd324932e933c58adfcf34963733b6601",
+        "binding": "affiliation marker 1",
+        "bibliographic_link": null,
+        "distinctions": [
+          {
+            "source": "https://air.tsinghua.edu.cn/en/info/1046/1193.htm",
+            "snapshot": "blobs/68/68903730c4a17ddb083dcf0e7b00dcc2e340eb0d6605f170da9c66ac650b1e6f",
+            "retrieved_at": "2026-12-19T12:22:15+00:00",
+            "name": "Yunxin Liu",
+            "affiliation": "Tsinghua University",
+            "title": "IEEE Fellow",
+            "raw": "Tsinghua University, IEEE Fellow",
+            "year": "",
+            "time_basis": "profile only",
+            "after_publication": null
+          }
+        ],
+        "identity_evidence_id": "I-0e693b1e486b"
+      }
+    ]
+  },
+  "E-8d74e491b2b0": {
+    "pdf": "9e60265fa1f3312b35aa9f2559961fb31e648b56f4ab33909a1c6df847382cc3",
+    "people": []
+  },
+  "E-9dbc46cbf5b7": {
+    "pdf": "f1260af02381781f5ed2e206489ac8f401c7ec82d304f7c501cb63ffb5db8a06",
+    "people": []
+  }
+}

@@ -1,0 +1,934 @@
+{
+  "key": "META-GUI",
+  "id": "C23",
+  "fp": "77413ea4367bd58b312626d671c9abb4b085ac07c0908ba8e62dc6ae29c7d8e8",
+  "title": "A Survey on (M)LLM-Based GUI Agents",
+  "eid": "E-cf4acbf444ec",
+  "origin": "initial",
+  "stage": "classified",
+  "stop": "FINISHED",
+  "claims": [
+    {
+      "kind": "BACKGROUND_MENTION",
+      "evidence": [
+        "S1"
+      ],
+      "statement": "META-GUI provides task execution trajectories and associated dialogue data on the Android platform.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": false,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-36d8ff270abb62df7480",
+      "anchor_id": "S-5dca69f5cc64",
+      "proof": "META-GUI [181] provides task execution trajectories and associated dialogue data on the Android platform.",
+      "page": 19,
+      "supporting_evidence_ids": [
+        "S-5dca69f5cc64"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-5dca69f5cc64",
+          "document_id": "80be04414fcfe3e74ccd6cae94f538e99c437192d4e01f8cc8dae049b6a1d19a",
+          "page": 19,
+          "section": "4.2.2 Operation",
+          "text": "META-GUI [181] provides task execution trajectories and associated dialogue data on the Android platform.",
+          "anchor": "[181]",
+          "paragraph_id": 326,
+          "source_hash": "80be04414fcfe3e74ccd6cae94f538e99c437192d4e01f8cc8dae049b6a1d19a",
+          "grouped": false,
+          "location": "body",
+          "end_page": 19
+        }
+      ],
+      "attribution_scope": "unique",
+      "reason": "META-GUI provides task execution trajectories and associated dialogue data on the Android platform.",
+      "action": "META-GUI provides task execution trajectories and associated dialogue data on the Android platform.",
+      "contribution": "META-GUI provides task execution trajectories and associated dialogue data on the Android platform.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2022.emnlp-main.449",
+      "citing_work_id": "10.48550/arxiv.2504.13865",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S1",
+            "id": "S1",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S1",
+        "behavior": "S1",
+        "qualifier": null,
+        "original_grouped": false,
+        "text": "META-GUI [181] provides task execution trajectories and associated dialogue data on the Android platform.",
+        "page": 19,
+        "normalizations": [],
+        "per_anchor": {
+          "S1": {
+            "page": 19,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "attribution": "",
+        "source": "S1"
+      },
+      "finding_id": "F-cf57bb656360"
+    },
+    {
+      "kind": "BACKGROUND_MENTION",
+      "evidence": [
+        "S3"
+      ],
+      "statement": "The survey describes META-GUI as using Faster R-CNN to extract image features from UI pages and BERT to extract text features, then merging different modal features for training.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": true,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-b4d4af6dda2fb11f69d2",
+      "anchor_id": "S-fe9c72fae47e",
+      "proof": "Another early work is META-GUI [90], which uses Faster R-CNN [91] to extract image features from UI pages and BERT [92] to extract text features, merging different modal features for training.",
+      "page": 6,
+      "supporting_evidence_ids": [
+        "S-fe9c72fae47e"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-fe9c72fae47e",
+          "document_id": "80be04414fcfe3e74ccd6cae94f538e99c437192d4e01f8cc8dae049b6a1d19a",
+          "page": 6,
+          "section": "2.2.2 Multimodal LLM-based GUI Agent",
+          "text": "Another early work is META-GUI [90], which uses Faster R-CNN [91] to extract image features from UI pages and BERT [92] to extract text features, merging different modal features for training.",
+          "anchor": "META-GUI",
+          "paragraph_id": 153,
+          "source_hash": "80be04414fcfe3e74ccd6cae94f538e99c437192d4e01f8cc8dae049b6a1d19a",
+          "grouped": true,
+          "location": "body",
+          "end_page": 6
+        }
+      ],
+      "attribution_scope": "joint",
+      "reason": "The survey describes META-GUI as using Faster R-CNN to extract image features from UI pages and BERT to extract text features, then merging different modal features for training.",
+      "action": "The survey describes META-GUI as using Faster R-CNN to extract image features from UI pages and BERT to extract text features, then merging different modal features for training.",
+      "contribution": "The survey describes META-GUI as using Faster R-CNN to extract image features from UI pages and BERT to extract text features, then merging different modal features for training.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2022.emnlp-main.449",
+      "citing_work_id": "10.48550/arxiv.2504.13865",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S3",
+            "id": "S3",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S3",
+        "behavior": "S3",
+        "qualifier": null,
+        "original_grouped": true,
+        "text": "Another early work is META-GUI [90], which uses Faster R-CNN [91] to extract image features from UI pages and BERT [92] to extract text features, merging different modal features for training.",
+        "page": 6,
+        "normalizations": [
+          "restrict_to_joint"
+        ],
+        "per_anchor": {
+          "S3": {
+            "page": 6,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "attribution": "",
+        "source": "S3"
+      },
+      "finding_id": "F-0c88cb0bdb67"
+    },
+    {
+      "kind": "BACKGROUND_MENTION",
+      "evidence": [
+        "S2"
+      ],
+      "statement": "The survey cites META-GUI, jointly with another work, as an example of the widely adopted Step-wise Action Match evaluation approach, which compares the agent's generated action sequence with ground truth to assess task completion.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": true,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-293dc944bea89b090c56",
+      "anchor_id": "S-a1a7b3a4b575",
+      "proof": "Step-wise Action Match, a widely adopted evaluation approach [49, 181], compares the action sequence generated by the agent with ground-truth to assess task completion.",
+      "page": 19,
+      "supporting_evidence_ids": [
+        "S-a1a7b3a4b575"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-a1a7b3a4b575",
+          "document_id": "80be04414fcfe3e74ccd6cae94f538e99c437192d4e01f8cc8dae049b6a1d19a",
+          "page": 19,
+          "section": "4.3 Evaluation Strategy",
+          "text": "Step-wise Action Match, a widely adopted evaluation approach [49, 181], compares the action sequence generated by the agent with ground-truth to assess task completion.",
+          "anchor": "[49, 181]",
+          "paragraph_id": 328,
+          "source_hash": "80be04414fcfe3e74ccd6cae94f538e99c437192d4e01f8cc8dae049b6a1d19a",
+          "grouped": true,
+          "location": "body",
+          "end_page": 19
+        }
+      ],
+      "attribution_scope": "joint",
+      "reason": "The survey cites META-GUI, jointly with another work, as an example of the widely adopted Step-wise Action Match evaluation approach, which compares the agent's generated action sequence with ground truth to assess task completion.",
+      "action": "The survey cites META-GUI, jointly with another work, as an example of the widely adopted Step-wise Action Match evaluation approach, which compares the agent's generated action sequence with ground truth to assess task completion.",
+      "contribution": "The survey cites META-GUI, jointly with another work, as an example of the widely adopted Step-wise Action Match evaluation approach, which compares the agent's generated action sequence with ground truth to assess task completion.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2022.emnlp-main.449",
+      "citing_work_id": "10.48550/arxiv.2504.13865",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S2",
+            "id": "S2",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S2",
+        "behavior": "S2",
+        "qualifier": null,
+        "original_grouped": true,
+        "text": "Step-wise Action Match, a widely adopted evaluation approach [49, 181], compares the action sequence generated by the agent with ground-truth to assess task completion.",
+        "page": 19,
+        "normalizations": [],
+        "per_anchor": {
+          "S2": {
+            "page": 19,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "attribution": "The citations [49, 181] immediately follow 'widely adopted evaluation approach', jointly attributing that protocol use to both cited works.",
+        "source": "S2"
+      },
+      "finding_id": "F-d6c777673098"
+    }
+  ],
+  "shown": [
+    "S-5dca69f5cc64",
+    "S-a1a7b3a4b575",
+    "S-fe9c72fae47e",
+    "S-46337663b662",
+    "S-2dbfc6edc8615e52222a"
+  ],
+  "B": false,
+  "A": false,
+  "independent": false,
+  "snippets": [
+    {
+      "span_id": "S-5dca69f5cc64",
+      "text": "META-GUI [181] provides task execution trajectories and associated dialogue data on the Android platform.",
+      "page": 19,
+      "section": "4.2.2 Operation",
+      "marker": "[181]",
+      "grouped": false,
+      "version": "80be04414fcfe3e74ccd6cae94f538e99c437192d4e01f8cc8dae049b6a1d19a",
+      "location": "body",
+      "next_sentence": "GUI-WORLD [191] further expands to multi-platform environments, encompassing dialogue-based data for dynamic GUI understanding.",
+      "other_anchors": 3
+    },
+    {
+      "span_id": "S-a1a7b3a4b575",
+      "text": "Step-wise Action Match, a widely adopted evaluation approach [49, 181], compares the action sequence generated by the agent with ground-truth to assess task completion.",
+      "page": 19,
+      "section": "4.3 Evaluation Strategy",
+      "marker": "[49, 181]",
+      "grouped": true,
+      "version": "80be04414fcfe3e74ccd6cae94f538e99c437192d4e01f8cc8dae049b6a1d19a",
+      "location": "body",
+      "next_sentence": "A task is considered successfully completed if the two sequences match exactly.",
+      "other_anchors": 3
+    },
+    {
+      "span_id": "S-fe9c72fae47e",
+      "text": "Another early work is META-GUI [90], which uses Faster R-CNN [91] to extract image features from UI pages and BERT [92] to extract text features, merging different modal features for training.",
+      "page": 6,
+      "section": "2.2.2 Multimodal LLM-based GUI Agent",
+      "marker": "META-GUI",
+      "grouped": true,
+      "version": "80be04414fcfe3e74ccd6cae94f538e99c437192d4e01f8cc8dae049b6a1d19a",
+      "location": "body",
+      "next_sentence": "",
+      "other_anchors": 3
+    }
+  ],
+  "cases": [],
+  "status": "UNKNOWN",
+  "issues": [],
+  "steps": [
+    {
+      "visible": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "before": [],
+      "errors": [],
+      "added": [],
+      "reviews": [
+        [],
+        [],
+        []
+      ],
+      "proposals": [
+        {
+          "kind": "BACKGROUND_MENTION",
+          "source": {
+            "id": "S1"
+          },
+          "statement": "META-GUI provides task execution trajectories and associated dialogue data on the Android platform."
+        },
+        {
+          "kind": "BACKGROUND_MENTION",
+          "source": {
+            "id": "S3"
+          },
+          "statement": "The survey describes META-GUI as using Faster R-CNN to extract image features from UI pages and BERT to extract text features, then merging different modal features for training."
+        },
+        {
+          "kind": "BACKGROUND_MENTION",
+          "source": {
+            "id": "S2"
+          },
+          "joint": true,
+          "statement": "The survey cites META-GUI, jointly with another work, as an example of the widely adopted Step-wise Action Match evaluation approach, which compares the agent's generated action sequence with ground truth to assess task completion.",
+          "reason": "The citations [49, 181] immediately follow 'widely adopted evaluation approach', jointly attributing that protocol use to both cited works."
+        }
+      ],
+      "executed": true,
+      "action": "finish",
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S1",
+              "id": "S1",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S1",
+          "behavior": "S1",
+          "qualifier": null,
+          "original_grouped": false,
+          "text": "META-GUI [181] provides task execution trajectories and associated dialogue data on the Android platform.",
+          "page": 19,
+          "normalizations": [],
+          "per_anchor": {
+            "S1": {
+              "page": 19,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "attribution": "",
+          "source": "S1",
+          "accepted_id": "C-36d8ff270abb62df7480"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S3",
+              "id": "S3",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S3",
+          "behavior": "S3",
+          "qualifier": null,
+          "original_grouped": true,
+          "text": "Another early work is META-GUI [90], which uses Faster R-CNN [91] to extract image features from UI pages and BERT [92] to extract text features, merging different modal features for training.",
+          "page": 6,
+          "normalizations": [
+            "restrict_to_joint"
+          ],
+          "per_anchor": {
+            "S3": {
+              "page": 6,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "attribution": "",
+          "source": "S3",
+          "accepted_id": "C-b4d4af6dda2fb11f69d2"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S2",
+              "id": "S2",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S2",
+          "behavior": "S2",
+          "qualifier": null,
+          "original_grouped": true,
+          "text": "Step-wise Action Match, a widely adopted evaluation approach [49, 181], compares the action sequence generated by the agent with ground-truth to assess task completion.",
+          "page": 19,
+          "normalizations": [],
+          "per_anchor": {
+            "S2": {
+              "page": 19,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "attribution": "The citations [49, 181] immediately follow 'widely adopted evaluation approach', jointly attributing that protocol use to both cited works.",
+          "source": "S2",
+          "accepted_id": "C-293dc944bea89b090c56"
+        }
+      ],
+      "seen_saved": 0,
+      "question": "No material gap remains for the visible descriptive claims; an explicit linked performance result or limitation for META-GUI would be needed to change the assessment.",
+      "where": "",
+      "legacy_errors": [],
+      "resolved": {},
+      "open_gaps": null,
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "BACKGROUND_MENTION",
+          "source": "S1",
+          "status": "saved",
+          "id": "C-36d8ff270abb62df7480",
+          "issues": []
+        },
+        {
+          "index": 1,
+          "kind": "BACKGROUND_MENTION",
+          "source": "S3",
+          "status": "saved",
+          "id": "C-b4d4af6dda2fb11f69d2",
+          "issues": []
+        },
+        {
+          "index": 2,
+          "kind": "BACKGROUND_MENTION",
+          "source": "S2",
+          "status": "saved",
+          "id": "C-293dc944bea89b090c56",
+          "issues": []
+        }
+      ],
+      "saved_after": [
+        "C-36d8ff270abb62df7480",
+        "C-b4d4af6dda2fb11f69d2",
+        "C-293dc944bea89b090c56"
+      ],
+      "after": [
+        "C-36d8ff270abb62df7480",
+        "C-b4d4af6dda2fb11f69d2",
+        "C-293dc944bea89b090c56"
+      ],
+      "new": [
+        "C-293dc944bea89b090c56",
+        "C-36d8ff270abb62df7480",
+        "C-b4d4af6dda2fb11f69d2"
+      ],
+      "revised": [],
+      "related": [],
+      "progress": "FACT",
+      "unresolved": []
+    }
+  ],
+  "visible": true,
+  "profiles": [],
+  "basis": {
+    "status": "UNKNOWN",
+    "limitation": "Incomplete author identifiers or affiliations"
+  },
+  "evidence": {
+    "evidence_id": "E-cf4acbf444ec",
+    "target": {
+      "title": "META-GUI: Towards Multi-modal Conversational Agents on Mobile GUI",
+      "year": 2022,
+      "published": "2022-01-01",
+      "doi": "10.18653/v1/2022.emnlp-main.449",
+      "openalex_id": "https://openalex.org/W4385574370",
+      "semantic_id": "",
+      "arxiv_id": "2205.11029",
+      "authors": [
+        {
+          "name": "Liangtai Sun",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5111220718",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xingyu Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-6729-2277",
+          "openalex_id": "https://openalex.org/A5100387346",
+          "semantic_id": ""
+        },
+        {
+          "name": "Lu Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-5685-7017",
+          "openalex_id": "https://openalex.org/A5100432093",
+          "semantic_id": ""
+        },
+        {
+          "name": "Tianle Dai",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zichen Zhu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-9321-5662",
+          "openalex_id": "https://openalex.org/A5067207088",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "openalex_id": "https://openalex.org/A5043098653",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 130,
+      "count_source": "OpenAlex",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "landing": [
+        "https://doi.org/10.18653/v1/2022.emnlp-main.449",
+        "http://arxiv.org/abs/2205.11029"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://aclanthology.org/2022.emnlp-main.449.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2205.11029",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4385574370"
+      ],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2026": 40,
+        "2025": 56,
+        "2024": 30,
+        "2023": 3,
+        "2022": 1
+      },
+      "citation_percentile": 0.96998877,
+      "fwci": 5.1337,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "Task-oriented dialogue (TOD) systems have been widely used by mobile phone intelligent assistants to accomplish tasks such as calendar scheduling or hotel reservation. Current TOD systems usually focus on multi-turn text/speech interaction, then they would call back-end APIs designed for TODs to perform the task. However, this API-based architecture greatly limits the information-searching capability of intelligent assistants and may even lead to task failure if TOD-specific APIs are not available or the task is too complicated to be executed by the provided APIs. In this paper, we propose a new TOD architecture: GUI-based task-oriented dialogue system (GUI-TOD). A GUI-TOD system can directly perform GUI operations on real APPs and execute tasks without invoking TOD-specific backend APIs. Furthermore, we release META-GUI, a dataset for training a Multi-modal convErsaTional Agent on mobile GUI. We also propose a multi-model action prediction and response model, which show promising results on META-GUI. The dataset, codes and leaderboard are publicly available."
+    },
+    "citing": {
+      "title": "A Survey on (M)LLM-Based GUI Agents",
+      "year": 2025,
+      "published": "2025-03-27",
+      "doi": "10.48550/arxiv.2504.13865",
+      "openalex_id": "https://openalex.org/W4416070493",
+      "semantic_id": "",
+      "arxiv_id": "2504.13865",
+      "authors": [
+        {
+          "name": "Fei Tang",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5166030432",
+          "semantic_id": ""
+        },
+        {
+          "name": "Haolei Xu",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0000-0001-5397-8422",
+          "openalex_id": "https://openalex.org/A5047263525",
+          "semantic_id": ""
+        },
+        {
+          "name": "Hang Zhang",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0000-0003-2514-0811",
+          "openalex_id": "https://openalex.org/A5100438478",
+          "semantic_id": ""
+        },
+        {
+          "name": "Siqi Chen",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0009-0005-7790-2672",
+          "openalex_id": "https://openalex.org/A5043374887",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xingyu Wu",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0000-0001-9289-7115",
+          "openalex_id": "https://openalex.org/A5100655845",
+          "semantic_id": ""
+        },
+        {
+          "name": "Yongliang Shen",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0000-0003-0975-3554",
+          "openalex_id": "https://openalex.org/A5004615610",
+          "semantic_id": ""
+        },
+        {
+          "name": "Wenqi Zhang",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0000-0002-8312-0184",
+          "openalex_id": "https://openalex.org/A5100457807",
+          "semantic_id": ""
+        },
+        {
+          "name": "Guiyang Hou",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0009-0009-9163-0633",
+          "openalex_id": "https://openalex.org/A5101963058",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zeqi Tan",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5060694956",
+          "semantic_id": ""
+        },
+        {
+          "name": "Yuchen Yan",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0009-0001-1938-955X",
+          "openalex_id": "https://openalex.org/A5101225951",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kaitao Song",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0000-0002-4046-8594",
+          "openalex_id": "https://openalex.org/A5028035527",
+          "semantic_id": ""
+        },
+        {
+          "name": "Jian Shao",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0000-0002-7842-7616",
+          "openalex_id": "https://openalex.org/A5101687931",
+          "semantic_id": ""
+        },
+        {
+          "name": "Weiming Lü",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0000-0003-1561-2467",
+          "openalex_id": "https://openalex.org/A5026310569",
+          "semantic_id": ""
+        },
+        {
+          "name": "Jun Xiao",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5165951722",
+          "semantic_id": ""
+        },
+        {
+          "name": "Yueting Zhuang",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0000-0001-9017-2508",
+          "openalex_id": "https://openalex.org/A5008666077",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 103,
+      "count_source": "OpenAlex",
+      "venue": "arXiv",
+      "landing": [
+        "http://arxiv.org/abs/2504.13865"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://arxiv.org/pdf/2504.13865",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4416070493"
+      ],
+      "topic": "Robotic Process Automation Applications",
+      "citation_history": {
+        "2026": 84,
+        "2025": 19
+      },
+      "citation_percentile": null,
+      "fwci": null,
+      "work_type": "preprint",
+      "metrics_retrieved_at": "2026-12-15T14:54:35+00:00",
+      "abstract": "Graphical User Interface (GUI) Agents have emerged as a transformative paradigm in human-computer interaction, evolving from rule-based automation scripts to sophisticated AI-driven systems capable of understanding and executing complex interface operations. This survey provides a comprehensive examination of the rapidly advancing field of LLM-based GUI Agents, systematically analyzing their architectural foundations, technical components, and evaluation methodologies. We identify and analyze four fundamental components that constitute modern GUI Agents: (1) perception systems that integrate text-based parsing with multimodal understanding for comprehensive interface comprehension; (2) exploration mechanisms that construct and maintain knowledge bases through internal modeling, historical experience, and external information retrieval; (3) planning frameworks that leverage advanced reasoning methodologies for task decomposition and execution; and (4) interaction systems that manage action generation with robust safety controls. Through rigorous analysis of these components, we reveal how recent advances in large language models and multimodal learning have revolutionized GUI automation across desktop, mobile, and web platforms. We critically examine current evaluation frameworks, highlighting methodological limitations in existing benchmarks while proposing directions for standardization. This survey also identifies key technical challenges, including accurate element localization, effective knowledge retrieval, long-horizon planning, and safety-aware execution control, while outlining promising research directions for enhancing GUI Agents' capabilities. Our systematic review provides researchers and practitioners with a thorough understanding of the field's current state and offers insights into future developments in intelligent interface automation."
+    },
+    "relations": [
+      "cached cites:W4385574370 page=1 size=50",
+      "cached cites:W4385574370 page=1 size=44",
+      "cached graph W4385574370"
+    ],
+    "document": {
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/2504.13865",
+      "sha256": "80be04414fcfe3e74ccd6cae94f538e99c437192d4e01f8cc8dae049b6a1d19a",
+      "file": "blobs/80/80be04414fcfe3e74ccd6cae94f538e99c437192d4e01f8cc8dae049b6a1d19a"
+    },
+    "excerpts": [
+      {
+        "quote": "Another early work is META-GUI [90], which uses Faster R-CNN [91] to extract image features from UI pages and BERT [92] to extract text features, merging different modal features for training.",
+        "context": "Early work based on multimodal training to understand screens, such as UIBert [14], is a Transformer-based [89] model that learns general feature representations of UI interfaces through UI images, text, and view distributions, and is designed with five pre-training tasks to achieve a general model. Another early work is META-GUI [90], which uses Faster R-CNN [91] to extract image features from UI pages and BERT [92] to extract text features, merging different modal features for training.",
+        "page": 6,
+        "section": "2.2.2 Multimodal LLM-based GUI Agent",
+        "anchor": "META-GUI",
+        "span_id": "S-fe9c72fae47e",
+        "block": 153,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 6,
+        "blocks": [
+          153
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-869fe7a84a53",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "WoB[175] × HTML/JS state Goal web ✓ ✓ 2017.08 Rico[176] × / / mobile ✓ 2017.10 MiniWoB++[177] × HTML/JS state Goal web ✓ 2018.02 PIXELHELP[178] × action-match Trajectory mobile ✓ 2020.06 WebSRC[179] × UI/text match Goal web ✓ 2021.11 MoTIF[180] × action/UI-match Trajectory mobile ✓ 2022.08 META-GUI[181] × action-match Trajectory mobile ✓ ✓ 2022.11 WebShop[182] × product attribution match",
+        "context": "Datasets Env. Eval Method Eval Strategy Platform Task Time Per. Ope. Dial. WoB[175] × HTML/JS state Goal web ✓ ✓ 2017.08 Rico[176] × / / mobile ✓ 2017.10 MiniWoB++[177] × HTML/JS state Goal web ✓ 2018.02 PIXELHELP[178] × action-match Trajectory mobile ✓ 2020.06 WebSRC[179] × UI/text match Goal web ✓ 2021.11 MoTIF[180] × action/UI-match Trajectory mobile ✓ 2022.08 META-GUI[181] × action-match Trajectory mobile ✓ ✓ 2022.11 WebShop[182] × product attribution match",
+        "page": 17,
+        "section": "4.1 Environment",
+        "anchor": "[181]",
+        "span_id": "S-46337663b662",
+        "block": 293,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 17,
+        "blocks": [
+          293
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-869fe7a84a53",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "META-GUI [181] provides task execution trajectories and associated dialogue data on the Android platform.",
+        "context": "For instance, the GUIChat modules in MT-Mind2Web [183], WebLINX [200], and GUICourse [190] design multiturn dialogue tasks for web navigation and comprehension. META-GUI [181] provides task execution trajectories and associated dialogue data on the Android platform. GUI-WORLD [191] further expands to multi-platform environments, encompassing dialogue-based data for dynamic GUI understanding.",
+        "page": 19,
+        "section": "4.2.2 Operation",
+        "anchor": "[181]",
+        "span_id": "S-5dca69f5cc64",
+        "block": 326,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 19,
+        "blocks": [
+          326
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-869fe7a84a53",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "Step-wise Action Match, a widely adopted evaluation approach [49, 181], compares the action sequence generated by the agent with ground-truth to assess task completion.",
+        "context": "4.3.1 Trajectory-based methods Trajectory-based methods focus on analyzing the sequence of actions or states generated by an agent during task execution. Step-wise Action Match, a widely adopted evaluation approach [49, 181], compares the action sequence generated by the agent with ground-truth to assess task completion. A task is considered successfully completed if the two sequences match exactly. However, this method may yield unfair evaluation outcomes since agents often require exploratory steps during task execution. If the agent performs actions not accounted for in the dataset, the task is deemed a failure.",
+        "page": 19,
+        "section": "4.3 Evaluation Strategy",
+        "anchor": "[49, 181]",
+        "span_id": "S-a1a7b3a4b575",
+        "block": 328,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 19,
+        "blocks": [
+          328
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-869fe7a84a53",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      }
+    ],
+    "kind": "背景引用",
+    "status": "VERIFIED",
+    "reason": "META-GUI provides task execution trajectories and associated dialogue data on the Android platform. The survey describes META-GUI as using Faster R-CNN to extract image features from UI pages and BERT to extract text features, then merging different modal features for training. The survey cites META-GUI, jointly with another work, as an example of the widely adopted Step-wise Action Match evaluation approach, which compares the agent's generated action sequence with ground truth to assess task completion.",
+    "confidence": 0.9,
+    "classifier": "llm",
+    "labels": [
+      "背景引用"
+    ],
+    "support": {
+      "背景引用": [
+        "S-5dca69f5cc64",
+        "S-fe9c72fae47e",
+        "S-a1a7b3a4b575"
+      ]
+    },
+    "findings": [
+      {
+        "label": "背景引用",
+        "span_id": "S-5dca69f5cc64",
+        "quote": "META-GUI [181] provides task execution trajectories and associated dialogue data on the Android platform.",
+        "reason": "META-GUI provides task execution trajectories and associated dialogue data on the Android platform.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "META-GUI provides task execution trajectories and associated dialogue data on the Android platform.",
+        "citing_action": "META-GUI provides task execution trajectories and associated dialogue data on the Android platform.",
+        "limitations": ""
+      },
+      {
+        "label": "背景引用",
+        "span_id": "S-fe9c72fae47e",
+        "quote": "Another early work is META-GUI [90], which uses Faster R-CNN [91] to extract image features from UI pages and BERT [92] to extract text features, merging different modal features for training.",
+        "reason": "The survey describes META-GUI as using Faster R-CNN to extract image features from UI pages and BERT to extract text features, then merging different modal features for training.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "The survey describes META-GUI as using Faster R-CNN to extract image features from UI pages and BERT to extract text features, then merging different modal features for training.",
+        "citing_action": "The survey describes META-GUI as using Faster R-CNN to extract image features from UI pages and BERT to extract text features, then merging different modal features for training.",
+        "limitations": ""
+      },
+      {
+        "label": "背景引用",
+        "span_id": "S-a1a7b3a4b575",
+        "quote": "Step-wise Action Match, a widely adopted evaluation approach [49, 181], compares the action sequence generated by the agent with ground-truth to assess task completion.",
+        "reason": "The survey cites META-GUI, jointly with another work, as an example of the widely adopted Step-wise Action Match evaluation approach, which compares the agent's generated action sequence with ground truth to assess task completion.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "The survey cites META-GUI, jointly with another work, as an example of the widely adopted Step-wise Action Match evaluation approach, which compares the agent's generated action sequence with ground truth to assess task completion.",
+        "citing_action": "The survey cites META-GUI, jointly with another work, as an example of the widely adopted Step-wise Action Match evaluation approach, which compares the agent's generated action sequence with ground truth to assess task completion.",
+        "limitations": ""
+      }
+    ],
+    "reference": {
+      "reference_id": "R-869fe7a84a53",
+      "method": "arxiv_id",
+      "text": "L. Sun, X. Chen, L. Chen, T. Dai, Z. Zhu, and K. Yu, “Meta-gui: Towards multi-modal conversational agents on mobile gui,” arXiv preprint arXiv:2205.11029, 2022.",
+      "page": 30,
+      "number": 181,
+      "author_key": "sun",
+      "year_key": "2022"
+    },
+    "stage": "classified",
+    "author_overlap": "未发现作者重合线索"
+  },
+  "map": {
+    "S1": {
+      "evidence_id": "S-5dca69f5cc64",
+      "document_id": "80be04414fcfe3e74ccd6cae94f538e99c437192d4e01f8cc8dae049b6a1d19a",
+      "page": 19,
+      "section": "4.2.2 Operation",
+      "text": "META-GUI [181] provides task execution trajectories and associated dialogue data on the Android platform.",
+      "anchor": "[181]",
+      "paragraph_id": 326,
+      "source_hash": "80be04414fcfe3e74ccd6cae94f538e99c437192d4e01f8cc8dae049b6a1d19a",
+      "grouped": false,
+      "location": "body",
+      "end_page": 19
+    },
+    "S2": {
+      "evidence_id": "S-a1a7b3a4b575",
+      "document_id": "80be04414fcfe3e74ccd6cae94f538e99c437192d4e01f8cc8dae049b6a1d19a",
+      "page": 19,
+      "section": "4.3 Evaluation Strategy",
+      "text": "Step-wise Action Match, a widely adopted evaluation approach [49, 181], compares the action sequence generated by the agent with ground-truth to assess task completion.",
+      "anchor": "[49, 181]",
+      "paragraph_id": 328,
+      "source_hash": "80be04414fcfe3e74ccd6cae94f538e99c437192d4e01f8cc8dae049b6a1d19a",
+      "grouped": true,
+      "location": "body",
+      "end_page": 19
+    },
+    "S3": {
+      "evidence_id": "S-fe9c72fae47e",
+      "document_id": "80be04414fcfe3e74ccd6cae94f538e99c437192d4e01f8cc8dae049b6a1d19a",
+      "page": 6,
+      "section": "2.2.2 Multimodal LLM-based GUI Agent",
+      "text": "Another early work is META-GUI [90], which uses Faster R-CNN [91] to extract image features from UI pages and BERT [92] to extract text features, merging different modal features for training.",
+      "anchor": "META-GUI",
+      "paragraph_id": 153,
+      "source_hash": "80be04414fcfe3e74ccd6cae94f538e99c437192d4e01f8cc8dae049b6a1d19a",
+      "grouped": true,
+      "location": "body",
+      "end_page": 6
+    },
+    "S4": {
+      "evidence_id": "S-46337663b662",
+      "document_id": "80be04414fcfe3e74ccd6cae94f538e99c437192d4e01f8cc8dae049b6a1d19a",
+      "page": 17,
+      "section": "4.1 Environment",
+      "text": "WoB[175] × HTML/JS state Goal web ✓ ✓ 2017.08 Rico[176] × / / mobile ✓ 2017.10 MiniWoB++[177] × HTML/JS state Goal web ✓ 2018.02 PIXELHELP[178] × action-match Trajectory mobile ✓ 2020.06 WebSRC[179] × UI/text match Goal web ✓ 2021.11 MoTIF[180] × action/UI-match Trajectory mobile ✓ 2022.08 META-GUI[181] × action-match Trajectory mobile ✓ ✓ 2022.11 WebShop[182] × product attribution match",
+      "anchor": "[181]",
+      "paragraph_id": 293,
+      "source_hash": "80be04414fcfe3e74ccd6cae94f538e99c437192d4e01f8cc8dae049b6a1d19a",
+      "grouped": true,
+      "location": "body",
+      "end_page": 17
+    },
+    "S5": {
+      "evidence_id": "S-2dbfc6edc8615e52222a",
+      "document_id": "80be04414fcfe3e74ccd6cae94f538e99c437192d4e01f8cc8dae049b6a1d19a",
+      "page": 19,
+      "section": "4.2.2 Operation",
+      "text": "META-GUI [181] provides task execution trajectories and associated dialogue data on the Android platform. GUI-WORLD [191] further expands to multi-platform environments, encompassing dialogue-based data for dynamic GUI understanding.",
+      "anchor": "[181]",
+      "paragraph_id": 326,
+      "source_hash": "80be04414fcfe3e74ccd6cae94f538e99c437192d4e01f8cc8dae049b6a1d19a",
+      "grouped": false,
+      "location": "body",
+      "end_page": 19,
+      "context_of": "S-5dca69f5cc64",
+      "same_block": true
+    }
+  },
+  "seconds": 93.02,
+  "cost": {
+    "model": 1
+  }
+}

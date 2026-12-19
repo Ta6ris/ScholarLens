@@ -1,0 +1,838 @@
+{
+  "key": "StateNet",
+  "id": "C31",
+  "fp": "39324626f416c7001329481e5e53fdb169e6f0792fe8cde8943cdc9229f77458",
+  "title": "Recent Neural Methods on Dialogue State Tracking for Task-Oriented Dialogue Systems: A Survey",
+  "eid": "E-77f21ee4189c",
+  "origin": "initial",
+  "stage": "classified",
+  "stop": "PARTIAL",
+  "claims": [
+    {
+      "kind": "BACKGROUND_MENTION",
+      "evidence": [
+        "S2"
+      ],
+      "statement": "The survey groups Ren et al. (2018) with Henderson et al. (2014c, 2014), Wen et al. (2017), and Xu and Hu (2018) as recurrent neural-network-based approaches to dialogue state tracking.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": true,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-866ae868c04354f48454",
+      "anchor_id": "S-e2909ec394ea",
+      "proof": "cluding recurrent neural networks-based (Henderson et al., 2014c; Henderson et al., 2014; Wen et al., 2017; Xu and Hu, 2018; Ren et al., 2018), attention-based models (Wu et al., 2019; Xu and Hu, 2018; Nouri and Hosseini-Asl, 2018), and the very recent transformer-based models (Heck et al., 2020; Ki",
+      "page": 1,
+      "supporting_evidence_ids": [
+        "S-e2909ec394ea"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-e2909ec394ea",
+          "document_id": "e3a39db37ef412457cfb7b6776d30f9127cfe0a891373bc2db20c68fe75096ed",
+          "page": 1,
+          "section": "1 Introduction",
+          "text": "The complexity of DST has driven research to propose various neural approaches, including recurrent neural networks-based (Henderson et al., 2014c; Henderson et al., 2014; Wen et al., 2017; Xu and Hu, 2018; Ren et al., 2018), attention-based models (Wu et al., 2019; Xu and Hu, 2018; Nouri and Hosseini-Asl, 2018), and the very recent transformer-based models (Heck et al., 2020; Kim et al., 2020; Zhang et al., 2019; Lee et al., 2019; Rastogi et al., 2020; Balaraman and Magnini, 2021; Lin et al., 2020).",
+          "anchor": "Ren et al., 2018)",
+          "paragraph_id": 7,
+          "source_hash": "e3a39db37ef412457cfb7b6776d30f9127cfe0a891373bc2db20c68fe75096ed",
+          "grouped": true,
+          "location": "body",
+          "end_page": 1
+        }
+      ],
+      "attribution_scope": "joint",
+      "reason": "The survey groups Ren et al. (2018) with Henderson et al. (2014c, 2014), Wen et al. (2017), and Xu and Hu (2018) as recurrent neural-network-based approaches to dialogue state tracking.",
+      "action": "The survey groups Ren et al. (2018) with Henderson et al. (2014c, 2014), Wen et al. (2017), and Xu and Hu (2018) as recurrent neural-network-based approaches to dialogue state tracking.",
+      "contribution": "The survey groups Ren et al. (2018) with Henderson et al. (2014c, 2014), Wen et al. (2017), and Xu and Hu (2018) as recurrent neural-network-based approaches to dialogue state tracking.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/d18-1299",
+      "citing_work_id": "10.18653/v1/2021.sigdial-1.25",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S2",
+            "id": "S2",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S2",
+        "behavior": "S2",
+        "qualifier": null,
+        "original_grouped": true,
+        "text": "The complexity of DST has driven research to propose various neural approaches, including recurrent neural networks-based (Henderson et al., 2014c; Henderson et al., 2014; Wen et al., 2017; Xu and Hu, 2018; Ren et al., 2018), attention-based models (Wu et al., 2019; Xu and Hu, 2018; Nouri and Hosseini-Asl, 2018), and the very recent transformer-based models (Heck et al., 2020; Kim et al., 2020; Zhang et al., 2019; Lee et al., 2019; Rastogi et al., 2020; Balaraman and Magnini, 2021; Lin et al., 2020).",
+        "page": 1,
+        "normalizations": [],
+        "per_anchor": {
+          "S2": {
+            "page": 1,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "source": "S2"
+      },
+      "finding_id": "F-37f68ff6e613"
+    }
+  ],
+  "shown": [
+    "S-891069616066",
+    "S-e2909ec394ea",
+    "S-6c0efe120920"
+  ],
+  "B": false,
+  "A": false,
+  "independent": true,
+  "snippets": [
+    {
+      "span_id": "S-891069616066",
+      "text": "In this direction, (Ren et al., 2018) proposed",
+      "page": 4,
+      "section": "4 Static Ontology DST Models",
+      "marker": "Ren et al., 2018)",
+      "grouped": false,
+      "version": "e3a39db37ef412457cfb7b6776d30f9127cfe0a891373bc2db20c68fe75096ed",
+      "location": "body",
+      "next_sentence": "",
+      "other_anchors": 2
+    },
+    {
+      "span_id": "S-e2909ec394ea",
+      "text": "The complexity of DST has driven research to propose various neural approaches, including recurrent neural networks-based (Henderson et al., 2014c; Henderson et al., 2014; Wen et al., 2017; Xu and Hu, 2018; Ren et al., 2018), attention-based models (Wu et al., 2019; Xu and Hu, 2018; Nouri and Hosseini-Asl, 2018), and the very recent transformer-based models (Heck et al., 2020; Kim et al., 2020; Zhang et al., 2019; Lee et al., 2019; Rastogi et al., 2020; Balaraman and Magnini, 2021; Lin et al., 2020).",
+      "page": 1,
+      "section": "1 Introduction",
+      "marker": "Ren et al., 2018)",
+      "grouped": true,
+      "version": "e3a39db37ef412457cfb7b6776d30f9127cfe0a891373bc2db20c68fe75096ed",
+      "location": "body",
+      "next_sentence": "In addition, the rapid progress of NLP has provided technologies to address several DST challenges, including predicting slot-values that are not present in training data, moving from rule-based to learning methods for dialogue state updating, and addressing long-term dependency, a crucial aspect in dialogue.",
+      "other_anchors": 2
+    },
+    {
+      "span_id": "S-6c0efe120920",
+      "text": "Word-based DST (Henderson et al., 2014c) 0.691 - - - Scalable Multi-domain DST (Rastogi et al., 2017) 0.703 - - - Pointer (Xu and Hu, 2018) 0.721 - - - Multi-domain DST (Mrkˇsi ́c et al., 2015) 0.750 - - - NBT (Mrkˇsi ́c et al., 2017a) 0.734 0.842 - - BERT-DST (Chao and Lane, 2019) 0.693 0.877 - - GLAD (Zhong et al., 2018) 0.745 0.881 0.356 (1.0) - StateNet (Ren et al., 2018) 0.755 0.889 - - CNN-Delex (Wen et al., 2017) - 0.837 - - FS-NBT (Mrkˇsi ́c and Vuli ́c, 2018) - 0.848 - - GCE (Nouri and Hosseini-Asl, 2018) - 0.885 0.362 (2.0) - GSAT (Balaraman and Magnini, 2019) - 0.887 - - DST Reader (single) (Gao et al., 2019) - - 0.364 (2.1) - TRADE (Wu et al., 2019) - - 0.456 (2.1) - SUMBT (Lee et al., 2019) - 0.910 0.466 (2.0) - NARDST (Le et al., 2020) - - 0.490 (2.1) - SOM-DST (Kim et al., 2020) - - 0.525 (2.1) - DS-Picklist (Zhang et al., 2019) - - 0.533 (2.1) - MinTL (Lin et al., 2020) - - 0.536 (2.1) SST (Chen et al., 2020) - - 0.552 (2.1) - TripPy (Heck et al., 2020) - 0.927 0.553 (2.1) - SGD-Baseline (Rastogi et al., 2020) - 0.810 0.434 (2.1) 0.254 DA-DST (Balaraman and Magnini, 2021) - 0.899 0.454 (2.1) 0.310",
+      "page": 8,
+      "section": "7 DST Challenges and Future Directions",
+      "marker": "Ren et al., 2018)",
+      "grouped": true,
+      "version": "e3a39db37ef412457cfb7b6776d30f9127cfe0a891373bc2db20c68fe75096ed",
+      "location": "body",
+      "next_sentence": "",
+      "other_anchors": 2
+    }
+  ],
+  "cases": [],
+  "status": "INDEPENDENT",
+  "issues": [
+    "Need the full sentence and following description of what Ren et al. (2018) proposed and how StateNet is characterized in the survey's static-ontology section; S1 alone is a truncated clause.",
+    "source:need_visible_anchor",
+    "The table metrics for StateNet (0.755/0.889) are grouped table-only entries without an independent prose result, so no separate numeric benchmark claim can be sourced; no further material gap remains beyond the description and comparison already captured.",
+    "unresolved_at_close",
+    "Stop: S1 is a truncated clause with no stated object, and the only StateNet metrics appear in a table row; no independent prose result or explicit use/extension supports an additional material claim. A self-contained sentence describing StateNet or an explicit prose comparison would be needed to change this."
+  ],
+  "steps": [
+    {
+      "visible": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "before": [],
+      "errors": [],
+      "added": [
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "details": [],
+      "seen_saved": 0,
+      "menu_key": "read_context:S1",
+      "question": "Need the full sentence and following description of what Ren et al. (2018) proposed and how StateNet is characterized in the survey's static-ontology section; S1 alone is a truncated clause.",
+      "where": "read_context:S1",
+      "actual": [
+        "read_context",
+        "S-891069616066"
+      ],
+      "receipt": [],
+      "saved_after": [],
+      "after": [],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "Need the full sentence and following description of what Ren et al. (2018) proposed and how StateNet is characterized in the survey's static-ontology section; S1 alone is a truncated clause."
+      ]
+    },
+    {
+      "visible": [
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "before": [],
+      "errors": [],
+      "added": [
+        "S11",
+        "S12",
+        "S13",
+        "S14"
+      ],
+      "reviews": [
+        []
+      ],
+      "proposals": [
+        {
+          "kind": "BACKGROUND_MENTION",
+          "source": {
+            "id": "S2"
+          },
+          "joint": true,
+          "statement": "The survey groups Ren et al. (2018) with Henderson et al. (2014c, 2014), Wen et al. (2017), and Xu and Hu (2018) as recurrent neural-network-based approaches to dialogue state tracking."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S2",
+              "id": "S2",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S2",
+          "behavior": "S2",
+          "qualifier": null,
+          "original_grouped": true,
+          "text": "The complexity of DST has driven research to propose various neural approaches, including recurrent neural networks-based (Henderson et al., 2014c; Henderson et al., 2014; Wen et al., 2017; Xu and Hu, 2018; Ren et al., 2018), attention-based models (Wu et al., 2019; Xu and Hu, 2018; Nouri and Hosseini-Asl, 2018), and the very recent transformer-based models (Heck et al., 2020; Kim et al., 2020; Zhang et al., 2019; Lee et al., 2019; Rastogi et al., 2020; Balaraman and Magnini, 2021; Lin et al., 2020).",
+          "page": 1,
+          "normalizations": [],
+          "per_anchor": {
+            "S2": {
+              "page": 1,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "source": "S2",
+          "accepted_id": "C-866ae868c04354f48454"
+        }
+      ],
+      "seen_saved": 0,
+      "menu_key": "search_document",
+      "question": "Need a standalone sentence describing or evaluating StateNet or Ren et al. (2018); the current target mentions are a truncated 'proposed' clause and a table row.",
+      "where": "search_document",
+      "actual": [
+        "search_document",
+        "StateNet"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "BACKGROUND_MENTION",
+          "source": "S2",
+          "status": "saved",
+          "id": "C-866ae868c04354f48454",
+          "issues": []
+        }
+      ],
+      "saved_after": [
+        "C-866ae868c04354f48454"
+      ],
+      "after": [
+        "C-866ae868c04354f48454"
+      ],
+      "new": [
+        "C-866ae868c04354f48454"
+      ],
+      "revised": [],
+      "related": [],
+      "progress": "FACT",
+      "unresolved": [
+        "Need the full sentence and following description of what Ren et al. (2018) proposed and how StateNet is characterized in the survey's static-ontology section; S1 alone is a truncated clause."
+      ]
+    },
+    {
+      "visible": [
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "before": [
+        "C-866ae868c04354f48454"
+      ],
+      "errors": [
+        "source:need_visible_anchor"
+      ],
+      "added": [],
+      "reviews": [
+        [
+          "source:need_visible_anchor"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "BENCHMARK_COMPARISON",
+          "source": {
+            "id": "S13"
+          },
+          "statement": "The survey reports that, compared with fully statistical NBT, StateNet achieves high performance even when using a rule-based update function."
+        }
+      ],
+      "executed": true,
+      "action": "review",
+      "details": [
+        {}
+      ],
+      "seen_saved": 1,
+      "question": "The table metrics for StateNet (0.755/0.889) are grouped table-only entries without an independent prose result, so no separate numeric benchmark claim can be sourced; no further material gap remains beyond the description and comparison already captured.",
+      "where": "",
+      "review_close": true,
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "BENCHMARK_COMPARISON",
+          "source": null,
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "source:need_visible_anchor"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-866ae868c04354f48454"
+      ],
+      "after": [
+        "C-866ae868c04354f48454"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "NONE",
+      "unresolved": [
+        "Need the full sentence and following description of what Ren et al. (2018) proposed and how StateNet is characterized in the survey's static-ontology section; S1 alone is a truncated clause.",
+        "source:need_visible_anchor",
+        "The table metrics for StateNet (0.755/0.889) are grouped table-only entries without an independent prose result, so no separate numeric benchmark claim can be sourced; no further material gap remains beyond the description and comparison already captured."
+      ]
+    },
+    {
+      "visible": [
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "before": [
+        "C-866ae868c04354f48454"
+      ],
+      "errors": [
+        "unresolved_at_close"
+      ],
+      "added": [],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "finish",
+      "details": [],
+      "seen_saved": 1,
+      "question": "Stop: S1 is a truncated clause with no stated object, and the only StateNet metrics appear in a table row; no independent prose result or explicit use/extension supports an additional material claim. A self-contained sentence describing StateNet or an explicit prose comparison would be needed to change this.",
+      "where": "",
+      "receipt": [],
+      "saved_after": [
+        "C-866ae868c04354f48454"
+      ],
+      "after": [
+        "C-866ae868c04354f48454"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "NONE",
+      "unresolved": [
+        "Need the full sentence and following description of what Ren et al. (2018) proposed and how StateNet is characterized in the survey's static-ontology section; S1 alone is a truncated clause.",
+        "source:need_visible_anchor",
+        "The table metrics for StateNet (0.755/0.889) are grouped table-only entries without an independent prose result, so no separate numeric benchmark claim can be sourced; no further material gap remains beyond the description and comparison already captured.",
+        "unresolved_at_close",
+        "Stop: S1 is a truncated clause with no stated object, and the only StateNet metrics appear in a table row; no independent prose result or explicit use/extension supports an additional material claim. A self-contained sentence describing StateNet or an explicit prose comparison would be needed to change this."
+      ]
+    }
+  ],
+  "visible": true,
+  "profiles": [],
+  "basis": {
+    "status": "INDEPENDENT",
+    "basis": "Disjoint stable author identifiers and publication affiliations"
+  },
+  "evidence": {
+    "evidence_id": "E-77f21ee4189c",
+    "target": {
+      "title": "Towards Universal Dialogue State Tracking",
+      "year": 2018,
+      "published": "2018-01-01",
+      "doi": "10.18653/v1/d18-1299",
+      "openalex_id": "https://openalex.org/W2963641152",
+      "semantic_id": "",
+      "arxiv_id": "1810.09587",
+      "authors": [
+        {
+          "name": "Liliang Ren",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5055976235",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kaige Xie",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5032594507",
+          "semantic_id": ""
+        },
+        {
+          "name": "Chen Lü",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0003-1927-2391",
+          "openalex_id": "https://openalex.org/A5100605099",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "openalex_id": "https://openalex.org/A5043098653",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 170,
+      "count_source": "OpenAlex",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "landing": [
+        "https://doi.org/10.18653/v1/d18-1299",
+        "http://arxiv.org/abs/1810.09587"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://www.aclweb.org/anthology/D18-1299.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1810.09587",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W2963641152"
+      ],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2026": 4,
+        "2025": 12,
+        "2024": 11,
+        "2023": 26,
+        "2022": 27,
+        "2021": 26,
+        "2020": 35,
+        "2019": 29
+      },
+      "citation_percentile": 0.97121787,
+      "fwci": 6.4019,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "Dialogue state tracker is the core part of a spoken dialogue system. It estimates the beliefs of possible user’s goals at every dialogue turn. However, for most current approaches, it’s difficult to scale to large dialogue domains. They have one or more of following limitations: (a) Some models don’t work in the situation where slot values in ontology changes dynamically; (b) The number of model parameters is proportional to the number of slots; (c) Some models extract features based on hand-crafted lexicons. To tackle these challenges, we propose StateNet, a universal dialogue state tracker. It is independent of the number of values, shares parameters across all slots, and uses pre-trained word vectors instead of explicit semantic dictionaries. Our experiments on two datasets show that our approach not only overcomes the limitations, but also significantly outperforms the performance of state-of-the-art approaches."
+    },
+    "citing": {
+      "title": "Recent Neural Methods on Dialogue State Tracking for Task-Oriented Dialogue Systems: A Survey",
+      "year": 2021,
+      "published": "2021-01-01",
+      "doi": "10.18653/v1/2021.sigdial-1.25",
+      "openalex_id": "https://openalex.org/W3184055159",
+      "semantic_id": "",
+      "arxiv_id": "",
+      "authors": [
+        {
+          "name": "Vevake Balaraman",
+          "affiliations": [
+            "University of Trento",
+            "Fondazione Bruno Kessler"
+          ],
+          "orcid": "https://orcid.org/0000-0002-1741-4969",
+          "openalex_id": "https://openalex.org/A5049406665",
+          "semantic_id": ""
+        },
+        {
+          "name": "Seyedmostafa Sheikhalishahi",
+          "affiliations": [
+            "University of Trento",
+            "Fondazione Bruno Kessler"
+          ],
+          "orcid": "https://orcid.org/0000-0002-0121-0160",
+          "openalex_id": "https://openalex.org/A5059313480",
+          "semantic_id": ""
+        },
+        {
+          "name": "Bernardo Magnini",
+          "affiliations": [
+            "Fondazione Bruno Kessler"
+          ],
+          "orcid": "https://orcid.org/0000-0002-0740-5778",
+          "openalex_id": "https://openalex.org/A5066077296",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 87,
+      "count_source": "OpenAlex",
+      "venue": "Annual Meeting of the Special Interest Group on Discourse and Dialogue",
+      "landing": [
+        "https://doi.org/10.18653/v1/2021.sigdial-1.25"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://aclanthology.org/2021.sigdial-1.25.pdf",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W3184055159"
+      ],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2026": 15,
+        "2025": 16,
+        "2024": 20,
+        "2023": 16,
+        "2022": 17,
+        "2021": 3
+      },
+      "citation_percentile": 0.93777768,
+      "fwci": 3.3705,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "This paper aims at providing a comprehensive overview of recent developments in dialogue state tracking (DST) for task-oriented conversational systems. We introduce the task, the main datasets that have been exploited as well as their evaluation metrics, and we analyze several proposed approaches. We distinguish between static ontology DST models, which predict a fixed set of dialogue states, and dynamic ontology models, which can predict dialogue states even when the ontology changes. We also discuss the model’s ability to track either single or multiple domains and to scale to new domains, both in terms of knowledge transfer and zero-shot learning. We cover a period from 2013 to 2020, showing a significant increase of multiple domain methods, most of them utilizing pre-trained language models."
+    },
+    "relations": [
+      "OpenAlex cites:W2963641152 page=1",
+      "OpenAlex publication_date:desc",
+      "OpenAlex publication_date:asc",
+      "OpenAlex cited_by_count:desc",
+      "cached graph W2963641152"
+    ],
+    "document": {
+      "source": "OpenAlex OA",
+      "url": "https://aclanthology.org/2021.sigdial-1.25.pdf",
+      "sha256": "e3a39db37ef412457cfb7b6776d30f9127cfe0a891373bc2db20c68fe75096ed",
+      "file": "blobs/e3/e3a39db37ef412457cfb7b6776d30f9127cfe0a891373bc2db20c68fe75096ed"
+    },
+    "excerpts": [
+      {
+        "quote": "The complexity of DST has driven research to propose various neural approaches, including recurrent neural networks-based (Henderson et al., 2014c; Henderson et al., 2014; Wen et al., 2017; Xu and Hu, 2018; Ren et al., 2018), attention-based models (Wu et al., 2019; Xu and Hu, 2018; Nouri and Hosseini-Asl, 2018), and the very recent transformer-based models (Heck et al., 2020; Kim et al., 2020; Zhang et al., 2019; Lee et al., 2019; Rastogi et al., 2020; Balaraman and Magnini, 2021; Lin et al., 2020).",
+        "context": "dialogues, although it is more complex than the standard slot filling task. In fact, while slot filling involves predicting the slot-value pairs referred in a particular turn in dialogue (Louvan and Magnini, 2020), DST involves predicting the slot-value pairs at the dialogue level until the current turn. The complexity of DST has driven research to propose various neural approaches, including recurrent neural networks-based (Henderson et al., 2014c; Henderson et al., 2014; Wen et al., 2017; Xu and Hu, 2018; Ren et al., 2018), attention-based models (Wu et al., 2019; Xu and Hu, 2018; Nouri and Hosseini-Asl, 2018), and the very recent transformer-based models (Heck et al., 2020; Kim et al., 2020; Zhang et al., 2019; Lee et al., 2019; Rastogi et al., 2020; Balaraman and Magnini, 2021; Lin et al., 2020). In addition, the rapid progress of NLP has provided technologies to address several DST challenges, including predicting slot-values that are not present in training data, moving from rule-based to learning methods for dialogue state updating, and addressing long-term dependency, a crucial aspect in dialogue. Furthermore, encouraged by the considerable success in modeling single domain dialogues (Henderson et al., 2014c; Wen et al., 2017; Mrkˇsi ́c et al., 2017a), research on DST has recently moved toward building models that can handle multiple domains (Wu et al., 2019; Zhang et al., 2019; Zhong et al., 2018; Heck et al., 2020), and that are flexible enough to be adapted to new domains (Rastogi et al., 2020; Balaraman and Magnini, 2021; Lin et al., 2020; Gao et al., 2019).",
+        "page": 1,
+        "section": "1 Introduction",
+        "anchor": "Ren et al., 2018)",
+        "span_id": "S-e2909ec394ea",
+        "block": 7,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          7
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-ed97c814119b",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "In this direction, (Ren et al., 2018) proposed",
+        "context": "Parameter sharing. While the previous models consist of a separate encoder for each slot whose values have to be predicted, the DST efficiency crucially depends on the number of model parameters. In this direction, (Ren et al., 2018) proposed",
+        "page": 4,
+        "section": "4 Static Ontology DST Models",
+        "anchor": "Ren et al., 2018)",
+        "span_id": "S-891069616066",
+        "block": 46,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          46
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-ed97c814119b",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "Word-based DST (Henderson et al., 2014c) 0.691 - - - Scalable Multi-domain DST (Rastogi et al., 2017) 0.703 - - - Pointer (Xu and Hu, 2018) 0.721 - - - Multi-domain DST (Mrkˇsi ́c et al., 2015) 0.750 - - - NBT (Mrkˇsi ́c et al., 2017a) 0.734 0.842 - - BERT-DST (Chao and Lane, 2019) 0.693 0.877 - - GLAD (Zhong et al., 2018) 0.745 0.881 0.356 (1.0) - StateNet (Ren et al., 2018) 0.755 0.889 - - CNN-Delex (Wen et al., 2017) - 0.837 - - FS-NBT (Mrkˇsi ́c and Vuli ́c, 2018) - 0.848 - - GCE (Nouri and Hosseini-Asl, 2018) - 0.885 0.362 (2.0) - GSAT (Balaraman and Magnini, 2019) - 0.887 - - DST Reader (single) (Gao et al., 2019) - - 0.364 (2.1) - TRADE (Wu et al., 2019) - - 0.456 (2.1) - SUMBT (Lee et al., 2019) - 0.910 0.466 (2.0) - NARDST (Le et al., 2020) - - 0.490 (2.1) - SOM-DST (Kim et al., 2020) - - 0.525 (2.1) - DS-Picklist (Zhang et al., 2019) - - 0.533 (2.1) - MinTL (Lin et al., 2020) - - 0.536 (2.1) SST (Chen et al., 2020) - - 0.552 (2.1) - TripPy (Heck et al., 2020) - 0.927 0.553 (2.1) - SGD-Baseline (Rastogi et al., 2020) - 0.810 0.434 (2.1) 0.254 DA-DST (Balaraman and Magnini, 2021) - 0.899 0.454 (2.1) 0.310",
+        "context": "Word-based DST (Henderson et al., 2014c) 0.691 - - - Scalable Multi-domain DST (Rastogi et al., 2017) 0.703 - - - Pointer (Xu and Hu, 2018) 0.721 - - - Multi-domain DST (Mrkˇsi ́c et al., 2015) 0.750 - - - NBT (Mrkˇsi ́c et al., 2017a) 0.734 0.842 - - BERT-DST (Chao and Lane, 2019) 0.693 0.877 - - GLAD (Zhong et al., 2018) 0.745 0.881 0.356 (1.0) - StateNet (Ren et al., 2018) 0.755 0.889 - - CNN-Delex (Wen et al., 2017) - 0.837 - - FS-NBT (Mrkˇsi ́c and Vuli ́c, 2018) - 0.848 - - GCE (Nouri and Hosseini-Asl, 2018) - 0.885 0.362 (2.0) - GSAT (Balaraman and Magnini, 2019) - 0.887 - - DST Reader (single) (Gao et al., 2019) - - 0.364 (2.1) - TRADE (Wu et al., 2019) - - 0.456 (2.1) - SUMBT (Lee et al., 2019) - 0.910 0.466 (2.0) - NARDST (Le et al., 2020) - - 0.490 (2.1) - SOM-DST (Kim et al., 2020) - - 0.525 (2.1) - DS-Picklist (Zhang et al., 2019) - - 0.533 (2.1) - MinTL (Lin et al., 2020) - - 0.536 (2.1) SST (Chen et al., 2020) - - 0.552 (2.1) - TripPy (Heck et al., 2020) - 0.927 0.553 (2.1) - SGD-Baseline (Rastogi et al., 2020) - 0.810 0.434 (2.1) 0.254 DA-DST (Balaraman and Magnini, 2021) - 0.899 0.454 (2.1) 0.310",
+        "page": 8,
+        "section": "7 DST Challenges and Future Directions",
+        "anchor": "Ren et al., 2018)",
+        "span_id": "S-6c0efe120920",
+        "block": 79,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 8,
+        "blocks": [
+          79
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-ed97c814119b",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      }
+    ],
+    "kind": "背景引用",
+    "status": "VERIFIED",
+    "reason": "The survey groups Ren et al. (2018) with Henderson et al. (2014c, 2014), Wen et al. (2017), and Xu and Hu (2018) as recurrent neural-network-based approaches to dialogue state tracking.",
+    "confidence": 0.9,
+    "classifier": "llm",
+    "labels": [
+      "背景引用"
+    ],
+    "support": {
+      "背景引用": [
+        "S-e2909ec394ea"
+      ]
+    },
+    "findings": [
+      {
+        "label": "背景引用",
+        "span_id": "S-e2909ec394ea",
+        "quote": "cluding recurrent neural networks-based (Henderson et al., 2014c; Henderson et al., 2014; Wen et al., 2017; Xu and Hu, 2018; Ren et al., 2018), attention-based models (Wu et al., 2019; Xu and Hu, 2018; Nouri and Hosseini-Asl, 2018), and the very recent transformer-based models (Heck et al., 2020; Ki",
+        "reason": "The survey groups Ren et al. (2018) with Henderson et al. (2014c, 2014), Wen et al. (2017), and Xu and Hu (2018) as recurrent neural-network-based approaches to dialogue state tracking.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "The survey groups Ren et al. (2018) with Henderson et al. (2014c, 2014), Wen et al. (2017), and Xu and Hu (2018) as recurrent neural-network-based approaches to dialogue state tracking.",
+        "citing_action": "The survey groups Ren et al. (2018) with Henderson et al. (2014c, 2014), Wen et al. (2017), and Xu and Hu (2018) as recurrent neural-network-based approaches to dialogue state tracking.",
+        "limitations": ""
+      }
+    ],
+    "reference": {
+      "reference_id": "R-ed97c814119b",
+      "method": "title_author",
+      "text": "Liliang Ren, Kaige Xie, Lu Chen, and Kai Yu. 2018. Towards universal dialogue state tracking. In Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing, pages 2780– 2786, Brussels, Belgium. Association for Computational Linguistics.",
+      "page": 11,
+      "number": null,
+      "author_key": "ren",
+      "year_key": "2018"
+    },
+    "stage": "classified",
+    "author_overlap": "未发现作者重合线索"
+  },
+  "map": {
+    "S1": {
+      "evidence_id": "S-891069616066",
+      "document_id": "e3a39db37ef412457cfb7b6776d30f9127cfe0a891373bc2db20c68fe75096ed",
+      "page": 4,
+      "section": "4 Static Ontology DST Models",
+      "text": "In this direction, (Ren et al., 2018) proposed",
+      "anchor": "Ren et al., 2018)",
+      "paragraph_id": 46,
+      "source_hash": "e3a39db37ef412457cfb7b6776d30f9127cfe0a891373bc2db20c68fe75096ed",
+      "grouped": false,
+      "location": "body",
+      "end_page": 4
+    },
+    "S2": {
+      "evidence_id": "S-e2909ec394ea",
+      "document_id": "e3a39db37ef412457cfb7b6776d30f9127cfe0a891373bc2db20c68fe75096ed",
+      "page": 1,
+      "section": "1 Introduction",
+      "text": "The complexity of DST has driven research to propose various neural approaches, including recurrent neural networks-based (Henderson et al., 2014c; Henderson et al., 2014; Wen et al., 2017; Xu and Hu, 2018; Ren et al., 2018), attention-based models (Wu et al., 2019; Xu and Hu, 2018; Nouri and Hosseini-Asl, 2018), and the very recent transformer-based models (Heck et al., 2020; Kim et al., 2020; Zhang et al., 2019; Lee et al., 2019; Rastogi et al., 2020; Balaraman and Magnini, 2021; Lin et al., 2020).",
+      "anchor": "Ren et al., 2018)",
+      "paragraph_id": 7,
+      "source_hash": "e3a39db37ef412457cfb7b6776d30f9127cfe0a891373bc2db20c68fe75096ed",
+      "grouped": true,
+      "location": "body",
+      "end_page": 1
+    },
+    "S3": {
+      "evidence_id": "S-6c0efe120920",
+      "document_id": "e3a39db37ef412457cfb7b6776d30f9127cfe0a891373bc2db20c68fe75096ed",
+      "page": 8,
+      "section": "7 DST Challenges and Future Directions",
+      "text": "Word-based DST (Henderson et al., 2014c) 0.691 - - - Scalable Multi-domain DST (Rastogi et al., 2017) 0.703 - - - Pointer (Xu and Hu, 2018) 0.721 - - - Multi-domain DST (Mrkˇsi ́c et al., 2015) 0.750 - - - NBT (Mrkˇsi ́c et al., 2017a) 0.734 0.842 - - BERT-DST (Chao and Lane, 2019) 0.693 0.877 - - GLAD (Zhong et al., 2018) 0.745 0.881 0.356 (1.0) - StateNet (Ren et al., 2018) 0.755 0.889 - - CNN-Delex (Wen et al., 2017) - 0.837 - - FS-NBT (Mrkˇsi ́c and Vuli ́c, 2018) - 0.848 - - GCE (Nouri and Hosseini-Asl, 2018) - 0.885 0.362 (2.0) - GSAT (Balaraman and Magnini, 2019) - 0.887 - - DST Reader (single) (Gao et al., 2019) - - 0.364 (2.1) - TRADE (Wu et al., 2019) - - 0.456 (2.1) - SUMBT (Lee et al., 2019) - 0.910 0.466 (2.0) - NARDST (Le et al., 2020) - - 0.490 (2.1) - SOM-DST (Kim et al., 2020) - - 0.525 (2.1) - DS-Picklist (Zhang et al., 2019) - - 0.533 (2.1) - MinTL (Lin et al., 2020) - - 0.536 (2.1) SST (Chen et al., 2020) - - 0.552 (2.1) - TripPy (Heck et al., 2020) - 0.927 0.553 (2.1) - SGD-Baseline (Rastogi et al., 2020) - 0.810 0.434 (2.1) 0.254 DA-DST (Balaraman and Magnini, 2021) - 0.899 0.454 (2.1) 0.310",
+      "anchor": "Ren et al., 2018)",
+      "paragraph_id": 79,
+      "source_hash": "e3a39db37ef412457cfb7b6776d30f9127cfe0a891373bc2db20c68fe75096ed",
+      "grouped": true,
+      "location": "body",
+      "end_page": 8
+    },
+    "S4": {
+      "evidence_id": "S-dfc41b1d53a90a0c1a02",
+      "document_id": "e3a39db37ef412457cfb7b6776d30f9127cfe0a891373bc2db20c68fe75096ed",
+      "page": 4,
+      "section": "4 Static Ontology DST Models",
+      "text": "Parameter sharing. While the previous models consist of a separate encoder for each slot whose values have to be predicted, the DST efficiency crucially depends on the number of model parameters. In this direction, (Ren et al., 2018) proposed",
+      "anchor": "Ren et al., 2018)",
+      "paragraph_id": 46,
+      "source_hash": "e3a39db37ef412457cfb7b6776d30f9127cfe0a891373bc2db20c68fe75096ed",
+      "grouped": false,
+      "location": "body",
+      "end_page": 4,
+      "context_of": "S-891069616066"
+    },
+    "S5": {
+      "evidence_id": "S-ee7c2ffaf2ae5b068240",
+      "document_id": "e3a39db37ef412457cfb7b6776d30f9127cfe0a891373bc2db20c68fe75096ed",
+      "page": 4,
+      "section": "4 Static Ontology DST Models",
+      "paragraph_id": 44,
+      "offset": 0,
+      "text": "Delexicalization.",
+      "anchor": "",
+      "source_hash": "e3a39db37ef412457cfb7b6776d30f9127cfe0a891373bc2db20c68fe75096ed"
+    },
+    "S6": {
+      "evidence_id": "S-fe052cab23b54bce0d8a",
+      "document_id": "e3a39db37ef412457cfb7b6776d30f9127cfe0a891373bc2db20c68fe75096ed",
+      "page": 4,
+      "section": "4 Static Ontology DST Models",
+      "paragraph_id": 44,
+      "offset": 18,
+      "text": "Delexicalization is an effective approach adopted to counter imbalanced training data for slot-values.",
+      "anchor": "",
+      "source_hash": "e3a39db37ef412457cfb7b6776d30f9127cfe0a891373bc2db20c68fe75096ed"
+    },
+    "S7": {
+      "evidence_id": "S-aa50b06b807b7d16ca92",
+      "document_id": "e3a39db37ef412457cfb7b6776d30f9127cfe0a891373bc2db20c68fe75096ed",
+      "page": 4,
+      "section": "4 Static Ontology DST Models",
+      "paragraph_id": 44,
+      "offset": 121,
+      "text": "In this regard, the slot values in the input are replaced with labels corresponding to slot names.",
+      "anchor": "",
+      "source_hash": "e3a39db37ef412457cfb7b6776d30f9127cfe0a891373bc2db20c68fe75096ed"
+    },
+    "S8": {
+      "evidence_id": "S-43b96b20306c902409eb",
+      "document_id": "e3a39db37ef412457cfb7b6776d30f9127cfe0a891373bc2db20c68fe75096ed",
+      "page": 4,
+      "section": "4 Static Ontology DST Models",
+      "paragraph_id": 44,
+      "offset": 220,
+      "text": "For instance, I want Chinese food is delexicalised as I want F.VALUE F.SLOT.",
+      "anchor": "",
+      "source_hash": "e3a39db37ef412457cfb7b6776d30f9127cfe0a891373bc2db20c68fe75096ed"
+    },
+    "S9": {
+      "evidence_id": "S-05f4e3f6420aacc005dd",
+      "document_id": "e3a39db37ef412457cfb7b6776d30f9127cfe0a891373bc2db20c68fe75096ed",
+      "page": 4,
+      "section": "4 Static Ontology DST Models",
+      "paragraph_id": 44,
+      "offset": 297,
+      "text": "It has to be noted that replacing slot-values needs a semantic dictionary listing the possible values for each slot. (Henderson et al., 2014c; Henderson et al., 2014) has proposed a word-based DST with recurrent neural networks that uses delexicalization on top of an input representation based on Automatic Speech Recognition.",
+      "anchor": "",
+      "source_hash": "e3a39db37ef412457cfb7b6776d30f9127cfe0a891373bc2db20c68fe75096ed"
+    },
+    "S10": {
+      "evidence_id": "S-c8cb549b29bd1033c5dc",
+      "document_id": "e3a39db37ef412457cfb7b6776d30f9127cfe0a891373bc2db20c68fe75096ed",
+      "page": 4,
+      "section": "4 Static Ontology DST Models",
+      "paragraph_id": 44,
+      "offset": 625,
+      "text": "This allows to improve the system robustness with respect to the user expressions mentioning slot values.",
+      "anchor": "",
+      "source_hash": "e3a39db37ef412457cfb7b6776d30f9127cfe0a891373bc2db20c68fe75096ed"
+    },
+    "S11": {
+      "evidence_id": "S-ee386fb243cff2ad7c12",
+      "document_id": "e3a39db37ef412457cfb7b6776d30f9127cfe0a891373bc2db20c68fe75096ed",
+      "page": 5,
+      "section": "4 Static Ontology DST Models",
+      "paragraph_id": 51,
+      "offset": 0,
+      "text": "StateNet, a DST sharing the parameters for all slots, thus reducing the number of model parameters.",
+      "anchor": "",
+      "source_hash": "e3a39db37ef412457cfb7b6776d30f9127cfe0a891373bc2db20c68fe75096ed"
+    },
+    "S12": {
+      "evidence_id": "S-8b395e45ddde44c106fd",
+      "document_id": "e3a39db37ef412457cfb7b6776d30f9127cfe0a891373bc2db20c68fe75096ed",
+      "page": 5,
+      "section": "4 Static Ontology DST Models",
+      "paragraph_id": 51,
+      "offset": 100,
+      "text": "StateNet combines a n-gram input feature representation with a slot representation, and uses long short term memory (LSTM) to encode them into a single vector.",
+      "anchor": "",
+      "source_hash": "e3a39db37ef412457cfb7b6776d30f9127cfe0a891373bc2db20c68fe75096ed"
+    },
+    "S13": {
+      "evidence_id": "S-07a3725fe34801399de4",
+      "document_id": "e3a39db37ef412457cfb7b6776d30f9127cfe0a891373bc2db20c68fe75096ed",
+      "page": 5,
+      "section": "4 Static Ontology DST Models",
+      "paragraph_id": 51,
+      "offset": 463,
+      "text": "Compared with fully statistical NBT, StateNet achieves high performance even with a rule-based update function.",
+      "anchor": "",
+      "source_hash": "e3a39db37ef412457cfb7b6776d30f9127cfe0a891373bc2db20c68fe75096ed"
+    },
+    "S14": {
+      "evidence_id": "S-f168a005fbbbd2914a4e",
+      "document_id": "e3a39db37ef412457cfb7b6776d30f9127cfe0a891373bc2db20c68fe75096ed",
+      "page": 8,
+      "section": "7 DST Challenges and Future Directions",
+      "paragraph_id": 79,
+      "offset": 0,
+      "text": "Word-based DST (Henderson et al., 2014c) 0.691 - - - Scalable Multi-domain DST (Rastogi et al., 2017) 0.703 - - - Pointer (Xu and Hu, 2018) 0.721 - - - Multi-domain DST (Mrkˇsi ́c et al., 2015) 0.750 - - - NBT (Mrkˇsi ́c et al., 2017a) 0.734 0.842 - - BERT-DST (Chao and Lane, 2019) 0.693 0.877 - - GLAD (Zhong et al., 2018) 0.745 0.881 0.356 (1.0) - StateNet (Ren et al., 2018) 0.755 0.889 - - CNN-Delex (Wen et al., 2017) - 0.837 - - FS-NBT (Mrkˇsi ́c and Vuli ́c, 2018) - 0.848 - - GCE (Nouri and Hosseini-Asl, 2018) - 0.885 0.362 (2.0) - GSAT (Balaraman and Magnini, 2019) - 0.887 - - DST Reader (single) (Gao et al., 2019) - - 0.364 (2.1) - TRAD",
+      "anchor": "",
+      "source_hash": "e3a39db37ef412457cfb7b6776d30f9127cfe0a891373bc2db20c68fe75096ed"
+    }
+  },
+  "seconds": 104.77,
+  "cost": {
+    "model": 4
+  }
+}

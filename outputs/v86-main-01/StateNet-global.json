@@ -1,0 +1,50 @@
+{
+  "contributions": [
+    "method",
+    "model"
+  ],
+  "ids": [
+    "C143",
+    "C13",
+    "C33",
+    "C138",
+    "C29",
+    "C140",
+    "C48",
+    "C27",
+    "C12",
+    "C38",
+    "C55",
+    "C108",
+    "C35",
+    "C40",
+    "C43",
+    "C73",
+    "C31",
+    "C24",
+    "C18",
+    "C100"
+  ],
+  "reasons": [
+    "Proposed model is based on StateNet; pretraining adapts it without parameter sharing.",
+    "Verified Gao calls StateNet more scalable with domain size; specific strength.",
+    "Credits StateNet with state-of-the-art performance, parameter independence, and dynamic slot support.",
+    "Calls StateNet current state-of-the-art DST and notes extendability to new candidates.",
+    "Summarizes StateNet’s value independence, slot parameter sharing, and pretrained word vectors; baseline.",
+    "Describes StateNet and notes extendability to new slot-value candidates with embeddings.",
+    "States StateNet shares all slot parameters and fixes word embeddings for new slots.",
+    "States StateNet shares all slot parameters and fixes embeddings for new slots; notes scaling limits.",
+    "Verified Fung describes StateNet generating history representation and comparing value-vector distances.",
+    "Adopts Ren et al.’s L2 distance and multilabel state decomposition for DST.",
+    "Follows StateNet for GloVe/character embeddings kept fixed; describes distance scoring.",
+    "Follows Ren et al.’s domain-slot concatenation representation for slot information.",
+    "Compares against StateNet as SOTA without BERT on CamRest676 benchmark.",
+    "Credits parameter sharing among slots, including StateNet, with improving rare slot tracking.",
+    "Describes StateNet as composing dialogue-history representation and measuring value-vector distances.",
+    "Describes StateNet using LSTM to track dialogue states and output value distributions.",
+    "Survey reports StateNet WoZ2.0/DSTC2 scores in comparative results table.",
+    "Benchmark table evaluates StateNet at 75.5% and 88.9%.",
+    "Benchmark table evaluates StateNetPSI at 0.889 joint accuracy.",
+    "Describes slot-independent methods sharing parameters across all slots, citing StateNet."
+  ]
+}

@@ -1,0 +1,3097 @@
+{
+  "rada mihalcea": [
+    {
+      "name": "Rada Mihalcea",
+      "year": "2025",
+      "affiliation": "University of Michigan",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Rada Mihalcea University of Michigan For significant contributions to graph-based language processing, computational social science, and the advancement of NLP for social good.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "hanna hajishirzi": [
+    {
+      "name": "Hanna Hajishirzi",
+      "year": "2025",
+      "affiliation": "University of Washington and Allen Institute for AI",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Hanna Hajishirzi University of Washington and Allen Institute for AI For significant contributions to question answering, scientific applications, multimodal artificial intelligence, and fully open language models.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "heng ji": [
+    {
+      "name": "Heng Ji",
+      "year": "2025",
+      "affiliation": "University of Illinois at Urbana-Champaign",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Heng Ji University of Illinois at Urbana-Champaign For significant contributions to information extraction, multimodal and multilingual knowledge extraction and AI for science.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "mohit bansal": [
+    {
+      "name": "Mohit Bansal",
+      "year": "2025",
+      "affiliation": "University of North Carolina at Chapel Hill",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Mohit Bansal University of North Carolina at Chapel Hill For significant contributions to multimodal NLP foundations, faithful language generation and summarization, and model interpretability methods.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "nizar habash": [
+    {
+      "name": "Nizar Habash",
+      "year": "2025",
+      "affiliation": "New York University Abu Dhabi",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Nizar Habash New York University Abu Dhabi For significant contributions to Arabic NLP, open-source tools and resources for Arabic and morphologically-rich languages, and community building and service.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "peter clark": [
+    {
+      "name": "Peter Clark",
+      "year": "2025",
+      "affiliation": "Allen Institute for AI",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Peter Clark Allen Institute for AI For pioneering contributions to knowledge-based NLP, question answering, and commonsense reasoning, including influential datasets and open AI systems.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "yue zhang": [
+    {
+      "name": "Yue Zhang",
+      "year": "2025",
+      "affiliation": "Westlake University",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Yue Zhang Westlake University For his contributions to structured prediction and generalization in NLP, services to the Chinese and global NLP communities, and NLP education.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "sadao kurohashi": [
+    {
+      "name": "Sadao Kurohashi",
+      "year": "2025",
+      "affiliation": "National Institute of Informatics",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Sadao Kurohashi National Institute of Informatics For significant contributions to Japanese NLP and MT, and advancement of the Asian NLP community.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "saif mohammad": [
+    {
+      "name": "Saif Mohammad",
+      "year": "2025",
+      "affiliation": "National Research Council Canada",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Saif Mohammad National Research Council Canada For significant contributions to computational affective science, emotion detection and sentiment analysis, and responsible NLP.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "lori levin": [
+    {
+      "name": "Lori Levin",
+      "year": "2025",
+      "affiliation": "Carnegie Mellon University",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Lori Levin Carnegie Mellon University For pioneering work on the use of phonetics, syntax, lexical semantics and dialogue modeling in machine translation and in the transfer of NLP technologies to low resource languages, as well as an enduring contribution to the North American Computational Linguistics Olympiad.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "alexander koller": [
+    {
+      "name": "Alexander Koller",
+      "year": "2025",
+      "affiliation": "Saarland University",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Alexander Koller Saarland University For foundational contributions to computational semantics, grammar formalisms, and neurosymbolic architectures.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "philipp koehn": [
+    {
+      "name": "Philipp koehn",
+      "year": "2024",
+      "affiliation": "Johns Hopkins University",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Philipp koehn Johns Hopkins University For significant contributions to statistical and neural machine translation, MT evaluation, and for leadership in open-source software and datasets.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "scott wen tau yih": [
+    {
+      "name": "Scott Wen-tau Yih",
+      "year": "2024",
+      "affiliation": "Meta Fundamental Artificial Intelligence Research (FAIR)",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Scott Wen-tau Yih Meta Fundamental Artificial Intelligence Research (FAIR) For significant contributions to information extraction and question answering, neural retrieval and retrieval-augmented generation.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "jianfeng gao": [
+    {
+      "name": "Jianfeng Gao",
+      "year": "2024",
+      "affiliation": "Microsoft",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Jianfeng Gao Microsoft For significant contributions to machine learning for web search, natural language processing and conversational systems.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "james pustejovsky": [
+    {
+      "name": "James Pustejovsky",
+      "year": "2024",
+      "affiliation": "Brandeis University",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "James Pustejovsky Brandeis University For significant contributions to computational semantics and predicate argument structures and the formalization of lexical, spatial and temporal relations.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "dilek hakkani tur": [
+    {
+      "name": "Dilek Hakkani-Tur",
+      "year": "2024",
+      "affiliation": "University of Illinois Urbana-Champaign",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Dilek Hakkani-Tur University of Illinois Urbana-Champaign For significant contributions to Conversational Dialogue Modeling, Spoken Language Understanding, and Machine Learning Methods for Dialogue Systems.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "massimo poesio": [
+    {
+      "name": "Massimo Poesio",
+      "year": "2024",
+      "affiliation": "Queen Mary University of London, and the University of Utrecht",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Massimo Poesio Queen Mary University of London, and the University of Utrecht For significant contributions to the theory and practice of anaphora and reference resolution, and to sound methodologies of corpus development.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "jimmy lin": [
+    {
+      "name": "Jimmy Lin",
+      "year": "2024",
+      "affiliation": "University of Waterloo",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Jimmy Lin University of Waterloo For significant contributions to question answering and information retrieval.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "lucy vanderwende": [
+    {
+      "name": "Lucy Vanderwende",
+      "year": "2024",
+      "affiliation": "Microsoft",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Lucy Vanderwende Microsoft For significant contributions to semantic knowledge acquisition from free text, summarization, and information extraction from biomedical text.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "min zhang": [
+    {
+      "name": "Min Zhang",
+      "year": "2024",
+      "affiliation": "Harbin Institute of Technology (Shenzhen)",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Min Zhang Harbin Institute of Technology (Shenzhen) For significant contributions to MT, Parsing and sustained service to the growth of NLP in China and Southeast Asia.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "mona diab": [
+    {
+      "name": "Mona Diab",
+      "year": "2023",
+      "affiliation": "Carnegie Mellon University",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Mona Diab Carnegie Mellon University For contributions to Arabic language NLP, to lexical semantics, and for democratizing NLP to wider and less privileged communities.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "barbara di eugenio": [
+    {
+      "name": "Barbara di Eugenio",
+      "year": "2023",
+      "affiliation": "University of Illinois at Chicago",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Barbara di Eugenio University of Illinois at Chicago For outstanding contributions to natural language generation; intelligent tutoring systems; discourse; intercoder agreement; and applying multimodal interactive systems to health.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "anna korhonen": [
+    {
+      "name": "Anna Korhonen",
+      "year": "2023",
+      "affiliation": "University of Cambridge",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Anna Korhonen University of Cambridge For significant contributions to lexical acquisition, multilingual and low resource NLP, socially beneficial language applications, and services to the ACL community",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    },
+    {
+      "name": "Anna Korhonen",
+      "affiliation": "University of Cambridge",
+      "title": "ELLIS Fellow",
+      "year": "",
+      "raw": "Anna Korhonen, Fellow at University of Cambridge.",
+      "time_basis": "current directory only",
+      "source": "https://ellis.eu/person/anna-korhonen",
+      "snapshot": "blobs/2f/2facfd0e4ead20c94115a0d0f39aeb0fdefeb3c0bb5a2d480bb491ded6b527ae",
+      "retrieved_at": "2026-12-19T12:10:02+00:00"
+    }
+  ],
+  "roberto navigli": [
+    {
+      "name": "Roberto Navigli",
+      "year": "2023",
+      "affiliation": "Sapienza University of Rome",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Roberto Navigli Sapienza University of Rome For significant contributions to multilingual lexical-semantic resources and a unifying vision for multilingual lexical and sentence-level semantics.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "ming zhou": [
+    {
+      "name": "Ming Zhou",
+      "year": "2023",
+      "affiliation": "Langboat Ltd.",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Ming Zhou Langboat Ltd. For significant contributions to machine translation, language learning, text generation as well as the growth of NLP community in China and Asia",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "hinrich schu tze": [
+    {
+      "name": "Hinrich Schütze",
+      "year": "2022",
+      "affiliation": "University of Munich (LMU)",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Hinrich Schütze University of Munich (LMU) For significant contributions to statistical and neural language representation models below, beyond and above the word level.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "marti hearst": [
+    {
+      "name": "Marti Hearst",
+      "year": "2022",
+      "affiliation": "University of California Berkeley",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Marti Hearst University of California Berkeley For significant contributions to semantics, discourse structure and text data mining.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "claire gardent": [
+    {
+      "name": "Claire Gardent",
+      "year": "2022",
+      "affiliation": "Lorraine Research Laboratory in Computer Science and its Applications (LORIA),  Centre National de la Recherche Scientifique (CNRS)",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Claire Gardent Lorraine Research Laboratory in Computer Science and its Applications (LORIA),  Centre National de la Recherche Scientifique (CNRS) For significant contributions to linguistically informed computational models for natural language generation, and the curation of NLG benchmarking and evaluation resources.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "james f allen": [
+    {
+      "name": "James F Allen",
+      "year": "2022",
+      "affiliation": "University of Rochester",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "James F Allen University of Rochester For significant contributions to natural language dialogue research, planning and plan recognition.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "owen rambow": [
+    {
+      "name": "Owen Rambow",
+      "year": "2022",
+      "affiliation": "Stony Brook University",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Owen Rambow Stony Brook University For significant contributions to syntax, Tree Adjoining Grammars, dependency processing, natural language generation, and Arabic language processing.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "yejin choi": [
+    {
+      "name": "Yejin Choi",
+      "year": "2022",
+      "affiliation": "University of Washington and Allen Institute for Artificial Intelligence",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Yejin Choi University of Washington and Allen Institute for Artificial Intelligence For significant contributions to research in natural language generation, language and vision, and commonsense reasoning.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "maosong sun": [
+    {
+      "name": "Maosong Sun",
+      "year": "2022",
+      "affiliation": "Tsinghua University",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Maosong Sun Tsinghua University For significant contributions to Chinese NLP, and sustained service to the growth of computational linguistics in China.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "tomek strzalkowski": [
+    {
+      "name": "Tomek Strzalkowski",
+      "year": "2022",
+      "affiliation": "Rensselaer Polytechnic Institute",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Tomek Strzalkowski Rensselaer Polytechnic Institute For significant contributions to computational sociolinguistics, metaphor extraction, interactive question answering, and natural language information retrieval.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "joakim nivre": [
+    {
+      "name": "Joakim Nivre",
+      "year": "2021",
+      "affiliation": "Uppsala University",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Joakim Nivre Uppsala University For significant contributions to algorithms, models and data resources for dependency parsing, pushing the field to the forefront of multilingual syntactic analysis.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "qun liu": [
+    {
+      "name": "Qun Liu",
+      "year": "2021",
+      "affiliation": "Huawei",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Qun Liu Huawei For significant contributions to machine translation and Chinese natural language processing.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "luke zettlemoyer": [
+    {
+      "name": "Luke Zettlemoyer",
+      "year": "2021",
+      "affiliation": "University of Washington",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Luke Zettlemoyer University of Washington For significant contributions to grounded semantics, semantic parsing, and representation learning for natural language processing.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "anette frank": [
+    {
+      "name": "Anette Frank",
+      "year": "2021",
+      "affiliation": "Heidelberg University",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Anette Frank Heidelberg University For integrative work in linguistically informed, technically well-founded semantics- and discourse-oriented natural language processing.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "joyce chai": [
+    {
+      "name": "Joyce Chai",
+      "year": "2021",
+      "affiliation": "University of Michigan",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Joyce Chai University of Michigan For significant contributions to grounded natural language processing and the interaction between language processing and robotics.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "eneko agirre": [
+    {
+      "name": "Eneko Agirre",
+      "year": "2021",
+      "affiliation": "University of the Basque Country",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Eneko Agirre University of the Basque Country For significant contributions to word sense disambiguation, semantic textual similarity, unsupervised machine translation, Basque resources and services to the ACL.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "chengqing zong": [
+    {
+      "name": "Chengqing Zong",
+      "year": "2021",
+      "affiliation": "Institute of Automation, Chinese Academy of Sciences",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Chengqing Zong Institute of Automation, Chinese Academy of Sciences For significant contributions to machine translation and sentiment analysis and sustained service to the growth of natural language processing in China.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "amanda stent": [
+    {
+      "name": "Amanda Stent",
+      "year": "2021",
+      "affiliation": "Colby College",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Amanda Stent Colby College For significant contributions to computational models of multimodal and spoken dialogue, natural language generation and summarization.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "philip cohen": [
+    {
+      "name": "Philip Cohen",
+      "year": "2020",
+      "affiliation": "Openstream, Inc.",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Philip Cohen (Openstream, Inc.) For significant contributions to the study of communicative action and dialogue, and to the theory and practice of multimodal interaction.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "pascale fung": [
+    {
+      "name": "Pascale Fung",
+      "year": "2020",
+      "affiliation": "Hong Kong University of Science and Technology",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Pascale Fung (Hong Kong University of Science and Technology) For significant contributions toward statistical NLP, comparable corpora, and building intelligent systems that can understand and empathize with humans.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    },
+    {
+      "name": "Pascale Fung",
+      "year": "2015",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Fung Pascale    2015  For fundamental contributions to the interdisciplinary area of spoken language human-machine interactions",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "iryna gurevych": [
+    {
+      "name": "Iryna Gurevych",
+      "year": "2020",
+      "affiliation": "Technische Universität Darmstadt",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Iryna Gurevych (Technische Universität Darmstadt) For theoretical and practical contributions to deep learning models for NLP, and computational argumentation, and for services to the ACL and the German NLP Community.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "dan jurafsky": [
+    {
+      "name": "Dan Jurafsky",
+      "year": "2020",
+      "affiliation": "Stanford University",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Dan Jurafsky (Stanford University) For contributions to computational linguistics that both broaden its societal impact and advance our understanding of human communication.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "hermann ney": [
+    {
+      "name": "Hermann Ney",
+      "year": "2020",
+      "affiliation": "RWTH Aachen University",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Hermann Ney (RWTH Aachen University) For significant contributions to machine translation and speech recognition.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    },
+    {
+      "name": "Hermann Ney",
+      "year": "2009",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Ney Hermann    2009  For contributions to speech recognition and spoken language translation systems",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "philip resnik": [
+    {
+      "name": "Philip Resnik",
+      "year": "2020",
+      "affiliation": "University of Maryland",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Philip Resnik (University of Maryland) For significant contributions to symbolic-statistical methods for natural language processing, multilinguality, and the interdisciplinary study of language.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "donia scott": [
+    {
+      "name": "Donia Scott",
+      "year": "2020",
+      "affiliation": "University of Sussex",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Donia Scott (University of Sussex) For significant contributions to natural language generation, particularly in the areas of discourse processing, multilinguality, and knowledge-editing.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "noah smith": [
+    {
+      "name": "Noah Smith",
+      "year": "2020",
+      "affiliation": "University of Washington",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Noah Smith (University of Washington) For significant contributions to linguistic structure prediction, computational social sciences, and improving NLP research methodology.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "kam fai wong": [
+    {
+      "name": "Kam-Fai Wong",
+      "year": "2020",
+      "affiliation": "The Chinese University of Hong Kong",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Kam-Fai Wong (The Chinese University of Hong Kong) For significant contributions to social media processing, particularly in Chinese information retrieval, opinion mining, microblog processing and rumour detection.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "barbara grosz": [
+    {
+      "name": "Barbara Grosz",
+      "year": "2019",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Barbara Grosz For foundational contributions to the computational study of discourse, including discourse structure, centering, and dialogue, as well as for service to ACL and related professional organizations, and energetic support of women in science.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "graeme hirst": [
+    {
+      "name": "Graeme Hirst",
+      "year": "2019",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Graeme Hirst For deep and influential work in numerous topics in NLP, Knowledge Representation, Linguistics, and related areas, as well as for sustained service of ACL as Treasurer and other positions, and for teaching and advising over many years.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "mirella lapata": [
+    {
+      "name": "Mirella Lapata",
+      "year": "2019",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Mirella Lapata For significant developments in methods to extract and represent domain knowledge to support machine and human learning, and for strong contributions to natural language generation.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "hang li": [
+    {
+      "name": "Hang Li",
+      "year": "2019",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Hang Li For foundational contributions in information retrieval, notably learning to rank, for strong contributions on deep learning and generation in dialogue, and for enabling the growth and commercialization of NLP in China.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "paola merlo": [
+    {
+      "name": "Paola Merlo",
+      "year": "2019",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Paola Merlo For pioneering research on the fundamental problem of verb predicate-argument structure and the automatic acquisition of the lexical, syntactic and lexical semantic properties of verbs, as well as for valuable service to ACL as editor of the CL journal.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "michael strube": [
+    {
+      "name": "Michael Strube",
+      "year": "2019",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Michael Strube For valuable contributions to the computational treatment of discourse, coreference, and evaluation, for sustained service to ACL in numerous roles, and for effective outreach to the public.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "robert dale": [
+    {
+      "name": "Robert Dale",
+      "year": "2018",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Robert Dale For significant contributions to research in the generation of referring expressions and in natural language generation more broadly.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "jason eisner": [
+    {
+      "name": "Jason Eisner",
+      "year": "2018",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Jason Eisner For significant contributions to probabilistic models and algorithms for finding linguistic structure, especially lexicalized syntax and morphology.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "mari ostendorf": [
+    {
+      "name": "Mari Ostendorf",
+      "year": "2018",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Mari Ostendorf For significant contributions to prosody, pronunciation, acoustic, language modeling, and developments in using out-of-domain data and discourse structure.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    },
+    {
+      "name": "Mari Ostendorf",
+      "year": "2008",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Ostendorf Mari    2008  In recognition of her contributions to research on prosody and rich transcription in spoken language processing",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "dragomir radev": [
+    {
+      "name": "Dragomir Radev",
+      "year": "2018",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Dragomir Radev For significant contributions to text summarization and question answering, as well as large scale efforts to expand and diversify the computational linguistics pipeline.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "ellen riloff": [
+    {
+      "name": "Ellen Riloff",
+      "year": "2018",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Ellen Riloff For significant contributions to information extraction, and the analysis of sentiment, subjectivity and affect.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "regina barzilay": [
+    {
+      "name": "Regina Barzilay",
+      "year": "2017",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Regina Barzilay For ground-breaking contributions to language generation, text summarization, reinforcement learning for language applications and multi-lingual core technology.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "ralph grishman": [
+    {
+      "name": "Ralph Grishman",
+      "year": "2017",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Ralph Grishman For significant contributions to information extraction and in particular his leadership role in defining the architecture of modern information extraction.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "lillian lee": [
+    {
+      "name": "Lillian Lee",
+      "year": "2017",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Lillian Lee For significant wide-ranging contributions to the rigorous analysis of human social communication and for advancing the field of computational social science.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "diane litman": [
+    {
+      "name": "Diane Litman",
+      "year": "2017",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Diane Litman For key contributions to dialog systems research, especially the application of reinforcement learning and multimodal analysis to tutoring dialog.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "fernando pereira": [
+    {
+      "name": "Fernando Pereira",
+      "year": "2017",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Fernando Pereira For wide-ranging contributions to sequence modeling, finite-state methods, and dependency and deductive parsing.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "stuart shieber": [
+    {
+      "name": "Stuart Shieber",
+      "year": "2017",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Stuart Shieber For significant contributions to constraint-based grammar formalisms, synchronous grammars, parsing algorithms, and understanding of the formal properties of natural languages.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "bonnie j dorr": [
+    {
+      "name": "Bonnie J. Dorr",
+      "year": "2016",
+      "affiliation": "Florida Institute for Human & Machine Cognition (IHMC",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Bonnie J. Dorr (Florida Institute for Human & Machine Cognition (IHMC)) For significant contributions to machine translation, summarization and human evaluation.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "marilyn walker": [
+    {
+      "name": "Marilyn Walker",
+      "year": "2016",
+      "affiliation": "University of California Santa Cruz",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Marilyn Walker (University of California Santa Cruz) For fundamental contributions to statistical methods for dialog optimization, to centering theory, and to expressive generation for dialog.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "haifeng wang": [
+    {
+      "name": "Haifeng Wang",
+      "year": "2016",
+      "affiliation": "Baidu",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Haifeng Wang (Baidu) For significant contributions to MT, NLP and search engines in both academia and industry, and to the growth of the ACL in Asia.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "ralph weischedel": [
+    {
+      "name": "Ralph Weischedel",
+      "year": "2016",
+      "affiliation": "Raytheon BBN Technologies",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Ralph Weischedel (Raytheon BBN Technologies) For significant contributions in information extraction technologies and for quiet but effective and wide-ranging strategic leadership",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "claire cardie": [
+    {
+      "name": "Claire Cardie",
+      "year": "2015",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Claire Cardie For foundational contributions to co-reference resolution, information and opinion extraction, and to machine learning methods in natural language processing.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "kenneth church": [
+    {
+      "name": "Kenneth Church",
+      "year": "2015",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Kenneth Church For significant contributions to computational lexicography, statistical natural language processing and the SIGDAT community.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "salim roukos": [
+    {
+      "name": "Salim Roukos",
+      "year": "2015",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Salim Roukos For seminal contributions in statistical methods for parsing, machine translation, and information extraction.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "janyce wiebe": [
+    {
+      "name": "Janyce Wiebe",
+      "year": "2015",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Janyce Wiebe For seminal contributions to Subjectivity and Sentiment analysis, Discourse Processing, and Lexical Semantics.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "walter daelemans": [
+    {
+      "name": "Walter Daelemans",
+      "year": "2014",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Walter Daelemans For significant contributions to the theory, methodology, and applications of machine learning of language.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "kevin knight": [
+    {
+      "name": "Kevin Knight",
+      "year": "2014",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Kevin Knight For significant contributions to statistical machine translation, automata for natural language processing, and decipherment of historical manuscripts.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "daniel marcu": [
+    {
+      "name": "Daniel Marcu",
+      "year": "2014",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Daniel Marcu For significant contributions to discourse parsing, summarization, and machine translation and to kickstarting the statistical machine translation industry.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "raymond mooney": [
+    {
+      "name": "Raymond Mooney",
+      "year": "2014",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Raymond Mooney For significant contributions to machine learning for semantic parsing, language generation, and multimodal integration.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "martha palmer": [
+    {
+      "name": "Martha Palmer",
+      "year": "2014",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Martha Palmer For significant contributions to computational semantics and the development of semantic corpora.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "junichi tsujii": [
+    {
+      "name": "Junichi Tsujii",
+      "year": "2014",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Junichi Tsujii For significant contributions to MT, parsing by unification-based grammar and text mining for biology.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "dekang lin": [
+    {
+      "name": "Dekang Lin",
+      "year": "2013",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Dekang Lin For significant contributions to natural language parsing and lexical semantics.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "candace sidner": [
+    {
+      "name": "Candace Sidner",
+      "year": "2013",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Candace Sidner For seminal contributions to discourse focus and collaborative dialog.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "ido dagan": [
+    {
+      "name": "Ido Dagan",
+      "year": "2013",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Ido Dagan For initiating and developing the textual entailment paradigm, contributions to lexical semantics, and leading the creation of the TACL journal.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    },
+    {
+      "name": "Ido Dagan",
+      "affiliation": "University of Bar-Ilan (BIU)",
+      "title": "ELLIS Fellow",
+      "year": "",
+      "raw": "Ido Dagan, Fellow at University of Bar-Ilan (BIU).",
+      "time_basis": "current directory only",
+      "source": "https://ellis.eu/person/ido-dagan",
+      "snapshot": "blobs/0d/0d81a59dafba29f540707c36a5d8512a18ee55967fb9314409b37d7299cf21f4",
+      "retrieved_at": "2026-12-19T09:55:42+00:00"
+    }
+  ],
+  "david yarowsky": [
+    {
+      "name": "David Yarowsky",
+      "year": "2013",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "David Yarowsky For significant contributions to word-sense disambiguation, the SIGDAT community, and the development of the decision-list learning method.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "hwee tou ng": [
+    {
+      "name": "Hwee Tou Ng",
+      "year": "2012",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Hwee Tou Ng For significant contributions to coreference resolution and semantic processing, and for the development of semantic corpora.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "dan roth": [
+    {
+      "name": "Dan Roth",
+      "year": "2012",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Dan Roth For significant contributions to machine learning and inference in natural language processing.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "richard sproat": [
+    {
+      "name": "Richard Sproat",
+      "year": "2012",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Richard Sproat For significant contributions to computational morphology, text normalization, text-to-speech synthesis, Chinese language processing, and computational approaches to writing systems.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "mark steedman": [
+    {
+      "name": "Mark Steedman",
+      "year": "2012",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Mark Steedman For the development of Combinatory Categorial Grammar, and for significant contributions to grammar induction and parsing.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "bonnie webber": [
+    {
+      "name": "Bonnie Webber",
+      "year": "2012",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Bonnie Webber For significant contributions to discourse structure and discourse-based interpretation.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "nicoletta calzolari": [
+    {
+      "name": "Nicoletta Calzolari",
+      "year": "2011",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Nicoletta Calzolari For significant contributions to computational lexicography, and for the creation and dissemination of language resources.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "eugene charniak": [
+    {
+      "name": "Eugene Charniak",
+      "year": "2011",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Eugene Charniak For significant contributions to natural language parsing.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "michael collins": [
+    {
+      "name": "Michael Collins",
+      "year": "2011",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Michael Collins For significant contributions to natural language parsing and discriminative training.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "eva hajic ova": [
+    {
+      "name": "Eva Hajičová",
+      "year": "2011",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Eva Hajičová For significant contributions to theoretical linguistics and topic-focus models of discourse structure.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "julia hirschberg": [
+    {
+      "name": "Julia Hirschberg",
+      "year": "2011",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Julia Hirschberg For significant contributions to intonation, discourse, text-to-speech systems, and labeling standards for speech corpora.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    },
+    {
+      "name": "Julia Hirschberg",
+      "year": "2008",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Hirschberg Julia    2008  In recognition of her contributions to speech synthesis and prosody research and her contributions to ISCA as Board member and President",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "eduard hovy": [
+    {
+      "name": "Eduard Hovy",
+      "year": "2011",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Eduard Hovy For significant contributions to natural language generation, summarization and ontologies.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "mark johnson": [
+    {
+      "name": "Mark Johnson",
+      "year": "2011",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Mark Johnson For significant contributions to natural language parsing and its applications to text and speech processing.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "aravind joshi": [
+    {
+      "name": "Aravind Joshi",
+      "year": "2011",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Aravind Joshi For significant contributions to the mathematics of natural language and for the development of TAGs (tree-adjoining grammars).",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "ronald m kaplan": [
+    {
+      "name": "Ronald M. Kaplan",
+      "year": "2011",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Ronald M. Kaplan For significant contributions to augmented transition networks, lexical functional grammar, and finite-state models of morphology and phonology.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "lauri karttunen": [
+    {
+      "name": "Lauri Karttunen",
+      "year": "2011",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Lauri Karttunen For significant contributions to finite-state morphology and parsing.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "christopher d manning": [
+    {
+      "name": "Christopher D. Manning",
+      "year": "2011",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Christopher D. Manning For significant contributions to the probabilistic modeling of natural language syntax and semantics.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "mitch marcus": [
+    {
+      "name": "Mitch Marcus",
+      "year": "2011",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Mitch Marcus For significant contributions to deterministic parsing and The Penn Treebank.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "yuji matsumoto": [
+    {
+      "name": "Yuji Matsumoto",
+      "year": "2011",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Yuji Matsumoto For significant contributions to ChaSen and bottom-up parsing.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "kathleen r mckeown": [
+    {
+      "name": "Kathleen R. McKeown",
+      "year": "2011",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Kathleen R. McKeown For significant contributions to natural language generation and multi-document summarization.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "robert l mercer": [
+    {
+      "name": "Robert L. Mercer",
+      "year": "2011",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Robert L. Mercer For significant contributions to machine translation and speech recognition.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "robert c moore": [
+    {
+      "name": "Robert C. Moore",
+      "year": "2011",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Robert C. Moore For significant contributions to unification-based grammar and machine translation.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "dekai wu": [
+    {
+      "name": "Dekai Wu",
+      "year": "2011",
+      "affiliation": "",
+      "title": "ACL Fellow",
+      "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+      "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+      "raw": "Dekai Wu For significant contributions to machine translation and the development of inversion-transduction grammar.",
+      "retrieved_at": "2026-12-19T09:00:55+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "rolf carlson": [
+    {
+      "name": "Rolf Carlson",
+      "year": "2008",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Carlson Rolf    2008  For his contributions to multilingual speech synthesis and research in spoken dialogue systems and for his contributions to ISCA as Board member and organizer of ISCA events",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "paul dalsgaard": [
+    {
+      "name": "Paul Dalsgaard",
+      "year": "2008",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Dalsgaard Paul    2008  In recognition of his work in spoken dialogue systems and his service to ISCA as Board member and a chair of ISCA events",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "hiroya fujisaki": [
+    {
+      "name": "Hiroya Fujisaki",
+      "year": "2008",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Fujisaki Hiroya    2008  In recognition of his pioneering research in speech analysis, perception, prosody and modelling and his leadership activities that helped defining and promoting the field of spoken language processing",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "sadaoki furui": [
+    {
+      "name": "Sadaoki Furui",
+      "year": "2008",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Furui Sadaoki    2008  In recognition of his research in speech and speaker recognition and his contributions to ISCA as a Board member and President",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "bjo rn granstro m": [
+    {
+      "name": "Björn Granström",
+      "year": "2008",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Granström Björn    2008  In recognition of his contributions to multilingual speech synthesis and research in spoken dialogue systems and animated agents and his service as Board member of ESCA",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "frederick jelinek": [
+    {
+      "name": "Frederick Jelinek",
+      "year": "2008",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Jelinek Frederick    2008  In recognition of his lifelong commitment to research in speech communication and his pioneering work on statistical modelling for speech recognition",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "roger moore": [
+    {
+      "name": "Roger Moore",
+      "year": "2008",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Moore Roger    2008  In recognition of his applications of human speech perception and production models to speech technologies and his service to ISCA as President",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "louis pols": [
+    {
+      "name": "Louis Pols",
+      "year": "2008",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Pols Louis    2008  In recognition of his contributions to speech synthesis assessment, his pioneering research on the perception of the dynamic properties of speech, and his service as President of ESCA",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "steve young": [
+    {
+      "name": "Steve Young",
+      "year": "2008",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Young Steve    2008  In recognition of his contributions to speech recognition and his creation of the HTK toolkit",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "victor zue": [
+    {
+      "name": "Victor Zue",
+      "year": "2008",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Zue Victor    2008  In recognition of his pioneering work in spoken dialogue systems and in spectrogram analysis",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "anne cutler": [
+    {
+      "name": "Anne Cutler",
+      "year": "2009",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Cutler Anne    2009  For her pioneering work on the lexical representations of spoken language",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "wolfgang hess": [
+    {
+      "name": "Wolfgang Hess",
+      "year": "2009",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Hess Wolfgang    2009  In recognition of his contributions to pitch determination and speech synthesis, his service to ISCA as Board member, and his creation of the ISCA Archive",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "joseph mariani": [
+    {
+      "name": "Joseph Mariani",
+      "year": "2009",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Mariani Joseph    2009  In recognition of his contributions to spoken language processing and resources, and his service as founder and President of ESCA",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "roberto pieraccini": [
+    {
+      "name": "Roberto Pieraccini",
+      "year": "2009",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Pieraccini Roberto    2009  For contributions in the area of statistical natural language understanding and spoken dialogue management and learning",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "elizabeth shriberg": [
+    {
+      "name": "Elizabeth Shriberg",
+      "year": "2009",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Shriberg Elizabeth    2009  For contributions to research on disfluencies, modeling prosody in speech understanding, and higher level features in speaker recognition",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "alex acero": [
+    {
+      "name": "Alex Acero",
+      "year": "2010",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Acero Alex    2010  For his contributions in research, development and education of spoken language technologies",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "janet baker": [
+    {
+      "name": "Janet Baker",
+      "year": "2010",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Baker Janet    2010  For her contributions to speech recognition technologies, and for her service to the speech community",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "john hansen": [
+    {
+      "name": "John Hansen",
+      "year": "2010",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Hansen John    2010  For his contributions to research on speech signals under adverse conditions",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "lin shan lee": [
+    {
+      "name": "Lin-shan Lee",
+      "year": "2010",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Lee Lin-shan    2010  For his contributions to Chinese spoken language processing and speech information retrieval, and his service to the speech language community",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "nelson morgan": [
+    {
+      "name": "Nelson Morgan",
+      "year": "2010",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Morgan Nelson    2010  For his contributions to robust feature extraction and novel acoustic models for automatic speech recognition",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "phil woodland": [
+    {
+      "name": "Phil Woodland",
+      "year": "2010",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Woodland Phil    2010  For his contributions to large vocabulary speech recognition including techniques for speaker adaptation and discriminative training",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "abeer alwan": [
+    {
+      "name": "Abeer Alwan",
+      "year": "2011",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Alwan Abeer    2011  For her contributions to speech perception and production modeling and their application to speech synthesis and recognition",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "li deng": [
+    {
+      "name": "Li Deng",
+      "year": "2011",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Deng Li    2011  For his contributions to research and leadership in the fields of speech modeling and automatic speech recognition",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "adrian fourcin": [
+    {
+      "name": "Adrian Fourcin",
+      "year": "2011",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Fourcin Adrian    2011  For his contributions to research in the fields of voice display and analysis, speech resources and systems assessment",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "hynek hermansky": [
+    {
+      "name": "Hynek Hermansky",
+      "year": "2011",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Hermansky Hynek    2011  For his contributions in bio-inspired approaches to processing of speech",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "bruce millar": [
+    {
+      "name": "Bruce Millar",
+      "year": "2011",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Millar Bruce    2011  For his contributions to research on cochlear implants and leadership in establishing a speech research community in Australia",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "richard stern": [
+    {
+      "name": "Richard Stern",
+      "year": "2011",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Stern Richard    2011  For his contributions to robust speech recognition and auditory perception",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "chin hui lee": [
+    {
+      "name": "Chin-Hui Lee",
+      "year": "2012",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Lee Chin-Hui    2012  For his contributions in adaptive learning, discriminative training and utterance verification",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "john ohala": [
+    {
+      "name": "John Ohala",
+      "year": "2012",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Ohala John    2012  For his contributions to experimental phonology and phonetics, and ethological aspects of communication",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "yoshinori sagisaka": [
+    {
+      "name": "Yoshinori Sagisaka",
+      "year": "2012",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Sagisaka Yoshinori    2012  For his contributions to spoken language processing and speech prosody",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "stephanie seneff": [
+    {
+      "name": "Stephanie Seneff",
+      "year": "2012",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Seneff Stephanie    2012  For her contributions to conversational human-computer systems and computer-assisted language learning",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "jerome bellegarda": [
+    {
+      "name": "Jerome Bellegarda",
+      "year": "2013",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Bellegarda Jerome    2013  For contributions to statistical modeling algorithms, and leadership in their application to human language processing",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "herve bourlard": [
+    {
+      "name": "Hervé Bourlard",
+      "year": "2013",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Bourlard Hervé    2013  For contributions to research and leadership in the fields of statistical and neural network-based speech recognition",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "daniel hirst": [
+    {
+      "name": "Daniel Hirst",
+      "year": "2013",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Hirst Daniel    2013  For contributions to the understanding of intonation, paradoxically one of the most universal yet language-specific features of human language",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "john makhoul": [
+    {
+      "name": "John Makhoul",
+      "year": "2013",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Makhoul John    2013  For pioneering and sustained contributions to speech modeling and spoken language processing technology",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "andreas stolcke": [
+    {
+      "name": "Andreas Stolcke",
+      "year": "2013",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Stolcke Andreas    2013  For contributions to research and leadership in speech and speaker recognition, understanding and statistical modelling of spoken languages",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "keiichi tokuda": [
+    {
+      "name": "Keiichi Tokuda",
+      "year": "2013",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Tokuda Keiichi    2013  For contributions to research and leadership in speech synthesis and speech signal processing",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "james glass": [
+    {
+      "name": "James Glass",
+      "year": "2014",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Glass James    2014  For contributions to speech processing and spoken language systems technologies",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "dilek hakkani tu r": [
+    {
+      "name": "Dilek Hakkani-Tür",
+      "year": "2014",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Hakkani-Tür Dilek    2014  For contributions to advancing the state-of-the-art in spoken language processing, especially for human/human and human/machine conversational understanding",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "michael picheny": [
+    {
+      "name": "Michael Picheny",
+      "year": "2014",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Picheny Michael    2014  For contributions advancing the state-of-the-art in spoken language processing",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "isabel trancoso": [
+    {
+      "name": "Isabel Trancoso",
+      "year": "2014",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Trancoso Isabel    2014  For research in speech coding and significant and sustained contributions to speech science and technology for the Portuguese language",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "jacqueline vaissie re": [
+    {
+      "name": "Jacqueline Vaissière",
+      "year": "2014",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Vaissière Jacqueline    2014  For pioneering works in clinical phonetics and your immense role at the interface between phonetics, phonology and speech engineering",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "bayya yegnanarayana": [
+    {
+      "name": "Bayya Yegnanarayana",
+      "year": "2014",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Yegnanarayana Bayya    2014  For outstanding contributions to research and education in processing of speech",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "reinhold ha eb umbach": [
+    {
+      "name": "Reinhold Häeb-Umbach",
+      "year": "2015",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Häeb-Umbach Reinhold    2015  For contributions to improving the robustness of automatic speech recognition",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "lori lamel": [
+    {
+      "name": "Lori Lamel",
+      "year": "2015",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Lamel Lori    2015  For contributions to human-machine interaction via multilingual speech processing",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "david nahamoo": [
+    {
+      "name": "David Nahamoo",
+      "year": "2015",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Nahamoo David    2015  For technical contributions and leadership in speech systems and products",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "marc swerts": [
+    {
+      "name": "Marc Swerts",
+      "year": "2015",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Swerts Marc    2015  For contributions to the understanding of the linguistic and non-linguistic functions of audiovisual prosody",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "mary harper": [
+    {
+      "name": "Mary Harper",
+      "year": "2016",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Harper Mary    2016  For  leadership in the development of low-resource and robust speech processing technologies",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "helen meng": [
+    {
+      "name": "Helen Meng",
+      "year": "2016",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Meng Helen    2016  For contributions to multilingual, multimodal human-computer interaction and language-learning technologies",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "shrikanth narayanan": [
+    {
+      "name": "Shrikanth Narayanan",
+      "year": "2016",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Narayanan Shrikanth    2016  For contributions to speech communication science and technologies and their human-centered engineering applications",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "steve renals": [
+    {
+      "name": "Steve Renals",
+      "year": "2016",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Renals Steve    2016  For contributions to speech recognition, speech synthesis, and natural language processing",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "tanja schultz": [
+    {
+      "name": "Tanja Schultz",
+      "year": "2016",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Schultz Tanja    2016  For contributions to multilingual speech recognition and biosignal processing for human-machine interaction",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "chiu yu tseng": [
+    {
+      "name": "Chiu-yu Tseng",
+      "year": "2016",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Tseng Chiu-yu    2016  For contributions to prosody understanding through corpus based analysis and modeling, and service to speech and language communities",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "alan black": [
+    {
+      "name": "Alan Black",
+      "year": "2017",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Black Alan    2017  For leadership in the area of automatic speech synthesis",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "jean luc gauvain": [
+    {
+      "name": "Jean-Luc Gauvain",
+      "year": "2017",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Gauvain Jean-Luc    2017  For wide ranging contributions to the field of automatic speech recognition",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "bhuvana ramabhadran": [
+    {
+      "name": "Bhuvana Ramabhadran",
+      "year": "2017",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Ramabhadran Bhuvana    2017  For contributions to the fields of speech recognition research and applications",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "giuseppe riccardi": [
+    {
+      "name": "Giuseppe Riccardi",
+      "year": "2017",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Riccardi Giuseppe    2017  For contributions to language modeling, spoken language understanding and dialogue systems",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "michael riley": [
+    {
+      "name": "Michael Riley",
+      "year": "2017",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Riley Michael    2017  For work in developing weighted finite-state transducers and applications to automatic speech recognition",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "denis burnham": [
+    {
+      "name": "Denis Burnham",
+      "year": "2018",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Burnham Denis    2018  For contributions to auditory-visual speech perception and to infant speech perception development",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "carol espy wilson": [
+    {
+      "name": "Carol Espy-Wilson",
+      "year": "2018",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Espy-Wilson Carol    2018  For contributions to speech acoustic modelling, speech signal processing, and applications to knowledge-driven speech recognition and speech enhancement",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "keikichi hirose": [
+    {
+      "name": "Keikichi Hirose",
+      "year": "2018",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Hirose Keikichi    2018  For contributions to research and leadership in the field of speech prosody",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "simon king": [
+    {
+      "name": "Simon King",
+      "year": "2018",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "King Simon    2018  For contributions to text-to-speech synthesis and the use of speech production knowledge in speech technology",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "haizhou li": [
+    {
+      "name": "Haizhou Li",
+      "year": "2018",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Li Haizhou    2018  For contributions to multilingual speech information processing",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "richard schwartz": [
+    {
+      "name": "Richard Schwartz",
+      "year": "2018",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Schwartz Richard    2018  For contributions to a wide range of speech and language technologies, with emphasis on search strategies and probabilistic modelling",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "martine adda decker": [
+    {
+      "name": "Martine Adda Decker",
+      "year": "2019",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Adda Decker Martine    2019  For contributions to multilingual speech processing and large-scale, corpus-based linguistics, and  for bridging communities",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "jennifer cole": [
+    {
+      "name": "Jennifer Cole",
+      "year": "2019",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Cole Jennifer    2019  For theoretical and experimental descriptions of the sources of phonological and prosodic variability in spontaneous speech",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "mark gales": [
+    {
+      "name": "Mark Gales",
+      "year": "2019",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Gales Mark    2019  For wide ranging, fundamental contributions to research and leadership in the fields of speech recognition, synthesis and statistical modelling algorithms",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "valerie hazan": [
+    {
+      "name": "Valerie Hazan",
+      "year": "2019",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Hazan Valerie    2019  For contributions to speech perception and production",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "douglas o shaughnessy": [
+    {
+      "name": "Douglas O'Shaughnessy",
+      "year": "2019",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "O'Shaughnessy Douglas    2019  For contributions to automatic speech recognition and leadership in the speech community",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "yannis stylianou": [
+    {
+      "name": "Yannis Stylianou",
+      "year": "2019",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Stylianou Yannis    2019  For contributions to speech analysis, speech modification and speech communication",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "christian wellekens": [
+    {
+      "name": "Christian Wellekens",
+      "year": "2019",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Wellekens Christian    2019  For pioneering contributions in the use of neural networks in automatic speech recognition and education activity in speech science",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "paavo alku": [
+    {
+      "name": "Paavo Alku",
+      "year": "2020",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Alku Paavo    2020  For contributions in voice source analysis and its applications",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "catherine best": [
+    {
+      "name": "Catherine Best",
+      "year": "2020",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Best Catherine    2020  For contributions to non-native speech perception, bilingualism, and language acquisition",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "martin cooke": [
+    {
+      "name": "Martin Cooke",
+      "year": "2020",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Cooke Martin    2020  For contributions to speech perception modelling, robust speech recognition and objective intelligibility models",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "thomas hain": [
+    {
+      "name": "Thomas Hain",
+      "year": "2020",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Hain Thomas    2020  For leadership in the field of automatic speech recognition",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "satoshi nakamura": [
+    {
+      "name": "Satoshi Nakamura",
+      "year": "2020",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Nakamura Satoshi    2020  For contributions to research on multi-lingual and cross-lingual spoken language communication systems",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "bjo rn schuller": [
+    {
+      "name": "Björn Schuller",
+      "year": "2020",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Schuller Björn    2020  For contributions to computational paralinguistics, and research and leadership in the speech processing community",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "mary beckman": [
+    {
+      "name": "Mary Beckman",
+      "year": "2021",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Beckman Mary    2021  For contributions to phonology, including the phonology of intonation and language acquisition",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "jean franc ois bonastre": [
+    {
+      "name": "Jean-François Bonastre",
+      "year": "2021",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Bonastre Jean-François    2021  For leadership in the field of speaker recognition and sustained contributions to ISCA",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "maxine eskenazi": [
+    {
+      "name": "Maxine Eskenazi",
+      "year": "2021",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Eskenazi Maxine    2021  For contributions to phonetics, language learning, spoken dialog systems,language resources and for pioneering service to the community",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "eric fosler lussier": [
+    {
+      "name": "Eric Fosler-Lussier",
+      "year": "2021",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Fosler-Lussier Eric    2021  For fundamental contributions to research and leadership in the fields of speech recognition and spoken language processing",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "karen livescu": [
+    {
+      "name": "Karen Livescu",
+      "year": "2021",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Livescu Karen    2021  For contributions to articulatory modeling, to speech representation learning, and to bridging the gaps between speech research, machine learning and natural language processing",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "yang liu": [
+    {
+      "name": "Yang Liu",
+      "year": "2021",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Liu Yang    2021  For contributions to speech recognition and understanding, prosody modeling, summarization, sentiment analysis and social media research",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "deliang wang": [
+    {
+      "name": "DeLiang Wang",
+      "year": "2021",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Wang DeLiang    2021  For seminal work in the area of speech separation and speech segregation",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "dong yu": [
+    {
+      "name": "Dong Yu",
+      "year": "2021",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Yu Dong    2021  For research and development in deep learning-based automatic speech recognition",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "david house": [
+    {
+      "name": "David House",
+      "year": "2022",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "House David    2022  For outstanding  multidisciplinary work at the crossroads of speech science and technology",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "hideki kawahara": [
+    {
+      "name": "Hideki Kawahara",
+      "year": "2022",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Kawahara Hideki    2022  For contributions to speech signal processing and speech science by introducing flexible speech analysis, modification and synthesis systems",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "hema murthy": [
+    {
+      "name": "Hema Murthy",
+      "year": "2022",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Murthy Hema    2022  For contributions to signal processing for speech technology applications and for leadership in speech processing for Indian languages",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "tara sainath": [
+    {
+      "name": "Tara Sainath",
+      "year": "2022",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Sainath Tara    2022  For contributions to deep learning for automatic speech recognition",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "alex waibel": [
+    {
+      "name": "Alex Waibel",
+      "year": "2022",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Waibel Alex    2022  For pioneering contributions in multilingual and multimodal spoken language processing and translation",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "heiga zen": [
+    {
+      "name": "Heiga Zen",
+      "year": "2022",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Zen Heiga    2022  For pioneering contributions to model-based speech synthesis",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "gerard bailly": [
+    {
+      "name": "Gerard Bailly",
+      "year": "2023",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Bailly Gerard    2023  For contributions to multimodal speech generation and bridging the gaps between speech research and social robotics",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "mark hasegawa johnson": [
+    {
+      "name": "Mark Hasegawa-Johnson",
+      "year": "2023",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Hasegawa-Johnson Mark    2023  For contributions to knowledge-constrained signal generation",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "kate knill": [
+    {
+      "name": "Kate Knill",
+      "year": "2023",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Knill Kate    2023  For technical contributions in multi-language/accent, low-resource speech processing and long-standing service to the speech community",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "hanseok ko": [
+    {
+      "name": "Hanseok Ko",
+      "year": "2023",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Ko Hanseok    2023  For sustained innovation in Korean and English spoken language technologies",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "kikuo maekawa": [
+    {
+      "name": "Kikuo Maekawa",
+      "year": "2023",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Maekawa Kikuo    2023  For contributions to the development of language resources for the study of Japanese as a spoken language",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "elmar noeth": [
+    {
+      "name": "Elmar Noeth",
+      "year": "2023",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Noeth Elmar    2023  For innovative and extensive contributions to the analysis of pathological speech signals",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "alex potamianos": [
+    {
+      "name": "Alex Potamianos",
+      "year": "2023",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Potamianos Alex    2023  For contributions to human-centered speech and multimodal signal analysis and conversational technologies",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "shinji watanabe": [
+    {
+      "name": "Shinji Watanabe",
+      "year": "2023",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Watanabe Shinji    2023  For wide ranging, fundamental contributions to research and leadership in speech recognition technologies",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "takayuki arai": [
+    {
+      "name": "Takayuki Arai",
+      "year": "2024",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Arai Takayuki    2024  For contributions to developing models of speech production and applying them for speech science, technology, pathology and education",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "kay berkling": [
+    {
+      "name": "Kay Berkling",
+      "year": "2024",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Berkling Kay    2024  For contributions to education, improving childhood learning and boosting diversity through interactive technology",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "carlos busso": [
+    {
+      "name": "Carlos Busso",
+      "year": "2024",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Busso Carlos    2024  For contributions to speech and multimodal affective signal processing and their technology applications",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "sebastian mo ller": [
+    {
+      "name": "Sebastian Möller",
+      "year": "2024",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Möller Sebastian    2024  For sustained contributions to the evaluation of speech transmission, processing, and speech technology",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "bhiksha raj": [
+    {
+      "name": "Bhiksha Raj",
+      "year": "2024",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Raj Bhiksha    2024  For contributions to robust speech recognition and other areas in speech and audio processing",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "torbjørn svendsen": [
+    {
+      "name": "Torbjørn Svendsen",
+      "year": "2024",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Svendsen Torbjørn    2024  For contributions to speech processing research and long-standing contributions to the speech community",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "petra wagner": [
+    {
+      "name": "Petra Wagner",
+      "year": "2024",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Wagner Petra    2024  For contributions to multimodal prosody, conversational interaction, and speech synthesis",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "nancy chen": [
+    {
+      "name": "Nancy Chen",
+      "year": "2025",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Chen Nancy    2025  For significant contributions and technical leadership in multilingual speech processing, multimodal human-machine communication, and AI technology deployment",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "alejandrina cristia": [
+    {
+      "name": "Alejandrina Cristia",
+      "year": "2025",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Cristia Alejandrina    2025  For outstanding contributions to cross-cultural studies of language acquisition and transformative practices to support inclusive and open science",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "emmanuel dupoux": [
+    {
+      "name": "Emmanuel Dupoux",
+      "year": "2025",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Dupoux Emmanuel    2025  For multidisciplinary contributions to the study of language acquisition by humans and machines",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "sanjeev khudanpur": [
+    {
+      "name": "Sanjeev Khudanpur",
+      "year": "2025",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Khudanpur Sanjeev    2025  For contributions to neural-language-models and acoustic modeling for speech recognition, and for leadership in fostering a vibrant speech research community",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "hung yi lee": [
+    {
+      "name": "Hung-yi Lee",
+      "year": "2025",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Lee Hung-yi    2025  For pioneering contributions to speech self-supervised learning (SSL) and establishing community benchmarks for evaluating speech SSL technologies",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "thomas quatieri": [
+    {
+      "name": "Thomas Quatieri",
+      "year": "2025",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Quatieri Thomas    2025  For contributions to speech signal processing, speech motor control and vocal biomarkers discovery and their applications in health",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "jan van santen": [
+    {
+      "name": "Jan van Santen",
+      "year": "2025",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "van Santen Jan    2025  For outstanding contribution and leadership in clinical speech technologies, especially innovative applications for neurodevelopmental and neurodegenerative conditions",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "kai yu": [
+    {
+      "name": "Kai Yu",
+      "year": "2025",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Yu Kai    2025  For contributions to speech recognition, spoken dialogue systems and real-world deployment of spoken language technology",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "jan cernocky": [
+    {
+      "name": "Jan Cernocky",
+      "year": "2026",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Cernocky Jan    2026  For sustained effective leadership and for contributions to neural net based speech processing",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "sharon gannot": [
+    {
+      "name": "Sharon Gannot",
+      "year": "2026",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Gannot Sharon    2026  For contributions to multi-microphone speech processing using acoustic modelling and machine learning",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "tatsuya kawahara": [
+    {
+      "name": "Tatsuya Kawahara",
+      "year": "2026",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Kawahara Tatsuya    2026  For contributions to human-to-human speech recognition and dialogue models",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "jinyu li": [
+    {
+      "name": "Jinyu Li",
+      "year": "2026",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Li Jinyu    2026  For the contributions of deep-learning based speech technology innovation, adoption, and commercialization",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "daniel povey": [
+    {
+      "name": "Daniel Povey",
+      "year": "2026",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Povey Daniel    2026  For contributions to speech recognition algorithms, data and software",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "odette scharenborg": [
+    {
+      "name": "Odette Scharenborg",
+      "year": "2026",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Scharenborg Odette    2026  For sustained contributions to inclusive speech technology, and for lasting impact on diversity in speech communication and technology",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "mike seltzer": [
+    {
+      "name": "Mike Seltzer",
+      "year": "2026",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Seltzer Mike    2026  For pioneering contributions to environmental robustness of speech recognition systems and sustained leadership of production speech solutions in industry",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "rita singh": [
+    {
+      "name": "Rita Singh",
+      "year": "2026",
+      "affiliation": "",
+      "title": "ISCA Fellow",
+      "source": "https://www.isca-speech.org/ISCA-Fellow-Program",
+      "snapshot": "blobs/6a/6a33c98487df1e98dddf35a760e5bd8bd3068c18cfb3161579e6090af29058c1",
+      "raw": "Singh Rita    2026  For pioneering advancements in human voice profiling and computational voice forensics",
+      "retrieved_at": "2026-12-19T09:00:58+00:00",
+      "time_basis": "election year"
+    }
+  ],
+  "philip h s torr": [
+    {
+      "name": "Philip H. S. Torr",
+      "affiliation": "University of Oxford",
+      "title": "ELLIS Fellow",
+      "year": "",
+      "raw": "Philip H. S. Torr, Fellow at University of Oxford.",
+      "time_basis": "current directory only",
+      "source": "https://ellis.eu/person/philip-h-s-torr",
+      "snapshot": "blobs/7b/7b64e9c61626fff61fe475de9333843a5b42b645f1cffc33f91c6ce25f2d83e5",
+      "retrieved_at": "2026-12-19T09:55:54+00:00"
+    }
+  ],
+  "emine yilmaz": [
+    {
+      "name": "Emine Yilmaz",
+      "affiliation": "University College London (UCL)",
+      "title": "ELLIS Fellow",
+      "year": "",
+      "raw": "Emine Yilmaz, Fellow at University College London (UCL).",
+      "time_basis": "current directory only",
+      "source": "https://ellis.eu/person/emine-yilmaz",
+      "snapshot": "blobs/4b/4b0c462db733f145e446fc548f00b7525fdf551a52c95ecf25fc4c1c7288d630",
+      "retrieved_at": "2026-12-19T12:10:08+00:00"
+    }
+  ],
+  "isabelle augenstein": [
+    {
+      "name": "Isabelle Augenstein",
+      "affiliation": "University of Copenhagen (UCPH)",
+      "title": "ELLIS Fellow",
+      "year": "",
+      "raw": "Isabelle Augenstein, Fellow at University of Copenhagen (UCPH).",
+      "time_basis": "current directory only",
+      "source": "https://ellis.eu/person/isabelle-augenstein",
+      "snapshot": "blobs/f7/f7523fe063ffc572f686fb81def34aef6f30cb6c2d6cf9a436a43c99fa8b3497",
+      "retrieved_at": "2026-12-19T09:54:30+00:00"
+    }
+  ],
+  "roi reichart": [
+    {
+      "name": "Roi Reichart",
+      "affiliation": "Technion - Israel Institute of Technology (Technion)",
+      "title": "ELLIS Fellow",
+      "year": "",
+      "raw": "Roi Reichart, Fellow at Technion - Israel Institute of Technology (Technion).",
+      "time_basis": "current directory only",
+      "source": "https://ellis.eu/person/roi-reichart",
+      "snapshot": "blobs/03/03a0c2cdd6d0e6f2e2bc7d6bf7c0bf3627555fce3ebd2b24958f74539190429a",
+      "retrieved_at": "2026-12-19T12:10:15+00:00"
+    }
+  ]
+}

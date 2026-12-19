@@ -37,7 +37,7 @@ def attribution(kind,row,title):
     return None
 
 
-def bind_outcome(source,outcome,visible,idx):
+def bind_outcome(source,outcome,visible,idx,*,dataset=False):
     if not isinstance(outcome,dict):
         raise ValueError("outcome:need_id_and_quote")
     k=outcome.get("id")
@@ -54,7 +54,13 @@ def bind_outcome(source,outcome,visible,idx):
     end=body.index(anchor)+len(anchor)
     if start<end or len(body[end:start].strip())>2:
         raise ValueError("outcome:copy_immediately_following_sentence")
-    if (not re.search(r"[.!?]$",quote.strip()) or re.search(r"\[\d+|\bet al\.",quote,re.I)
+    checked=quote
+    if dataset and row.get("same_block"):
+        # Allow a reference only on the named training dataset, never on the model.
+        m=re.fullmatch(r"We (?:re-?)?train(?:ed)? (?:it|this model) on (?:the )?[\w-]+ (\[\d+\]) (?:dataset|corpus)\.",quote,re.I)
+        if m and m[1] not in anchor:
+            checked=quote.replace(m[1],"")
+    if (not re.search(r"[.!?]$",quote.strip()) or re.search(r"\[\d+|\bet al\.",checked,re.I)
             or re.search(r"[.!?]\s+[A-Z]",quote)):
         raise ValueError("outcome:one_complete_sentence_without_other_citations")
     return dict(id=k,parent=source,page=row["page"],offset=start,length=len(quote),quote=quote,
@@ -82,10 +88,13 @@ def review(raw,st,visible,idx,ref,edge):
     outcome=None
     if "outcome" in item:
         try:
-            outcome=bind_outcome(k,item.pop("outcome"),visible,idx)
+            outcome=bind_outcome(k,item.pop("outcome"),visible,idx,
+                dataset=bool(st.get("contributions")) and kind=="BASELINE_RETRAINING")
         except ValueError as exc:
             return [str(exc)],dict(source=k)
         item["context"]=[outcome["id"]]
+        if st.get("version")=="V7.2" and visible[outcome["id"]].get("same_block"):
+            visible={**visible,k:{**visible[k],"following":outcome["quote"]}}
     elif item.get("context"):
         return ["context:provide_outcome_with_exact_quote"],dict(source=k)
     err,d=v65.review(item,st,visible,idx,ref,edge)

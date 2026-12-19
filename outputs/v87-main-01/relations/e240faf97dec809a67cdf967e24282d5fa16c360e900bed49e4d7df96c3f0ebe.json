@@ -1,0 +1,1371 @@
+{
+  "key": "F5-TTS",
+  "id": "C490",
+  "fp": "e240faf97dec809a67cdf967e24282d5fa16c360e900bed49e4d7df96c3f0ebe",
+  "title": "PFluxTTS: Hybrid Flow-Matching TTS with Robust Cross-Lingual Voice Cloning and Inference-Time Model Fusion",
+  "eid": "E-edb109723151",
+  "origin": "external",
+  "stage": "located_unknown",
+  "stop": "PARTIAL",
+  "claims": [
+    {
+      "kind": "PROTOCOL_REUSE",
+      "evidence": [
+        "S3"
+      ],
+      "statement": "PFluxTTS follows F5-TTS's training-time voice-cloning prompt protocol by sampling a random 1–6 s crop from the reference audio and masking the same span in the target mel to avoid content leakage.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": false,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-a496e00b218d5e1dc83b",
+      "anchor_id": "S-9b1b1aed3f2f",
+      "proof": "During training, we sample a random 1–6 s crop from the reference audio as the acoustic prompt; the same span is masked in the target mel to avoid content leakage, following F5-TTS [7].",
+      "page": 2,
+      "supporting_evidence_ids": [
+        "S-9b1b1aed3f2f"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-9b1b1aed3f2f",
+          "document_id": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+          "page": 2,
+          "section": "2.2. Voice cloning",
+          "text": "During training, we sample a random 1–6 s crop from the reference audio as the acoustic prompt; the same span is masked in the target mel to avoid content leakage, following F5-TTS [7].",
+          "anchor": "[7]",
+          "paragraph_id": 29,
+          "source_hash": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+          "grouped": false,
+          "location": "body",
+          "end_page": 2
+        }
+      ],
+      "attribution_scope": "unique",
+      "reason": "PFluxTTS follows F5-TTS's training-time voice-cloning prompt protocol by sampling a random 1–6 s crop from the reference audio and masking the same span in the target mel to avoid content leakage.",
+      "action": "PFluxTTS follows F5-TTS's training-time voice-cloning prompt protocol by sampling a random 1–6 s crop from the reference audio and masking the same span in the target mel to avoid content leakage.",
+      "contribution": "PFluxTTS follows F5-TTS's training-time voice-cloning prompt protocol by sampling a random 1–6 s crop from the reference audio and masking the same span in the target mel to avoid content leakage.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2025.acl-long.313",
+      "citing_work_id": "2602.04160",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S3",
+            "id": "S3",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S3",
+        "behavior": "S3",
+        "qualifier": null,
+        "original_grouped": false,
+        "text": "During training, we sample a random 1–6 s crop from the reference audio as the acoustic prompt; the same span is masked in the target mel to avoid content leakage, following F5-TTS [7].",
+        "page": 2,
+        "normalizations": [],
+        "per_anchor": {
+          "S3": {
+            "page": 2,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "attribution": "",
+        "source": "S3"
+      }
+    }
+  ],
+  "shown": [
+    "S-587db9ea1334",
+    "S-9b1b1aed3f2f",
+    "S-cd6881519a30",
+    "S-563d5ae5d23a",
+    "S-37e7c95d8419a22ed9a9",
+    "S-c06b4641fdae274ce222",
+    "S-b8aa8f0325fe1ce271a9",
+    "S-966866d44186"
+  ],
+  "B": false,
+  "A": false,
+  "independent": false,
+  "snippets": [
+    {
+      "span_id": "S-966866d44186",
+      "text": "On cross-lingual in-the-wild data, PFluxTTS clearly outperforms F5-TTS, FishSpeech, and SparkTTS, matches ChatterBox in naturalness (MOS 4.11) while achieving 23% lower WER (6.9% vs. 9.0%), and surpasses ElevenLabs in speaker similarity (+0.32 SMOS).",
+      "page": 1,
+      "section": "章节未辨识",
+      "marker": "F5-TTS",
+      "grouped": false,
+      "version": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "location": "body",
+      "next_sentence": "The system remains robust in challenging scenarios where most open-source models fail, while requiring only short reference audio and no extra training.",
+      "other_anchors": 6
+    },
+    {
+      "span_id": "S-587db9ea1334",
+      "text": "Following F5-TTS [7], we use a DiT-style conditional decoder and expand the phoneme sequence with learned filler tokens to match the acoustic length T and predict the mel with CFM without a duration module.",
+      "page": 2,
+      "section": "2.1. Overall architecture",
+      "marker": "[7]",
+      "grouped": false,
+      "version": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "location": "body",
+      "next_sentence": "Alignment is learned implicitly; at inference we reuse the T predicted by the duration predictor from the DG model so both paths operate on the same (F, T) grid.",
+      "other_anchors": 6
+    },
+    {
+      "span_id": "S-9b1b1aed3f2f",
+      "text": "During training, we sample a random 1–6 s crop from the reference audio as the acoustic prompt; the same span is masked in the target mel to avoid content leakage, following F5-TTS [7].",
+      "page": 2,
+      "section": "2.2. Voice cloning",
+      "marker": "[7]",
+      "grouped": false,
+      "version": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "location": "body",
+      "next_sentence": "",
+      "other_anchors": 6
+    }
+  ],
+  "cases": [],
+  "status": "UNKNOWN",
+  "issues": [
+    "Need to check the footnote/context around the F5-TTS GitHub link (anchor:6) for any explicit statement that the authors ran or retrained F5-TTS with its official implementation, which would support CODE_REUSE/BASELINE_RETRAINING; also left unresolved: F5-TTS's low cross-lingual intelligibility and word skipping (S4/S5) appear only in a joint list/table row, so it cannot be recorded as an individual evaluation of F5-TTS.",
+    "advantage_unresolved",
+    "Need to determine whether the citing authors actually ran or retrained F5-TTS as a baseline (BASELINE_RETRAINING / CODE_REUSE); the only implementation trace so far is a bare GitHub footnote link (S10), which is insufficient. If no such statement exists in the setup section, no material gap remains beyond the already-captured protocol reuse, the qualified positive assessment, and the collective/citing-actor benchmark rows.",
+    "S9's positive remark on F5-TTS ('partially mitigates these issues via ConvNeXtrefined text representations...') ends mid-sentence with a comma, so the advantage phrase is unresolved and prior submissions were rejected for that and for beneficiary. I need the complete sentence plus any following qualifying clause (e.g., a 'but still...' limitation) to decide whether a valid POSITIVE_EVALUATION of the target is supported or whether only a qualified/background mention is warranted; no other distinct source (S1/S4/S5 are collective or table-only; S2 adoption already declined) can change a material claim without this context.",
+    "material_gap",
+    "Stopping because no further reading has a concrete expected benefit. The one well-supported behavior (PFluxTTS reusing F5-TTS's random 1–6 s reference-crop plus target-mel masking protocol) is already saved. All other visible F5-TTS-related spans are blocked for evidentiary reasons: S2 (DiT-style decoder + learned filler tokens) was already declined as METHOD_ADOPTION, so it cannot be re-proposed; S9's favourable remark ('partially mitigates these issues via ConvNeXt-refined text representations…') is truncated mid-sentence at a comma and context_to_anchor S18 supplies the identical truncated text, so no complete evaluative phrase or qualifier can be quoted — the read_context:S9 lead is already exhausted; S1 and S4 are comparisons/evaluations whose actor is the citing system (or a joint three-system list) and were declined, and the joint list cannot be assigned to F5-TTS alone; S5 is a bare table row (insufficient alone); S10 is only a GitHub URL footnote, with no statement that the authors ran, retrained or reused F5-TTS's implementation, so CODE_REUSE/BASELINE_RETRAINING is missing evidence rather than evidence of absence. What could change the conclusion: a sentence in the citing paper explicitly stating the authors retrained/ran F5-TTS using its official code (would support CODE_REUSE + BASELINE_RETRAINING), a non-truncated continuation of the intro sentence giving an explicit attributed assessment or limitation of F5-TTS, or a per-model (non-collective) result row for F5-TTS with accompanying text interpretation."
+  ],
+  "steps": [
+    {
+      "visible": [
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S1"
+      ],
+      "before": [],
+      "errors": [
+        "negated_or_hypothetical",
+        "current_actor_required",
+        "current_actor_required"
+      ],
+      "added": [
+        "S9"
+      ],
+      "reviews": [
+        [
+          "negated_or_hypothetical"
+        ],
+        [],
+        [
+          "current_actor_required"
+        ],
+        [
+          "current_actor_required"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "METHOD_ADOPTION",
+          "source": {
+            "id": "S2"
+          },
+          "statement": "PFluxTTS adopts F5-TTS's DiT-style conditional decoder, learned filler-token expansion of the phoneme sequence to acoustic length T, and CFM mel prediction without a duration module."
+        },
+        {
+          "kind": "PROTOCOL_REUSE",
+          "source": {
+            "id": "S3"
+          },
+          "statement": "PFluxTTS follows F5-TTS's training-time voice-cloning prompt protocol by sampling a random 1–6 s crop from the reference audio and masking the same span in the target mel to avoid content leakage."
+        },
+        {
+          "kind": "BENCHMARK_COMPARISON",
+          "joint": true,
+          "source": {
+            "id": "S1"
+          },
+          "statement": "On cross-lingual in-the-wild data, PFluxTTS clearly outperforms F5-TTS, FishSpeech, and SparkTTS."
+        },
+        {
+          "kind": "BENCHMARK_COMPARISON",
+          "joint": true,
+          "source": {
+            "id": "S4"
+          },
+          "statement": "In noisy cross-lingual speech-prompt comparisons, F5-TTS, FishSpeech, and SparkTTS show low intelligibility and frequently skip words, whereas PFluxTTS remains robust and achieves the best intelligibility."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S2",
+              "id": "S2",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S2": {
+              "page": 2,
+              "issues": [
+                "negated_or_hypothetical"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S2": 2
+          },
+          "source": "S2"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S3",
+              "id": "S3",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S3",
+          "behavior": "S3",
+          "qualifier": null,
+          "original_grouped": false,
+          "text": "During training, we sample a random 1–6 s crop from the reference audio as the acoustic prompt; the same span is masked in the target mel to avoid content leakage, following F5-TTS [7].",
+          "page": 2,
+          "normalizations": [],
+          "per_anchor": {
+            "S3": {
+              "page": 2,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "attribution": "",
+          "source": "S3",
+          "accepted_id": "C-a496e00b218d5e1dc83b"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S1",
+              "id": "S1",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S1": {
+              "page": 1,
+              "issues": [
+                "current_actor_required"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S1": 1
+          },
+          "source": "S1"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S4",
+              "id": "S4",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S4": {
+              "page": 3,
+              "issues": [
+                "current_actor_required"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S4": 3
+          },
+          "source": "S4"
+        }
+      ],
+      "seen_saved": 0,
+      "menu_key": "anchor:2",
+      "question": "Need the full intro sentence in anchor:2 to determine whether the citing paper's 'partially mitigates' assessment of F5-TTS is a distinct qualified positive evaluation worth recording.",
+      "where": "anchor:2",
+      "actual": [
+        "anchor",
+        "S-42d397486ef3"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "METHOD_ADOPTION",
+          "source": "S2",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "negated_or_hypothetical"
+          ]
+        },
+        {
+          "index": 1,
+          "kind": "PROTOCOL_REUSE",
+          "source": "S3",
+          "status": "saved",
+          "id": "C-a496e00b218d5e1dc83b",
+          "issues": []
+        },
+        {
+          "index": 2,
+          "kind": "BENCHMARK_COMPARISON",
+          "source": "S1",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "current_actor_required"
+          ]
+        },
+        {
+          "index": 3,
+          "kind": "BENCHMARK_COMPARISON",
+          "source": "S4",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "current_actor_required"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-a496e00b218d5e1dc83b"
+      ],
+      "after": [
+        "C-a496e00b218d5e1dc83b"
+      ],
+      "new": [
+        "C-a496e00b218d5e1dc83b"
+      ],
+      "revised": [],
+      "related": [
+        "S9"
+      ],
+      "progress": "FACT",
+      "unresolved": [
+        "negated_or_hypothetical",
+        "current_actor_required",
+        "current_actor_required"
+      ]
+    },
+    {
+      "visible": [
+        "S2",
+        "S1",
+        "S4",
+        "S3",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ],
+      "before": [
+        "C-a496e00b218d5e1dc83b"
+      ],
+      "errors": [
+        "beneficiary:Input should be 'target', 'citing' or 'other'"
+      ],
+      "added": [
+        "S10"
+      ],
+      "reviews": [
+        [
+          "beneficiary:Input should be 'target', 'citing' or 'other'"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "POSITIVE_EVALUATION",
+          "beneficiary": "F5-TTS",
+          "source": {
+            "id": "S9",
+            "advantage": "partially mitigates these issues via ConvNeXtrefined text representations enabling implicit text–speech alignment"
+          },
+          "statement": "The citing paper's introduction credits F5-TTS with only partially mitigating prior issues through its ConvNeXt-refined text representations that enable implicit text-speech alignment, i.e. a qualified rather than full endorsement, attributed to that specific design choice.",
+          "reason": "Speaker is the citing authors describing [7] F5-TTS; the evaluative phrase is attached to F5-TTS's own ConvNeXt text-representation technique, so beneficiary is the target, and 'partially' is preserved as the stated qualification."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "details": [
+        {
+          "normalizations": [],
+          "per_anchor": {},
+          "fields": {},
+          "locations": {},
+          "source": "S9"
+        }
+      ],
+      "seen_saved": 1,
+      "menu_key": "anchor:6",
+      "question": "Need to check the footnote/context around the F5-TTS GitHub link (anchor:6) for any explicit statement that the authors ran or retrained F5-TTS with its official implementation, which would support CODE_REUSE/BASELINE_RETRAINING; also left unresolved: F5-TTS's low cross-lingual intelligibility and word skipping (S4/S5) appear only in a joint list/table row, so it cannot be recorded as an individual evaluation of F5-TTS.",
+      "where": "anchor:6",
+      "actual": [
+        "anchor",
+        "S-52cb0ec5d79f"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "POSITIVE_EVALUATION",
+          "source": "S9",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "beneficiary:Input should be 'target', 'citing' or 'other'"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-a496e00b218d5e1dc83b"
+      ],
+      "after": [
+        "C-a496e00b218d5e1dc83b"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [
+        "S10"
+      ],
+      "progress": "ANCHOR",
+      "unresolved": [
+        "negated_or_hypothetical",
+        "current_actor_required",
+        "current_actor_required",
+        "beneficiary:Input should be 'target', 'citing' or 'other'",
+        "Need to check the footnote/context around the F5-TTS GitHub link (anchor:6) for any explicit statement that the authors ran or retrained F5-TTS with its official implementation, which would support CODE_REUSE/BASELINE_RETRAINING; also left unresolved: F5-TTS's low cross-lingual intelligibility and word skipping (S4/S5) appear only in a joint list/table row, so it cannot be recorded as an individual evaluation of F5-TTS."
+      ]
+    },
+    {
+      "visible": [
+        "S2",
+        "S1",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S3"
+      ],
+      "before": [
+        "C-a496e00b218d5e1dc83b"
+      ],
+      "errors": [
+        "advantage_unresolved"
+      ],
+      "added": [
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17"
+      ],
+      "reviews": [
+        [
+          "advantage_unresolved"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "POSITIVE_EVALUATION",
+          "source": {
+            "id": "S9",
+            "advantage": "partially mitigates these issues via ConvNeXtrefined text representations enabling implicit text–speech alignment"
+          },
+          "beneficiary": "target",
+          "statement": "The citing authors give a qualified positive assessment of F5-TTS, crediting its ConvNeXt-refined text representations with partially mitigating earlier alignment issues by enabling implicit text-to-speech alignment.",
+          "reason": "Actor: citing PFluxTTS authors in related-work discussion; action: credited a specific technique with a benefit; object: ConvNeXt-refined text representations; beneficiary: F5-TTS (target), since the sentence's subject is 'F5-TTS [7]' and the mitigation is attributed to its representation design, not to the citing system."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S9",
+              "id": "S9",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S9": {
+              "page": 1,
+              "issues": [
+                "advantage_unresolved"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S9": 1
+          },
+          "source": "S9"
+        }
+      ],
+      "seen_saved": 1,
+      "menu_key": "read_section:3.1. Experiment setup",
+      "question": "Need to determine whether the citing authors actually ran or retrained F5-TTS as a baseline (BASELINE_RETRAINING / CODE_REUSE); the only implementation trace so far is a bare GitHub footnote link (S10), which is insufficient. If no such statement exists in the setup section, no material gap remains beyond the already-captured protocol reuse, the qualified positive assessment, and the collective/citing-actor benchmark rows.",
+      "where": "read_section:3.1. Experiment setup",
+      "actual": [
+        "read_section",
+        "3.1. Experiment setup"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "POSITIVE_EVALUATION",
+          "source": "S9",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "advantage_unresolved"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-a496e00b218d5e1dc83b"
+      ],
+      "after": [
+        "C-a496e00b218d5e1dc83b"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "current_actor_required",
+        "current_actor_required",
+        "beneficiary:Input should be 'target', 'citing' or 'other'",
+        "Need to check the footnote/context around the F5-TTS GitHub link (anchor:6) for any explicit statement that the authors ran or retrained F5-TTS with its official implementation, which would support CODE_REUSE/BASELINE_RETRAINING; also left unresolved: F5-TTS's low cross-lingual intelligibility and word skipping (S4/S5) appear only in a joint list/table row, so it cannot be recorded as an individual evaluation of F5-TTS.",
+        "advantage_unresolved",
+        "Need to determine whether the citing authors actually ran or retrained F5-TTS as a baseline (BASELINE_RETRAINING / CODE_REUSE); the only implementation trace so far is a bare GitHub footnote link (S10), which is insufficient. If no such statement exists in the setup section, no material gap remains beyond the already-captured protocol reuse, the qualified positive assessment, and the collective/citing-actor benchmark rows."
+      ]
+    },
+    {
+      "visible": [
+        "S2",
+        "S1",
+        "S4",
+        "S9",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S3",
+        "S5",
+        "S10"
+      ],
+      "before": [
+        "C-a496e00b218d5e1dc83b"
+      ],
+      "errors": [],
+      "added": [
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S24"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "details": [],
+      "seen_saved": 1,
+      "menu_key": "read_context:S9",
+      "question": "S9's positive remark on F5-TTS ('partially mitigates these issues via ConvNeXtrefined text representations...') ends mid-sentence with a comma, so the advantage phrase is unresolved and prior submissions were rejected for that and for beneficiary. I need the complete sentence plus any following qualifying clause (e.g., a 'but still...' limitation) to decide whether a valid POSITIVE_EVALUATION of the target is supported or whether only a qualified/background mention is warranted; no other distinct source (S1/S4/S5 are collective or table-only; S2 adoption already declined) can change a material claim without this context.",
+      "where": "read_context:S9",
+      "actual": [
+        "read_context",
+        "S-42d397486ef3"
+      ],
+      "receipt": [],
+      "saved_after": [
+        "C-a496e00b218d5e1dc83b"
+      ],
+      "after": [
+        "C-a496e00b218d5e1dc83b"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "current_actor_required",
+        "beneficiary:Input should be 'target', 'citing' or 'other'",
+        "Need to check the footnote/context around the F5-TTS GitHub link (anchor:6) for any explicit statement that the authors ran or retrained F5-TTS with its official implementation, which would support CODE_REUSE/BASELINE_RETRAINING; also left unresolved: F5-TTS's low cross-lingual intelligibility and word skipping (S4/S5) appear only in a joint list/table row, so it cannot be recorded as an individual evaluation of F5-TTS.",
+        "advantage_unresolved",
+        "Need to determine whether the citing authors actually ran or retrained F5-TTS as a baseline (BASELINE_RETRAINING / CODE_REUSE); the only implementation trace so far is a bare GitHub footnote link (S10), which is insufficient. If no such statement exists in the setup section, no material gap remains beyond the already-captured protocol reuse, the qualified positive assessment, and the collective/citing-actor benchmark rows.",
+        "S9's positive remark on F5-TTS ('partially mitigates these issues via ConvNeXtrefined text representations...') ends mid-sentence with a comma, so the advantage phrase is unresolved and prior submissions were rejected for that and for beneficiary. I need the complete sentence plus any following qualifying clause (e.g., a 'but still...' limitation) to decide whether a valid POSITIVE_EVALUATION of the target is supported or whether only a qualified/background mention is warranted; no other distinct source (S1/S4/S5 are collective or table-only; S2 adoption already declined) can change a material claim without this context."
+      ]
+    },
+    {
+      "visible": [
+        "S2",
+        "S1",
+        "S4",
+        "S9",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S3",
+        "S5",
+        "S10"
+      ],
+      "before": [
+        "C-a496e00b218d5e1dc83b"
+      ],
+      "errors": [
+        "material_gap"
+      ],
+      "added": [],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "finish",
+      "details": [],
+      "seen_saved": 1,
+      "question": "Stopping because no further reading has a concrete expected benefit. The one well-supported behavior (PFluxTTS reusing F5-TTS's random 1–6 s reference-crop plus target-mel masking protocol) is already saved. All other visible F5-TTS-related spans are blocked for evidentiary reasons: S2 (DiT-style decoder + learned filler tokens) was already declined as METHOD_ADOPTION, so it cannot be re-proposed; S9's favourable remark ('partially mitigates these issues via ConvNeXt-refined text representations…') is truncated mid-sentence at a comma and context_to_anchor S18 supplies the identical truncated text, so no complete evaluative phrase or qualifier can be quoted — the read_context:S9 lead is already exhausted; S1 and S4 are comparisons/evaluations whose actor is the citing system (or a joint three-system list) and were declined, and the joint list cannot be assigned to F5-TTS alone; S5 is a bare table row (insufficient alone); S10 is only a GitHub URL footnote, with no statement that the authors ran, retrained or reused F5-TTS's implementation, so CODE_REUSE/BASELINE_RETRAINING is missing evidence rather than evidence of absence. What could change the conclusion: a sentence in the citing paper explicitly stating the authors retrained/ran F5-TTS using its official code (would support CODE_REUSE + BASELINE_RETRAINING), a non-truncated continuation of the intro sentence giving an explicit attributed assessment or limitation of F5-TTS, or a per-model (non-collective) result row for F5-TTS with accompanying text interpretation.",
+      "where": "",
+      "legacy_errors": [],
+      "resolved": {},
+      "open_gaps": [
+        "No explicit statement that the citing authors trained, ran or reused F5-TTS's official implementation; only a repository URL footnote (S10) is present.",
+        "The introduction's assessment of F5-TTS (S9/S18) is cut off at a comma, so no complete attributed advantage or limitation phrase exists in the visible text.",
+        "F5-TTS's cross-lingual intelligibility deficiency (S4/S5) appears only in a joint three-system statement and a table row, so it cannot be attributed to F5-TTS individually."
+      ],
+      "receipt": [],
+      "saved_after": [
+        "C-a496e00b218d5e1dc83b"
+      ],
+      "after": [
+        "C-a496e00b218d5e1dc83b"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "NONE",
+      "unresolved": [
+        "Need to check the footnote/context around the F5-TTS GitHub link (anchor:6) for any explicit statement that the authors ran or retrained F5-TTS with its official implementation, which would support CODE_REUSE/BASELINE_RETRAINING; also left unresolved: F5-TTS's low cross-lingual intelligibility and word skipping (S4/S5) appear only in a joint list/table row, so it cannot be recorded as an individual evaluation of F5-TTS.",
+        "advantage_unresolved",
+        "Need to determine whether the citing authors actually ran or retrained F5-TTS as a baseline (BASELINE_RETRAINING / CODE_REUSE); the only implementation trace so far is a bare GitHub footnote link (S10), which is insufficient. If no such statement exists in the setup section, no material gap remains beyond the already-captured protocol reuse, the qualified positive assessment, and the collective/citing-actor benchmark rows.",
+        "S9's positive remark on F5-TTS ('partially mitigates these issues via ConvNeXtrefined text representations...') ends mid-sentence with a comma, so the advantage phrase is unresolved and prior submissions were rejected for that and for beneficiary. I need the complete sentence plus any following qualifying clause (e.g., a 'but still...' limitation) to decide whether a valid POSITIVE_EVALUATION of the target is supported or whether only a qualified/background mention is warranted; no other distinct source (S1/S4/S5 are collective or table-only; S2 adoption already declined) can change a material claim without this context.",
+        "material_gap",
+        "Stopping because no further reading has a concrete expected benefit. The one well-supported behavior (PFluxTTS reusing F5-TTS's random 1–6 s reference-crop plus target-mel masking protocol) is already saved. All other visible F5-TTS-related spans are blocked for evidentiary reasons: S2 (DiT-style decoder + learned filler tokens) was already declined as METHOD_ADOPTION, so it cannot be re-proposed; S9's favourable remark ('partially mitigates these issues via ConvNeXt-refined text representations…') is truncated mid-sentence at a comma and context_to_anchor S18 supplies the identical truncated text, so no complete evaluative phrase or qualifier can be quoted — the read_context:S9 lead is already exhausted; S1 and S4 are comparisons/evaluations whose actor is the citing system (or a joint three-system list) and were declined, and the joint list cannot be assigned to F5-TTS alone; S5 is a bare table row (insufficient alone); S10 is only a GitHub URL footnote, with no statement that the authors ran, retrained or reused F5-TTS's implementation, so CODE_REUSE/BASELINE_RETRAINING is missing evidence rather than evidence of absence. What could change the conclusion: a sentence in the citing paper explicitly stating the authors retrained/ran F5-TTS using its official code (would support CODE_REUSE + BASELINE_RETRAINING), a non-truncated continuation of the intro sentence giving an explicit attributed assessment or limitation of F5-TTS, or a per-model (non-collective) result row for F5-TTS with accompanying text interpretation."
+      ]
+    }
+  ],
+  "visible": true,
+  "profiles": [],
+  "basis": {
+    "status": "UNKNOWN",
+    "limitation": "Incomplete author identifiers or affiliations"
+  },
+  "evidence": {
+    "evidence_id": "E-edb109723151",
+    "target": {
+      "title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+      "year": 2025,
+      "published": "2025-01-01",
+      "doi": "10.18653/v1/2025.acl-long.313",
+      "openalex_id": "https://openalex.org/W4412945617",
+      "semantic_id": "",
+      "arxiv_id": "2410.06885",
+      "authors": [
+        {
+          "name": "Yushen Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5079946802",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zhikang Niu",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "https://orcid.org/0009-0007-1880-7434",
+          "openalex_id": "https://openalex.org/A5108896784",
+          "semantic_id": ""
+        },
+        {
+          "name": "Ziyang Ma",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-8195-3262",
+          "openalex_id": "https://openalex.org/A5100438492",
+          "semantic_id": ""
+        },
+        {
+          "name": "Keqi Deng",
+          "affiliations": [
+            "University of Cambridge"
+          ],
+          "orcid": "https://orcid.org/0000-0003-1490-963X",
+          "openalex_id": "https://openalex.org/A5068367173",
+          "semantic_id": ""
+        },
+        {
+          "name": "Chunhui Wang",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0009-0009-7178-5742",
+          "openalex_id": "https://openalex.org/A5115695439",
+          "semantic_id": ""
+        },
+        {
+          "name": "JianZhao JianZhao",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5119204549",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "openalex_id": "https://openalex.org/A5043098653",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xie Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "https://orcid.org/0000-0001-7423-617X",
+          "openalex_id": "https://openalex.org/A5100329117",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 774,
+      "count_source": "OpenAlex",
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "landing": [
+        "https://doi.org/10.18653/v1/2025.acl-long.313",
+        "http://arxiv.org/abs/2410.06885"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://aclanthology.org/2025.acl-long.313.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2410.06885",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4412945617"
+      ],
+      "topic": "Speech Recognition and Synthesis",
+      "citation_history": {
+        "2026": 571,
+        "2025": 192,
+        "2024": 11
+      },
+      "citation_percentile": 0.99954396,
+      "fwci": 99.0009,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "This paper introduces F5-TTS, a fully non-autoregressive text-to-speech system based on flow matching with Diffusion Transformer (DiT). Without requiring complex designs such as duration model, text encoder, and phoneme alignment, the text input is simply padded with filler tokens to the same length as input speech, and then the denoising is performed for speech generation, which was originally proved feasible by E2 TTS. However, the original design of E2 TTS makes it hard to follow due to its slow convergence and low robustness. To address these issues, we first model the input with ConvNeXt to refine the text representation, making it easy to align with the speech. We further propose an inference-time Sway Sampling strategy, which significantly improves our model’s performance and efficiency. This sampling strategy for flow step can be easily applied to existing flow matching based models without retraining. Our design allows faster training and achieves an inference RTF of 0.15, which is greatly improved compared to state-of-the-art diffusion-based TTS models. Trained on a public 100K hours multilingual dataset, our F5-TTS exhibits highly natural and expressive zero-shot ability, seamless code-switching capability, and speed control efficiency. We have released all codes and checkpoints to promote community development, at https://SWivid.github.io/F5-TTS/ ."
+    },
+    "citing": {
+      "title": "PFluxTTS: Hybrid Flow-Matching TTS with Robust Cross-Lingual Voice Cloning and Inference-Time Model Fusion",
+      "year": 2026,
+      "published": "2026-02-04",
+      "doi": "",
+      "openalex_id": "",
+      "semantic_id": "",
+      "arxiv_id": "2602.04160",
+      "authors": [
+        {
+          "name": "Vikentii Pankov",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Artem Gribul",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Oktai Tatanov",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Vladislav Proskurov",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Yuliya Korotkova",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Darima Mylzenova",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Dmitrii Vypirailenko",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": null,
+      "count_source": "",
+      "venue": "",
+      "landing": [
+        "http://arxiv.org/abs/2602.04160v2"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://arxiv.org/pdf/2602.04160",
+          "source": "arXiv"
+        }
+      ],
+      "sources": [
+        "https://export.arxiv.org/api/query?search_query=all%3A%22F5-TTS%22&max_results=100&sortBy=submittedDate&sortOrder=descending"
+      ],
+      "topic": "",
+      "citation_history": {},
+      "citation_percentile": null,
+      "fwci": null,
+      "work_type": "",
+      "metrics_retrieved_at": "",
+      "abstract": "We present PFluxTTS, a hybrid text-to-speech system addressing three gaps in flow-matching TTS: the stability-naturalness trade-off, weak cross-lingual voice cloning, and limited audio quality from low-rate mel features. Our contributions are: (1) a dual-decoder design combining duration-guided and alignment-free models through inference-time vector-field fusion; (2) robust cloning using a sequence of speech-prompt embeddings in a FLUX-based decoder, preserving speaker traits across languages without prompt transcripts; and (3) a modified PeriodWave vocoder with super-resolution to 48 kHz. On cross-lingual in-the-wild data, PFluxTTS clearly outperforms F5-TTS, FishSpeech, and SparkTTS, matches ChatterBox in naturalness (MOS 4.11) while achieving 23% lower WER (6.9% vs. 9.0%), and surpasses ElevenLabs in speaker similarity (+0.32 SMOS). The system remains robust in challenging scenarios where most open-source models fail, while requiring only short reference audio and no extra training. Audio demos are available at https://braskai.github.io/pfluxtts/"
+    },
+    "relations": [
+      "arXiv recent lead"
+    ],
+    "document": {
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/2602.04160",
+      "sha256": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "file": "blobs/69/6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165"
+    },
+    "excerpts": [
+      {
+        "quote": "On cross-lingual in-the-wild data, PFluxTTS clearly outperforms F5-TTS, FishSpeech, and SparkTTS, matches ChatterBox in naturalness (MOS 4.11) while achieving 23% lower WER (6.9% vs. 9.0%), and surpasses ElevenLabs in speaker similarity (+0.32 SMOS).",
+        "context": "ABSTRACT We present PFluxTTS, a hybrid text-to-speech system addressing three gaps in flow-matching TTS: the stability-naturalness trade-off, weak cross-lingual voice cloning, and limited audio quality from low-rate mel features. Our contributions are: (1) a dual-decoder design combining duration-guided and alignment-free models through inference-time vector-field fusion; (2) robust cloning using a sequence of speech-prompt embeddings in a FLUX-based decoder, preserving speaker traits across languages without prompt transcripts; and (3) a modified PeriodWave vocoder with superresolution to 48 kHz. On cross-lingual in-the-wild data, PFluxTTS clearly outperforms F5-TTS, FishSpeech, and SparkTTS, matches ChatterBox in naturalness (MOS 4.11) while achieving 23% lower WER (6.9% vs. 9.0%), and surpasses ElevenLabs in speaker similarity (+0.32 SMOS). The system remains robust in challenging scenarios where most open-source models fail, while requiring only short reference audio and no extra training. Audio demos are available at https://braskai.github.io/pfluxtts/.",
+        "page": 1,
+        "section": "章节未辨识",
+        "anchor": "F5-TTS",
+        "span_id": "S-966866d44186",
+        "block": 5,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          5
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-47a8000b2f2c",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "F5-TTS [7] partially mitigates these issues via ConvNeXtrefined text representations enabling implicit text–speech alignment,",
+        "context": "Recent progress in text-to-speech (TTS) has been driven by flowmatching (FM) architectures, which learn vector fields for fast, highfidelity synthesis via ODE-based inference [1, 2]. Despite these advances, FM-TTS systems still face three core gaps: alignment — stability and control in duration-guided models versus fluency and naturalness in alignment-free models remain a trade-off; crosslingual voice cloning — fixed speaker vectors discard time-varying timbre, while more expressive prompt conditioning can destabilize alignment-free models, leaving robust use of long prompts largely unexplored; vocoder mismatch — full-band 48 kHz reconstruction from low-rate mel features is underexplored in TTS models. Duration-Guided vs. Alignment-Free Models. Many flow-matching TTS systems (e.g., Matcha-TTS [1], Voicebox [3], P-Flow [4]) rely on explicit duration predictors. This produces overly smoothed, lowvariance durations and limits prosodic naturalness. While VITS [5] introduced a flow-based stochastic duration module, stability issues have limited practical adoption. E2-TTS [6] removes the duration predictor entirely, but suffers from stability issues and slower convergence. F5-TTS [7] partially mitigates these issues via ConvNeXtrefined text representations enabling implicit text–speech alignment,",
+        "page": 1,
+        "section": "1. INTRODUCTION",
+        "anchor": "[7]",
+        "span_id": "S-42d397486ef3",
+        "block": 8,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          8
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-47a8000b2f2c",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "Following F5-TTS [7], we use a DiT-style conditional decoder and expand the phoneme sequence with learned filler tokens to match the acoustic length T and predict the mel with CFM without a duration module.",
+        "context": "At inference, the DG and AF vector fields are fused within a single ODE integration (Sec. 2.3) to obtain ˆm, which is converted to 48 kHz speech by a PeriodWave-based super-resolution vocoder. The overall architecture is illustrated in Fig. 1. DG (duration-guided) path. We follow FLUX [2] and propose a decoder with eight DoubleStream blocks followed by 16 SingleStream blocks. In DoubleStream, prompt and content tokens use separate parameters and interact via self-attention over the concatenated sequence; SingleStream jointly refines the merged representation, after which we retain content tokens only. Additionally, we insert a FLUX block with the same architecture as the flow-matching decoder before the length regulator and the CFM decoder, so that the text embeddings are enriched with prompt information at an early stage. AF (alignment-free) path. Following F5-TTS [7], we use a DiT-style conditional decoder and expand the phoneme sequence with learned filler tokens to match the acoustic length T and predict the mel with CFM without a duration module. Alignment is learned implicitly; at inference we reuse the T predicted by the duration predictor from the DG model so both paths operate on the same (F, T) grid.",
+        "page": 2,
+        "section": "2.1. Overall architecture",
+        "anchor": "[7]",
+        "span_id": "S-587db9ea1334",
+        "block": 22,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          22
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-47a8000b2f2c",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "During training, we sample a random 1–6 s crop from the reference audio as the acoustic prompt; the same span is masked in the target mel to avoid content leakage, following F5-TTS [7].",
+        "context": "During training, we sample a random 1–6 s crop from the reference audio as the acoustic prompt; the same span is masked in the target mel to avoid content leakage, following F5-TTS [7].",
+        "page": 2,
+        "section": "2.2. Voice cloning",
+        "anchor": "[7]",
+        "span_id": "S-9b1b1aed3f2f",
+        "block": 29,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          29
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-47a8000b2f2c",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "FishSpeech, SparkTTS, and F5-TTS show low intelligibility, frequently skipping words under noisy cross-lingual speech prompts, while the proposed system remains robust in such out-of-domain conditions and achieves the best intelligibility.",
+        "context": "We present objective metrics in Table 2. The proposed system was found to be statistically better than all compared systems across WER, CER, and SPK-SIM (Wilcoxon signed-rank test, Holmadjusted p < 0.05). FishSpeech, SparkTTS, and F5-TTS show low intelligibility, frequently skipping words under noisy cross-lingual speech prompts, while the proposed system remains robust in such out-of-domain conditions and achieves the best intelligibility. Ablation studies. We first demonstrate that inference-time model fusion improves intelligibility compared to using either model alone. We computed objective metrics on VoxLingua-dev paired with texts",
+        "page": 3,
+        "section": "3.2. Results",
+        "anchor": "F5-TTS",
+        "span_id": "S-cd6881519a30",
+        "block": 70,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          70
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-47a8000b2f2c",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "2https://github.com/resemble-ai/chatterbox 3https://github.com/fishaudio/fish-speech 4https://github.com/SWivid/F5-TTS 5https://github.com/SparkAudio/Spark-TTS",
+        "context": "2https://github.com/resemble-ai/chatterbox 3https://github.com/fishaudio/fish-speech 4https://github.com/SWivid/F5-TTS 5https://github.com/SparkAudio/Spark-TTS",
+        "page": 3,
+        "section": "3.2. Results",
+        "anchor": "F5-TTS",
+        "span_id": "S-52cb0ec5d79f",
+        "block": 71,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          71
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-47a8000b2f2c",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "PFluxTTS 6.9 4.5 0.68 0.56 ± 0.02 ChatterBox 9.0 5.9 0.61 0.54 ± 0.01 FishSpeech 45.4 35.0 0.49 – F5-TTS 60.2 52.7 0.58 0.25 ± 0.05 SparkTTS 82.5 78.0 0.23 0.28 ± 0.12 challenging for TTS, following ELLA-V-hard set [32].",
+        "context": "PFluxTTS 6.9 4.5 0.68 0.56 ± 0.02 ChatterBox 9.0 5.9 0.61 0.54 ± 0.01 FishSpeech 45.4 35.0 0.49 – F5-TTS 60.2 52.7 0.58 0.25 ± 0.05 SparkTTS 82.5 78.0 0.23 0.28 ± 0.12 challenging for TTS, following ELLA-V-hard set [32]. As shown in Fig. 2, the AF path alone (α=0.0) yields a CER of 14.1%, while the fused model (α=0.75) reduces CER to 8.6%. The fused model also outperforms the DG path alone (α=1.0; CER = 10.6%).",
+        "page": 4,
+        "section": "16 Queries Pooling",
+        "anchor": "F5-TTS",
+        "span_id": "S-563d5ae5d23a",
+        "block": 103,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          103,
+          104
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-47a8000b2f2c",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      }
+    ],
+    "kind": "无法判断",
+    "status": "NEEDS_REVIEW",
+    "reason": "PARTIAL",
+    "confidence": 0.0,
+    "classifier": "llm",
+    "labels": [],
+    "support": {},
+    "findings": [],
+    "reference": {
+      "reference_id": "R-47a8000b2f2c",
+      "method": "arxiv_id",
+      "text": "Y. Chen et al., “F5-tts: A fairytaler that fakes fluent and faithful speech with flow matching,” arXiv preprint arXiv:2410.06885, 2024.",
+      "page": 5,
+      "number": 7,
+      "author_key": "chen",
+      "year_key": "2024"
+    },
+    "stage": "located_unknown",
+    "author_overlap": "未发现作者重合线索"
+  },
+  "map": {
+    "S1": {
+      "evidence_id": "S-966866d44186",
+      "document_id": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "page": 1,
+      "section": "章节未辨识",
+      "text": "On cross-lingual in-the-wild data, PFluxTTS clearly outperforms F5-TTS, FishSpeech, and SparkTTS, matches ChatterBox in naturalness (MOS 4.11) while achieving 23% lower WER (6.9% vs. 9.0%), and surpasses ElevenLabs in speaker similarity (+0.32 SMOS).",
+      "anchor": "F5-TTS",
+      "paragraph_id": 5,
+      "source_hash": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "grouped": false,
+      "location": "body",
+      "end_page": 1
+    },
+    "S2": {
+      "evidence_id": "S-587db9ea1334",
+      "document_id": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "page": 2,
+      "section": "2.1. Overall architecture",
+      "text": "Following F5-TTS [7], we use a DiT-style conditional decoder and expand the phoneme sequence with learned filler tokens to match the acoustic length T and predict the mel with CFM without a duration module.",
+      "anchor": "[7]",
+      "paragraph_id": 22,
+      "source_hash": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "grouped": false,
+      "location": "body",
+      "end_page": 2
+    },
+    "S3": {
+      "evidence_id": "S-9b1b1aed3f2f",
+      "document_id": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "page": 2,
+      "section": "2.2. Voice cloning",
+      "text": "During training, we sample a random 1–6 s crop from the reference audio as the acoustic prompt; the same span is masked in the target mel to avoid content leakage, following F5-TTS [7].",
+      "anchor": "[7]",
+      "paragraph_id": 29,
+      "source_hash": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "grouped": false,
+      "location": "body",
+      "end_page": 2
+    },
+    "S4": {
+      "evidence_id": "S-cd6881519a30",
+      "document_id": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "page": 3,
+      "section": "3.2. Results",
+      "text": "FishSpeech, SparkTTS, and F5-TTS show low intelligibility, frequently skipping words under noisy cross-lingual speech prompts, while the proposed system remains robust in such out-of-domain conditions and achieves the best intelligibility.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 70,
+      "source_hash": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "grouped": false,
+      "location": "body",
+      "end_page": 3
+    },
+    "S5": {
+      "evidence_id": "S-563d5ae5d23a",
+      "document_id": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "page": 4,
+      "section": "16 Queries Pooling",
+      "text": "PFluxTTS 6.9 4.5 0.68 0.56 ± 0.02 ChatterBox 9.0 5.9 0.61 0.54 ± 0.01 FishSpeech 45.4 35.0 0.49 – F5-TTS 60.2 52.7 0.58 0.25 ± 0.05 SparkTTS 82.5 78.0 0.23 0.28 ± 0.12 challenging for TTS, following ELLA-V-hard set [32].",
+      "anchor": "F5-TTS",
+      "paragraph_id": 103,
+      "source_hash": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "grouped": false,
+      "location": "body",
+      "end_page": 4
+    },
+    "S6": {
+      "evidence_id": "S-37e7c95d8419a22ed9a9",
+      "document_id": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "page": 1,
+      "section": "章节未辨识",
+      "text": "On cross-lingual in-the-wild data, PFluxTTS clearly outperforms F5-TTS, FishSpeech, and SparkTTS, matches ChatterBox in naturalness (MOS 4.11) while achieving 23% lower WER (6.9% vs. 9.0%), and surpasses ElevenLabs in speaker similarity (+0.32 SMOS). The system remains robust in challenging scenarios where most open-source models fail, while requiring only short reference audio and no extra training.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 5,
+      "source_hash": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "grouped": false,
+      "location": "body",
+      "end_page": 1,
+      "context_of": "S-966866d44186",
+      "same_block": true
+    },
+    "S7": {
+      "evidence_id": "S-c06b4641fdae274ce222",
+      "document_id": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "page": 2,
+      "section": "2.1. Overall architecture",
+      "text": "Following F5-TTS [7], we use a DiT-style conditional decoder and expand the phoneme sequence with learned filler tokens to match the acoustic length T and predict the mel with CFM without a duration module. Alignment is learned implicitly; at inference we reuse the T predicted by the duration predictor from the DG model so both paths operate on the same (F, T) grid.",
+      "anchor": "[7]",
+      "paragraph_id": 22,
+      "source_hash": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "grouped": false,
+      "location": "body",
+      "end_page": 2,
+      "context_of": "S-587db9ea1334",
+      "same_block": true
+    },
+    "S8": {
+      "evidence_id": "S-b8aa8f0325fe1ce271a9",
+      "document_id": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "page": 3,
+      "section": "3.2. Results",
+      "text": "FishSpeech, SparkTTS, and F5-TTS show low intelligibility, frequently skipping words under noisy cross-lingual speech prompts, while the proposed system remains robust in such out-of-domain conditions and achieves the best intelligibility. Ablation studies.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 70,
+      "source_hash": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "grouped": false,
+      "location": "body",
+      "end_page": 3,
+      "context_of": "S-cd6881519a30",
+      "same_block": true
+    },
+    "S9": {
+      "evidence_id": "S-42d397486ef3",
+      "document_id": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "page": 1,
+      "section": "1. INTRODUCTION",
+      "text": "F5-TTS [7] partially mitigates these issues via ConvNeXtrefined text representations enabling implicit text–speech alignment,",
+      "anchor": "[7]",
+      "paragraph_id": 8,
+      "source_hash": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "grouped": false,
+      "location": "body",
+      "end_page": 1
+    },
+    "S10": {
+      "evidence_id": "S-52cb0ec5d79f",
+      "document_id": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "page": 3,
+      "section": "3.2. Results",
+      "text": "2https://github.com/resemble-ai/chatterbox 3https://github.com/fishaudio/fish-speech 4https://github.com/SWivid/F5-TTS 5https://github.com/SparkAudio/Spark-TTS",
+      "anchor": "F5-TTS",
+      "paragraph_id": 71,
+      "source_hash": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "grouped": false,
+      "location": "body",
+      "end_page": 3
+    },
+    "S11": {
+      "evidence_id": "S-1206153a7f92a110c458",
+      "document_id": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "page": 3,
+      "section": "3.1. Experiment setup",
+      "paragraph_id": 60,
+      "offset": 0,
+      "text": "Architecture details.",
+      "anchor": "",
+      "source_hash": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165"
+    },
+    "S12": {
+      "evidence_id": "S-a58af42489f49bd3239e",
+      "document_id": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "page": 3,
+      "section": "3.1. Experiment setup",
+      "paragraph_id": 60,
+      "offset": 22,
+      "text": "The text encoder of both DG and AF models is an 8-layer Transformer with hidden size d = 768, taking phoneme inputs extracted by espeak-ng.",
+      "anchor": "",
+      "source_hash": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165"
+    },
+    "S13": {
+      "evidence_id": "S-7d62abca6bf45c43b3b7",
+      "document_id": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "page": 3,
+      "section": "3.1. Experiment setup",
+      "paragraph_id": 60,
+      "offset": 162,
+      "text": "We employ RoPE for positional encoding.",
+      "anchor": "",
+      "source_hash": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165"
+    },
+    "S14": {
+      "evidence_id": "S-5d7e578791f9dc70aa4d",
+      "document_id": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "page": 3,
+      "section": "3.1. Experiment setup",
+      "paragraph_id": 60,
+      "offset": 202,
+      "text": "The speech prompt encoder is an 8-layer Transformer backbone with the same hidden size.",
+      "anchor": "",
+      "source_hash": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165"
+    },
+    "S15": {
+      "evidence_id": "S-37c4add63c8b0e5ec2d9",
+      "document_id": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "page": 3,
+      "section": "3.1. Experiment setup",
+      "paragraph_id": 60,
+      "offset": 290,
+      "text": "During training, we use a separately pretrained monotonic aligner closely following One-TTS-Alignment [22].",
+      "anchor": "",
+      "source_hash": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165"
+    },
+    "S16": {
+      "evidence_id": "S-bdf1dcbf3e05519a2e3e",
+      "document_id": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "page": 3,
+      "section": "3.1. Experiment setup",
+      "paragraph_id": 60,
+      "offset": 398,
+      "text": "For inference, durations are predicted by a lightweight 2-layer CNN with kernel size 3.",
+      "anchor": "",
+      "source_hash": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165"
+    },
+    "S17": {
+      "evidence_id": "S-6f8a0848c1234aafef86",
+      "document_id": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "page": 3,
+      "section": "3.1. Experiment setup",
+      "paragraph_id": 61,
+      "offset": 0,
+      "text": "The DG flow-matching decoder consists of eight Double-Stream and 16 Single-Stream layers with hidden size d = 768 and head dimension 48.",
+      "anchor": "",
+      "source_hash": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165"
+    },
+    "S18": {
+      "evidence_id": "S-a913f0cde8bd1c0dc303",
+      "document_id": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "page": 1,
+      "section": "1. INTRODUCTION",
+      "text": "Recent progress in text-to-speech (TTS) has been driven by flowmatching (FM) architectures, which learn vector fields for fast, highfidelity synthesis via ODE-based inference [1, 2]. Despite these advances, FM-TTS systems still face three core gaps: alignment — stability and control in duration-guided models versus fluency and naturalness in alignment-free models remain a trade-off; crosslingual voice cloning — fixed speaker vectors discard time-varying timbre, while more expressive prompt conditioning can destabilize alignment-free models, leaving robust use of long prompts largely unexplored; vocoder mismatch — full-band 48 kHz reconstruction from low-rate mel features is underexplored in TTS models. Duration-Guided vs. Alignment-Free Models. Many flow-matching TTS systems (e.g., Matcha-TTS [1], Voicebox [3], P-Flow [4]) rely on explicit duration predictors. This produces overly smoothed, lowvariance durations and limits prosodic naturalness. While VITS [5] introduced a flow-based stochastic duration module, stability issues have limited practical adoption. E2-TTS [6] removes the duration predictor entirely, but suffers from stability issues and slower convergence. F5-TTS [7] partially mitigates these issues via ConvNeXtrefined text representations enabling implicit text–speech alignment,",
+      "anchor": "[7]",
+      "paragraph_id": 8,
+      "source_hash": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "grouped": false,
+      "location": "body",
+      "end_page": 1,
+      "context_of": "S-42d397486ef3"
+    },
+    "S19": {
+      "evidence_id": "S-48848460c47f9318f779",
+      "document_id": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "page": 1,
+      "section": "章节未辨识",
+      "paragraph_id": 6,
+      "offset": 0,
+      "text": "arXiv:2602.04160v2 [cs.SD] 1 Apr 2026",
+      "anchor": "",
+      "source_hash": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165"
+    },
+    "S20": {
+      "evidence_id": "S-3aebd6defce7e09e4955",
+      "document_id": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "page": 1,
+      "section": "章节未辨识",
+      "paragraph_id": 7,
+      "offset": 0,
+      "text": "Index Terms— zero-shot TTS, flow-matching TTS, crosslingual voice cloning, hybrid TTS, super-resolution vocoder",
+      "anchor": "",
+      "source_hash": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165"
+    },
+    "S21": {
+      "evidence_id": "S-6a5df4bd1efcf0b099b3",
+      "document_id": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "page": 1,
+      "section": "1. INTRODUCTION",
+      "paragraph_id": 8,
+      "offset": 0,
+      "text": "Recent progress in text-to-speech (TTS) has been driven by flowmatching (FM) architectures, which learn vector fields for fast, highfidelity synthesis via ODE-based inference [1, 2].",
+      "anchor": "",
+      "source_hash": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165"
+    },
+    "S22": {
+      "evidence_id": "S-8a2a2577f2dc845f32e3",
+      "document_id": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "page": 1,
+      "section": "1. INTRODUCTION",
+      "paragraph_id": 8,
+      "offset": 183,
+      "text": "Despite these advances, FM-TTS systems still face three core gaps: alignment — stability and control in duration-guided models versus fluency and naturalness in alignment-free models remain a trade-off; crosslingual voice cloning — fixed speaker vectors discard time-varying timbre, while more expressive prompt conditioning can destabilize alignment-free models, leaving robust use of long prompts largely unexplored; vocoder mismatch — full-band 48 kHz reconstruction from low-rate mel features is underexplored in TTS models.",
+      "anchor": "",
+      "source_hash": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165"
+    },
+    "S23": {
+      "evidence_id": "S-8b89b79735431c63153d",
+      "document_id": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "page": 1,
+      "section": "1. INTRODUCTION",
+      "paragraph_id": 8,
+      "offset": 712,
+      "text": "Duration-Guided vs.",
+      "anchor": "",
+      "source_hash": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165"
+    },
+    "S24": {
+      "evidence_id": "S-59450c5963869af51f02",
+      "document_id": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165",
+      "page": 1,
+      "section": "1. INTRODUCTION",
+      "paragraph_id": 8,
+      "offset": 732,
+      "text": "Alignment-Free Models.",
+      "anchor": "",
+      "source_hash": "6915107a278574d6020f7dd4a8488279a517c6b68a3c5d82b2b0d133ce699165"
+    }
+  },
+  "seconds": 152.58,
+  "cost": {
+    "model": 5
+  }
+}

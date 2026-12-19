@@ -1,0 +1,1038 @@
+{
+  "key": "StateNet",
+  "id": "C24",
+  "fp": "be4b920d049686b4e6c06a8953f8913306087c17ae23bb115513ec67e181dda0",
+  "title": "BERT-DST: Scalable End-to-End Dialogue State Tracking with Bidirectional Encoder Representations from Transformer",
+  "eid": "E-c1ccbfc50a05",
+  "origin": "initial",
+  "stage": "classified",
+  "stop": "PARTIAL",
+  "claims": [
+    {
+      "kind": "BACKGROUND_MENTION",
+      "evidence": [
+        "S2"
+      ],
+      "statement": "BERT-DST characterizes StateNet [4], together with Neural Belief Tracker [2] and GLAD [3], as a state-of-the-art approach that operates on a fixed ontology by classifying predefined slot values or iteratively scoring ontology slot-value pairs.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": true,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-a4c6ee227b85f11b5b33",
+      "anchor_id": "S-0ce5d01543b6",
+      "proof": " by performing classification over a predefined set of slot values or iteratively scoring slot-value pairs from the ontology [2, 3, 4].",
+      "page": 1,
+      "supporting_evidence_ids": [
+        "S-0ce5d01543b6"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-0ce5d01543b6",
+          "document_id": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931",
+          "page": 1,
+          "section": "1. Introduction",
+          "text": "Many state-of-the-art approaches operate on a fixed ontology, by performing classification over a predefined set of slot values or iteratively scoring slot-value pairs from the ontology [2, 3, 4].",
+          "anchor": "[2, 3, 4]",
+          "paragraph_id": 8,
+          "source_hash": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931",
+          "grouped": true,
+          "location": "body",
+          "end_page": 1
+        }
+      ],
+      "attribution_scope": "joint",
+      "reason": "BERT-DST characterizes StateNet [4], together with Neural Belief Tracker [2] and GLAD [3], as a state-of-the-art approach that operates on a fixed ontology by classifying predefined slot values or iteratively scoring ontology slot-value pairs.",
+      "action": "BERT-DST characterizes StateNet [4], together with Neural Belief Tracker [2] and GLAD [3], as a state-of-the-art approach that operates on a fixed ontology by classifying predefined slot values or iteratively scoring ontology slot-value pairs.",
+      "contribution": "BERT-DST characterizes StateNet [4], together with Neural Belief Tracker [2] and GLAD [3], as a state-of-the-art approach that operates on a fixed ontology by classifying predefined slot values or iteratively scoring ontology slot-value pairs.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/d18-1299",
+      "citing_work_id": "10.21437/interspeech.2019-1355",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S2",
+            "id": "S2",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S2",
+        "behavior": "S2",
+        "qualifier": null,
+        "original_grouped": true,
+        "text": "Many state-of-the-art approaches operate on a fixed ontology, by performing classification over a predefined set of slot values or iteratively scoring slot-value pairs from the ontology [2, 3, 4].",
+        "page": 1,
+        "normalizations": [],
+        "per_anchor": {
+          "S2": {
+            "page": 1,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "source": "S2"
+      },
+      "finding_id": "F-3c81284adc99"
+    }
+  ],
+  "shown": [
+    "S-e31a3cb88b57",
+    "S-0ce5d01543b6"
+  ],
+  "B": false,
+  "A": false,
+  "independent": false,
+  "snippets": [
+    {
+      "span_id": "S-e31a3cb88b57",
+      "text": "[2] 72.9% 83.7% Neural Belief Tracker [2] 73.4% 84.2% GLAD [3] 74.5±0.2% 88.1±0.4% StateNet [4] 75.5% 88.9%",
+      "page": 4,
+      "section": "5. Results and Discussion",
+      "marker": "[4]",
+      "grouped": true,
+      "version": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931",
+      "location": "body",
+      "next_sentence": "",
+      "other_anchors": 1
+    },
+    {
+      "span_id": "S-0ce5d01543b6",
+      "text": "Many state-of-the-art approaches operate on a fixed ontology, by performing classification over a predefined set of slot values or iteratively scoring slot-value pairs from the ontology [2, 3, 4].",
+      "page": 1,
+      "section": "1. Introduction",
+      "marker": "[2, 3, 4]",
+      "grouped": true,
+      "version": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931",
+      "location": "body",
+      "next_sentence": "However, such models can be inefficient or infeasible when the ontology is dynamic (e.g., movie, restaurant), innumerable (e.g., time), or simply not exposed by an external database [5, 6].",
+      "other_anchors": 1
+    }
+  ],
+  "cases": [],
+  "status": "UNKNOWN",
+  "issues": [
+    "Need an explicit prose sentence, if one exists, describing StateNet’s role or comparison in BERT-DST beyond table rows and the grouped fixed-ontology mention.",
+    "Need prose around Table 2 to determine whether BERT-DST explicitly compares against StateNet and what StateNet’s reported joint goal accuracy is.",
+    "Need the full Table 1/Table 2 context and surrounding prose to determine whether BERT-DST explicitly compares against StateNet and what those reported results measure; current anchors only show a bare table row for StateNet and a grouped fixed-ontology mention.",
+    "current_actor_required",
+    "unresolved_at_close",
+    "No material gap remains: the usable marked source supports only the saved background characterization, while the StateNet table row provides no current-author comparison or explicit evaluative claim. Further reading yielded no new anchors; an explicit prose comparison, adoption statement, or extension claim involving StateNet would be needed to change the conclusion."
+  ],
+  "steps": [
+    {
+      "visible": [
+        "S1",
+        "S2"
+      ],
+      "before": [],
+      "errors": [],
+      "added": [
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "details": [],
+      "seen_saved": 0,
+      "menu_key": "read_context:S1",
+      "question": "Need the table caption/headers or surrounding sentence to identify what StateNet's 75.5% and 88.9% measure and whether the citation reports a comparison.",
+      "where": "read_context:S1",
+      "actual": [
+        "read_context",
+        "S-e31a3cb88b57"
+      ],
+      "receipt": [],
+      "saved_after": [],
+      "after": [],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "Need the table caption/headers or surrounding sentence to identify what StateNet's 75.5% and 88.9% measure and whether the citation reports a comparison."
+      ]
+    },
+    {
+      "visible": [
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S1",
+        "S2"
+      ],
+      "before": [],
+      "errors": [
+        "source:unexpected_field"
+      ],
+      "added": [],
+      "reviews": [
+        [
+          "source:unexpected_field"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "BACKGROUND_MENTION",
+          "source": {
+            "id": "S2",
+            "joint": true
+          },
+          "statement": "BERT-DST’s introduction groups [2, 3, 4] among many state-of-the-art approaches that operate on a fixed ontology, either by classifying over a predefined set of slot values or by iteratively scoring slot-value pairs from the ontology."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "details": [
+        {}
+      ],
+      "seen_saved": 0,
+      "menu_key": "search_document",
+      "question": "Need an explicit prose sentence, if one exists, describing StateNet’s role or comparison in BERT-DST beyond table rows and the grouped fixed-ontology mention.",
+      "where": "search_document",
+      "actual": [
+        "search_document",
+        "StateNet"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "BACKGROUND_MENTION",
+          "source": null,
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "source:unexpected_field"
+          ]
+        }
+      ],
+      "saved_after": [],
+      "after": [],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "NONE",
+      "unresolved": [
+        "Need the table caption/headers or surrounding sentence to identify what StateNet's 75.5% and 88.9% measure and whether the citation reports a comparison.",
+        "source:unexpected_field",
+        "Need an explicit prose sentence, if one exists, describing StateNet’s role or comparison in BERT-DST beyond table rows and the grouped fixed-ontology mention."
+      ]
+    },
+    {
+      "visible": [
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S1",
+        "S2"
+      ],
+      "before": [],
+      "errors": [],
+      "added": [
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "details": [],
+      "seen_saved": 0,
+      "menu_key": "read_section:5. Results and Discussion",
+      "question": "Need prose around Table 2 to determine whether BERT-DST explicitly compares against StateNet and what StateNet’s reported joint goal accuracy is.",
+      "where": "read_section:5. Results and Discussion",
+      "actual": [
+        "read_section",
+        "5. Results and Discussion"
+      ],
+      "receipt": [],
+      "saved_after": [],
+      "after": [],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "Need the table caption/headers or surrounding sentence to identify what StateNet's 75.5% and 88.9% measure and whether the citation reports a comparison.",
+        "source:unexpected_field",
+        "Need an explicit prose sentence, if one exists, describing StateNet’s role or comparison in BERT-DST beyond table rows and the grouped fixed-ontology mention.",
+        "Need prose around Table 2 to determine whether BERT-DST explicitly compares against StateNet and what StateNet’s reported joint goal accuracy is."
+      ]
+    },
+    {
+      "visible": [
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "before": [],
+      "errors": [],
+      "added": [
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S23"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "details": [],
+      "seen_saved": 0,
+      "menu_key": "read_page:4",
+      "question": "Need the full Table 1/Table 2 context and surrounding prose to determine whether BERT-DST explicitly compares against StateNet and what those reported results measure; current anchors only show a bare table row for StateNet and a grouped fixed-ontology mention.",
+      "where": "read_page:4",
+      "actual": [
+        "read_page",
+        "4"
+      ],
+      "receipt": [],
+      "saved_after": [],
+      "after": [],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "Need the table caption/headers or surrounding sentence to identify what StateNet's 75.5% and 88.9% measure and whether the citation reports a comparison.",
+        "source:unexpected_field",
+        "Need an explicit prose sentence, if one exists, describing StateNet’s role or comparison in BERT-DST beyond table rows and the grouped fixed-ontology mention.",
+        "Need prose around Table 2 to determine whether BERT-DST explicitly compares against StateNet and what StateNet’s reported joint goal accuracy is.",
+        "Need the full Table 1/Table 2 context and surrounding prose to determine whether BERT-DST explicitly compares against StateNet and what those reported results measure; current anchors only show a bare table row for StateNet and a grouped fixed-ontology mention."
+      ]
+    },
+    {
+      "visible": [
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "before": [],
+      "errors": [
+        "current_actor_required"
+      ],
+      "added": [],
+      "reviews": [
+        [
+          "current_actor_required"
+        ],
+        []
+      ],
+      "proposals": [
+        {
+          "kind": "BENCHMARK_COMPARISON",
+          "source": {
+            "id": "S1"
+          },
+          "joint": true,
+          "statement": "In BERT-DST's comparison table, StateNet [4] is listed at 75.5% and 88.9%, alongside Neural Belief Tracker [2] at 73.4% and 84.2% and GLAD [3] at 74.5±0.2% and 88.1±0.4%."
+        },
+        {
+          "kind": "BACKGROUND_MENTION",
+          "source": {
+            "id": "S2"
+          },
+          "joint": true,
+          "statement": "BERT-DST characterizes StateNet [4], together with Neural Belief Tracker [2] and GLAD [3], as a state-of-the-art approach that operates on a fixed ontology by classifying predefined slot values or iteratively scoring ontology slot-value pairs."
+        }
+      ],
+      "executed": true,
+      "action": "review",
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S1",
+              "id": "S1",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S1": {
+              "page": 4,
+              "issues": [
+                "current_actor_required"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S1": 4
+          },
+          "source": "S1"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S2",
+              "id": "S2",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S2",
+          "behavior": "S2",
+          "qualifier": null,
+          "original_grouped": true,
+          "text": "Many state-of-the-art approaches operate on a fixed ontology, by performing classification over a predefined set of slot values or iteratively scoring slot-value pairs from the ontology [2, 3, 4].",
+          "page": 1,
+          "normalizations": [],
+          "per_anchor": {
+            "S2": {
+              "page": 1,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "source": "S2",
+          "accepted_id": "C-a4c6ee227b85f11b5b33"
+        }
+      ],
+      "seen_saved": 0,
+      "question": "The only marked sources are a benchmark table row and a grouped fixed-ontology characterization; no submit_id prose states an explicit comparison direction, adoption, or extension, and page/section reads yielded no new anchors, so no material gap can be closed with the available direct sources.",
+      "where": "",
+      "review_close": true,
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "BENCHMARK_COMPARISON",
+          "source": "S1",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "current_actor_required"
+          ]
+        },
+        {
+          "index": 1,
+          "kind": "BACKGROUND_MENTION",
+          "source": "S2",
+          "status": "saved",
+          "id": "C-a4c6ee227b85f11b5b33",
+          "issues": []
+        }
+      ],
+      "saved_after": [
+        "C-a4c6ee227b85f11b5b33"
+      ],
+      "after": [
+        "C-a4c6ee227b85f11b5b33"
+      ],
+      "new": [
+        "C-a4c6ee227b85f11b5b33"
+      ],
+      "revised": [],
+      "related": [],
+      "progress": "FACT",
+      "unresolved": [
+        "Need the table caption/headers or surrounding sentence to identify what StateNet's 75.5% and 88.9% measure and whether the citation reports a comparison.",
+        "source:unexpected_field",
+        "Need an explicit prose sentence, if one exists, describing StateNet’s role or comparison in BERT-DST beyond table rows and the grouped fixed-ontology mention.",
+        "Need prose around Table 2 to determine whether BERT-DST explicitly compares against StateNet and what StateNet’s reported joint goal accuracy is.",
+        "Need the full Table 1/Table 2 context and surrounding prose to determine whether BERT-DST explicitly compares against StateNet and what those reported results measure; current anchors only show a bare table row for StateNet and a grouped fixed-ontology mention.",
+        "current_actor_required"
+      ]
+    },
+    {
+      "visible": [
+        "S1",
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "before": [
+        "C-a4c6ee227b85f11b5b33"
+      ],
+      "errors": [
+        "unresolved_at_close"
+      ],
+      "added": [],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "finish",
+      "details": [],
+      "seen_saved": 1,
+      "question": "No material gap remains: the usable marked source supports only the saved background characterization, while the StateNet table row provides no current-author comparison or explicit evaluative claim. Further reading yielded no new anchors; an explicit prose comparison, adoption statement, or extension claim involving StateNet would be needed to change the conclusion.",
+      "where": "",
+      "receipt": [],
+      "saved_after": [
+        "C-a4c6ee227b85f11b5b33"
+      ],
+      "after": [
+        "C-a4c6ee227b85f11b5b33"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "NONE",
+      "unresolved": [
+        "Need an explicit prose sentence, if one exists, describing StateNet’s role or comparison in BERT-DST beyond table rows and the grouped fixed-ontology mention.",
+        "Need prose around Table 2 to determine whether BERT-DST explicitly compares against StateNet and what StateNet’s reported joint goal accuracy is.",
+        "Need the full Table 1/Table 2 context and surrounding prose to determine whether BERT-DST explicitly compares against StateNet and what those reported results measure; current anchors only show a bare table row for StateNet and a grouped fixed-ontology mention.",
+        "current_actor_required",
+        "unresolved_at_close",
+        "No material gap remains: the usable marked source supports only the saved background characterization, while the StateNet table row provides no current-author comparison or explicit evaluative claim. Further reading yielded no new anchors; an explicit prose comparison, adoption statement, or extension claim involving StateNet would be needed to change the conclusion."
+      ]
+    }
+  ],
+  "visible": true,
+  "profiles": [],
+  "basis": {
+    "status": "UNKNOWN",
+    "limitation": "Incomplete author identifiers or affiliations"
+  },
+  "evidence": {
+    "evidence_id": "E-c1ccbfc50a05",
+    "target": {
+      "title": "Towards Universal Dialogue State Tracking",
+      "year": 2018,
+      "published": "2018-01-01",
+      "doi": "10.18653/v1/d18-1299",
+      "openalex_id": "https://openalex.org/W2963641152",
+      "semantic_id": "",
+      "arxiv_id": "1810.09587",
+      "authors": [
+        {
+          "name": "Liliang Ren",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5055976235",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kaige Xie",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5032594507",
+          "semantic_id": ""
+        },
+        {
+          "name": "Chen Lü",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0003-1927-2391",
+          "openalex_id": "https://openalex.org/A5100605099",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "openalex_id": "https://openalex.org/A5043098653",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 170,
+      "count_source": "OpenAlex",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "landing": [
+        "https://doi.org/10.18653/v1/d18-1299",
+        "http://arxiv.org/abs/1810.09587"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://www.aclweb.org/anthology/D18-1299.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1810.09587",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W2963641152"
+      ],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2026": 4,
+        "2025": 12,
+        "2024": 11,
+        "2023": 26,
+        "2022": 27,
+        "2021": 26,
+        "2020": 35,
+        "2019": 29
+      },
+      "citation_percentile": 0.97121787,
+      "fwci": 6.4019,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "Dialogue state tracker is the core part of a spoken dialogue system. It estimates the beliefs of possible user’s goals at every dialogue turn. However, for most current approaches, it’s difficult to scale to large dialogue domains. They have one or more of following limitations: (a) Some models don’t work in the situation where slot values in ontology changes dynamically; (b) The number of model parameters is proportional to the number of slots; (c) Some models extract features based on hand-crafted lexicons. To tackle these challenges, we propose StateNet, a universal dialogue state tracker. It is independent of the number of values, shares parameters across all slots, and uses pre-trained word vectors instead of explicit semantic dictionaries. Our experiments on two datasets show that our approach not only overcomes the limitations, but also significantly outperforms the performance of state-of-the-art approaches."
+    },
+    "citing": {
+      "title": "BERT-DST: Scalable End-to-End Dialogue State Tracking with Bidirectional Encoder Representations from Transformer",
+      "year": 2019,
+      "published": "2019-09-15",
+      "doi": "10.21437/interspeech.2019-1355",
+      "openalex_id": "https://openalex.org/W2972777589",
+      "semantic_id": "",
+      "arxiv_id": "1907.03040",
+      "authors": [
+        {
+          "name": "Guan-Lin Chao",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5069665298",
+          "semantic_id": ""
+        },
+        {
+          "name": "Ian Richard Lane",
+          "affiliations": [
+            "Carnegie Mellon University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5028182466",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 137,
+      "count_source": "OpenAlex",
+      "venue": "Interspeech (USB)",
+      "landing": [
+        "https://doi.org/10.21437/interspeech.2019-1355",
+        "http://arxiv.org/abs/1907.03040"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://arxiv.org/pdf/1907.03040",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W2972777589"
+      ],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2026": 4,
+        "2025": 15,
+        "2024": 11,
+        "2023": 22,
+        "2022": 26,
+        "2021": 31,
+        "2020": 26,
+        "2019": 2
+      },
+      "citation_percentile": 0.96647476,
+      "fwci": 5.0994,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "An important yet rarely tackled problem in dialogue state tracking (DST) is scalability for dynamic ontology ( e.g., movie, restaurant) and unseen slot values. We focus on a specific condition, where the ontology is unknown to the state tracker, but the target slot value (except for none and dontcare), possibly unseen during training, can be found as word segment in the dialogue context. Prior approaches often rely on candidate generation from n-gram enumeration or slot tagger outputs, which can be inefficient or suffer from error propagation. We propose BERT-DST, an end-to-end dialogue state tracker which directly extracts slot values from the dialogue context. We use BERT as dialogue context encoder whose contextualized language representations are suitable for scalable DST to identify slot values from their semantic context. Furthermore, we employ encoder parameter sharing across all slots with two advantages: (1) Number of parameters does not grow linearly with the ontology. (2) Language representation knowledge can be transferred among slots. Empirical evaluation shows BERT-DST with cross-slot parameter sharing outperforms prior work on the benchmark scalable DST datasets Sim-M and Sim-R, and achieves competitive performance on the standard DSTC2 and WOZ 2.0 datasets."
+    },
+    "relations": [
+      "OpenAlex cites:W2963641152 page=1",
+      "OpenAlex publication_date:desc",
+      "OpenAlex publication_date:asc",
+      "OpenAlex cited_by_count:desc",
+      "cached graph W2963641152"
+    ],
+    "document": {
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/1907.03040",
+      "sha256": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931",
+      "file": "blobs/e0/e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931"
+    },
+    "excerpts": [
+      {
+        "quote": "Many state-of-the-art approaches operate on a fixed ontology, by performing classification over a predefined set of slot values or iteratively scoring slot-value pairs from the ontology [2, 3, 4].",
+        "context": "Dialogue state tracking (DST), a core component in today’s task-oriented dialogue systems, maintains user’s intentional states through the course of a dialogue. The dialogue states predicted by DST are used by the downstream dialogue management component to produce API calls to a backend database and generate responses to the user [1]. A dialogue state is often expressed as a collection of slot-value pairs. The set of slots and their possible values are often domain-specific, defined in a domain ontology. Many state-of-the-art approaches operate on a fixed ontology, by performing classification over a predefined set of slot values or iteratively scoring slot-value pairs from the ontology [2, 3, 4]. However, such models can be inefficient or infeasible when the ontology is dynamic (e.g., movie, restaurant), innumerable (e.g., time), or simply not exposed by an external database [5, 6].",
+        "page": 1,
+        "section": "1. Introduction",
+        "anchor": "[2, 3, 4]",
+        "span_id": "S-0ce5d01543b6",
+        "block": 8,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          8
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-d7f187694d77",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "[2] 72.9% 83.7% Neural Belief Tracker [2] 73.4% 84.2% GLAD [3] 74.5±0.2% 88.1±0.4% StateNet [4] 75.5% 88.9%",
+        "context": "Delex.-Based Model [2] 69.1% 70.8% Delex. + Semantic Dict. [2] 72.9% 83.7% Neural Belief Tracker [2] 73.4% 84.2% GLAD [3] 74.5±0.2% 88.1±0.4% StateNet [4] 75.5% 88.9%",
+        "page": 4,
+        "section": "5. Results and Discussion",
+        "anchor": "[4]",
+        "span_id": "S-e31a3cb88b57",
+        "block": 133,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          133
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-d7f187694d77",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      }
+    ],
+    "kind": "背景引用",
+    "status": "VERIFIED",
+    "reason": "BERT-DST characterizes StateNet [4], together with Neural Belief Tracker [2] and GLAD [3], as a state-of-the-art approach that operates on a fixed ontology by classifying predefined slot values or iteratively scoring ontology slot-value pairs.",
+    "confidence": 0.9,
+    "classifier": "llm",
+    "labels": [
+      "背景引用"
+    ],
+    "support": {
+      "背景引用": [
+        "S-0ce5d01543b6"
+      ]
+    },
+    "findings": [
+      {
+        "label": "背景引用",
+        "span_id": "S-0ce5d01543b6",
+        "quote": " by performing classification over a predefined set of slot values or iteratively scoring slot-value pairs from the ontology [2, 3, 4].",
+        "reason": "BERT-DST characterizes StateNet [4], together with Neural Belief Tracker [2] and GLAD [3], as a state-of-the-art approach that operates on a fixed ontology by classifying predefined slot values or iteratively scoring ontology slot-value pairs.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "BERT-DST characterizes StateNet [4], together with Neural Belief Tracker [2] and GLAD [3], as a state-of-the-art approach that operates on a fixed ontology by classifying predefined slot values or iteratively scoring ontology slot-value pairs.",
+        "citing_action": "BERT-DST characterizes StateNet [4], together with Neural Belief Tracker [2] and GLAD [3], as a state-of-the-art approach that operates on a fixed ontology by classifying predefined slot values or iteratively scoring ontology slot-value pairs.",
+        "limitations": ""
+      }
+    ],
+    "reference": {
+      "reference_id": "R-d7f187694d77",
+      "method": "title_author",
+      "text": "L. Ren, K. Xie, L. Chen, and K. Yu, “Towards universal dialogue state tracking,” in Conference on Empirical Methods in Natural Language Processing (EMNLP), 2018.",
+      "page": 5,
+      "number": 4,
+      "author_key": "ren",
+      "year_key": "2018"
+    },
+    "stage": "classified",
+    "author_overlap": "未发现作者重合线索"
+  },
+  "map": {
+    "S1": {
+      "evidence_id": "S-e31a3cb88b57",
+      "document_id": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931",
+      "page": 4,
+      "section": "5. Results and Discussion",
+      "text": "[2] 72.9% 83.7% Neural Belief Tracker [2] 73.4% 84.2% GLAD [3] 74.5±0.2% 88.1±0.4% StateNet [4] 75.5% 88.9%",
+      "anchor": "[4]",
+      "paragraph_id": 133,
+      "source_hash": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931",
+      "grouped": true,
+      "location": "body",
+      "end_page": 4
+    },
+    "S2": {
+      "evidence_id": "S-0ce5d01543b6",
+      "document_id": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931",
+      "page": 1,
+      "section": "1. Introduction",
+      "text": "Many state-of-the-art approaches operate on a fixed ontology, by performing classification over a predefined set of slot values or iteratively scoring slot-value pairs from the ontology [2, 3, 4].",
+      "anchor": "[2, 3, 4]",
+      "paragraph_id": 8,
+      "source_hash": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931",
+      "grouped": true,
+      "location": "body",
+      "end_page": 1
+    },
+    "S3": {
+      "evidence_id": "S-4da09a704ba91695339a",
+      "document_id": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931",
+      "page": 4,
+      "section": "5. Results and Discussion",
+      "text": "Delex.-Based Model [2] 69.1% 70.8% Delex. + Semantic Dict. [2] 72.9% 83.7% Neural Belief Tracker [2] 73.4% 84.2% GLAD [3] 74.5±0.2% 88.1±0.4% StateNet [4] 75.5% 88.9%",
+      "anchor": "[4]",
+      "paragraph_id": 133,
+      "source_hash": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931",
+      "grouped": true,
+      "location": "body",
+      "end_page": 4,
+      "context_of": "S-e31a3cb88b57"
+    },
+    "S4": {
+      "evidence_id": "S-111362d38f12c1a194d6",
+      "document_id": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931",
+      "page": 4,
+      "section": "5. Results and Discussion",
+      "paragraph_id": 131,
+      "offset": 0,
+      "text": "DST Models DSTC2 WOZ 2.0",
+      "anchor": "",
+      "source_hash": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931"
+    },
+    "S5": {
+      "evidence_id": "S-7f0d50bed5732f70ded6",
+      "document_id": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931",
+      "page": 4,
+      "section": "5. Results and Discussion",
+      "paragraph_id": 132,
+      "offset": 0,
+      "text": "DST + LU Candidates [7] 67.0% - DST + n-gram Candidates [8] 68.2±1.8% - DST + Oracle Candidates [5] 70.3% - Pointer Network [6] 72.1% -",
+      "anchor": "",
+      "source_hash": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931"
+    },
+    "S6": {
+      "evidence_id": "S-1096c1a33fb629be8891",
+      "document_id": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931",
+      "page": 4,
+      "section": "5. Results and Discussion",
+      "paragraph_id": 133,
+      "offset": 0,
+      "text": "Delex.-Based Model [2] 69.1% 70.8% Delex. + Semantic Dict. [2] 72.9% 83.7% Neural Belief Tracker [2] 73.4% 84.2% GLAD [3] 74.5±0.2% 88.1±0.4% StateNet [4] 75.5% 88.9%",
+      "anchor": "",
+      "source_hash": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931"
+    },
+    "S7": {
+      "evidence_id": "S-f4fd5b49659f4c7305c2",
+      "document_id": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931",
+      "page": 4,
+      "section": "5. Results and Discussion",
+      "paragraph_id": 134,
+      "offset": 0,
+      "text": "BERT-DST PS 69.3±0.4% 87.7±1.1%",
+      "anchor": "",
+      "source_hash": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931"
+    },
+    "S8": {
+      "evidence_id": "S-f55acac149584f15efa8",
+      "document_id": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931",
+      "page": 4,
+      "section": "5. Results and Discussion",
+      "paragraph_id": 135,
+      "offset": 0,
+      "text": "Table 2: Comparison with prior approaches on DSTC2 and WOZ 2.0 datasets (joint goal accuracy).",
+      "anchor": "",
+      "source_hash": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931"
+    },
+    "S9": {
+      "evidence_id": "S-7eb64bc276a9c4880214",
+      "document_id": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931",
+      "page": 4,
+      "section": "5. Results and Discussion",
+      "paragraph_id": 135,
+      "offset": 95,
+      "text": "We report the average and standard deviation of test set accuracy of 5 model runs with random training data shuffling and normal initialization on classification and span prediction weights.",
+      "anchor": "",
+      "source_hash": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931"
+    },
+    "S10": {
+      "evidence_id": "S-a7c3228edf0c3890e044",
+      "document_id": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931",
+      "page": 4,
+      "section": "5. Results and Discussion",
+      "paragraph_id": 129,
+      "offset": 0,
+      "text": "Table 1 presents the performance of the proposed BERT-DST models compared to prior work on the scalable DST datasets Sim-M and Sim-R.",
+      "anchor": "",
+      "source_hash": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931"
+    },
+    "S11": {
+      "evidence_id": "S-bda64f55adf0a235a205",
+      "document_id": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931",
+      "page": 4,
+      "section": "5. Results and Discussion",
+      "paragraph_id": 129,
+      "offset": 134,
+      "text": "In [7, 5], the DST component scores slot values from a candidate list, which is slot tagging predictions of a jointly-trained language understanding component (DST + LU Candidates), or the ground truth slot tagging labels (DST + Oracle Candidates).",
+      "anchor": "",
+      "source_hash": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931"
+    },
+    "S12": {
+      "evidence_id": "S-3b61e356d31b220bd24e",
+      "document_id": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931",
+      "page": 4,
+      "section": "5. Results and Discussion",
+      "paragraph_id": 129,
+      "offset": 383,
+      "text": "We compare our proposed model with the (DST + LU Candidates) baseline because in practice an oracle candidate list that always contains the target slot label is rarely available.",
+      "anchor": "",
+      "source_hash": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931"
+    },
+    "S13": {
+      "evidence_id": "S-4b9a7d39f6f8880f795b",
+      "document_id": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931",
+      "page": 4,
+      "section": "5. Results and Discussion",
+      "paragraph_id": 129,
+      "offset": 562,
+      "text": "On both Sim-M and Sim-R, BERT-DST SS outperforms the baseline model.",
+      "anchor": "",
+      "source_hash": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931"
+    },
+    "S14": {
+      "evidence_id": "S-13d7fce0857d3017426b",
+      "document_id": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931",
+      "page": 4,
+      "section": "5. Results and Discussion",
+      "paragraph_id": 129,
+      "offset": 631,
+      "text": "We attribute the performance gain to the effective contextualized representations obtained from the BERT dialogue encoding module.",
+      "anchor": "",
+      "source_hash": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931"
+    },
+    "S15": {
+      "evidence_id": "S-87227ea2be218066c4ac",
+      "document_id": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931",
+      "page": 4,
+      "section": "5. Results and Discussion",
+      "paragraph_id": 129,
+      "offset": 762,
+      "text": "BERT-DST PS with slot value dropout achieves further statistically significant improvement over BERT-DST SS.",
+      "anchor": "",
+      "source_hash": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931"
+    },
+    "S16": {
+      "evidence_id": "S-5c1518d38f3f7d4db13e",
+      "document_id": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931",
+      "page": 4,
+      "section": "5. Results and Discussion",
+      "paragraph_id": 129,
+      "offset": 871,
+      "text": "The comparison of per-slot and joint goal accuracy of the different BERT-DST models is shown in Figure 2.",
+      "anchor": "",
+      "source_hash": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931"
+    },
+    "S17": {
+      "evidence_id": "S-b2cfb5af6d5ab48d9c72",
+      "document_id": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931",
+      "page": 4,
+      "section": "4.2. Implementation Details",
+      "paragraph_id": 92,
+      "offset": 0,
+      "text": "DST Models Sim-M Sim-R",
+      "anchor": "",
+      "source_hash": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931"
+    },
+    "S18": {
+      "evidence_id": "S-44f8832ae7cc90c9072a",
+      "document_id": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931",
+      "page": 4,
+      "section": "4.2. Implementation Details",
+      "paragraph_id": 93,
+      "offset": 0,
+      "text": "DST + LU Candidates [7] 50.4% 87.1% DST + Oracle Candidates† [5] 96.8% 94.4%",
+      "anchor": "",
+      "source_hash": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931"
+    },
+    "S19": {
+      "evidence_id": "S-ec0ff5d7d9e218da2f13",
+      "document_id": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931",
+      "page": 4,
+      "section": "4.2. Implementation Details",
+      "paragraph_id": 94,
+      "offset": 0,
+      "text": "BERT-DST SS 71.6% 87.4% + slot value dropout 76.3%* 87.6% BERT-DST PS 72.3% 88.6%* + slot value dropout 80.1%* 89.6%*",
+      "anchor": "",
+      "source_hash": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931"
+    },
+    "S20": {
+      "evidence_id": "S-2a1ca7a658fe84d65478",
+      "document_id": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931",
+      "page": 4,
+      "section": "4.2. Implementation Details",
+      "paragraph_id": 95,
+      "offset": 0,
+      "text": "Table 1: Comparison with prior approaches on Sim-M and Sim-R datasets (joint goal accuracy). * indicates statistically significant improvement over BERT-DST model (paired sample t-test; p < 0.01). † indicates the corresponding model should be considered as a kind of oracle because the candidates are ground truth slot-tagging labels, i.e. the targeted slot value is guaranteed to be in the candidate list and considered by DST.",
+      "anchor": "",
+      "source_hash": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931"
+    },
+    "S21": {
+      "evidence_id": "S-5d5b9dd684ffc26353b9",
+      "document_id": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931",
+      "page": 4,
+      "section": "4.2. Implementation Details",
+      "paragraph_id": 96,
+      "offset": 0,
+      "text": "100.0",
+      "anchor": "",
+      "source_hash": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931"
+    },
+    "S22": {
+      "evidence_id": "S-d87ec662bef779cdb7ac",
+      "document_id": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931",
+      "page": 4,
+      "section": "4.2. Implementation Details",
+      "paragraph_id": 97,
+      "offset": 0,
+      "text": "DST-BERT_SS",
+      "anchor": "",
+      "source_hash": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931"
+    },
+    "S23": {
+      "evidence_id": "S-f59dbdfe385c271f2a26",
+      "document_id": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931",
+      "page": 4,
+      "section": "4.2. Implementation Details",
+      "paragraph_id": 98,
+      "offset": 0,
+      "text": "90.0",
+      "anchor": "",
+      "source_hash": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931"
+    }
+  },
+  "seconds": 163.75,
+  "cost": {
+    "model": 6
+  }
+}

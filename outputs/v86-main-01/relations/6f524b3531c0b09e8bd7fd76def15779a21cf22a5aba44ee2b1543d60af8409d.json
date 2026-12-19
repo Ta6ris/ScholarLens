@@ -1,0 +1,1765 @@
+{
+  "key": "F5-TTS",
+  "id": "C437",
+  "fp": "6f524b3531c0b09e8bd7fd76def15779a21cf22a5aba44ee2b1543d60af8409d",
+  "title": "X-Voice: Enabling Everyone to Speak 30 Languages via Zero-Shot Cross-Lingual Voice Cloning",
+  "eid": "E-8f05c3574af2",
+  "origin": "external",
+  "stage": "classified",
+  "stop": "PARTIAL",
+  "claims": [
+    {
+      "kind": "METHOD_ADOPTION",
+      "evidence": [
+        "S5"
+      ],
+      "statement": "X-Voice is built upon F5-TTS, adopting its flow-matching Diffusion Transformer architecture.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": false,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-ed33ef5c915635bb907c",
+      "anchor_id": "S-cf6d1ec95f88",
+      "proof": "X-Voice is built upon F5-TTS (Chen et al., 2025b), a Flow Matching model using Diffusion Trans-",
+      "page": 3,
+      "supporting_evidence_ids": [
+        "S-cf6d1ec95f88"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-cf6d1ec95f88",
+          "document_id": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+          "page": 3,
+          "section": "3.1 Preliminaries: Flow-matching based DiT",
+          "text": "X-Voice is built upon F5-TTS (Chen et al., 2025b), a Flow Matching model using Diffusion Trans-",
+          "anchor": "Chen et al., 2025b)",
+          "paragraph_id": 103,
+          "source_hash": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+          "grouped": false,
+          "location": "body",
+          "end_page": 3
+        }
+      ],
+      "attribution_scope": "unique",
+      "reason": "X-Voice is built upon F5-TTS, adopting its flow-matching Diffusion Transformer architecture.",
+      "action": "X-Voice is built upon F5-TTS, adopting its flow-matching Diffusion Transformer architecture.",
+      "contribution": "X-Voice is built upon F5-TTS, adopting its flow-matching Diffusion Transformer architecture.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2025.acl-long.313",
+      "citing_work_id": "10.48550/arxiv.2605.05611",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S5",
+            "id": "S5",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S5",
+        "behavior": "S5",
+        "qualifier": null,
+        "original_grouped": false,
+        "text": "X-Voice is built upon F5-TTS (Chen et al., 2025b), a Flow Matching model using Diffusion Trans-",
+        "page": 3,
+        "normalizations": [],
+        "per_anchor": {
+          "S5": {
+            "page": 3,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "source": "S5"
+      },
+      "finding_id": "F-f69629dab409"
+    },
+    {
+      "kind": "BACKGROUND_MENTION",
+      "evidence": [
+        "S19"
+      ],
+      "statement": "In the preliminaries describing the target, F5-TTS is characterized as adopting a Diffusion Transformer with Optimal Transport Conditional Flow Matching.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": false,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-021bdda4bfccc58bca29",
+      "anchor_id": "S-74f0c86269b6",
+      "proof": "Flow Matching Objective F5-TTS adopts DiT with Optimal Transport Condition Flow Matching (CFM) (Lipman et al., 2023).",
+      "page": 4,
+      "supporting_evidence_ids": [
+        "S-74f0c86269b6"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-74f0c86269b6",
+          "document_id": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+          "page": 4,
+          "section": "3.1 Preliminaries: Flow-matching based DiT",
+          "text": "Flow Matching Objective F5-TTS adopts DiT with Optimal Transport Condition Flow Matching (CFM) (Lipman et al., 2023).",
+          "anchor": "F5-TTS",
+          "paragraph_id": 106,
+          "source_hash": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+          "grouped": false,
+          "location": "body",
+          "end_page": 4
+        }
+      ],
+      "attribution_scope": "unique",
+      "reason": "In the preliminaries describing the target, F5-TTS is characterized as adopting a Diffusion Transformer with Optimal Transport Conditional Flow Matching.",
+      "action": "In the preliminaries describing the target, F5-TTS is characterized as adopting a Diffusion Transformer with Optimal Transport Conditional Flow Matching.",
+      "contribution": "In the preliminaries describing the target, F5-TTS is characterized as adopting a Diffusion Transformer with Optimal Transport Conditional Flow Matching.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2025.acl-long.313",
+      "citing_work_id": "10.48550/arxiv.2605.05611",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S19",
+            "id": "S19",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S19",
+        "behavior": "S19",
+        "qualifier": null,
+        "original_grouped": false,
+        "text": "Flow Matching Objective F5-TTS adopts DiT with Optimal Transport Condition Flow Matching (CFM) (Lipman et al., 2023).",
+        "page": 4,
+        "normalizations": [],
+        "per_anchor": {
+          "S19": {
+            "page": 4,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "source": "S19"
+      },
+      "finding_id": "F-93ad1f9cbbe3"
+    }
+  ],
+  "shown": [
+    "S-62c6d8e0fdaa",
+    "S-b4a7df4941d2",
+    "S-88c87b6ba57c",
+    "S-33107302f1e8",
+    "S-cf6d1ec95f88",
+    "S-d3320db0283f3bb11d1a",
+    "S-5e59dd02dfd1205f2669"
+  ],
+  "B": true,
+  "A": false,
+  "independent": false,
+  "snippets": [
+    {
+      "span_id": "S-62c6d8e0fdaa",
+      "text": "Architecturally, we extend F5-TTS by implementing a dual-level injection of language identifiers and decoupling and scheduling of Classifier-Free Guidance to facilitate multilingual speech synthesis.",
+      "page": 1,
+      "section": "Abstract",
+      "marker": "F5-TTS",
+      "grouped": false,
+      "version": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "location": "body",
+      "next_sentence": "Subjective and objective evaluation results demonstrate that X-Voice outperforms existing flow-matching based multilingual systems like LEMAS-TTS and achieves zero-shot cross-lingual cloning capabilities comparable to billion-scale models such as Qwen3-TTS.",
+      "other_anchors": 10
+    },
+    {
+      "span_id": "S-b4a7df4941d2",
+      "text": "bust multilingual backbone X-Voices1 based on the F5-TTS (Chen et al., 2025b) architecture, trained on 420K hours of curated speech.",
+      "page": 2,
+      "section": "1 Introduction",
+      "marker": "Chen et al., 2025b)",
+      "grouped": false,
+      "version": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "location": "body",
+      "next_sentence": "In Stage 2, we curate a 30K-hour high-fidelity subset and leverage X-Voices1 to synthesize speaker-consistent audios by pairing randomly sampled texts with audios from the subset.",
+      "other_anchors": 10
+    },
+    {
+      "span_id": "S-88c87b6ba57c",
+      "text": "8https://huggingface.co/SWivid/F5-TTS/tree/main/ F5TTS_v1_Base",
+      "page": 7,
+      "section": "4.1 Training and Inference Setup",
+      "marker": "F5-TTS",
+      "grouped": false,
+      "version": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "location": "body",
+      "next_sentence": "",
+      "other_anchors": 10
+    }
+  ],
+  "cases": [
+    {
+      "author_overlap": "标识符确认作者重合",
+      "case_id": "B-E-8f05c3574af2-F-f69629dab409",
+      "evidence_id": "E-8f05c3574af2",
+      "target_paper_id": "10.18653/v1/2025.acl-long.313",
+      "citing_paper_id": "10.48550/arxiv.2605.05611",
+      "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+      "impact_types": [
+        "METHOD_ADOPTION"
+      ],
+      "important_person_ids": [],
+      "important_team_ids": [],
+      "identity_evidence_ids": [],
+      "supporting_finding_ids": [
+        "F-f69629dab409"
+      ],
+      "span_id": "S-cf6d1ec95f88",
+      "evidence_span": "X-Voice is built upon F5-TTS (Chen et al., 2025b), a Flow Matching model using Diffusion Trans-",
+      "context": "X-Voice is built upon F5-TTS (Chen et al., 2025b), a Flow Matching model using Diffusion Trans-",
+      "page": 3,
+      "section": "3.1 Preliminaries: Flow-matching based DiT",
+      "pdf_sha256": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "source_url": "https://arxiv.org/pdf/2605.05611",
+      "citation_marker": "Chen et al., 2025b)",
+      "attribution_scope": "PAPER_AUTHORSHIP",
+      "target_contribution": "X-Voice is built upon F5-TTS, adopting its flow-matching Diffusion Transformer architecture.",
+      "citing_action": "X-Voice is built upon F5-TTS, adopting its flow-matching Diffusion Transformer architecture.",
+      "attribution_reason": "X-Voice is built upon F5-TTS, adopting its flow-matching Diffusion Transformer architecture.",
+      "confidence": 0.9,
+      "verification_status": "VERIFIED",
+      "limitations": [
+        "标识符确认作者重合"
+      ]
+    }
+  ],
+  "status": "COAUTHOR",
+  "issues": [
+    "current_actor_required",
+    "Remaining gap: whether X-Voice's training setup (model configurations) is explicitly taken from F5-TTS, which would be a distinct reuse behavior from the already-saved architecture adoption; anchor:9 names both F5-TTS and Cross-Lingual F5-TTS with separable attribution, so I need the marked sentence to check subject attribution.",
+    "need_independent_anchor_or_joint",
+    "Footnote S3 points to the target's released F5TTS_v1_Base checkpoint; I need section 4.1's surrounding sentence to confirm whether X-Voice actually initializes/uses that F5-TTS checkpoint (a distinct MODEL_REUSE fact) rather than just citing a URL.",
+    "unresolved_at_close",
+    "No material gap remains from the visible sources: X-Voice's core relationship to F5-TTS is already captured by the architecture adoption and the flow-matching DiT background. The only unexamined leads are insufficient to change any claim — the unseen 'anchor:8' sentence attributes the learnable-prompt SFT recipe to Cross-Lingual F5-TTS 2 (a different work, not the target), and 'anchor:11' is a bare table row with metrics and asterisks that cannot support a behavioral or evaluative fact without prose context (the intra-lingual evaluation section was already unproductive). Remaining candidate claims (checkpoint initialization via S3's URL footnote, the S1 extension, S2/S21 attribution) were declined and no distinct source resolves them; further browsing would be redundant rather than probative."
+  ],
+  "steps": [
+    {
+      "visible": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7"
+      ],
+      "before": [],
+      "errors": [
+        "modification_missing"
+      ],
+      "added": [
+        "S8",
+        "S9",
+        "S10",
+        "S11"
+      ],
+      "reviews": [
+        [
+          "modification_missing"
+        ],
+        []
+      ],
+      "proposals": [
+        {
+          "kind": "METHOD_EXTENSION",
+          "source": {
+            "id": "S1",
+            "modification": "implementing a dual-level injection of language identifiers and decoupling and scheduling of Classifier-Free Guidance to facilitate multilingual speech synthesis"
+          },
+          "statement": "X-Voice extends F5-TTS by adding dual-level language-identifier injection and decoupled/scheduled classifier-free guidance for multilingual speech synthesis."
+        },
+        {
+          "kind": "METHOD_ADOPTION",
+          "source": {
+            "id": "S5"
+          },
+          "statement": "X-Voice is built upon F5-TTS, adopting its flow-matching Diffusion Transformer architecture."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S1",
+              "id": "S1",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S1": {
+              "page": 1,
+              "issues": [
+                "modification_missing"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S1": 1
+          },
+          "source": "S1"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S5",
+              "id": "S5",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S5",
+          "behavior": "S5",
+          "qualifier": null,
+          "original_grouped": false,
+          "text": "X-Voice is built upon F5-TTS (Chen et al., 2025b), a Flow Matching model using Diffusion Trans-",
+          "page": 3,
+          "normalizations": [],
+          "per_anchor": {
+            "S5": {
+              "page": 3,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "source": "S5",
+          "accepted_id": "C-ed33ef5c915635bb907c"
+        }
+      ],
+      "seen_saved": 0,
+      "menu_key": "read_context:S3",
+      "question": "Checking whether the F5TTS_v1_Base checkpoint is actually used for initialization, baseline comparison, or only cited as available code.",
+      "where": "read_context:S3",
+      "actual": [
+        "read_context",
+        "S-88c87b6ba57c"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "METHOD_EXTENSION",
+          "source": "S1",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "modification_missing"
+          ]
+        },
+        {
+          "index": 1,
+          "kind": "METHOD_ADOPTION",
+          "source": "S5",
+          "status": "saved",
+          "id": "C-ed33ef5c915635bb907c",
+          "issues": []
+        }
+      ],
+      "saved_after": [
+        "C-ed33ef5c915635bb907c"
+      ],
+      "after": [
+        "C-ed33ef5c915635bb907c"
+      ],
+      "new": [
+        "C-ed33ef5c915635bb907c"
+      ],
+      "revised": [],
+      "related": [],
+      "progress": "FACT",
+      "unresolved": [
+        "modification_missing"
+      ]
+    },
+    {
+      "visible": [
+        "S1",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "before": [
+        "C-ed33ef5c915635bb907c"
+      ],
+      "errors": [],
+      "added": [
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "details": [],
+      "seen_saved": 1,
+      "menu_key": "read_section:4.3 Intra-lingual Evaluation",
+      "question": "Whether X-Voice's intra-lingual evaluation explicitly compares against the F5-TTS baseline with an attributed result; if so, a BENCHMARK_COMPARISON fact is warranted. Otherwise the only remaining material gap is the F5-TTS-based architecture extension (S1), which was declined.",
+      "where": "read_section:4.3 Intra-lingual Evaluation",
+      "actual": [
+        "read_section",
+        "4.3 Intra-lingual Evaluation"
+      ],
+      "receipt": [],
+      "saved_after": [
+        "C-ed33ef5c915635bb907c"
+      ],
+      "after": [
+        "C-ed33ef5c915635bb907c"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "modification_missing",
+        "Whether X-Voice's intra-lingual evaluation explicitly compares against the F5-TTS baseline with an attributed result; if so, a BENCHMARK_COMPARISON fact is warranted. Otherwise the only remaining material gap is the F5-TTS-based architecture extension (S1), which was declined."
+      ]
+    },
+    {
+      "visible": [
+        "S1",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "before": [
+        "C-ed33ef5c915635bb907c"
+      ],
+      "errors": [],
+      "added": [
+        "S19",
+        "S20"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "details": [],
+      "seen_saved": 1,
+      "menu_key": "anchor:5",
+      "question": "Section 3.1 preliminaries describe F5-TTS's flow-matching DiT objective; need a sentence tying X-Voice explicitly to reuse of that objective/design (distinct from the already-saved architecture adoption).",
+      "where": "anchor:5",
+      "actual": [
+        "anchor",
+        "S-74f0c86269b6"
+      ],
+      "receipt": [],
+      "saved_after": [
+        "C-ed33ef5c915635bb907c"
+      ],
+      "after": [
+        "C-ed33ef5c915635bb907c"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [
+        "S19"
+      ],
+      "progress": "ANCHOR",
+      "unresolved": [
+        "modification_missing",
+        "Whether X-Voice's intra-lingual evaluation explicitly compares against the F5-TTS baseline with an attributed result; if so, a BENCHMARK_COMPARISON fact is warranted. Otherwise the only remaining material gap is the F5-TTS-based architecture extension (S1), which was declined.",
+        "Section 3.1 preliminaries describe F5-TTS's flow-matching DiT objective; need a sentence tying X-Voice explicitly to reuse of that objective/design (distinct from the already-saved architecture adoption)."
+      ]
+    },
+    {
+      "visible": [
+        "S1",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "before": [
+        "C-ed33ef5c915635bb907c"
+      ],
+      "errors": [
+        "current_actor_required"
+      ],
+      "added": [
+        "S21"
+      ],
+      "reviews": [
+        [
+          "current_actor_required"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "ACTUAL_USE",
+          "source": {
+            "id": "S2"
+          },
+          "statement": "X-Voice's multilingual backbone X-Voices1 is built on the F5-TTS (Chen et al., 2025b) architecture and trained on 420K hours of curated speech."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S2",
+              "id": "S2",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S2": {
+              "page": 2,
+              "issues": [
+                "current_actor_required"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S2": 2
+          },
+          "source": "S2"
+        }
+      ],
+      "seen_saved": 1,
+      "menu_key": "anchor:9",
+      "question": "Remaining gap: whether X-Voice's training setup (model configurations) is explicitly taken from F5-TTS, which would be a distinct reuse behavior from the already-saved architecture adoption; anchor:9 names both F5-TTS and Cross-Lingual F5-TTS with separable attribution, so I need the marked sentence to check subject attribution.",
+      "where": "anchor:9",
+      "actual": [
+        "anchor",
+        "S-223221b78f90"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "ACTUAL_USE",
+          "source": "S2",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "current_actor_required"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-ed33ef5c915635bb907c"
+      ],
+      "after": [
+        "C-ed33ef5c915635bb907c"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [
+        "S21"
+      ],
+      "progress": "ANCHOR",
+      "unresolved": [
+        "modification_missing",
+        "Whether X-Voice's intra-lingual evaluation explicitly compares against the F5-TTS baseline with an attributed result; if so, a BENCHMARK_COMPARISON fact is warranted. Otherwise the only remaining material gap is the F5-TTS-based architecture extension (S1), which was declined.",
+        "Section 3.1 preliminaries describe F5-TTS's flow-matching DiT objective; need a sentence tying X-Voice explicitly to reuse of that objective/design (distinct from the already-saved architecture adoption).",
+        "current_actor_required",
+        "Remaining gap: whether X-Voice's training setup (model configurations) is explicitly taken from F5-TTS, which would be a distinct reuse behavior from the already-saved architecture adoption; anchor:9 names both F5-TTS and Cross-Lingual F5-TTS with separable attribution, so I need the marked sentence to check subject attribution."
+      ]
+    },
+    {
+      "visible": [
+        "S1",
+        "S2",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "before": [
+        "C-ed33ef5c915635bb907c"
+      ],
+      "errors": [
+        "need_independent_anchor_or_joint"
+      ],
+      "added": [],
+      "reviews": [
+        [
+          "need_independent_anchor_or_joint"
+        ],
+        []
+      ],
+      "proposals": [
+        {
+          "kind": "PROTOCOL_REUSE",
+          "source": {
+            "id": "S21"
+          },
+          "statement": "For X-Voice, the authors follow the same model configurations used in F5-TTS (Chen et al., 2025b), while the Speaking Rate Predictor separately follows Cross-Lingual F5-TTS (Liu et al., 2026a)."
+        },
+        {
+          "kind": "BACKGROUND_MENTION",
+          "source": {
+            "id": "S19"
+          },
+          "statement": "In the preliminaries describing the target, F5-TTS is characterized as adopting a Diffusion Transformer with Optimal Transport Conditional Flow Matching."
+        }
+      ],
+      "executed": true,
+      "action": "review",
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S21",
+              "id": "S21",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S21": {
+              "page": 7,
+              "issues": [
+                "need_independent_anchor_or_joint"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S21": 7
+          },
+          "source": "S21"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S19",
+              "id": "S19",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S19",
+          "behavior": "S19",
+          "qualifier": null,
+          "original_grouped": false,
+          "text": "Flow Matching Objective F5-TTS adopts DiT with Optimal Transport Condition Flow Matching (CFM) (Lipman et al., 2023).",
+          "page": 4,
+          "normalizations": [],
+          "per_anchor": {
+            "S19": {
+              "page": 4,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "source": "S19",
+          "accepted_id": "C-021bdda4bfccc58bca29"
+        }
+      ],
+      "seen_saved": 1,
+      "question": "Remaining gap: no accepted evidence captures X-Voice's architectural modification of F5-TTS (dual-level language-ID injection plus CFG decoupling/scheduling) because that S1 proposal was declined for a source-field issue and cannot be re-proposed on the same evidence; the intra-lingual evaluation only yields an F5-TTS table row, which is insufficient to support an explicit comparative claim.",
+      "where": "",
+      "review_close": true,
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "PROTOCOL_REUSE",
+          "source": "S21",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "need_independent_anchor_or_joint"
+          ]
+        },
+        {
+          "index": 1,
+          "kind": "BACKGROUND_MENTION",
+          "source": "S19",
+          "status": "saved",
+          "id": "C-021bdda4bfccc58bca29",
+          "issues": []
+        }
+      ],
+      "saved_after": [
+        "C-ed33ef5c915635bb907c",
+        "C-021bdda4bfccc58bca29"
+      ],
+      "after": [
+        "C-ed33ef5c915635bb907c",
+        "C-021bdda4bfccc58bca29"
+      ],
+      "new": [
+        "C-021bdda4bfccc58bca29"
+      ],
+      "revised": [],
+      "related": [],
+      "progress": "FACT",
+      "unresolved": [
+        "modification_missing",
+        "Whether X-Voice's intra-lingual evaluation explicitly compares against the F5-TTS baseline with an attributed result; if so, a BENCHMARK_COMPARISON fact is warranted. Otherwise the only remaining material gap is the F5-TTS-based architecture extension (S1), which was declined.",
+        "Section 3.1 preliminaries describe F5-TTS's flow-matching DiT objective; need a sentence tying X-Voice explicitly to reuse of that objective/design (distinct from the already-saved architecture adoption).",
+        "current_actor_required",
+        "Remaining gap: whether X-Voice's training setup (model configurations) is explicitly taken from F5-TTS, which would be a distinct reuse behavior from the already-saved architecture adoption; anchor:9 names both F5-TTS and Cross-Lingual F5-TTS with separable attribution, so I need the marked sentence to check subject attribution.",
+        "need_independent_anchor_or_joint"
+      ]
+    },
+    {
+      "visible": [
+        "S1",
+        "S2",
+        "S21",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "before": [
+        "C-ed33ef5c915635bb907c",
+        "C-021bdda4bfccc58bca29"
+      ],
+      "errors": [],
+      "added": [
+        "S22",
+        "S23",
+        "S24",
+        "S25",
+        "S26",
+        "S27",
+        "S28"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "details": [],
+      "seen_saved": 2,
+      "menu_key": "read_section:4.1 Training and Inference Setup",
+      "question": "Footnote S3 points to the target's released F5TTS_v1_Base checkpoint; I need section 4.1's surrounding sentence to confirm whether X-Voice actually initializes/uses that F5-TTS checkpoint (a distinct MODEL_REUSE fact) rather than just citing a URL.",
+      "where": "read_section:4.1 Training and Inference Setup",
+      "actual": [
+        "read_section",
+        "4.1 Training and Inference Setup"
+      ],
+      "receipt": [],
+      "saved_after": [
+        "C-ed33ef5c915635bb907c",
+        "C-021bdda4bfccc58bca29"
+      ],
+      "after": [
+        "C-ed33ef5c915635bb907c",
+        "C-021bdda4bfccc58bca29"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "Whether X-Voice's intra-lingual evaluation explicitly compares against the F5-TTS baseline with an attributed result; if so, a BENCHMARK_COMPARISON fact is warranted. Otherwise the only remaining material gap is the F5-TTS-based architecture extension (S1), which was declined.",
+        "Section 3.1 preliminaries describe F5-TTS's flow-matching DiT objective; need a sentence tying X-Voice explicitly to reuse of that objective/design (distinct from the already-saved architecture adoption).",
+        "current_actor_required",
+        "Remaining gap: whether X-Voice's training setup (model configurations) is explicitly taken from F5-TTS, which would be a distinct reuse behavior from the already-saved architecture adoption; anchor:9 names both F5-TTS and Cross-Lingual F5-TTS with separable attribution, so I need the marked sentence to check subject attribution.",
+        "need_independent_anchor_or_joint",
+        "Footnote S3 points to the target's released F5TTS_v1_Base checkpoint; I need section 4.1's surrounding sentence to confirm whether X-Voice actually initializes/uses that F5-TTS checkpoint (a distinct MODEL_REUSE fact) rather than just citing a URL."
+      ]
+    },
+    {
+      "visible": [
+        "S1",
+        "S2",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S25",
+        "S26",
+        "S27",
+        "S28",
+        "S3",
+        "S4",
+        "S5",
+        "S19"
+      ],
+      "before": [
+        "C-ed33ef5c915635bb907c",
+        "C-021bdda4bfccc58bca29"
+      ],
+      "errors": [
+        "unresolved_at_close"
+      ],
+      "added": [],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "finish",
+      "details": [],
+      "seen_saved": 2,
+      "question": "No material gap remains from the visible sources: X-Voice's core relationship to F5-TTS is already captured by the architecture adoption and the flow-matching DiT background. The only unexamined leads are insufficient to change any claim — the unseen 'anchor:8' sentence attributes the learnable-prompt SFT recipe to Cross-Lingual F5-TTS 2 (a different work, not the target), and 'anchor:11' is a bare table row with metrics and asterisks that cannot support a behavioral or evaluative fact without prose context (the intra-lingual evaluation section was already unproductive). Remaining candidate claims (checkpoint initialization via S3's URL footnote, the S1 extension, S2/S21 attribution) were declined and no distinct source resolves them; further browsing would be redundant rather than probative.",
+      "where": "",
+      "receipt": [],
+      "saved_after": [
+        "C-ed33ef5c915635bb907c",
+        "C-021bdda4bfccc58bca29"
+      ],
+      "after": [
+        "C-ed33ef5c915635bb907c",
+        "C-021bdda4bfccc58bca29"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "NONE",
+      "unresolved": [
+        "current_actor_required",
+        "Remaining gap: whether X-Voice's training setup (model configurations) is explicitly taken from F5-TTS, which would be a distinct reuse behavior from the already-saved architecture adoption; anchor:9 names both F5-TTS and Cross-Lingual F5-TTS with separable attribution, so I need the marked sentence to check subject attribution.",
+        "need_independent_anchor_or_joint",
+        "Footnote S3 points to the target's released F5TTS_v1_Base checkpoint; I need section 4.1's surrounding sentence to confirm whether X-Voice actually initializes/uses that F5-TTS checkpoint (a distinct MODEL_REUSE fact) rather than just citing a URL.",
+        "unresolved_at_close",
+        "No material gap remains from the visible sources: X-Voice's core relationship to F5-TTS is already captured by the architecture adoption and the flow-matching DiT background. The only unexamined leads are insufficient to change any claim — the unseen 'anchor:8' sentence attributes the learnable-prompt SFT recipe to Cross-Lingual F5-TTS 2 (a different work, not the target), and 'anchor:11' is a bare table row with metrics and asterisks that cannot support a behavioral or evaluative fact without prose context (the intra-lingual evaluation section was already unproductive). Remaining candidate claims (checkpoint initialization via S3's URL footnote, the S1 extension, S2/S21 attribution) were declined and no distinct source resolves them; further browsing would be redundant rather than probative."
+      ]
+    }
+  ],
+  "visible": true,
+  "profiles": [],
+  "basis": {
+    "status": "COAUTHOR",
+    "author_position": 4,
+    "matching_ids": {
+      "openalex_id": "a5079946802"
+    }
+  },
+  "evidence": {
+    "evidence_id": "E-8f05c3574af2",
+    "target": {
+      "title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+      "year": 2025,
+      "published": "2025-01-01",
+      "doi": "10.18653/v1/2025.acl-long.313",
+      "openalex_id": "https://openalex.org/W4412945617",
+      "semantic_id": "",
+      "arxiv_id": "2410.06885",
+      "authors": [
+        {
+          "name": "Yushen Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5079946802",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zhikang Niu",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "https://orcid.org/0009-0007-1880-7434",
+          "openalex_id": "https://openalex.org/A5108896784",
+          "semantic_id": ""
+        },
+        {
+          "name": "Ziyang Ma",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-8195-3262",
+          "openalex_id": "https://openalex.org/A5100438492",
+          "semantic_id": ""
+        },
+        {
+          "name": "Keqi Deng",
+          "affiliations": [
+            "University of Cambridge"
+          ],
+          "orcid": "https://orcid.org/0000-0003-1490-963X",
+          "openalex_id": "https://openalex.org/A5068367173",
+          "semantic_id": ""
+        },
+        {
+          "name": "Chunhui Wang",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0009-0009-7178-5742",
+          "openalex_id": "https://openalex.org/A5115695439",
+          "semantic_id": ""
+        },
+        {
+          "name": "JianZhao JianZhao",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5119204549",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "openalex_id": "https://openalex.org/A5043098653",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xie Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "https://orcid.org/0000-0001-7423-617X",
+          "openalex_id": "https://openalex.org/A5100329117",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 774,
+      "count_source": "OpenAlex",
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "landing": [
+        "https://doi.org/10.18653/v1/2025.acl-long.313",
+        "http://arxiv.org/abs/2410.06885"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://aclanthology.org/2025.acl-long.313.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2410.06885",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4412945617"
+      ],
+      "topic": "Speech Recognition and Synthesis",
+      "citation_history": {
+        "2026": 571,
+        "2025": 192,
+        "2024": 11
+      },
+      "citation_percentile": 0.99954396,
+      "fwci": 99.0009,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "This paper introduces F5-TTS, a fully non-autoregressive text-to-speech system based on flow matching with Diffusion Transformer (DiT). Without requiring complex designs such as duration model, text encoder, and phoneme alignment, the text input is simply padded with filler tokens to the same length as input speech, and then the denoising is performed for speech generation, which was originally proved feasible by E2 TTS. However, the original design of E2 TTS makes it hard to follow due to its slow convergence and low robustness. To address these issues, we first model the input with ConvNeXt to refine the text representation, making it easy to align with the speech. We further propose an inference-time Sway Sampling strategy, which significantly improves our model’s performance and efficiency. This sampling strategy for flow step can be easily applied to existing flow matching based models without retraining. Our design allows faster training and achieves an inference RTF of 0.15, which is greatly improved compared to state-of-the-art diffusion-based TTS models. Trained on a public 100K hours multilingual dataset, our F5-TTS exhibits highly natural and expressive zero-shot ability, seamless code-switching capability, and speed control efficiency. We have released all codes and checkpoints to promote community development, at https://SWivid.github.io/F5-TTS/ ."
+    },
+    "citing": {
+      "title": "X-Voice: Enabling Everyone to Speak 30 Languages via Zero-Shot Cross-Lingual Voice Cloning",
+      "year": 2026,
+      "published": "2026-05-07",
+      "doi": "10.48550/arxiv.2605.05611",
+      "openalex_id": "https://openalex.org/W7160645978",
+      "semantic_id": "",
+      "arxiv_id": "2605.05611",
+      "authors": [
+        {
+          "name": "Rixi Xu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5151863488",
+          "semantic_id": ""
+        },
+        {
+          "name": "Qingyu Liu",
+          "affiliations": [
+            "Johns Hopkins University",
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5135667013",
+          "semantic_id": ""
+        },
+        {
+          "name": "Haitao Li",
+          "affiliations": [
+            "Shanghai Innovation Institute",
+            "Zhejiang University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5135711476",
+          "semantic_id": ""
+        },
+        {
+          "name": "Yushen Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5079946802",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zhikang Niu",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "https://orcid.org/0009-0007-1880-7434",
+          "openalex_id": "https://openalex.org/A5108896784",
+          "semantic_id": ""
+        },
+        {
+          "name": "Yunting Yang",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5151813024",
+          "semantic_id": ""
+        },
+        {
+          "name": "Jian Zhao",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5135667906",
+          "semantic_id": ""
+        },
+        {
+          "name": "Ke Li",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0009-0006-2183-6458",
+          "openalex_id": "https://openalex.org/A5135705977",
+          "semantic_id": ""
+        },
+        {
+          "name": "Berrak Şişman",
+          "affiliations": [
+            "Johns Hopkins University"
+          ],
+          "orcid": "https://orcid.org/0000-0001-8078-3305",
+          "openalex_id": "https://openalex.org/A5001303929",
+          "semantic_id": ""
+        },
+        {
+          "name": "Qinyuan Cheng",
+          "affiliations": [
+            "Fudan University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5004651932",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xipeng QIu",
+          "affiliations": [
+            "Fudan University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5000302538",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "openalex_id": "https://openalex.org/A5043098653",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xie Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "https://orcid.org/0000-0001-7423-617X",
+          "openalex_id": "https://openalex.org/A5100329117",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 12,
+      "count_source": "OpenAlex",
+      "venue": "arXiv",
+      "landing": [
+        "https://arxiv.org/abs/2605.05611"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://arxiv.org/pdf/2605.05611",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W7160645978"
+      ],
+      "topic": "Speech Recognition and Synthesis",
+      "citation_history": {
+        "2026": 12
+      },
+      "citation_percentile": null,
+      "fwci": null,
+      "work_type": "preprint",
+      "metrics_retrieved_at": "",
+      "abstract": "In this paper, we present X-Voice, a 0.4B multilingual zero-shot voice cloning model that clones arbitrary voices and enables everyone to speak 30 languages. X-Voice is trained on a 420K-hour multilingual corpus using the International Phonetic Alphabet (IPA) as a unified representation. To eliminate the reliance on prompt text without complex preprocessing like forced alignment, we design a two-stage training paradigm. In Stage 1, we establish X-Voice$_{\\text{s1}}$ through standard conditional flow-matching training and use it to synthesize 10K hours of speaker-consistent segments as audio prompts. In Stage 2, we fine-tune on these audio pairs with prompt text masked to derive X-Voice$_{\\text{s2}}$, which enables zero-shot voice cloning without requiring transcripts of audio prompts. Architecturally, we extend F5-TTS by implementing a dual-level injection of language identifiers and decoupling and scheduling of Classifier-Free Guidance to facilitate multilingual speech synthesis. Subjective and objective evaluation results demonstrate that X-Voice outperforms existing flow-matching based multilingual systems like LEMAS-TTS and achieves zero-shot cross-lingual cloning capabilities comparable to billion-scale models such as Qwen3-TTS. To facilitate research transparency and community advancement, we open-source all related resources."
+    },
+    "relations": [
+      "OpenAlex cited_by_count:desc",
+      "arXiv recent lead"
+    ],
+    "document": {
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/2605.05611",
+      "sha256": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "file": "blobs/d9/d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8"
+    },
+    "excerpts": [
+      {
+        "quote": "Architecturally, we extend F5-TTS by implementing a dual-level injection of language identifiers and decoupling and scheduling of Classifier-Free Guidance to facilitate multilingual speech synthesis.",
+        "context": "In this paper, we present X-Voice, a 0.4B multilingual zero-shot voice cloning model that clones arbitrary voices and enables everyone to speak 30 languages. X-Voice is trained on a 420K-hour multilingual corpus using the International Phonetic Alphabet (IPA) as a unified representation. To eliminate the reliance on prompt text without complex preprocessing like forced alignment, we design a two-stage training paradigm. In Stage 1, we establish X-Voices1 through standard conditional flowmatching training and use it to synthesize 10K hours of speaker-consistent segments as audio prompts. In Stage 2, we fine-tune on these audio pairs with prompt text masked to derive X-Voices2, which enables zero-shot voice cloning without requiring transcripts of audio prompts. Architecturally, we extend F5-TTS by implementing a dual-level injection of language identifiers and decoupling and scheduling of Classifier-Free Guidance to facilitate multilingual speech synthesis. Subjective and objective evaluation results demonstrate that X-Voice outperforms existing flow-matching based multilingual systems like LEMAS-TTS and achieves zero-shot cross-lingual cloning capabilities comparable to billion-scale models such as Qwen3-TTS. To facilitate research transparency and community advancement, we open-source all related resources1.",
+        "page": 1,
+        "section": "Abstract",
+        "anchor": "F5-TTS",
+        "span_id": "S-62c6d8e0fdaa",
+        "block": 7,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          7
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-c704379feb6d",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Representative examples include Voicebox (Le et al., 2024), E2-TTS (Eskimez et al., 2024), F5-TTS (Chen et al., 2025b) and NaturalSpeech series (Tan et al., 2024; Shen et al., 2024; Ju et al., 2024).",
+        "context": "As an alternative, NAR models mitigate the inherent limitations of AR models and achieve faster inference via parallel decoding. Representative examples include Voicebox (Le et al., 2024), E2-TTS (Eskimez et al., 2024), F5-TTS (Chen et al., 2025b) and NaturalSpeech series (Tan et al., 2024; Shen et al., 2024; Ju et al., 2024). Extending these NAR frameworks across languages calls for a unified text representation that enables effective incontext acoustic alignment. While prior work has explored bytes (Li et al., 2019; He et al., 2021) or graphemes (Nekvinda and Dušek, 2020) as input, phonemes remain the most widely adopted repre-",
+        "page": 1,
+        "section": "1 Introduction",
+        "anchor": "Chen et al., 2025b)",
+        "span_id": "S-c9a6c07074d1",
+        "block": 11,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          11
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-c704379feb6d",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "bust multilingual backbone X-Voices1 based on the F5-TTS (Chen et al., 2025b) architecture, trained on 420K hours of curated speech.",
+        "context": "bust multilingual backbone X-Voices1 based on the F5-TTS (Chen et al., 2025b) architecture, trained on 420K hours of curated speech. In Stage 2, we curate a 30K-hour high-fidelity subset and leverage X-Voices1 to synthesize speaker-consistent audios by pairing randomly sampled texts with audios from the subset. These synthetic samples then serve as prompts to reconstruct original real speech. By masking the prompt texts during fine-tuning, we derive X-Voices2, which enables voice cloning independently of reference transcripts. Moreover, instead of simply merging language identifiers with text tokens, we adopt dual-level language injection (textual level and time level), which effectively alleviates accent leakage in cross-lingual settings. During inference, we introduce a decoupled, scheduled Classifier-Free Guidance (CFG) to improve speech intelligibility and naturalness.",
+        "page": 2,
+        "section": "1 Introduction",
+        "anchor": "Chen et al., 2025b)",
+        "span_id": "S-b4a7df4941d2",
+        "block": 41,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          41
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-c704379feb6d",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "X-Voice is built upon F5-TTS (Chen et al., 2025b), a Flow Matching model using Diffusion Trans-",
+        "context": "X-Voice is built upon F5-TTS (Chen et al., 2025b), a Flow Matching model using Diffusion Trans-",
+        "page": 3,
+        "section": "3.1 Preliminaries: Flow-matching based DiT",
+        "anchor": "Chen et al., 2025b)",
+        "span_id": "S-cf6d1ec95f88",
+        "block": 103,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          103
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-c704379feb6d",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "Flow Matching Objective F5-TTS adopts DiT with Optimal Transport Condition Flow Matching (CFM) (Lipman et al., 2023).",
+        "context": "Flow Matching Objective F5-TTS adopts DiT with Optimal Transport Condition Flow Matching (CFM) (Lipman et al., 2023). Let x1 be the Melspectrogram and x0 ∈N(0, I). The probability path is defined as ψt(x) = (1 −t)x0 + tx1. The model vt is trained to predict the constant vector field d dtψt(x0) = x1 −x0 by minimizing",
+        "page": 4,
+        "section": "3.1 Preliminaries: Flow-matching based DiT",
+        "anchor": "F5-TTS",
+        "span_id": "S-74f0c86269b6",
+        "block": 106,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          106
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-c704379feb6d",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "In the context of F5-TTS, the condition c specifically represents the joint prompt consisting of the acoustic condition and the text condition.",
+        "context": "where w is the guidance strength. In the context of F5-TTS, the condition c specifically represents the joint prompt consisting of the acoustic condition and the text condition. A smaller w better preserves the reference timbre but results in reduced pronunciation accuracy. By contrast, a larger w strengthens text alignment but compromises speaker similarity and speech naturalness.",
+        "page": 4,
+        "section": "3.1 Preliminaries: Flow-matching based DiT",
+        "anchor": "F5-TTS",
+        "span_id": "S-1845a15a1a89",
+        "block": 117,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          117
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-c704379feb6d",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "We adopt a supervised fine-tuning (SFT) strategy following Cross-Lingual F5-TTS 2 (Liu et al., 2026b), where X-Voices1 is used to generate speech that serves as audio prompts.",
+        "context": "The design philosophy of X-Voice centers on a twostage training paradigm that progressively builds a multilingual foundation and then extends it to transcript-free synthesis: • X-Voices1: Multilingual Foundation. We establish a robust acoustic manifold by training on a 420K-hour multilingual corpus. This stage focuses on learning universal speech representations and stable cross-lingual cloning. • X-Voices2: SFT with Synthetic Prompts. We adopt a supervised fine-tuning (SFT) strategy following Cross-Lingual F5-TTS 2 (Liu et al., 2026b), where X-Voices1 is used to generate speech that serves as audio prompts. By finetuning on paired synthetic prompts and real target speech, X-Voice enables transcript-free voice cloning while preserving synthesis quality. A key distinction of our approach is the complete absence of explicit data alignment throughout both stages, relying on the DiT backbone to implicitly learn latent cross-modal correspondences.",
+        "page": 4,
+        "section": "3.2 Overview",
+        "anchor": "F5-TTS",
+        "span_id": "S-33107302f1e8",
+        "block": 118,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          118,
+          119
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-c704379feb6d",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "To reduce the mismatch between the pretraining and SFT text conditions, we prepend N learnable prompt tokens ⟨P⟩with an end-of-sequence (EOS) marker ‘. ’ before the target text, following Cross-Lingual F5-TTS 2 (Liu et al., 2026b).",
+        "context": "The text sequence is padded with filler tokens ⟨F⟩to the same length as the mel spectrogram. These filler tokens serve only as padding and carry no semantic information. To reduce the mismatch between the pretraining and SFT text conditions, we prepend N learnable prompt tokens ⟨P⟩with an end-of-sequence (EOS) marker ‘. ’ before the target text, following Cross-Lingual F5-TTS 2 (Liu et al., 2026b). The number of prompt text tokens N is determined based on the ratio of the prompt speech duration and the target speech duration. The extended text sequence z is constructed as: z = ( ⟨P⟩, . . . . . . , ⟨P⟩ | {z } N times",
+        "page": 7,
+        "section": "3.5 X-Voices2: SFT with Synthetic Prompts",
+        "anchor": "F5-TTS",
+        "span_id": "S-422ebff6a89d",
+        "block": 228,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 7,
+        "blocks": [
+          228
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-c704379feb6d",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Training We follow the same model configurations in F5-TTS (Chen et al., 2025b) for X-Voice and Cross-Lingual F5-TTS (Liu et al., 2026a) for Speaking Rate Predictor.",
+        "context": "Training We follow the same model configurations in F5-TTS (Chen et al., 2025b) for X-Voice and Cross-Lingual F5-TTS (Liu et al., 2026a) for Speaking Rate Predictor. Detailed model configurations are provided in Appendix B.",
+        "page": 7,
+        "section": "4.1 Training and Inference Setup",
+        "anchor": "Chen et al., 2025b)",
+        "span_id": "S-223221b78f90",
+        "block": 242,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 7,
+        "blocks": [
+          242
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-c704379feb6d",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "8https://huggingface.co/SWivid/F5-TTS/tree/main/ F5TTS_v1_Base",
+        "context": "8https://huggingface.co/SWivid/F5-TTS/tree/main/ F5TTS_v1_Base",
+        "page": 7,
+        "section": "4.1 Training and Inference Setup",
+        "anchor": "F5-TTS",
+        "span_id": "S-88c87b6ba57c",
+        "block": 247,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 7,
+        "blocks": [
+          247
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-c704379feb6d",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "F5-TTS 0.065 1.74* 0.75* 1.89* 0.66*",
+        "context": "F5-TTS 0.065 1.74* 0.75* 1.89* 0.66*",
+        "page": 8,
+        "section": "4.3 Intra-lingual Evaluation",
+        "anchor": "F5-TTS",
+        "span_id": "S-bd134d8bc822",
+        "block": 261,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 8,
+        "blocks": [
+          261
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-c704379feb6d",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      }
+    ],
+    "kind": "方法采用",
+    "status": "VERIFIED",
+    "reason": "X-Voice is built upon F5-TTS, adopting its flow-matching Diffusion Transformer architecture. In the preliminaries describing the target, F5-TTS is characterized as adopting a Diffusion Transformer with Optimal Transport Conditional Flow Matching.",
+    "confidence": 0.9,
+    "classifier": "llm",
+    "labels": [
+      "方法采用",
+      "背景引用"
+    ],
+    "support": {
+      "方法采用": [
+        "S-cf6d1ec95f88"
+      ],
+      "背景引用": [
+        "S-74f0c86269b6"
+      ]
+    },
+    "findings": [
+      {
+        "label": "方法采用",
+        "span_id": "S-cf6d1ec95f88",
+        "quote": "X-Voice is built upon F5-TTS (Chen et al., 2025b), a Flow Matching model using Diffusion Trans-",
+        "reason": "X-Voice is built upon F5-TTS, adopting its flow-matching Diffusion Transformer architecture.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "X-Voice is built upon F5-TTS, adopting its flow-matching Diffusion Transformer architecture.",
+        "citing_action": "X-Voice is built upon F5-TTS, adopting its flow-matching Diffusion Transformer architecture.",
+        "limitations": ""
+      },
+      {
+        "label": "背景引用",
+        "span_id": "S-74f0c86269b6",
+        "quote": "Flow Matching Objective F5-TTS adopts DiT with Optimal Transport Condition Flow Matching (CFM) (Lipman et al., 2023).",
+        "reason": "In the preliminaries describing the target, F5-TTS is characterized as adopting a Diffusion Transformer with Optimal Transport Conditional Flow Matching.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "In the preliminaries describing the target, F5-TTS is characterized as adopting a Diffusion Transformer with Optimal Transport Conditional Flow Matching.",
+        "citing_action": "In the preliminaries describing the target, F5-TTS is characterized as adopting a Diffusion Transformer with Optimal Transport Conditional Flow Matching.",
+        "limitations": ""
+      }
+    ],
+    "reference": {
+      "reference_id": "R-c704379feb6d",
+      "method": "title_author",
+      "text": "Yushen Chen, Zhikang Niu, Ziyang Ma, Keqi Deng, et al. 2025b. F5-TTS: A fairytaler that fakes fluent and faithful speech with flow matching. In Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 6255–6271.",
+      "page": 12,
+      "number": null,
+      "author_key": "chen",
+      "year_key": "2025b"
+    },
+    "stage": "classified",
+    "author_overlap": "标识符确认作者重合"
+  },
+  "map": {
+    "S1": {
+      "evidence_id": "S-62c6d8e0fdaa",
+      "document_id": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "page": 1,
+      "section": "Abstract",
+      "text": "Architecturally, we extend F5-TTS by implementing a dual-level injection of language identifiers and decoupling and scheduling of Classifier-Free Guidance to facilitate multilingual speech synthesis.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 7,
+      "source_hash": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "grouped": false,
+      "location": "body",
+      "end_page": 1
+    },
+    "S2": {
+      "evidence_id": "S-b4a7df4941d2",
+      "document_id": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "page": 2,
+      "section": "1 Introduction",
+      "text": "bust multilingual backbone X-Voices1 based on the F5-TTS (Chen et al., 2025b) architecture, trained on 420K hours of curated speech.",
+      "anchor": "Chen et al., 2025b)",
+      "paragraph_id": 41,
+      "source_hash": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "grouped": false,
+      "location": "body",
+      "end_page": 2
+    },
+    "S3": {
+      "evidence_id": "S-88c87b6ba57c",
+      "document_id": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "page": 7,
+      "section": "4.1 Training and Inference Setup",
+      "text": "8https://huggingface.co/SWivid/F5-TTS/tree/main/ F5TTS_v1_Base",
+      "anchor": "F5-TTS",
+      "paragraph_id": 247,
+      "source_hash": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "grouped": false,
+      "location": "body",
+      "end_page": 7
+    },
+    "S4": {
+      "evidence_id": "S-33107302f1e8",
+      "document_id": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "page": 4,
+      "section": "3.2 Overview",
+      "text": "We adopt a supervised fine-tuning (SFT) strategy following Cross-Lingual F5-TTS 2 (Liu et al., 2026b), where X-Voices1 is used to generate speech that serves as audio prompts.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 118,
+      "source_hash": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "grouped": false,
+      "location": "body",
+      "end_page": 4
+    },
+    "S5": {
+      "evidence_id": "S-cf6d1ec95f88",
+      "document_id": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "page": 3,
+      "section": "3.1 Preliminaries: Flow-matching based DiT",
+      "text": "X-Voice is built upon F5-TTS (Chen et al., 2025b), a Flow Matching model using Diffusion Trans-",
+      "anchor": "Chen et al., 2025b)",
+      "paragraph_id": 103,
+      "source_hash": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "grouped": false,
+      "location": "body",
+      "end_page": 3
+    },
+    "S6": {
+      "evidence_id": "S-d3320db0283f3bb11d1a",
+      "document_id": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "page": 1,
+      "section": "Abstract",
+      "text": "Architecturally, we extend F5-TTS by implementing a dual-level injection of language identifiers and decoupling and scheduling of Classifier-Free Guidance to facilitate multilingual speech synthesis. Subjective and objective evaluation results demonstrate that X-Voice outperforms existing flow-matching based multilingual systems like LEMAS-TTS and achieves zero-shot cross-lingual cloning capabilities comparable to billion-scale models such as Qwen3-TTS.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 7,
+      "source_hash": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "grouped": false,
+      "location": "body",
+      "end_page": 1,
+      "context_of": "S-62c6d8e0fdaa",
+      "same_block": true
+    },
+    "S7": {
+      "evidence_id": "S-5e59dd02dfd1205f2669",
+      "document_id": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "page": 2,
+      "section": "1 Introduction",
+      "text": "bust multilingual backbone X-Voices1 based on the F5-TTS (Chen et al., 2025b) architecture, trained on 420K hours of curated speech. In Stage 2, we curate a 30K-hour high-fidelity subset and leverage X-Voices1 to synthesize speaker-consistent audios by pairing randomly sampled texts with audios from the subset.",
+      "anchor": "Chen et al., 2025b)",
+      "paragraph_id": 41,
+      "source_hash": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "grouped": false,
+      "location": "body",
+      "end_page": 2,
+      "context_of": "S-b4a7df4941d2",
+      "same_block": true
+    },
+    "S8": {
+      "evidence_id": "S-5164b2a976426411f6fb",
+      "document_id": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "page": 7,
+      "section": "4.1 Training and Inference Setup",
+      "paragraph_id": 245,
+      "offset": 0,
+      "text": "For X-Voices2 training, we initialize the model from the X-Voices1 checkpoint and keep the same training setup.",
+      "anchor": "",
+      "source_hash": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8"
+    },
+    "S9": {
+      "evidence_id": "S-20b5eeffe440a4514838",
+      "document_id": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "page": 7,
+      "section": "4.1 Training and Inference Setup",
+      "paragraph_id": 245,
+      "offset": 112,
+      "text": "We conduct SFT for a total of 70K update steps.",
+      "anchor": "",
+      "source_hash": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8"
+    },
+    "S10": {
+      "evidence_id": "S-b73ccbcd41a06249c736",
+      "document_id": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "page": 7,
+      "section": "4.1 Training and Inference Setup",
+      "paragraph_id": 246,
+      "offset": 0,
+      "text": "For Speaking Rate Predictor training, we set the batch size to 19,200 audio frames, and the learning rate is warmed up to 2.5 × 10−4 over the first 7.5k updates and then linearly decays.",
+      "anchor": "",
+      "source_hash": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8"
+    },
+    "S11": {
+      "evidence_id": "S-fb52cc4d7ca78e78bc58",
+      "document_id": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "page": 7,
+      "section": "4.1 Training and Inference Setup",
+      "paragraph_id": 247,
+      "offset": 0,
+      "text": "8https://huggingface.co/SWivid/F5-TTS/tree/main/ F5TTS_v1_Base",
+      "anchor": "",
+      "source_hash": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8"
+    },
+    "S12": {
+      "evidence_id": "S-25175434787bcaf2ab21",
+      "document_id": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "page": 8,
+      "section": "4.3 Intra-lingual Evaluation",
+      "paragraph_id": 257,
+      "offset": 0,
+      "text": "Seed-TTS Test Set As shown in Table 3, our X-Voice models achieve competitive WER and SIM-o performance in both Chinese and English on Seed-TTS Test Set (Anastassiou et al., 2024), with a better real-time factor (RTF) than other multilingual baselines.",
+      "anchor": "",
+      "source_hash": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8"
+    },
+    "S13": {
+      "evidence_id": "S-89528369309659a9a115",
+      "document_id": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "page": 8,
+      "section": "4.3 Intra-lingual Evaluation",
+      "paragraph_id": 257,
+      "offset": 253,
+      "text": "This enables faster inference and makes the models more practical for real-time applications.",
+      "anchor": "",
+      "source_hash": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8"
+    },
+    "S14": {
+      "evidence_id": "S-ca04dd6a1862effea5c2",
+      "document_id": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "page": 8,
+      "section": "4.3 Intra-lingual Evaluation",
+      "paragraph_id": 258,
+      "offset": 0,
+      "text": "Table 3: Results on Seed-TTS Test Set.",
+      "anchor": "",
+      "source_hash": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8"
+    },
+    "S15": {
+      "evidence_id": "S-2ea1ed28fd2cab2f5022",
+      "document_id": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "page": 8,
+      "section": "4.3 Intra-lingual Evaluation",
+      "paragraph_id": 258,
+      "offset": 39,
+      "text": "The boldface indicates the best result.",
+      "anchor": "",
+      "source_hash": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8"
+    },
+    "S16": {
+      "evidence_id": "S-972d398def6f2a1a185b",
+      "document_id": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "page": 8,
+      "section": "4.3 Intra-lingual Evaluation",
+      "paragraph_id": 258,
+      "offset": 79,
+      "text": "The * denotes reported results from the original papers.",
+      "anchor": "",
+      "source_hash": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8"
+    },
+    "S17": {
+      "evidence_id": "S-9dc58f4693e9c5bb9403",
+      "document_id": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "page": 8,
+      "section": "4.3 Intra-lingual Evaluation",
+      "paragraph_id": 258,
+      "offset": 136,
+      "text": "The ↓and ↑means lower or higher values are better.",
+      "anchor": "",
+      "source_hash": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8"
+    },
+    "S18": {
+      "evidence_id": "S-316b440f05f07062ed18",
+      "document_id": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "page": 8,
+      "section": "4.3 Intra-lingual Evaluation",
+      "paragraph_id": 258,
+      "offset": 187,
+      "text": "The RTF values are measured on an NVIDIA RTX 4090 GPU with a batch size of 1.",
+      "anchor": "",
+      "source_hash": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8"
+    },
+    "S19": {
+      "evidence_id": "S-74f0c86269b6",
+      "document_id": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "page": 4,
+      "section": "3.1 Preliminaries: Flow-matching based DiT",
+      "text": "Flow Matching Objective F5-TTS adopts DiT with Optimal Transport Condition Flow Matching (CFM) (Lipman et al., 2023).",
+      "anchor": "F5-TTS",
+      "paragraph_id": 106,
+      "source_hash": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "grouped": false,
+      "location": "body",
+      "end_page": 4
+    },
+    "S20": {
+      "evidence_id": "S-d175206b5aff562320ad",
+      "document_id": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "page": 4,
+      "section": "3.1 Preliminaries: Flow-matching based DiT",
+      "text": "Flow Matching Objective F5-TTS adopts DiT with Optimal Transport Condition Flow Matching (CFM) (Lipman et al., 2023). Let x1 be the Melspectrogram and x0 ∈N(0, I).",
+      "anchor": "F5-TTS",
+      "paragraph_id": 106,
+      "source_hash": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "grouped": false,
+      "location": "body",
+      "end_page": 4,
+      "context_of": "S-74f0c86269b6",
+      "same_block": true
+    },
+    "S21": {
+      "evidence_id": "S-223221b78f90",
+      "document_id": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "page": 7,
+      "section": "4.1 Training and Inference Setup",
+      "text": "Training We follow the same model configurations in F5-TTS (Chen et al., 2025b) for X-Voice and Cross-Lingual F5-TTS (Liu et al., 2026a) for Speaking Rate Predictor.",
+      "anchor": "Chen et al., 2025b)",
+      "paragraph_id": 242,
+      "source_hash": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "grouped": true,
+      "location": "body",
+      "end_page": 7
+    },
+    "S22": {
+      "evidence_id": "S-5b03e1ec9b7dd868bf1d",
+      "document_id": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "page": 7,
+      "section": "4.1 Training and Inference Setup",
+      "paragraph_id": 242,
+      "offset": 0,
+      "text": "Training We follow the same model configurations in F5-TTS (Chen et al., 2025b) for X-Voice and Cross-Lingual F5-TTS (Liu et al., 2026a) for Speaking Rate Predictor.",
+      "anchor": "",
+      "source_hash": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8"
+    },
+    "S23": {
+      "evidence_id": "S-d275c62a262589491e3a",
+      "document_id": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "page": 7,
+      "section": "4.1 Training and Inference Setup",
+      "paragraph_id": 242,
+      "offset": 166,
+      "text": "Detailed model configurations are provided in Appendix B.",
+      "anchor": "",
+      "source_hash": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8"
+    },
+    "S24": {
+      "evidence_id": "S-b38603486980e69c6efe",
+      "document_id": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "page": 7,
+      "section": "4.1 Training and Inference Setup",
+      "paragraph_id": 243,
+      "offset": 0,
+      "text": "For X-Voices1 training, we initialize the DiT module with the official checkpoint of F5-TTS-v1-Base8 trained on Emilia (He et al., 2024), and employ the AdamW optimizer (Loshchilov and Hutter, 2017) for optimization.",
+      "anchor": "",
+      "source_hash": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8"
+    },
+    "S25": {
+      "evidence_id": "S-b5e475e62126b7109750",
+      "document_id": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "page": 7,
+      "section": "4.1 Training and Inference Setup",
+      "paragraph_id": 243,
+      "offset": 217,
+      "text": "The model is trained for 600K updates with a batch size of 38,400 audio frames per GPU and bfloat16 mixed precision.",
+      "anchor": "",
+      "source_hash": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8"
+    },
+    "S26": {
+      "evidence_id": "S-371ccd6fb10a42f9694c",
+      "document_id": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "page": 7,
+      "section": "4.1 Training and Inference Setup",
+      "paragraph_id": 243,
+      "offset": 334,
+      "text": "The learning rate is linearly warmed up to 7.5 × 10−5",
+      "anchor": "",
+      "source_hash": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8"
+    },
+    "S27": {
+      "evidence_id": "S-2c7fb10cd3c7328aa0d8",
+      "document_id": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "page": 7,
+      "section": "4.1 Training and Inference Setup",
+      "paragraph_id": 244,
+      "offset": 0,
+      "text": "over the first 20K updates and then decays linearly for the remaining training steps.",
+      "anchor": "",
+      "source_hash": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8"
+    },
+    "S28": {
+      "evidence_id": "S-0d60e1d28fc21e9b12d2",
+      "document_id": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8",
+      "page": 7,
+      "section": "4.1 Training and Inference Setup",
+      "paragraph_id": 244,
+      "offset": 86,
+      "text": "The DiT module is frozen during the initial 10K update steps.",
+      "anchor": "",
+      "source_hash": "d9e44d46205af109160a2f24ef563e6930f14ac77a2c7581ebe06d0f2af65ba8"
+    }
+  },
+  "seconds": 168.81,
+  "cost": {
+    "model": 7
+  }
+}

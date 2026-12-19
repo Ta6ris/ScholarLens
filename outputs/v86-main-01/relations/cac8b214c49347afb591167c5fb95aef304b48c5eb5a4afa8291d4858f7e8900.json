@@ -1,0 +1,607 @@
+{
+  "key": "META-GUI",
+  "id": "C25",
+  "fp": "cac8b214c49347afb591167c5fb95aef304b48c5eb5a4afa8291d4858f7e8900",
+  "title": "Large Language Models for Planning: A Comprehensive and Systematic Survey",
+  "eid": "E-9dbc46cbf5b7",
+  "origin": "initial",
+  "stage": "classified",
+  "stop": "FINISHED",
+  "claims": [
+    {
+      "kind": "BACKGROUND_MENTION",
+      "evidence": [
+        "S2"
+      ],
+      "statement": "The survey collectively lists META-GUI among datasets commonly used to support research in this domain, without describing direct use of META-GUI itself.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": true,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-15ff4dbb4f16ceb9cc6c",
+      "anchor_id": "S-2e15bba50d01",
+      "proof": "as AndroidWorld [199], PIXELHELP [142], META-GUI [230], AITW [200], ANDROIDCONTROL [138], Mobile-Env [320], and A3 [18] are commonly used to support research in this domain.",
+      "page": 21,
+      "supporting_evidence_ids": [
+        "S-2e15bba50d01"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-2e15bba50d01",
+          "document_id": "f1260af02381781f5ed2e206489ac8f401c7ec82d304f7c501cb63ffb5db8a06",
+          "page": 21,
+          "section": "4.1 Datasets",
+          "text": "as AndroidWorld [199], PIXELHELP [142], META-GUI [230], AITW [200], ANDROIDCONTROL [138], Mobile-Env [320], and A3 [18] are commonly used to support research in this domain.",
+          "anchor": "[230]",
+          "paragraph_id": 794,
+          "source_hash": "f1260af02381781f5ed2e206489ac8f401c7ec82d304f7c501cb63ffb5db8a06",
+          "grouped": true,
+          "location": "body",
+          "end_page": 21
+        }
+      ],
+      "attribution_scope": "joint",
+      "reason": "The survey collectively lists META-GUI among datasets commonly used to support research in this domain, without describing direct use of META-GUI itself.",
+      "action": "The survey collectively lists META-GUI among datasets commonly used to support research in this domain, without describing direct use of META-GUI itself.",
+      "contribution": "The survey collectively lists META-GUI among datasets commonly used to support research in this domain, without describing direct use of META-GUI itself.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2022.emnlp-main.449",
+      "citing_work_id": "10.48550/arxiv.2505.19683",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S2",
+            "id": "S2",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S2",
+        "behavior": "S2",
+        "qualifier": null,
+        "original_grouped": true,
+        "text": "as AndroidWorld [199], PIXELHELP [142], META-GUI [230], AITW [200], ANDROIDCONTROL [138], Mobile-Env [320], and A3 [18] are commonly used to support research in this domain.",
+        "page": 21,
+        "normalizations": [],
+        "per_anchor": {
+          "S2": {
+            "page": 21,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "source": "S2"
+      },
+      "finding_id": "F-b43bcb8f109c"
+    }
+  ],
+  "shown": [
+    "S-a069b6845384",
+    "S-2e15bba50d01",
+    "S-5a93594090d3"
+  ],
+  "B": false,
+  "A": false,
+  "independent": false,
+  "snippets": [
+    {
+      "span_id": "S-a069b6845384",
+      "text": "AndroidWorld[199] ✓ ✓ POMDP closed action Success Rate PIXELHELP[142] × ✓ POMDP closed action Complete Matching, Partial Matching META-GUI[230] × ✓ POMDP closed action Action Completion Rate, Turn Completion Rate AITW[200] × ✓ POMDP closed action Action Matching ANDROIDCONTROL[138] × ✓ POMDP closed action Step-wise Accuracy Mobile-Env[320] ✓ ✓ POMDP closed action Reward, Success Rate A3[18] ✓ ✓ POMDP closed action Task Success Rate",
+      "page": 20,
+      "section": "4.1 Datasets",
+      "marker": "[230]",
+      "grouped": true,
+      "version": "f1260af02381781f5ed2e206489ac8f401c7ec82d304f7c501cb63ffb5db8a06",
+      "location": "body",
+      "next_sentence": "",
+      "other_anchors": 2
+    },
+    {
+      "span_id": "S-2e15bba50d01",
+      "text": "as AndroidWorld [199], PIXELHELP [142], META-GUI [230], AITW [200], ANDROIDCONTROL [138], Mobile-Env [320], and A3 [18] are commonly used to support research in this domain.",
+      "page": 21,
+      "section": "4.1 Datasets",
+      "marker": "[230]",
+      "grouped": true,
+      "version": "f1260af02381781f5ed2e206489ac8f401c7ec82d304f7c501cb63ffb5db8a06",
+      "location": "body",
+      "next_sentence": "",
+      "other_anchors": 2
+    },
+    {
+      "span_id": "S-5a93594090d3",
+      "text": "Datasets such as AndroidWorld [199], PIXELHELP [142], META-GUI [230], AITW [200], ANDROIDCONTROL [138], Mobile-Env",
+      "page": 21,
+      "section": "4.1 Datasets",
+      "marker": "[230]",
+      "grouped": true,
+      "version": "f1260af02381781f5ed2e206489ac8f401c7ec82d304f7c501cb63ffb5db8a06",
+      "location": "body",
+      "next_sentence": "",
+      "other_anchors": 2
+    }
+  ],
+  "cases": [],
+  "status": "UNKNOWN",
+  "issues": [],
+  "steps": [
+    {
+      "visible": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "before": [],
+      "errors": [],
+      "added": [],
+      "reviews": [
+        []
+      ],
+      "proposals": [
+        {
+          "kind": "BACKGROUND_MENTION",
+          "source": {
+            "id": "S2"
+          },
+          "joint": true,
+          "statement": "The survey collectively lists META-GUI among datasets commonly used to support research in this domain, without describing direct use of META-GUI itself."
+        }
+      ],
+      "executed": true,
+      "action": "finish",
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S2",
+              "id": "S2",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S2",
+          "behavior": "S2",
+          "qualifier": null,
+          "original_grouped": true,
+          "text": "as AndroidWorld [199], PIXELHELP [142], META-GUI [230], AITW [200], ANDROIDCONTROL [138], Mobile-Env [320], and A3 [18] are commonly used to support research in this domain.",
+          "page": 21,
+          "normalizations": [],
+          "per_anchor": {
+            "S2": {
+              "page": 21,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "source": "S2",
+          "accepted_id": "C-15ff4dbb4f16ceb9cc6c"
+        }
+      ],
+      "seen_saved": 0,
+      "question": "Stop: all visible anchors are grouped dataset mentions; none supports direct use, extension, or a META-GUI-specific evaluation. A distinct passage explicitly using or assessing META-GUI would change the conclusion.",
+      "where": "",
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "BACKGROUND_MENTION",
+          "source": "S2",
+          "status": "saved",
+          "id": "C-15ff4dbb4f16ceb9cc6c",
+          "issues": []
+        }
+      ],
+      "saved_after": [
+        "C-15ff4dbb4f16ceb9cc6c"
+      ],
+      "after": [
+        "C-15ff4dbb4f16ceb9cc6c"
+      ],
+      "new": [
+        "C-15ff4dbb4f16ceb9cc6c"
+      ],
+      "revised": [],
+      "related": [],
+      "progress": "FACT",
+      "unresolved": []
+    }
+  ],
+  "visible": true,
+  "profiles": [],
+  "basis": {
+    "status": "UNKNOWN",
+    "limitation": "Incomplete author identifiers or affiliations"
+  },
+  "evidence": {
+    "evidence_id": "E-9dbc46cbf5b7",
+    "target": {
+      "title": "META-GUI: Towards Multi-modal Conversational Agents on Mobile GUI",
+      "year": 2022,
+      "published": "2022-01-01",
+      "doi": "10.18653/v1/2022.emnlp-main.449",
+      "openalex_id": "https://openalex.org/W4385574370",
+      "semantic_id": "",
+      "arxiv_id": "2205.11029",
+      "authors": [
+        {
+          "name": "Liangtai Sun",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5111220718",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xingyu Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-6729-2277",
+          "openalex_id": "https://openalex.org/A5100387346",
+          "semantic_id": ""
+        },
+        {
+          "name": "Lu Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-5685-7017",
+          "openalex_id": "https://openalex.org/A5100432093",
+          "semantic_id": ""
+        },
+        {
+          "name": "Tianle Dai",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zichen Zhu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-9321-5662",
+          "openalex_id": "https://openalex.org/A5067207088",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "openalex_id": "https://openalex.org/A5043098653",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 130,
+      "count_source": "OpenAlex",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "landing": [
+        "https://doi.org/10.18653/v1/2022.emnlp-main.449",
+        "http://arxiv.org/abs/2205.11029"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://aclanthology.org/2022.emnlp-main.449.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2205.11029",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4385574370"
+      ],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2026": 40,
+        "2025": 56,
+        "2024": 30,
+        "2023": 3,
+        "2022": 1
+      },
+      "citation_percentile": 0.96998877,
+      "fwci": 5.1337,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "Task-oriented dialogue (TOD) systems have been widely used by mobile phone intelligent assistants to accomplish tasks such as calendar scheduling or hotel reservation. Current TOD systems usually focus on multi-turn text/speech interaction, then they would call back-end APIs designed for TODs to perform the task. However, this API-based architecture greatly limits the information-searching capability of intelligent assistants and may even lead to task failure if TOD-specific APIs are not available or the task is too complicated to be executed by the provided APIs. In this paper, we propose a new TOD architecture: GUI-based task-oriented dialogue system (GUI-TOD). A GUI-TOD system can directly perform GUI operations on real APPs and execute tasks without invoking TOD-specific backend APIs. Furthermore, we release META-GUI, a dataset for training a Multi-modal convErsaTional Agent on mobile GUI. We also propose a multi-model action prediction and response model, which show promising results on META-GUI. The dataset, codes and leaderboard are publicly available."
+    },
+    "citing": {
+      "title": "Large Language Models for Planning: A Comprehensive and Systematic Survey",
+      "year": 2025,
+      "published": "2025-05-26",
+      "doi": "10.48550/arxiv.2505.19683",
+      "openalex_id": "https://openalex.org/W4414586831",
+      "semantic_id": "",
+      "arxiv_id": "2505.19683",
+      "authors": [
+        {
+          "name": "Pengfei Cao",
+          "affiliations": [
+            "Institute of Automation",
+            "University of Chinese Academy of Sciences"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5038359871",
+          "semantic_id": ""
+        },
+        {
+          "name": "Tianyi Men",
+          "affiliations": [
+            "Institute of Automation",
+            "University of Chinese Academy of Sciences"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5013651593",
+          "semantic_id": ""
+        },
+        {
+          "name": "Wencan Liu",
+          "affiliations": [
+            "Harbin Institute of Technology"
+          ],
+          "orcid": "https://orcid.org/0009-0009-8937-6293",
+          "openalex_id": "https://openalex.org/A5031385658",
+          "semantic_id": ""
+        },
+        {
+          "name": "Jingwen Zhang",
+          "affiliations": [
+            "Chinese Academy of Sciences",
+            "Institute of Information Engineering"
+          ],
+          "orcid": "https://orcid.org/0000-0003-4519-5502",
+          "openalex_id": "https://openalex.org/A5100435148",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xuzhao Li",
+          "affiliations": [
+            "Beijing Institute of Technology"
+          ],
+          "orcid": "https://orcid.org/0009-0008-3262-3049",
+          "openalex_id": "https://openalex.org/A5018596376",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xixun Lin",
+          "affiliations": [
+            "Chinese Academy of Sciences",
+            "Institute of Information Engineering"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5166020251",
+          "semantic_id": ""
+        },
+        {
+          "name": "Dianbo Sui",
+          "affiliations": [
+            "Harbin Institute of Technology"
+          ],
+          "orcid": "https://orcid.org/0000-0002-5200-2265",
+          "openalex_id": "https://openalex.org/A5031774490",
+          "semantic_id": ""
+        },
+        {
+          "name": "Yanan Cao",
+          "affiliations": [
+            "Chinese Academy of Sciences",
+            "Institute of Information Engineering"
+          ],
+          "orcid": "https://orcid.org/0000-0003-3534-1094",
+          "openalex_id": "https://openalex.org/A5100627572",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kang Liu",
+          "affiliations": [
+            "Institute of Automation",
+            "University of Chinese Academy of Sciences"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5165952207",
+          "semantic_id": ""
+        },
+        {
+          "name": "Jun Zhao",
+          "affiliations": [
+            "Institute of Automation",
+            "University of Chinese Academy of Sciences"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5165949167",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 88,
+      "count_source": "OpenAlex",
+      "venue": "arXiv",
+      "landing": [
+        "http://arxiv.org/abs/2505.19683"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://arxiv.org/pdf/2505.19683",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4414586831"
+      ],
+      "topic": "AI-based Problem Solving and Planning",
+      "citation_history": {
+        "2026": 69,
+        "2025": 19
+      },
+      "citation_percentile": null,
+      "fwci": null,
+      "work_type": "preprint",
+      "metrics_retrieved_at": "2026-12-15T14:54:35+00:00",
+      "abstract": "Planning represents a fundamental capability of intelligent agents, requiring comprehensive environmental understanding, rigorous logical reasoning, and effective sequential decision-making. While Large Language Models (LLMs) have demonstrated remarkable performance on certain planning tasks, their broader application in this domain warrants systematic investigation. This paper presents a comprehensive review of LLM-based planning. Specifically, this survey is structured as follows: First, we establish the theoretical foundations by introducing essential definitions and categories about automated planning. Next, we provide a detailed taxonomy and analysis of contemporary LLM-based planning methodologies, categorizing them into three principal approaches: 1) External Module Augmented Methods that combine LLMs with additional components for planning, 2) Finetuning-based Methods that involve using trajectory data and feedback signals to adjust LLMs in order to improve their planning abilities, and 3) Searching-based Methods that break down complex tasks into simpler components, navigate the planning space, or enhance decoding strategies to find the best solutions. Subsequently, we systematically summarize existing evaluation frameworks, including benchmark datasets, evaluation metrics and performance comparisons between representative planning methods. Finally, we discuss the underlying mechanisms enabling LLM-based planning and outline promising research directions for this rapidly evolving field. We hope this survey will serve as a valuable resource to inspire innovation and drive progress in this field."
+    },
+    "relations": [
+      "cached cites:W4385574370 page=1 size=50",
+      "cached cites:W4385574370 page=1 size=44",
+      "cached graph W4385574370"
+    ],
+    "document": {
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/2505.19683",
+      "sha256": "f1260af02381781f5ed2e206489ac8f401c7ec82d304f7c501cb63ffb5db8a06",
+      "file": "blobs/f1/f1260af02381781f5ed2e206489ac8f401c7ec82d304f7c501cb63ffb5db8a06"
+    },
+    "excerpts": [
+      {
+        "quote": "AndroidWorld[199] ✓ ✓ POMDP closed action Success Rate PIXELHELP[142] × ✓ POMDP closed action Complete Matching, Partial Matching META-GUI[230] × ✓ POMDP closed action Action Completion Rate, Turn Completion Rate AITW[200] × ✓ POMDP closed action Action Matching ANDROIDCONTROL[138] × ✓ POMDP closed action Step-wise Accuracy Mobile-Env[320] ✓ ✓ POMDP closed action Reward, Success Rate A3[18] ✓ ✓ POMDP closed action Task Success Rate",
+        "context": "AndroidWorld[199] ✓ ✓ POMDP closed action Success Rate PIXELHELP[142] × ✓ POMDP closed action Complete Matching, Partial Matching META-GUI[230] × ✓ POMDP closed action Action Completion Rate, Turn Completion Rate AITW[200] × ✓ POMDP closed action Action Matching ANDROIDCONTROL[138] × ✓ POMDP closed action Step-wise Accuracy Mobile-Env[320] ✓ ✓ POMDP closed action Reward, Success Rate A3[18] ✓ ✓ POMDP closed action Task Success Rate",
+        "page": 20,
+        "section": "4.1 Datasets",
+        "anchor": "[230]",
+        "span_id": "S-a069b6845384",
+        "block": 750,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 20,
+        "blocks": [
+          750
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-b5f84a89192e",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "Datasets such as AndroidWorld [199], PIXELHELP [142], META-GUI [230], AITW [200], ANDROIDCONTROL [138], Mobile-Env",
+        "context": "with maintaining contextual consistency within dynamic interfaces, represents a set of critical challenges. Datasets such as AndroidWorld [199], PIXELHELP [142], META-GUI [230], AITW [200], ANDROIDCONTROL [138], Mobile-Env",
+        "page": 21,
+        "section": "4.1 Datasets",
+        "anchor": "[230]",
+        "span_id": "S-5a93594090d3",
+        "block": 793,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 21,
+        "blocks": [
+          793,
+          794
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-b5f84a89192e",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "as AndroidWorld [199], PIXELHELP [142], META-GUI [230], AITW [200], ANDROIDCONTROL [138], Mobile-Env [320], and A3 [18] are commonly used to support research in this domain.",
+        "context": "as AndroidWorld [199], PIXELHELP [142], META-GUI [230], AITW [200], ANDROIDCONTROL [138], Mobile-Env [320], and A3 [18] are commonly used to support research in this domain.",
+        "page": 21,
+        "section": "4.1 Datasets",
+        "anchor": "[230]",
+        "span_id": "S-2e15bba50d01",
+        "block": 794,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 21,
+        "blocks": [
+          794,
+          795
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-b5f84a89192e",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      }
+    ],
+    "kind": "背景引用",
+    "status": "VERIFIED",
+    "reason": "The survey collectively lists META-GUI among datasets commonly used to support research in this domain, without describing direct use of META-GUI itself.",
+    "confidence": 0.9,
+    "classifier": "llm",
+    "labels": [
+      "背景引用"
+    ],
+    "support": {
+      "背景引用": [
+        "S-2e15bba50d01"
+      ]
+    },
+    "findings": [
+      {
+        "label": "背景引用",
+        "span_id": "S-2e15bba50d01",
+        "quote": "as AndroidWorld [199], PIXELHELP [142], META-GUI [230], AITW [200], ANDROIDCONTROL [138], Mobile-Env [320], and A3 [18] are commonly used to support research in this domain.",
+        "reason": "The survey collectively lists META-GUI among datasets commonly used to support research in this domain, without describing direct use of META-GUI itself.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "The survey collectively lists META-GUI among datasets commonly used to support research in this domain, without describing direct use of META-GUI itself.",
+        "citing_action": "The survey collectively lists META-GUI among datasets commonly used to support research in this domain, without describing direct use of META-GUI itself.",
+        "limitations": ""
+      }
+    ],
+    "reference": {
+      "reference_id": "R-b5f84a89192e",
+      "method": "arxiv_id",
+      "text": "Liangtai Sun, Xingyu Chen, Lu Chen, Tianle Dai, Zichen Zhu, and Kai Yu. 2022. Meta-gui: Towards multi-modal conversational agents on mobile gui. arXiv preprint arXiv:2205.11029 (2022).",
+      "page": 41,
+      "number": 230,
+      "author_key": "sun",
+      "year_key": "2022"
+    },
+    "stage": "classified",
+    "author_overlap": "未发现作者重合线索"
+  },
+  "map": {
+    "S1": {
+      "evidence_id": "S-a069b6845384",
+      "document_id": "f1260af02381781f5ed2e206489ac8f401c7ec82d304f7c501cb63ffb5db8a06",
+      "page": 20,
+      "section": "4.1 Datasets",
+      "text": "AndroidWorld[199] ✓ ✓ POMDP closed action Success Rate PIXELHELP[142] × ✓ POMDP closed action Complete Matching, Partial Matching META-GUI[230] × ✓ POMDP closed action Action Completion Rate, Turn Completion Rate AITW[200] × ✓ POMDP closed action Action Matching ANDROIDCONTROL[138] × ✓ POMDP closed action Step-wise Accuracy Mobile-Env[320] ✓ ✓ POMDP closed action Reward, Success Rate A3[18] ✓ ✓ POMDP closed action Task Success Rate",
+      "anchor": "[230]",
+      "paragraph_id": 750,
+      "source_hash": "f1260af02381781f5ed2e206489ac8f401c7ec82d304f7c501cb63ffb5db8a06",
+      "grouped": true,
+      "location": "body",
+      "end_page": 20
+    },
+    "S2": {
+      "evidence_id": "S-2e15bba50d01",
+      "document_id": "f1260af02381781f5ed2e206489ac8f401c7ec82d304f7c501cb63ffb5db8a06",
+      "page": 21,
+      "section": "4.1 Datasets",
+      "text": "as AndroidWorld [199], PIXELHELP [142], META-GUI [230], AITW [200], ANDROIDCONTROL [138], Mobile-Env [320], and A3 [18] are commonly used to support research in this domain.",
+      "anchor": "[230]",
+      "paragraph_id": 794,
+      "source_hash": "f1260af02381781f5ed2e206489ac8f401c7ec82d304f7c501cb63ffb5db8a06",
+      "grouped": true,
+      "location": "body",
+      "end_page": 21
+    },
+    "S3": {
+      "evidence_id": "S-5a93594090d3",
+      "document_id": "f1260af02381781f5ed2e206489ac8f401c7ec82d304f7c501cb63ffb5db8a06",
+      "page": 21,
+      "section": "4.1 Datasets",
+      "text": "Datasets such as AndroidWorld [199], PIXELHELP [142], META-GUI [230], AITW [200], ANDROIDCONTROL [138], Mobile-Env",
+      "anchor": "[230]",
+      "paragraph_id": 793,
+      "source_hash": "f1260af02381781f5ed2e206489ac8f401c7ec82d304f7c501cb63ffb5db8a06",
+      "grouped": true,
+      "location": "body",
+      "end_page": 21
+    }
+  },
+  "seconds": 33.34,
+  "cost": {
+    "model": 1
+  }
+}

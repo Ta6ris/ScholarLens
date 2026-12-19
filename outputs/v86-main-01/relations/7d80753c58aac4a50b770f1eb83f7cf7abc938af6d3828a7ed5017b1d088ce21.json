@@ -1,0 +1,1199 @@
+{
+  "key": "META-GUI",
+  "id": "C06",
+  "fp": "7d80753c58aac4a50b770f1eb83f7cf7abc938af6d3828a7ed5017b1d088ce21",
+  "title": "Large Language Model-Brained GUI Agents: A Survey",
+  "eid": "E-a4e7181aed1f",
+  "origin": "initial",
+  "stage": "classified",
+  "stop": "PARTIAL",
+  "claims": [
+    {
+      "kind": "BACKGROUND_MENTION",
+      "evidence": [
+        "S1"
+      ],
+      "statement": "The survey states that META-GUI provides a dataset for mobile task-oriented dialogue systems that enables direct interaction with mobile GUIs and bypasses API-based controls.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": false,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-1156c331a7134784aac3",
+      "anchor_id": "S-6de435e0e1fe",
+      "proof": "In addition, META-GUI [357] provides a unique dataset for mobile task-oriented dialogue systems by enabling direct interaction with mobile GUIs, bypassing the need for API-based controls.",
+      "page": 46,
+      "supporting_evidence_ids": [
+        "S-6de435e0e1fe"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-6de435e0e1fe",
+          "document_id": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea",
+          "page": 46,
+          "section": "7.3 Mobile Agent Data",
+          "text": "In addition, META-GUI [357] provides a unique dataset for mobile task-oriented dialogue systems by enabling direct interaction with mobile GUIs, bypassing the need for API-based controls.",
+          "anchor": "[357]",
+          "paragraph_id": 1829,
+          "source_hash": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea",
+          "grouped": false,
+          "location": "body",
+          "end_page": 46
+        }
+      ],
+      "attribution_scope": "unique",
+      "reason": "The survey states that META-GUI provides a dataset for mobile task-oriented dialogue systems that enables direct interaction with mobile GUIs and bypasses API-based controls.",
+      "action": "The survey states that META-GUI provides a dataset for mobile task-oriented dialogue systems that enables direct interaction with mobile GUIs and bypasses API-based controls.",
+      "contribution": "The survey states that META-GUI provides a dataset for mobile task-oriented dialogue systems that enables direct interaction with mobile GUIs and bypasses API-based controls.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2022.emnlp-main.449",
+      "citing_work_id": "10.48550/arxiv.2411.18279",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S1",
+            "id": "S1",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S1",
+        "behavior": "S1",
+        "qualifier": null,
+        "original_grouped": false,
+        "text": "In addition, META-GUI [357] provides a unique dataset for mobile task-oriented dialogue systems by enabling direct interaction with mobile GUIs, bypassing the need for API-based controls.",
+        "page": 46,
+        "normalizations": [],
+        "per_anchor": {
+          "S1": {
+            "page": 46,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "source": "S1"
+      },
+      "finding_id": "F-0d876d27c21d"
+    }
+  ],
+  "shown": [
+    "S-6de435e0e1fe",
+    "S-780f421c216e",
+    "S-2ffb67719f91",
+    "S-9d7531c5720051a51482"
+  ],
+  "B": false,
+  "A": false,
+  "independent": false,
+  "snippets": [
+    {
+      "span_id": "S-6de435e0e1fe",
+      "text": "In addition, META-GUI [357] provides a unique dataset for mobile task-oriented dialogue systems by enabling direct interaction with mobile GUIs, bypassing the need for API-based controls.",
+      "page": 46,
+      "section": "7.3 Mobile Agent Data",
+      "marker": "[357]",
+      "grouped": false,
+      "version": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea",
+      "location": "body",
+      "next_sentence": "This approach allows agents to interact across various mobile applications using multi-turn dialogues and GUI traces, broadening their capabilities in real-world applications without custom API dependencies.",
+      "other_anchors": 2
+    },
+    {
+      "span_id": "S-780f421c216e",
+      "text": "META-GUI [357]",
+      "page": 47,
+      "section": "7.5 Cross-Platform Agent Data",
+      "marker": "[357]",
+      "grouped": false,
+      "version": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea",
+      "location": "body",
+      "next_sentence": "",
+      "other_anchors": 2
+    },
+    {
+      "span_id": "S-2ffb67719f91",
+      "text": "By decomposing actions into manageable steps and leveraging high-quality data from benchmarks like Android in the Wild (AITW) [358] and META-GUI [357], CoCo-Agent demonstrates its ability to automate mobile tasks reliably across varied smartphone applications.",
+      "page": 34,
+      "section": "3. Evaluation",
+      "marker": "[357]",
+      "grouped": true,
+      "version": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea",
+      "location": "body",
+      "next_sentence": "",
+      "other_anchors": 2
+    }
+  ],
+  "cases": [],
+  "status": "UNKNOWN",
+  "issues": [
+    "S2 is a bare mention and S3's joint CoCo-Agent use was declined; checking page 47 context for any substantive detail about META-GUI (scale, cross-platform role, or evaluation) that could support a distinct non-joint fact rather than another background mention.",
+    "beneficiary:Input should be 'target', 'citing' or 'other'",
+    "No material gap remains: the available evidence supports this explicit assessment but no distinct non-joint use, performance result, or linked outcome for META-GUI; further reading is unlikely to change the conclusion.",
+    "advantage_unresolved",
+    "unresolved_at_close",
+    "No further material gap is closable from visible sources: there is no independent performance result or non-joint use of META-GUI (S3's joint CoCo-Agent data use remains unresolved, S2 is a bare table mention), so only descriptive/evaluative coverage of the target's dataset contribution is available."
+  ],
+  "steps": [
+    {
+      "visible": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "before": [],
+      "errors": [
+        "joint_behavior_unresolved"
+      ],
+      "added": [
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11"
+      ],
+      "reviews": [
+        [],
+        [
+          "joint_behavior_unresolved"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "BACKGROUND_MENTION",
+          "source": {
+            "id": "S1"
+          },
+          "statement": "The survey states that META-GUI provides a dataset for mobile task-oriented dialogue systems that enables direct interaction with mobile GUIs and bypasses API-based controls."
+        },
+        {
+          "kind": "ACTUAL_USE",
+          "source": {
+            "id": "S3",
+            "clause": "By decomposing actions into manageable steps and leveraging high-quality data from benchmarks like Android in the Wild (AITW) [358] and META-GUI [357], CoCo-Agent demonstrates its ability to automate mobile tasks reliably across varied smartphone applications."
+          },
+          "joint": true,
+          "statement": "CoCo-Agent jointly leverages high-quality data from Android in the Wild and META-GUI as part of its approach to automate mobile tasks reliably across varied smartphone applications."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S1",
+              "id": "S1",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S1",
+          "behavior": "S1",
+          "qualifier": null,
+          "original_grouped": false,
+          "text": "In addition, META-GUI [357] provides a unique dataset for mobile task-oriented dialogue systems by enabling direct interaction with mobile GUIs, bypassing the need for API-based controls.",
+          "page": 46,
+          "normalizations": [],
+          "per_anchor": {
+            "S1": {
+              "page": 46,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "source": "S1",
+          "accepted_id": "C-1156c331a7134784aac3"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S3",
+              "id": "S3",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S3": {
+              "page": 34,
+              "issues": [
+                "joint_behavior_unresolved"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S3": 34
+          },
+          "source": "S3"
+        }
+      ],
+      "seen_saved": 0,
+      "menu_key": "read_section:9.5 Mobile Agent Benchmarks",
+      "question": "Section 9.5 may describe META-GUI's benchmark setup, metrics, or limitations and reveal a distinct evaluation claim not yet visible.",
+      "where": "read_section:9.5 Mobile Agent Benchmarks",
+      "actual": [
+        "read_section",
+        "9.5 Mobile Agent Benchmarks"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "BACKGROUND_MENTION",
+          "source": "S1",
+          "status": "saved",
+          "id": "C-1156c331a7134784aac3",
+          "issues": []
+        },
+        {
+          "index": 1,
+          "kind": "ACTUAL_USE",
+          "source": "S3",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "joint_behavior_unresolved"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-1156c331a7134784aac3"
+      ],
+      "after": [
+        "C-1156c331a7134784aac3"
+      ],
+      "new": [
+        "C-1156c331a7134784aac3"
+      ],
+      "revised": [],
+      "related": [],
+      "progress": "FACT",
+      "unresolved": [
+        "joint_behavior_unresolved"
+      ]
+    },
+    {
+      "visible": [
+        "S3",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "before": [
+        "C-1156c331a7134784aac3"
+      ],
+      "errors": [],
+      "added": [
+        "S12",
+        "S13",
+        "S14"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "details": [],
+      "seen_saved": 1,
+      "menu_repair": [
+        "search_document",
+        "search_document"
+      ],
+      "menu_key": "search_document",
+      "question": "Seeking a standalone non-joint use, evaluation, or concrete dataset detail for META-GUI beyond the already saved background mention and the declined joint CoCo-Agent use.",
+      "where": "search_document",
+      "actual": [
+        "search_document",
+        "META-GUI"
+      ],
+      "receipt": [],
+      "saved_after": [
+        "C-1156c331a7134784aac3"
+      ],
+      "after": [
+        "C-1156c331a7134784aac3"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "joint_behavior_unresolved",
+        "Seeking a standalone non-joint use, evaluation, or concrete dataset detail for META-GUI beyond the already saved background mention and the declined joint CoCo-Agent use."
+      ]
+    },
+    {
+      "visible": [
+        "S3",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "before": [
+        "C-1156c331a7134784aac3"
+      ],
+      "errors": [],
+      "added": [
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "details": [],
+      "seen_saved": 1,
+      "menu_key": "read_page:47",
+      "question": "S2 is a bare mention and S3's joint CoCo-Agent use was declined; checking page 47 context for any substantive detail about META-GUI (scale, cross-platform role, or evaluation) that could support a distinct non-joint fact rather than another background mention.",
+      "where": "read_page:47",
+      "actual": [
+        "read_page",
+        "47"
+      ],
+      "receipt": [],
+      "saved_after": [
+        "C-1156c331a7134784aac3"
+      ],
+      "after": [
+        "C-1156c331a7134784aac3"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "joint_behavior_unresolved",
+        "Seeking a standalone non-joint use, evaluation, or concrete dataset detail for META-GUI beyond the already saved background mention and the declined joint CoCo-Agent use.",
+        "S2 is a bare mention and S3's joint CoCo-Agent use was declined; checking page 47 context for any substantive detail about META-GUI (scale, cross-platform role, or evaluation) that could support a distinct non-joint fact rather than another background mention."
+      ]
+    },
+    {
+      "visible": [
+        "S3",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "before": [
+        "C-1156c331a7134784aac3"
+      ],
+      "errors": [
+        "beneficiary:Input should be 'target', 'citing' or 'other'"
+      ],
+      "added": [],
+      "reviews": [
+        [
+          "beneficiary:Input should be 'target', 'citing' or 'other'"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "POSITIVE_EVALUATION",
+          "source": {
+            "id": "S1",
+            "advantage": "unique dataset for mobile task-oriented dialogue systems by enabling direct interaction with mobile GUIs, bypassing the need for API-based controls"
+          },
+          "statement": "The survey explicitly characterizes META-GUI as a unique dataset for mobile task-oriented dialogue systems because it enables direct interaction with mobile GUIs and bypasses the need for API-based controls.",
+          "beneficiary": "META-GUI"
+        }
+      ],
+      "executed": true,
+      "action": "review",
+      "details": [
+        {
+          "normalizations": [],
+          "per_anchor": {},
+          "fields": {},
+          "locations": {},
+          "source": "S1"
+        }
+      ],
+      "seen_saved": 1,
+      "question": "No material gap remains: the available evidence supports this explicit assessment but no distinct non-joint use, performance result, or linked outcome for META-GUI; further reading is unlikely to change the conclusion.",
+      "where": "",
+      "review_close": true,
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "POSITIVE_EVALUATION",
+          "source": "S1",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "beneficiary:Input should be 'target', 'citing' or 'other'"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-1156c331a7134784aac3"
+      ],
+      "after": [
+        "C-1156c331a7134784aac3"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "NONE",
+      "unresolved": [
+        "joint_behavior_unresolved",
+        "Seeking a standalone non-joint use, evaluation, or concrete dataset detail for META-GUI beyond the already saved background mention and the declined joint CoCo-Agent use.",
+        "S2 is a bare mention and S3's joint CoCo-Agent use was declined; checking page 47 context for any substantive detail about META-GUI (scale, cross-platform role, or evaluation) that could support a distinct non-joint fact rather than another background mention.",
+        "beneficiary:Input should be 'target', 'citing' or 'other'",
+        "No material gap remains: the available evidence supports this explicit assessment but no distinct non-joint use, performance result, or linked outcome for META-GUI; further reading is unlikely to change the conclusion."
+      ]
+    },
+    {
+      "visible": [
+        "S3",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "before": [
+        "C-1156c331a7134784aac3"
+      ],
+      "errors": [
+        "advantage_unresolved",
+        "unresolved_at_close"
+      ],
+      "added": [],
+      "reviews": [
+        [
+          "advantage_unresolved"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "POSITIVE_EVALUATION",
+          "source": {
+            "id": "S1",
+            "advantage": "unique dataset for mobile task-oriented dialogue systems by enabling direct interaction with mobile GUIs, bypassing the need for API-based controls"
+          },
+          "beneficiary": "target",
+          "statement": "The survey characterizes META-GUI as providing a unique dataset for mobile task-oriented dialogue systems, crediting it with enabling direct interaction with mobile GUIs and bypassing API-based controls; the earlier rejection was only the missing beneficiary field, now corrected."
+        }
+      ],
+      "executed": true,
+      "action": "finish",
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S1",
+              "id": "S1",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S1": {
+              "page": 46,
+              "issues": [
+                "advantage_unresolved"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S1": 46
+          },
+          "source": "S1"
+        }
+      ],
+      "seen_saved": 1,
+      "question": "No further material gap is closable from visible sources: there is no independent performance result or non-joint use of META-GUI (S3's joint CoCo-Agent data use remains unresolved, S2 is a bare table mention), so only descriptive/evaluative coverage of the target's dataset contribution is available.",
+      "where": "",
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "POSITIVE_EVALUATION",
+          "source": "S1",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "advantage_unresolved"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-1156c331a7134784aac3"
+      ],
+      "after": [
+        "C-1156c331a7134784aac3"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "NONE",
+      "unresolved": [
+        "S2 is a bare mention and S3's joint CoCo-Agent use was declined; checking page 47 context for any substantive detail about META-GUI (scale, cross-platform role, or evaluation) that could support a distinct non-joint fact rather than another background mention.",
+        "beneficiary:Input should be 'target', 'citing' or 'other'",
+        "No material gap remains: the available evidence supports this explicit assessment but no distinct non-joint use, performance result, or linked outcome for META-GUI; further reading is unlikely to change the conclusion.",
+        "advantage_unresolved",
+        "unresolved_at_close",
+        "No further material gap is closable from visible sources: there is no independent performance result or non-joint use of META-GUI (S3's joint CoCo-Agent data use remains unresolved, S2 is a bare table mention), so only descriptive/evaluative coverage of the target's dataset contribution is available."
+      ]
+    }
+  ],
+  "visible": true,
+  "profiles": [],
+  "basis": {
+    "status": "UNKNOWN",
+    "limitation": "Incomplete author identifiers or affiliations"
+  },
+  "evidence": {
+    "evidence_id": "E-a4e7181aed1f",
+    "target": {
+      "title": "META-GUI: Towards Multi-modal Conversational Agents on Mobile GUI",
+      "year": 2022,
+      "published": "2022-01-01",
+      "doi": "10.18653/v1/2022.emnlp-main.449",
+      "openalex_id": "https://openalex.org/W4385574370",
+      "semantic_id": "",
+      "arxiv_id": "2205.11029",
+      "authors": [
+        {
+          "name": "Liangtai Sun",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5111220718",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xingyu Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-6729-2277",
+          "openalex_id": "https://openalex.org/A5100387346",
+          "semantic_id": ""
+        },
+        {
+          "name": "Lu Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-5685-7017",
+          "openalex_id": "https://openalex.org/A5100432093",
+          "semantic_id": ""
+        },
+        {
+          "name": "Tianle Dai",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zichen Zhu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-9321-5662",
+          "openalex_id": "https://openalex.org/A5067207088",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "openalex_id": "https://openalex.org/A5043098653",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 130,
+      "count_source": "OpenAlex",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "landing": [
+        "https://doi.org/10.18653/v1/2022.emnlp-main.449",
+        "http://arxiv.org/abs/2205.11029"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://aclanthology.org/2022.emnlp-main.449.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2205.11029",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4385574370"
+      ],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2026": 40,
+        "2025": 56,
+        "2024": 30,
+        "2023": 3,
+        "2022": 1
+      },
+      "citation_percentile": 0.96998877,
+      "fwci": 5.1337,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "Task-oriented dialogue (TOD) systems have been widely used by mobile phone intelligent assistants to accomplish tasks such as calendar scheduling or hotel reservation. Current TOD systems usually focus on multi-turn text/speech interaction, then they would call back-end APIs designed for TODs to perform the task. However, this API-based architecture greatly limits the information-searching capability of intelligent assistants and may even lead to task failure if TOD-specific APIs are not available or the task is too complicated to be executed by the provided APIs. In this paper, we propose a new TOD architecture: GUI-based task-oriented dialogue system (GUI-TOD). A GUI-TOD system can directly perform GUI operations on real APPs and execute tasks without invoking TOD-specific backend APIs. Furthermore, we release META-GUI, a dataset for training a Multi-modal convErsaTional Agent on mobile GUI. We also propose a multi-model action prediction and response model, which show promising results on META-GUI. The dataset, codes and leaderboard are publicly available."
+    },
+    "citing": {
+      "title": "Large Language Model-Brained GUI Agents: A Survey",
+      "year": 2025,
+      "published": "2025-06-01",
+      "doi": "10.48550/arxiv.2411.18279",
+      "openalex_id": "https://openalex.org/W4405033019",
+      "semantic_id": "",
+      "arxiv_id": "2411.18279",
+      "authors": [
+        {
+          "name": "Chaoyun Zhang",
+          "affiliations": [
+            "Microsoft (United States)"
+          ],
+          "orcid": "https://orcid.org/0000-0002-1304-6839",
+          "openalex_id": "https://openalex.org/A5030520880",
+          "semantic_id": ""
+        },
+        {
+          "name": "Shilin He",
+          "affiliations": [
+            "Microsoft (United States)"
+          ],
+          "orcid": "https://orcid.org/0000-0002-8595-5388",
+          "openalex_id": "https://openalex.org/A5078511386",
+          "semantic_id": ""
+        },
+        {
+          "name": "Jiaxu Qian",
+          "affiliations": [
+            "Microsoft (United States)"
+          ],
+          "orcid": "https://orcid.org/0009-0002-9514-528X",
+          "openalex_id": "https://openalex.org/A5104314505",
+          "semantic_id": ""
+        },
+        {
+          "name": "Bowen Li",
+          "affiliations": [
+            "Shanghai Artificial Intelligence Laboratory"
+          ],
+          "orcid": "https://orcid.org/0000-0002-0336-2096",
+          "openalex_id": "https://openalex.org/A5100387270",
+          "semantic_id": ""
+        },
+        {
+          "name": "Liqun Li",
+          "affiliations": [
+            "Microsoft (United States)"
+          ],
+          "orcid": "https://orcid.org/0000-0003-4579-3799",
+          "openalex_id": "https://openalex.org/A5101627047",
+          "semantic_id": ""
+        },
+        {
+          "name": "Si Qin",
+          "affiliations": [
+            "Microsoft (United States)"
+          ],
+          "orcid": "https://orcid.org/0000-0002-8698-1860",
+          "openalex_id": "https://openalex.org/A5027659574",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kang, Yu",
+          "affiliations": [
+            "Microsoft (United States)"
+          ],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Minghua Ma",
+          "affiliations": [
+            "Microsoft (United States)"
+          ],
+          "orcid": "https://orcid.org/0000-0002-6303-1731",
+          "openalex_id": "https://openalex.org/A5070950193",
+          "semantic_id": ""
+        },
+        {
+          "name": "Liu, Guyue",
+          "affiliations": [
+            "Peking University"
+          ],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Qingwei Lin",
+          "affiliations": [
+            "Microsoft (United States)"
+          ],
+          "orcid": "https://orcid.org/0000-0003-2559-2383",
+          "openalex_id": "https://openalex.org/A5088646345",
+          "semantic_id": ""
+        },
+        {
+          "name": "Saravan Rajmohan",
+          "affiliations": [
+            "Microsoft (United States)"
+          ],
+          "orcid": "https://orcid.org/0000-0002-2019-213X",
+          "openalex_id": "https://openalex.org/A5070722259",
+          "semantic_id": ""
+        },
+        {
+          "name": "Dongmei Zhang",
+          "affiliations": [
+            "Microsoft (United States)"
+          ],
+          "orcid": "https://orcid.org/0000-0002-9230-2799",
+          "openalex_id": "https://openalex.org/A5100331488",
+          "semantic_id": ""
+        },
+        {
+          "name": "Qi Zhang",
+          "affiliations": [
+            "Microsoft (United States)"
+          ],
+          "orcid": "https://orcid.org/0009-0000-4167-8369",
+          "openalex_id": "https://openalex.org/A5100348836",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 278,
+      "count_source": "OpenAlex",
+      "venue": "Transactions on machine learning research",
+      "landing": [
+        "https://openreview.net/pdf?id=xChvYjvXTp",
+        "http://arxiv.org/abs/2411.18279"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://openreview.net/pdf?id=xChvYjvXTp",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2411.18279",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4405033019"
+      ],
+      "topic": "Robotic Process Automation Applications",
+      "citation_history": {
+        "2026": 183,
+        "2025": 92,
+        "2024": 3
+      },
+      "citation_percentile": 0.99995699,
+      "fwci": 108.1314,
+      "work_type": "article",
+      "metrics_retrieved_at": "2026-12-15T14:54:35+00:00",
+      "abstract": "GUIs have long been central to human-computer interaction, providing an intuitive and visually-driven way to access and interact with digital systems. The advent of LLMs, particularly multimodal models, has ushered in a new era of GUI automation. They have demonstrated exceptional capabilities in natural language understanding, code generation, and visual processing. This has paved the way for a new generation of LLM-brained GUI agents capable of interpreting complex GUI elements and autonomously executing actions based on natural language instructions. These agents represent a paradigm shift, enabling users to perform intricate, multi-step tasks through simple conversational commands. Their applications span across web navigation, mobile app interactions, and desktop automation, offering a transformative user experience that revolutionizes how individuals interact with software. This emerging field is rapidly advancing, with significant progress in both research and industry. To provide a structured understanding of this trend, this paper presents a comprehensive survey of LLM-brained GUI agents, exploring their historical evolution, core components, and advanced techniques. We address research questions such as existing GUI agent frameworks, the collection and utilization of data for training specialized GUI agents, the development of large action models tailored for GUI tasks, and the evaluation metrics and benchmarks necessary to assess their effectiveness. Additionally, we examine emerging applications powered by these agents. Through a detailed analysis, this survey identifies key research gaps and outlines a roadmap for future advancements in the field. By consolidating foundational knowledge and state-of-the-art developments, this work aims to guide both researchers and practitioners in overcoming challenges and unlocking the full potential of LLM-brained GUI agents."
+    },
+    "relations": [
+      "cached cites:W4385574370 page=1 size=50",
+      "cached cites:W4385574370 page=1 size=44",
+      "cached graph W4385574370"
+    ],
+    "document": {
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/2411.18279",
+      "sha256": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea",
+      "file": "blobs/84/8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea"
+    },
+    "excerpts": [
+      {
+        "quote": "By decomposing actions into manageable steps and leveraging high-quality data from benchmarks like Android in the Wild (AITW) [358] and META-GUI [357], CoCo-Agent demonstrates its ability to automate mobile tasks reliably across varied smartphone applications.",
+        "context": "To enhance action prediction and context awareness, advanced frameworks integrate perception and action systems within a multimodal LLM. CoCo-Agent [301] exemplifies this by processing GUI elements like icons and layouts through its Comprehensive Event Perception and Comprehensive Action Planning modules. By decomposing actions into manageable steps and leveraging high-quality data from benchmarks like Android in the Wild (AITW) [358] and META-GUI [357], CoCo-Agent demonstrates its ability to automate mobile tasks reliably across varied smartphone applications.",
+        "page": 34,
+        "section": "3. Evaluation",
+        "anchor": "[357]",
+        "span_id": "S-2ffb67719f91",
+        "block": 1222,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 34,
+        "blocks": [
+          1222
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-3bbef1145bcf",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "In addition, META-GUI [357] provides a unique dataset for mobile task-oriented dialogue systems by enabling direct interaction with mobile GUIs, bypassing the need for API-based controls.",
+        "context": "In addition, META-GUI [357] provides a unique dataset for mobile task-oriented dialogue systems by enabling direct interaction with mobile GUIs, bypassing the need for API-based controls. This approach allows agents to interact across various mobile applications using multi-turn dialogues and GUI traces, broadening their capabilities in real-world applications without custom API dependencies. The dataset’s support for complex interactions and multi-turn dialogue scenarios makes it valuable for building robust conversational agents.",
+        "page": 46,
+        "section": "7.3 Mobile Agent Data",
+        "anchor": "[357]",
+        "span_id": "S-6de435e0e1fe",
+        "block": 1829,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 46,
+        "blocks": [
+          1829
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-3bbef1145bcf",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "META-GUI [357]",
+        "context": "META-GUI [357]",
+        "page": 47,
+        "section": "7.5 Cross-Platform Agent Data",
+        "anchor": "[357]",
+        "span_id": "S-780f421c216e",
+        "block": 1865,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 47,
+        "blocks": [
+          1865
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-3bbef1145bcf",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      }
+    ],
+    "kind": "背景引用",
+    "status": "VERIFIED",
+    "reason": "The survey states that META-GUI provides a dataset for mobile task-oriented dialogue systems that enables direct interaction with mobile GUIs and bypasses API-based controls.",
+    "confidence": 0.9,
+    "classifier": "llm",
+    "labels": [
+      "背景引用"
+    ],
+    "support": {
+      "背景引用": [
+        "S-6de435e0e1fe"
+      ]
+    },
+    "findings": [
+      {
+        "label": "背景引用",
+        "span_id": "S-6de435e0e1fe",
+        "quote": "In addition, META-GUI [357] provides a unique dataset for mobile task-oriented dialogue systems by enabling direct interaction with mobile GUIs, bypassing the need for API-based controls.",
+        "reason": "The survey states that META-GUI provides a dataset for mobile task-oriented dialogue systems that enables direct interaction with mobile GUIs and bypasses API-based controls.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "The survey states that META-GUI provides a dataset for mobile task-oriented dialogue systems that enables direct interaction with mobile GUIs and bypasses API-based controls.",
+        "citing_action": "The survey states that META-GUI provides a dataset for mobile task-oriented dialogue systems that enables direct interaction with mobile GUIs and bypasses API-based controls.",
+        "limitations": ""
+      }
+    ],
+    "reference": {
+      "reference_id": "R-3bbef1145bcf",
+      "method": "arxiv_id",
+      "text": "L. Sun, X. Chen, L. Chen, T. Dai, Z. Zhu, and K. Yu, “Meta-gui: Towards multi-modal conversational agents on mobile gui,” 2022. [Online]. Available: https://arxiv.org/abs/2205.11029",
+      "page": 93,
+      "number": 357,
+      "author_key": "sun",
+      "year_key": "2022"
+    },
+    "stage": "classified",
+    "author_overlap": "未发现作者重合线索"
+  },
+  "map": {
+    "S1": {
+      "evidence_id": "S-6de435e0e1fe",
+      "document_id": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea",
+      "page": 46,
+      "section": "7.3 Mobile Agent Data",
+      "text": "In addition, META-GUI [357] provides a unique dataset for mobile task-oriented dialogue systems by enabling direct interaction with mobile GUIs, bypassing the need for API-based controls.",
+      "anchor": "[357]",
+      "paragraph_id": 1829,
+      "source_hash": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea",
+      "grouped": false,
+      "location": "body",
+      "end_page": 46
+    },
+    "S2": {
+      "evidence_id": "S-780f421c216e",
+      "document_id": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea",
+      "page": 47,
+      "section": "7.5 Cross-Platform Agent Data",
+      "text": "META-GUI [357]",
+      "anchor": "[357]",
+      "paragraph_id": 1865,
+      "source_hash": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea",
+      "grouped": false,
+      "location": "body",
+      "end_page": 47
+    },
+    "S3": {
+      "evidence_id": "S-2ffb67719f91",
+      "document_id": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea",
+      "page": 34,
+      "section": "3. Evaluation",
+      "text": "By decomposing actions into manageable steps and leveraging high-quality data from benchmarks like Android in the Wild (AITW) [358] and META-GUI [357], CoCo-Agent demonstrates its ability to automate mobile tasks reliably across varied smartphone applications.",
+      "anchor": "[357]",
+      "paragraph_id": 1222,
+      "source_hash": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea",
+      "grouped": true,
+      "location": "body",
+      "end_page": 34
+    },
+    "S4": {
+      "evidence_id": "S-9d7531c5720051a51482",
+      "document_id": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea",
+      "page": 46,
+      "section": "7.3 Mobile Agent Data",
+      "text": "In addition, META-GUI [357] provides a unique dataset for mobile task-oriented dialogue systems by enabling direct interaction with mobile GUIs, bypassing the need for API-based controls. This approach allows agents to interact across various mobile applications using multi-turn dialogues and GUI traces, broadening their capabilities in real-world applications without custom API dependencies.",
+      "anchor": "[357]",
+      "paragraph_id": 1829,
+      "source_hash": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea",
+      "grouped": false,
+      "location": "body",
+      "end_page": 46,
+      "context_of": "S-6de435e0e1fe",
+      "same_block": true
+    },
+    "S5": {
+      "evidence_id": "S-88c0c6679caa688bd96c",
+      "document_id": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea",
+      "page": 65,
+      "section": "9.5 Mobile Agent Benchmarks",
+      "paragraph_id": 2761,
+      "offset": 0,
+      "text": "Evaluating GUI agents on mobile platforms presents unique challenges due to the diversity of interactions and the complexity of mobile applications.",
+      "anchor": "",
+      "source_hash": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea"
+    },
+    "S6": {
+      "evidence_id": "S-0d0f21b2c11b84ddcdbc",
+      "document_id": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea",
+      "page": 65,
+      "section": "9.5 Mobile Agent Benchmarks",
+      "paragraph_id": 2761,
+      "offset": 149,
+      "text": "Several benchmarks have been developed to address these challenges, each contributing to the advancement of mobile agent evaluation.",
+      "anchor": "",
+      "source_hash": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea"
+    },
+    "S7": {
+      "evidence_id": "S-9fc0ab64bfdf64c7867c",
+      "document_id": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea",
+      "page": 65,
+      "section": "9.5 Mobile Agent Benchmarks",
+      "paragraph_id": 2761,
+      "offset": 282,
+      "text": "We first provide an analysis for these mobile benchmarks in Tables 36 and 37.",
+      "anchor": "",
+      "source_hash": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea"
+    },
+    "S8": {
+      "evidence_id": "S-52cfc8154c529eac6baa",
+      "document_id": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea",
+      "page": 65,
+      "section": "9.5 Mobile Agent Benchmarks",
+      "paragraph_id": 2761,
+      "offset": 360,
+      "text": "An early effort in this domain is PIXELHELP [144], which focuses on grounding natural language instructions to actions on mobile user interfaces.",
+      "anchor": "",
+      "source_hash": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea"
+    },
+    "S9": {
+      "evidence_id": "S-d845698906d20a085c9e",
+      "document_id": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea",
+      "page": 65,
+      "section": "9.5 Mobile Agent Benchmarks",
+      "paragraph_id": 2761,
+      "offset": 506,
+      "text": "Addressing the significant challenge of interpreting and executing complex, multi-step tasks, PIXELHELP provides a comprehensive dataset pairing English instructions with human-performed actions on a mobile UI emulator.",
+      "anchor": "",
+      "source_hash": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea"
+    },
+    "S10": {
+      "evidence_id": "S-14add184bc9f5508d6ca",
+      "document_id": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea",
+      "page": 65,
+      "section": "9.5 Mobile Agent Benchmarks",
+      "paragraph_id": 2761,
+      "offset": 726,
+      "text": "It comprises 187 multi-step instructions",
+      "anchor": "",
+      "source_hash": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea"
+    },
+    "S11": {
+      "evidence_id": "S-ed8a8247f542a0cd1882",
+      "document_id": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea",
+      "page": 66,
+      "section": "9.5 Mobile Agent Benchmarks",
+      "paragraph_id": 2762,
+      "offset": 0,
+      "text": "JOURNAL OF LATEX CLASS FILES, DECEMBER 2024 66",
+      "anchor": "",
+      "source_hash": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea"
+    },
+    "S12": {
+      "evidence_id": "S-98d431c9f2f33338a252",
+      "document_id": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea",
+      "page": 34,
+      "section": "3. Evaluation",
+      "paragraph_id": 1222,
+      "offset": 307,
+      "text": "By decomposing actions into manageable steps and leveraging high-quality data from benchmarks like Android in the Wild (AITW) [358] and META-GUI [357], CoCo-Agent demonstrates its ability to automate mobile tasks reliably across varied smartphone applications.",
+      "anchor": "",
+      "source_hash": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea"
+    },
+    "S13": {
+      "evidence_id": "S-5aa730bf8f7ab17b0f49",
+      "document_id": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea",
+      "page": 46,
+      "section": "7.3 Mobile Agent Data",
+      "paragraph_id": 1829,
+      "offset": 0,
+      "text": "In addition, META-GUI [357] provides a unique dataset for mobile task-oriented dialogue systems by enabling direct interaction with mobile GUIs, bypassing the need for API-based controls.",
+      "anchor": "",
+      "source_hash": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea"
+    },
+    "S14": {
+      "evidence_id": "S-70f90f943068b2122842",
+      "document_id": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea",
+      "page": 47,
+      "section": "7.5 Cross-Platform Agent Data",
+      "paragraph_id": 1865,
+      "offset": 0,
+      "text": "META-GUI [357]",
+      "anchor": "",
+      "source_hash": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea"
+    },
+    "S15": {
+      "evidence_id": "S-5a06ab875979234b5a62",
+      "document_id": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea",
+      "page": 47,
+      "section": "7.5 Cross-Platform Agent Data",
+      "paragraph_id": 1838,
+      "offset": 0,
+      "text": "JOURNAL OF LATEX CLASS FILES, DECEMBER 2024 47",
+      "anchor": "",
+      "source_hash": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea"
+    },
+    "S16": {
+      "evidence_id": "S-8ec95b99a0c2da2994fc",
+      "document_id": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea",
+      "page": 47,
+      "section": "7.5 Cross-Platform Agent Data",
+      "paragraph_id": 1839,
+      "offset": 0,
+      "text": "TABLE 20: Overview of datasets for optimizing LLMs tailored for mobile GUI agents (Part I).",
+      "anchor": "",
+      "source_hash": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea"
+    },
+    "S17": {
+      "evidence_id": "S-ea9defdc34338cad99e2",
+      "document_id": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea",
+      "page": 47,
+      "section": "7.5 Cross-Platform Agent Data",
+      "paragraph_id": 1840,
+      "offset": 0,
+      "text": "Dataset Platform Source Content Scale Collection Method",
+      "anchor": "",
+      "source_hash": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea"
+    },
+    "S18": {
+      "evidence_id": "S-a9821bba839ce6614efe",
+      "document_id": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea",
+      "page": 47,
+      "section": "7.5 Cross-Platform Agent Data",
+      "paragraph_id": 1841,
+      "offset": 0,
+      "text": "VGA [354] Android Mobile",
+      "anchor": "",
+      "source_hash": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea"
+    },
+    "S19": {
+      "evidence_id": "S-69097fed4b4905142818",
+      "document_id": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea",
+      "page": 47,
+      "section": "7.5 Cross-Platform Agent Data",
+      "paragraph_id": 1842,
+      "offset": 0,
+      "text": "Rico [355] GUI screenshots, task descriptions, action sequences, bounds, layout, and functions of GUI elements",
+      "anchor": "",
+      "source_hash": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea"
+    },
+    "S20": {
+      "evidence_id": "S-ce387d3a8591e8c93097",
+      "document_id": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea",
+      "page": 47,
+      "section": "7.5 Cross-Platform Agent Data",
+      "paragraph_id": 1843,
+      "offset": 0,
+      "text": "63.8k instances, 22.3k instructionfollowing data pairs, 41.4k conversation data pairs",
+      "anchor": "",
+      "source_hash": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea"
+    },
+    "S21": {
+      "evidence_id": "S-c7e06036d4aaccd428b2",
+      "document_id": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea",
+      "page": 47,
+      "section": "7.5 Cross-Platform Agent Data",
+      "paragraph_id": 1844,
+      "offset": 0,
+      "text": "Rico [355] Android Mobile",
+      "anchor": "",
+      "source_hash": "8419cb8f386bdc982b46ca9a4c81f5bcc026e153509ce2fc7e216fffb3950cea"
+    }
+  },
+  "seconds": 114.59,
+  "cost": {
+    "model": 6
+  }
+}

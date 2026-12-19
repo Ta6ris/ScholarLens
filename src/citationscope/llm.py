@@ -49,6 +49,12 @@ class Model:
         if not self.settings.llm_enabled:
             return None
         prompt = files("citationscope.prompts").joinpath(name + ".md").read_text(encoding="utf-8")
+        if name=="facts_v67" and payload.get("target_contributions"):
+            prompt += ("\nException to the joint-list restriction: explicit shared benchmark use "
+                       "may be reported as joint ACTUAL_USE with the complete marked source.clause. "
+                       "Never assign a collective evaluation to one member. Follow linked_action "
+                       "for adjacent retraining. The receipt, not a previous intention to finish, "
+                       "determines what was accepted.")
         endpoint = str(self.settings.openai_base_url).rstrip("/") + "/chat/completions"
         body = {"model": self.settings.openai_model, "messages": [
             {"role": "system", "content": prompt},

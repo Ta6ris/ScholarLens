@@ -78,7 +78,11 @@ def repair(step,st,visible,idx,ref,edge,model,*,reviewer=review,prompt="facts_v6
                'Supply only source (including any required verbatim fields) and optionally joint or beneficiary. '
                'Choose a different listed source only if it proves the identical statement. '
                'Do not change kind or statement. Omit unsupported corrections.',
-        pending=pending,visible=anchors,target=edge.target.title,citing=edge.paper.title))
+        pending=pending,visible=anchors,target=edge.target.title,citing=edge.paper.title,
+        **(dict(unread=st["alternatives"],decision="If corrections cannot resolve a material rejection "
+            "and a specific unread passage could, include next (its exact action) and question (the gap) "
+            "alongside corrections. Otherwise next=finish. Unread quotes cannot support corrections.")
+            if st.get("alternatives") else {})))
     step["repair"]=fix
     changes=(fix or {}).get("corrections")
     if not isinstance(changes,dict):

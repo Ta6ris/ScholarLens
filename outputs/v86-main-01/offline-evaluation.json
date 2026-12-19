@@ -1,0 +1,137 @@
+{
+  "selection": "5b8055023a8d204011314c397d316196be1ed6074a3ed93c56eebc7696a63435",
+  "summary": [
+    {
+      "reference": "V7",
+      "total": 1,
+      "retrieved": 1,
+      "screened": 1,
+      "bound": 1,
+      "top10": 1,
+      "top15": 1,
+      "top20": 1,
+      "recovered": ""
+    },
+    {
+      "reference": "V7.1",
+      "total": 3,
+      "retrieved": 3,
+      "screened": 3,
+      "bound": 3,
+      "top10": 2,
+      "top15": 2,
+      "top20": 2,
+      "recovered": ""
+    },
+    {
+      "reference": "V7.2",
+      "total": 2,
+      "retrieved": 2,
+      "screened": 2,
+      "bound": 2,
+      "top10": 1,
+      "top15": 1,
+      "top20": 1,
+      "recovered": ""
+    },
+    {
+      "reference": "V7.3",
+      "total": 6,
+      "retrieved": 6,
+      "screened": 6,
+      "bound": 6,
+      "top10": 3,
+      "top15": 3,
+      "top20": 3,
+      "recovered": ""
+    },
+    {
+      "reference": "V8.0",
+      "total": 7,
+      "retrieved": 7,
+      "screened": 7,
+      "bound": 7,
+      "top10": 4,
+      "top15": 4,
+      "top20": 4,
+      "recovered": ""
+    },
+    {
+      "reference": "V8.1",
+      "total": 8,
+      "retrieved": 8,
+      "screened": 8,
+      "bound": 8,
+      "top10": 5,
+      "top15": 6,
+      "top20": 7,
+      "recovered": ""
+    },
+    {
+      "reference": "V8.2",
+      "total": 10,
+      "retrieved": 10,
+      "screened": 10,
+      "bound": 10,
+      "top10": 6,
+      "top15": 6,
+      "top20": 7,
+      "recovered": ""
+    },
+    {
+      "reference": "V8.3",
+      "total": 15,
+      "retrieved": 15,
+      "screened": 15,
+      "bound": 15,
+      "top10": 8,
+      "top15": 8,
+      "top20": 9,
+      "recovered": ""
+    },
+    {
+      "reference": "H5",
+      "total": 9,
+      "retrieved": 8,
+      "screened": 5,
+      "bound": 5,
+      "top10": 3,
+      "top15": 3,
+      "top20": 3,
+      "recovered": ""
+    },
+    {
+      "reference": "V6.7",
+      "total": 3,
+      "retrieved": 3,
+      "screened": 3,
+      "bound": 3,
+      "top10": 2,
+      "top15": 2,
+      "top20": 2,
+      "recovered": ""
+    },
+    {
+      "reference": "V6.8",
+      "total": 7,
+      "retrieved": 7,
+      "screened": 5,
+      "bound": 5,
+      "top10": 3,
+      "top15": 3,
+      "top20": 3,
+      "recovered": ""
+    },
+    {
+      "reference": "External",
+      "total": 8,
+      "retrieved": 8,
+      "screened": 8,
+      "bound": 8,
+      "top10": 6,
+      "top15": 7,
+      "top20": 8,
+      "recovered": ""
+    }
+  ]
+}

@@ -1,0 +1,747 @@
+{
+  "key": "StateNet",
+  "id": "C43",
+  "fp": "3ab6d35be612fb13e0fcb751311b747f783039a16a9e2296aab6555a3f0fd910",
+  "title": "Amendable Generation for Dialogue State Tracking",
+  "eid": "E-19d664cd4147",
+  "origin": "initial",
+  "stage": "classified",
+  "stop": "FINISHED",
+  "claims": [
+    {
+      "kind": "BACKGROUND_MENTION",
+      "evidence": [
+        "S1"
+      ],
+      "statement": "AG-DST’s baselines section describes StateNet as composing a representation of the dialogue history and measuring distances between that representation and value vectors.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": false,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-4f5fdb6e5bc00c4b65f9",
+      "anchor_id": "S-36947d2db173",
+      "proof": "StateNet (Ren et al., 2018) proposes a model that composes a representation of the dialogue history and measures the distances between the representation and the value vectors.",
+      "page": 5,
+      "supporting_evidence_ids": [
+        "S-36947d2db173"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-36947d2db173",
+          "document_id": "7a6f1b7573af328a491acf0e184352cb066384ba335ea04b18a56583a85545af",
+          "page": 5,
+          "section": "3.3 Baselines",
+          "text": "StateNet (Ren et al., 2018) proposes a model that composes a representation of the dialogue history and measures the distances between the representation and the value vectors.",
+          "anchor": "Ren et al., 2018)",
+          "paragraph_id": 114,
+          "source_hash": "7a6f1b7573af328a491acf0e184352cb066384ba335ea04b18a56583a85545af",
+          "grouped": false,
+          "location": "body",
+          "end_page": 5
+        }
+      ],
+      "attribution_scope": "unique",
+      "reason": "AG-DST’s baselines section describes StateNet as composing a representation of the dialogue history and measuring distances between that representation and value vectors.",
+      "action": "AG-DST’s baselines section describes StateNet as composing a representation of the dialogue history and measuring distances between that representation and value vectors.",
+      "contribution": "AG-DST’s baselines section describes StateNet as composing a representation of the dialogue history and measuring distances between that representation and value vectors.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/d18-1299",
+      "citing_work_id": "10.18653/v1/2021.nlp4convai-1.8",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S1",
+            "id": "S1",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S1",
+        "behavior": "S1",
+        "qualifier": null,
+        "original_grouped": false,
+        "text": "StateNet (Ren et al., 2018) proposes a model that composes a representation of the dialogue history and measures the distances between the representation and the value vectors.",
+        "page": 5,
+        "normalizations": [],
+        "per_anchor": {
+          "S1": {
+            "page": 5,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "source": "S1"
+      },
+      "finding_id": "F-19d49a5b4f20"
+    }
+  ],
+  "shown": [
+    "S-36947d2db173"
+  ],
+  "B": false,
+  "A": false,
+  "independent": true,
+  "snippets": [
+    {
+      "span_id": "S-36947d2db173",
+      "text": "StateNet (Ren et al., 2018) proposes a model that composes a representation of the dialogue history and measures the distances between the representation and the value vectors.",
+      "page": 5,
+      "section": "3.3 Baselines",
+      "marker": "Ren et al., 2018)",
+      "grouped": false,
+      "version": "7a6f1b7573af328a491acf0e184352cb066384ba335ea04b18a56583a85545af",
+      "location": "body",
+      "next_sentence": "",
+      "other_anchors": 0
+    }
+  ],
+  "cases": [],
+  "status": "INDEPENDENT",
+  "issues": [
+    "Need determine whether StateNet is actually used as a baseline or only described; section 3.3 should clarify.",
+    "The baselines section only identifies StateNet descriptively; the experimental-results section is needed to determine whether the authors actually evaluated against or retrained StateNet and to capture any explicit comparative outcome."
+  ],
+  "steps": [
+    {
+      "visible": [
+        "S1"
+      ],
+      "before": [],
+      "errors": [],
+      "added": [
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "details": [],
+      "seen_saved": 0,
+      "menu_key": "read_section:3.3 Baselines",
+      "question": "Need determine whether StateNet is actually used as a baseline or only described; section 3.3 should clarify.",
+      "where": "read_section:3.3 Baselines",
+      "actual": [
+        "read_section",
+        "3.3 Baselines"
+      ],
+      "receipt": [],
+      "saved_after": [],
+      "after": [],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "Need determine whether StateNet is actually used as a baseline or only described; section 3.3 should clarify."
+      ]
+    },
+    {
+      "visible": [
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S1"
+      ],
+      "before": [],
+      "errors": [],
+      "added": [
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "details": [],
+      "seen_saved": 0,
+      "menu_key": "read_section:3.4 Experimental Results",
+      "question": "The baselines section only identifies StateNet descriptively; the experimental-results section is needed to determine whether the authors actually evaluated against or retrained StateNet and to capture any explicit comparative outcome.",
+      "where": "read_section:3.4 Experimental Results",
+      "actual": [
+        "read_section",
+        "3.4 Experimental Results"
+      ],
+      "receipt": [],
+      "saved_after": [],
+      "after": [],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "Need determine whether StateNet is actually used as a baseline or only described; section 3.3 should clarify.",
+        "The baselines section only identifies StateNet descriptively; the experimental-results section is needed to determine whether the authors actually evaluated against or retrained StateNet and to capture any explicit comparative outcome."
+      ]
+    },
+    {
+      "visible": [
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "before": [],
+      "errors": [],
+      "added": [],
+      "reviews": [
+        []
+      ],
+      "proposals": [
+        {
+          "kind": "BACKGROUND_MENTION",
+          "source": {
+            "id": "S1"
+          },
+          "statement": "AG-DST’s baselines section describes StateNet as composing a representation of the dialogue history and measuring distances between that representation and value vectors."
+        }
+      ],
+      "executed": true,
+      "action": "finish",
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S1",
+              "id": "S1",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S1",
+          "behavior": "S1",
+          "qualifier": null,
+          "original_grouped": false,
+          "text": "StateNet (Ren et al., 2018) proposes a model that composes a representation of the dialogue history and measures the distances between the representation and the value vectors.",
+          "page": 5,
+          "normalizations": [],
+          "per_anchor": {
+            "S1": {
+              "page": 5,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "source": "S1",
+          "accepted_id": "C-4f5fdb6e5bc00c4b65f9"
+        }
+      ],
+      "seen_saved": 0,
+      "question": "No target-specific comparison outcome or actual baseline retraining/use is supported by the marked evidence: StateNet appears only as a descriptive baseline entry, while the results sentence reports a collective comparison against all baselines without naming StateNet. Further reading of the exhausted sections is unlikely to yield a standalone target-specific claim.",
+      "where": "",
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "BACKGROUND_MENTION",
+          "source": "S1",
+          "status": "saved",
+          "id": "C-4f5fdb6e5bc00c4b65f9",
+          "issues": []
+        }
+      ],
+      "saved_after": [
+        "C-4f5fdb6e5bc00c4b65f9"
+      ],
+      "after": [
+        "C-4f5fdb6e5bc00c4b65f9"
+      ],
+      "new": [
+        "C-4f5fdb6e5bc00c4b65f9"
+      ],
+      "revised": [],
+      "related": [],
+      "progress": "FACT",
+      "unresolved": [
+        "Need determine whether StateNet is actually used as a baseline or only described; section 3.3 should clarify.",
+        "The baselines section only identifies StateNet descriptively; the experimental-results section is needed to determine whether the authors actually evaluated against or retrained StateNet and to capture any explicit comparative outcome."
+      ]
+    }
+  ],
+  "visible": true,
+  "profiles": [],
+  "basis": {
+    "status": "INDEPENDENT",
+    "basis": "Disjoint stable author identifiers and publication affiliations"
+  },
+  "evidence": {
+    "evidence_id": "E-19d664cd4147",
+    "target": {
+      "title": "Towards Universal Dialogue State Tracking",
+      "year": 2018,
+      "published": "2018-01-01",
+      "doi": "10.18653/v1/d18-1299",
+      "openalex_id": "https://openalex.org/W2963641152",
+      "semantic_id": "",
+      "arxiv_id": "1810.09587",
+      "authors": [
+        {
+          "name": "Liliang Ren",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5055976235",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kaige Xie",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5032594507",
+          "semantic_id": ""
+        },
+        {
+          "name": "Chen Lü",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0003-1927-2391",
+          "openalex_id": "https://openalex.org/A5100605099",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "openalex_id": "https://openalex.org/A5043098653",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 170,
+      "count_source": "OpenAlex",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "landing": [
+        "https://doi.org/10.18653/v1/d18-1299",
+        "http://arxiv.org/abs/1810.09587"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://www.aclweb.org/anthology/D18-1299.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1810.09587",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W2963641152"
+      ],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2026": 4,
+        "2025": 12,
+        "2024": 11,
+        "2023": 26,
+        "2022": 27,
+        "2021": 26,
+        "2020": 35,
+        "2019": 29
+      },
+      "citation_percentile": 0.97121787,
+      "fwci": 6.4019,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "Dialogue state tracker is the core part of a spoken dialogue system. It estimates the beliefs of possible user’s goals at every dialogue turn. However, for most current approaches, it’s difficult to scale to large dialogue domains. They have one or more of following limitations: (a) Some models don’t work in the situation where slot values in ontology changes dynamically; (b) The number of model parameters is proportional to the number of slots; (c) Some models extract features based on hand-crafted lexicons. To tackle these challenges, we propose StateNet, a universal dialogue state tracker. It is independent of the number of values, shares parameters across all slots, and uses pre-trained word vectors instead of explicit semantic dictionaries. Our experiments on two datasets show that our approach not only overcomes the limitations, but also significantly outperforms the performance of state-of-the-art approaches."
+    },
+    "citing": {
+      "title": "Amendable Generation for Dialogue State Tracking",
+      "year": 2021,
+      "published": "2021-01-01",
+      "doi": "10.18653/v1/2021.nlp4convai-1.8",
+      "openalex_id": "https://openalex.org/W3213299364",
+      "semantic_id": "",
+      "arxiv_id": "2110.15659",
+      "authors": [
+        {
+          "name": "Xin Tian",
+          "affiliations": [
+            "Baidu (China)"
+          ],
+          "orcid": "https://orcid.org/0000-0003-3984-5505",
+          "openalex_id": "https://openalex.org/A5069884358",
+          "semantic_id": ""
+        },
+        {
+          "name": "Liankai Huang",
+          "affiliations": [
+            "Baidu (China)"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5018750986",
+          "semantic_id": ""
+        },
+        {
+          "name": "Yingzhan Lin",
+          "affiliations": [
+            "Baidu (China)"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5027471157",
+          "semantic_id": ""
+        },
+        {
+          "name": "Siqi Bao",
+          "affiliations": [
+            "Baidu (China)"
+          ],
+          "orcid": "https://orcid.org/0000-0003-3885-125X",
+          "openalex_id": "https://openalex.org/A5003409838",
+          "semantic_id": ""
+        },
+        {
+          "name": "He Huang",
+          "affiliations": [
+            "Baidu (China)"
+          ],
+          "orcid": "https://orcid.org/0000-0001-6261-0419",
+          "openalex_id": "https://openalex.org/A5062156254",
+          "semantic_id": ""
+        },
+        {
+          "name": "Yunyi Yang",
+          "affiliations": [
+            "Baidu (China)"
+          ],
+          "orcid": "https://orcid.org/0009-0003-2964-5582",
+          "openalex_id": "https://openalex.org/A5103982594",
+          "semantic_id": ""
+        },
+        {
+          "name": "Hua Ren Wu",
+          "affiliations": [
+            "Baidu (China)"
+          ],
+          "orcid": "https://orcid.org/0000-0002-5687-7800",
+          "openalex_id": "https://openalex.org/A5100677198",
+          "semantic_id": ""
+        },
+        {
+          "name": "Fan Wang",
+          "affiliations": [
+            "Baidu (China)"
+          ],
+          "orcid": "https://orcid.org/0000-0002-8216-2470",
+          "openalex_id": "https://openalex.org/A5076407502",
+          "semantic_id": ""
+        },
+        {
+          "name": "Shuqi Sun",
+          "affiliations": [
+            "Baidu (China)"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7374-3740",
+          "openalex_id": "https://openalex.org/A5025363024",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 44,
+      "count_source": "OpenAlex",
+      "venue": "Workshop on NLP for Conversational AI (NLP4ConvAI)",
+      "landing": [
+        "https://doi.org/10.18653/v1/2021.nlp4convai-1.8",
+        "http://arxiv.org/abs/2110.15659"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://aclanthology.org/2021.nlp4convai-1.8.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2110.15659",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W3213299364"
+      ],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2026": 4,
+        "2025": 4,
+        "2024": 12,
+        "2023": 14,
+        "2022": 10
+      },
+      "citation_percentile": 0.89828061,
+      "fwci": 2.1668,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "In task-oriented dialogue systems, recent dialogue state tracking methods tend to perform one-pass generation of the dialogue state based on the previous dialogue state. The mistakes of these models made at the current turn are prone to be carried over to the next turn, causing error propagation. In this paper, we propose a novel Amendable Generation for Dialogue State Tracking (AG-DST), which contains a two-pass generation process: (1) generating a primitive dialogue state based on the dialogue of the current turn and the previous dialogue state, and (2) amending the primitive dialogue state from the first pass. With the additional amending generation pass, our model is tasked to learn more robust dialogue state tracking by amending the errors that still exist in the primitive dialogue state, which plays the role of reviser in the double-checking process and alleviates unnecessary error propagation. Experimental results show that AG-DST significantly outperforms previous works in two active DST datasets (MultiWOZ 2.2 and WOZ 2.0), achieving new state-of-the-art performances."
+    },
+    "relations": [
+      "OpenAlex cites:W2963641152 page=2",
+      "OpenAlex publication_date:desc",
+      "OpenAlex publication_date:asc",
+      "OpenAlex cited_by_count:desc",
+      "cached graph W2963641152"
+    ],
+    "document": {
+      "source": "OpenAlex OA",
+      "url": "https://aclanthology.org/2021.nlp4convai-1.8.pdf",
+      "sha256": "7a6f1b7573af328a491acf0e184352cb066384ba335ea04b18a56583a85545af",
+      "file": "blobs/7a/7a6f1b7573af328a491acf0e184352cb066384ba335ea04b18a56583a85545af"
+    },
+    "excerpts": [
+      {
+        "quote": "StateNet (Ren et al., 2018) proposes a model that composes a representation of the dialogue history and measures the distances between the representation and the value vectors.",
+        "context": "StateNet (Ren et al., 2018) proposes a model that composes a representation of the dialogue history and measures the distances between the representation and the value vectors.",
+        "page": 5,
+        "section": "3.3 Baselines",
+        "anchor": "Ren et al., 2018)",
+        "span_id": "S-36947d2db173",
+        "block": 114,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 5,
+        "blocks": [
+          114
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-93cedb329a6e",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      }
+    ],
+    "kind": "背景引用",
+    "status": "VERIFIED",
+    "reason": "AG-DST’s baselines section describes StateNet as composing a representation of the dialogue history and measuring distances between that representation and value vectors.",
+    "confidence": 0.9,
+    "classifier": "llm",
+    "labels": [
+      "背景引用"
+    ],
+    "support": {
+      "背景引用": [
+        "S-36947d2db173"
+      ]
+    },
+    "findings": [
+      {
+        "label": "背景引用",
+        "span_id": "S-36947d2db173",
+        "quote": "StateNet (Ren et al., 2018) proposes a model that composes a representation of the dialogue history and measures the distances between the representation and the value vectors.",
+        "reason": "AG-DST’s baselines section describes StateNet as composing a representation of the dialogue history and measuring distances between that representation and value vectors.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "AG-DST’s baselines section describes StateNet as composing a representation of the dialogue history and measuring distances between that representation and value vectors.",
+        "citing_action": "AG-DST’s baselines section describes StateNet as composing a representation of the dialogue history and measuring distances between that representation and value vectors.",
+        "limitations": ""
+      }
+    ],
+    "reference": {
+      "reference_id": "R-93cedb329a6e",
+      "method": "title_author",
+      "text": "Liliang Ren, Kaige Xie, Lu Chen, and Kai Yu. 2018. Towards universal dialogue state tracking. In Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing, pages 2780– 2786, Brussels, Belgium. Association for Computational Linguistics.",
+      "page": 10,
+      "number": null,
+      "author_key": "ren",
+      "year_key": "2018"
+    },
+    "stage": "classified",
+    "author_overlap": "未发现作者重合线索"
+  },
+  "map": {
+    "S1": {
+      "evidence_id": "S-36947d2db173",
+      "document_id": "7a6f1b7573af328a491acf0e184352cb066384ba335ea04b18a56583a85545af",
+      "page": 5,
+      "section": "3.3 Baselines",
+      "text": "StateNet (Ren et al., 2018) proposes a model that composes a representation of the dialogue history and measures the distances between the representation and the value vectors.",
+      "anchor": "Ren et al., 2018)",
+      "paragraph_id": 114,
+      "source_hash": "7a6f1b7573af328a491acf0e184352cb066384ba335ea04b18a56583a85545af",
+      "grouped": false,
+      "location": "body",
+      "end_page": 5
+    },
+    "S2": {
+      "evidence_id": "S-637d36783b75eaaecab2",
+      "document_id": "7a6f1b7573af328a491acf0e184352cb066384ba335ea04b18a56583a85545af",
+      "page": 5,
+      "section": "3.3 Baselines",
+      "paragraph_id": 109,
+      "offset": 0,
+      "text": "We compare our approach with the following meth-",
+      "anchor": "",
+      "source_hash": "7a6f1b7573af328a491acf0e184352cb066384ba335ea04b18a56583a85545af"
+    },
+    "S3": {
+      "evidence_id": "S-7facba0991e6def66fa6",
+      "document_id": "7a6f1b7573af328a491acf0e184352cb066384ba335ea04b18a56583a85545af",
+      "page": 5,
+      "section": "3.3 Baselines",
+      "paragraph_id": 110,
+      "offset": 0,
+      "text": "ods:",
+      "anchor": "",
+      "source_hash": "7a6f1b7573af328a491acf0e184352cb066384ba335ea04b18a56583a85545af"
+    },
+    "S4": {
+      "evidence_id": "S-7ff2661196233b6030c0",
+      "document_id": "7a6f1b7573af328a491acf0e184352cb066384ba335ea04b18a56583a85545af",
+      "page": 5,
+      "section": "3.3 Baselines",
+      "paragraph_id": 111,
+      "offset": 0,
+      "text": "Neural Belief Tracker (Mrkši ́c et al., 2017) learns the distributed representation of system responses and user utterances from pre-trained word vectors, and decides which slot-value pairs are required by the user.",
+      "anchor": "",
+      "source_hash": "7a6f1b7573af328a491acf0e184352cb066384ba335ea04b18a56583a85545af"
+    },
+    "S5": {
+      "evidence_id": "S-deae0761b819e4f84954",
+      "document_id": "7a6f1b7573af328a491acf0e184352cb066384ba335ea04b18a56583a85545af",
+      "page": 5,
+      "section": "3.3 Baselines",
+      "paragraph_id": 112,
+      "offset": 0,
+      "text": "Belief Tracking (Ramadan et al., 2018) proposes a model that utilizes semantic similarity between ontology terms and utterances and shares the information across domains.",
+      "anchor": "",
+      "source_hash": "7a6f1b7573af328a491acf0e184352cb066384ba335ea04b18a56583a85545af"
+    },
+    "S6": {
+      "evidence_id": "S-ca6647fc759384208e3b",
+      "document_id": "7a6f1b7573af328a491acf0e184352cb066384ba335ea04b18a56583a85545af",
+      "page": 5,
+      "section": "3.3 Baselines",
+      "paragraph_id": 113,
+      "offset": 0,
+      "text": "GLAD (Zhong et al., 2018) uses global modules to share parameters across slots and local modules to learn the features which take into account the specific slot.",
+      "anchor": "",
+      "source_hash": "7a6f1b7573af328a491acf0e184352cb066384ba335ea04b18a56583a85545af"
+    },
+    "S7": {
+      "evidence_id": "S-c74a94e1711466c3ea10",
+      "document_id": "7a6f1b7573af328a491acf0e184352cb066384ba335ea04b18a56583a85545af",
+      "page": 5,
+      "section": "3.3 Baselines",
+      "paragraph_id": 114,
+      "offset": 0,
+      "text": "StateNet (Ren et al., 2018) proposes a model that composes a representation of the dialogue history and measures the distances between the representation and the value vectors.",
+      "anchor": "",
+      "source_hash": "7a6f1b7573af328a491acf0e184352cb066384ba335ea04b18a56583a85545af"
+    },
+    "S8": {
+      "evidence_id": "S-e1c6243b80160027a3db",
+      "document_id": "7a6f1b7573af328a491acf0e184352cb066384ba335ea04b18a56583a85545af",
+      "page": 5,
+      "section": "3.3 Baselines",
+      "paragraph_id": 115,
+      "offset": 0,
+      "text": "TRADE (Wu et al., 2019) uses a state operation with an utterance encoder and a dialogue state generator to handle the cross domain phenomenon.",
+      "anchor": "",
+      "source_hash": "7a6f1b7573af328a491acf0e184352cb066384ba335ea04b18a56583a85545af"
+    },
+    "S9": {
+      "evidence_id": "S-86d084f7e6459822abe3",
+      "document_id": "7a6f1b7573af328a491acf0e184352cb066384ba335ea04b18a56583a85545af",
+      "page": 5,
+      "section": "3.4 Experimental Results",
+      "paragraph_id": 125,
+      "offset": 0,
+      "text": "We use joint goal accuracy (Joint Acc) as our main",
+      "anchor": "",
+      "source_hash": "7a6f1b7573af328a491acf0e184352cb066384ba335ea04b18a56583a85545af"
+    },
+    "S10": {
+      "evidence_id": "S-cb9b339373bdc49bab44",
+      "document_id": "7a6f1b7573af328a491acf0e184352cb066384ba335ea04b18a56583a85545af",
+      "page": 5,
+      "section": "3.4 Experimental Results",
+      "paragraph_id": 126,
+      "offset": 0,
+      "text": "evaluation metric for dialogue state tracking.",
+      "anchor": "",
+      "source_hash": "7a6f1b7573af328a491acf0e184352cb066384ba335ea04b18a56583a85545af"
+    },
+    "S11": {
+      "evidence_id": "S-b66c947ab3ed7cef1962",
+      "document_id": "7a6f1b7573af328a491acf0e184352cb066384ba335ea04b18a56583a85545af",
+      "page": 5,
+      "section": "3.4 Experimental Results",
+      "paragraph_id": 126,
+      "offset": 47,
+      "text": "Joint goal accuracy measures the percentage of correct in all dialogue turns, where a turn is considered as correct if and only if all the slot values are correctly predicted.",
+      "anchor": "",
+      "source_hash": "7a6f1b7573af328a491acf0e184352cb066384ba335ea04b18a56583a85545af"
+    },
+    "S12": {
+      "evidence_id": "S-c1c3afc9075c6e2599c8",
+      "document_id": "7a6f1b7573af328a491acf0e184352cb066384ba335ea04b18a56583a85545af",
+      "page": 5,
+      "section": "3.4 Experimental Results",
+      "paragraph_id": 126,
+      "offset": 223,
+      "text": "We also show the slot accuracy for each domain which measures the accuracy of all the slot values in that specific domain.",
+      "anchor": "",
+      "source_hash": "7a6f1b7573af328a491acf0e184352cb066384ba335ea04b18a56583a85545af"
+    },
+    "S13": {
+      "evidence_id": "S-40a18214be6ef5a3d844",
+      "document_id": "7a6f1b7573af328a491acf0e184352cb066384ba335ea04b18a56583a85545af",
+      "page": 5,
+      "section": "3.4 Experimental Results",
+      "paragraph_id": 127,
+      "offset": 0,
+      "text": "Table 2 shows the performance of the AG-DST in comparison to the baselines.",
+      "anchor": "",
+      "source_hash": "7a6f1b7573af328a491acf0e184352cb066384ba335ea04b18a56583a85545af"
+    },
+    "S14": {
+      "evidence_id": "S-575c58bdf3870e342ed8",
+      "document_id": "7a6f1b7573af328a491acf0e184352cb066384ba335ea04b18a56583a85545af",
+      "page": 5,
+      "section": "3.4 Experimental Results",
+      "paragraph_id": 127,
+      "offset": 76,
+      "text": "We can observe that the AG-DST consistently outperforms all baselines on both MultiWOZ 2.2 and WOZ 2.0 datasets, achieving a new state-of-the-art performance.",
+      "anchor": "",
+      "source_hash": "7a6f1b7573af328a491acf0e184352cb066384ba335ea04b18a56583a85545af"
+    },
+    "S15": {
+      "evidence_id": "S-c263a20da79a90f6d264",
+      "document_id": "7a6f1b7573af328a491acf0e184352cb066384ba335ea04b18a56583a85545af",
+      "page": 5,
+      "section": "3.4 Experimental Results",
+      "paragraph_id": 127,
+      "offset": 235,
+      "text": "On MultiWOZ 2.2, AG-DST achieve 57.26% joint goal accuracy, by 2.86% significant improvement on the top of the Seq2Seq-DU (Feng et al., 2021), the latest sequence-to-sequence generation model.",
+      "anchor": "",
+      "source_hash": "7a6f1b7573af328a491acf0e184352cb066384ba335ea04b18a56583a85545af"
+    }
+  },
+  "seconds": 59.51,
+  "cost": {
+    "model": 3
+  }
+}

@@ -1,0 +1,532 @@
+{
+  "key": "META-GUI",
+  "id": "C67",
+  "fp": "49c5ae41fd198db44f20da60416bd5f3967355102470d5e5d3b5eba1afd1dfe8",
+  "title": "Atomic-to-Compositional Generalization for Mobile Agents with A New Benchmark and Scheduling System",
+  "eid": "E-de3a07121634",
+  "origin": "external",
+  "stage": "classified",
+  "stop": "FINISHED",
+  "claims": [
+    {
+      "kind": "BACKGROUND_MENTION",
+      "evidence": [
+        "S1"
+      ],
+      "statement": "The citing authors list Meta-GUI alongside Android-in-the-Wild, AndroidControl, and Mind2Web as benchmarks that provide large-scale annotated GUI data split into training and test sets for offline evaluation.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "Benchmarks like Android-in-the-Wild [16], AndroidControl [19], Meta-GUI [50] and Mind2Web [51] provide large-scale annotated GUI data split into training and test sets for offline evaluation.",
+      "joint": true,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-dca1f2870b0c8882424e",
+      "anchor_id": "S-52ccab710b84",
+      "proof": "Benchmarks like Android-in-the-Wild [16], AndroidControl [19], Meta-GUI [50] and Mind2Web [51] provide large-scale annotated GUI data split into training and test sets for offline evaluation.",
+      "page": 4,
+      "supporting_evidence_ids": [
+        "S-52ccab710b84"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-52ccab710b84",
+          "document_id": "17d42e15c1b73476abbac4777745d8b1512dbd81a267aa9aabb647b93114809f",
+          "page": 4,
+          "section": "2.2 GUI Agent Evaluation",
+          "text": "Benchmarks like Android-in-the-Wild [16], AndroidControl [19], Meta-GUI [50] and Mind2Web [51] provide large-scale annotated GUI data split into training and test sets for offline evaluation.",
+          "anchor": "[50]",
+          "paragraph_id": 53,
+          "source_hash": "17d42e15c1b73476abbac4777745d8b1512dbd81a267aa9aabb647b93114809f",
+          "grouped": true,
+          "location": "body",
+          "end_page": 4
+        }
+      ],
+      "attribution_scope": "joint",
+      "reason": "The citing authors list Meta-GUI alongside Android-in-the-Wild, AndroidControl, and Mind2Web as benchmarks that provide large-scale annotated GUI data split into training and test sets for offline evaluation.",
+      "action": "The citing authors list Meta-GUI alongside Android-in-the-Wild, AndroidControl, and Mind2Web as benchmarks that provide large-scale annotated GUI data split into training and test sets for offline evaluation.",
+      "contribution": "The citing authors list Meta-GUI alongside Android-in-the-Wild, AndroidControl, and Mind2Web as benchmarks that provide large-scale annotated GUI data split into training and test sets for offline evaluation.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2022.emnlp-main.449",
+      "citing_work_id": "10.48550/arxiv.2506.08972",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S1",
+            "id": "S1",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S1",
+        "behavior": "S1",
+        "qualifier": null,
+        "original_grouped": true,
+        "text": "Benchmarks like Android-in-the-Wild [16], AndroidControl [19], Meta-GUI [50] and Mind2Web [51] provide large-scale annotated GUI data split into training and test sets for offline evaluation.",
+        "page": 4,
+        "normalizations": [],
+        "per_anchor": {
+          "S1": {
+            "page": 4,
+            "issues": []
+          }
+        },
+        "fields": {
+          "clause": {
+            "id": "S1",
+            "offset": 0,
+            "length": 191
+          }
+        },
+        "source": "S1"
+      },
+      "finding_id": "F-f5621b343af4"
+    }
+  ],
+  "shown": [
+    "S-52ccab710b84"
+  ],
+  "B": false,
+  "A": false,
+  "independent": false,
+  "snippets": [
+    {
+      "span_id": "S-52ccab710b84",
+      "text": "Benchmarks like Android-in-the-Wild [16], AndroidControl [19], Meta-GUI [50] and Mind2Web [51] provide large-scale annotated GUI data split into training and test sets for offline evaluation.",
+      "page": 4,
+      "section": "2.2 GUI Agent Evaluation",
+      "marker": "[50]",
+      "grouped": true,
+      "version": "17d42e15c1b73476abbac4777745d8b1512dbd81a267aa9aabb647b93114809f",
+      "location": "body",
+      "next_sentence": "",
+      "other_anchors": 0
+    }
+  ],
+  "cases": [],
+  "status": "UNKNOWN",
+  "issues": [
+    "No material evidence gap remains: the only visible anchor is the grouped background list mentioning Meta-GUI, already saved, and the document search for Meta-GUI returned no other occurrence, so there is no evidence the citing authors used, evaluated on, or compared against it."
+  ],
+  "steps": [
+    {
+      "visible": [
+        "S1"
+      ],
+      "before": [],
+      "errors": [],
+      "added": [
+        "S2"
+      ],
+      "reviews": [
+        []
+      ],
+      "proposals": [
+        {
+          "kind": "BACKGROUND_MENTION",
+          "source": {
+            "id": "S1",
+            "clause": "Benchmarks like Android-in-the-Wild [16], AndroidControl [19], Meta-GUI [50] and Mind2Web [51] provide large-scale annotated GUI data split into training and test sets for offline evaluation."
+          },
+          "joint": true,
+          "statement": "The citing authors list Meta-GUI alongside Android-in-the-Wild, AndroidControl, and Mind2Web as benchmarks that provide large-scale annotated GUI data split into training and test sets for offline evaluation."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S1",
+              "id": "S1",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S1",
+          "behavior": "S1",
+          "qualifier": null,
+          "original_grouped": true,
+          "text": "Benchmarks like Android-in-the-Wild [16], AndroidControl [19], Meta-GUI [50] and Mind2Web [51] provide large-scale annotated GUI data split into training and test sets for offline evaluation.",
+          "page": 4,
+          "normalizations": [],
+          "per_anchor": {
+            "S1": {
+              "page": 4,
+              "issues": []
+            }
+          },
+          "fields": {
+            "clause": {
+              "id": "S1",
+              "offset": 0,
+              "length": 191
+            }
+          },
+          "source": "S1",
+          "accepted_id": "C-dca1f2870b0c8882424e"
+        }
+      ],
+      "seen_saved": 0,
+      "menu_key": "search_document",
+      "question": "Does the citing paper actually use, evaluate on, or compare against Meta-GUI beyond this grouped background mention?",
+      "where": "search_document",
+      "actual": [
+        "search_document",
+        "Meta-GUI"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "BACKGROUND_MENTION",
+          "source": "S1",
+          "status": "saved",
+          "id": "C-dca1f2870b0c8882424e",
+          "issues": []
+        }
+      ],
+      "saved_after": [
+        "C-dca1f2870b0c8882424e"
+      ],
+      "after": [
+        "C-dca1f2870b0c8882424e"
+      ],
+      "new": [
+        "C-dca1f2870b0c8882424e"
+      ],
+      "revised": [],
+      "related": [],
+      "progress": "FACT",
+      "unresolved": []
+    },
+    {
+      "visible": [
+        "S1",
+        "S2"
+      ],
+      "before": [
+        "C-dca1f2870b0c8882424e"
+      ],
+      "errors": [],
+      "added": [],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "finish",
+      "details": [],
+      "seen_saved": 1,
+      "question": "No material evidence gap remains: the only visible anchor is the grouped background list mentioning Meta-GUI, already saved, and the document search for Meta-GUI returned no other occurrence, so there is no evidence the citing authors used, evaluated on, or compared against it.",
+      "where": "",
+      "receipt": [],
+      "saved_after": [
+        "C-dca1f2870b0c8882424e"
+      ],
+      "after": [
+        "C-dca1f2870b0c8882424e"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "NONE",
+      "unresolved": [
+        "No material evidence gap remains: the only visible anchor is the grouped background list mentioning Meta-GUI, already saved, and the document search for Meta-GUI returned no other occurrence, so there is no evidence the citing authors used, evaluated on, or compared against it."
+      ]
+    }
+  ],
+  "visible": true,
+  "profiles": [],
+  "basis": {
+    "status": "UNKNOWN",
+    "limitation": "Shared institutional affiliation warrants team investigation."
+  },
+  "evidence": {
+    "evidence_id": "E-de3a07121634",
+    "target": {
+      "title": "META-GUI: Towards Multi-modal Conversational Agents on Mobile GUI",
+      "year": 2022,
+      "published": "2022-01-01",
+      "doi": "10.18653/v1/2022.emnlp-main.449",
+      "openalex_id": "https://openalex.org/W4385574370",
+      "semantic_id": "",
+      "arxiv_id": "2205.11029",
+      "authors": [
+        {
+          "name": "Liangtai Sun",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5111220718",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xingyu Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-6729-2277",
+          "openalex_id": "https://openalex.org/A5100387346",
+          "semantic_id": ""
+        },
+        {
+          "name": "Lu Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-5685-7017",
+          "openalex_id": "https://openalex.org/A5100432093",
+          "semantic_id": ""
+        },
+        {
+          "name": "Tianle Dai",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zichen Zhu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-9321-5662",
+          "openalex_id": "https://openalex.org/A5067207088",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "openalex_id": "https://openalex.org/A5043098653",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 130,
+      "count_source": "OpenAlex",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "landing": [
+        "https://doi.org/10.18653/v1/2022.emnlp-main.449",
+        "http://arxiv.org/abs/2205.11029"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://aclanthology.org/2022.emnlp-main.449.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2205.11029",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4385574370"
+      ],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2026": 40,
+        "2025": 56,
+        "2024": 30,
+        "2023": 3,
+        "2022": 1
+      },
+      "citation_percentile": 0.96998877,
+      "fwci": 5.1337,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "Task-oriented dialogue (TOD) systems have been widely used by mobile phone intelligent assistants to accomplish tasks such as calendar scheduling or hotel reservation. Current TOD systems usually focus on multi-turn text/speech interaction, then they would call back-end APIs designed for TODs to perform the task. However, this API-based architecture greatly limits the information-searching capability of intelligent assistants and may even lead to task failure if TOD-specific APIs are not available or the task is too complicated to be executed by the provided APIs. In this paper, we propose a new TOD architecture: GUI-based task-oriented dialogue system (GUI-TOD). A GUI-TOD system can directly perform GUI operations on real APPs and execute tasks without invoking TOD-specific backend APIs. Furthermore, we release META-GUI, a dataset for training a Multi-modal convErsaTional Agent on mobile GUI. We also propose a multi-model action prediction and response model, which show promising results on META-GUI. The dataset, codes and leaderboard are publicly available."
+    },
+    "citing": {
+      "title": "Atomic-to-Compositional Generalization for Mobile Agents with A New Benchmark and Scheduling System",
+      "year": 2025,
+      "published": "2025-06-10",
+      "doi": "10.48550/arxiv.2506.08972",
+      "openalex_id": "https://openalex.org/W4417137033",
+      "semantic_id": "",
+      "arxiv_id": "2506.08972",
+      "authors": [
+        {
+          "name": "Yuan Guo",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0001-6997-2316",
+          "openalex_id": "https://openalex.org/A5113010580",
+          "semantic_id": ""
+        },
+        {
+          "name": "Tingjia Miao",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5120696480",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zheng Yu Wu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0009-0009-9726-104X",
+          "openalex_id": "https://openalex.org/A5002221185",
+          "semantic_id": ""
+        },
+        {
+          "name": "Pengzhou Cheng",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0003-0945-8790",
+          "openalex_id": "https://openalex.org/A5009313267",
+          "semantic_id": ""
+        },
+        {
+          "name": "Ming Qiu Zhou",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0000-0002-9226-0496",
+          "openalex_id": "https://openalex.org/A5065012451",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zhuosheng Zhang",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-4183-3645",
+          "openalex_id": "https://openalex.org/A5070962435",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 16,
+      "count_source": "OpenAlex",
+      "venue": "arXiv",
+      "landing": [
+        "http://arxiv.org/abs/2506.08972"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://arxiv.org/pdf/2506.08972",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4417137033"
+      ],
+      "topic": "Usability and User Interface Design",
+      "citation_history": {
+        "2026": 11,
+        "2025": 5
+      },
+      "citation_percentile": null,
+      "fwci": null,
+      "work_type": "preprint",
+      "metrics_retrieved_at": "2026-12-15T14:54:38+00:00",
+      "abstract": "Autonomous agents powered by multimodal large language models have been developed to facilitate task execution on mobile devices. However, prior work has predominantly focused on atomic tasks -- such as shot-chain execution tasks and single-screen grounding tasks -- while overlooking the generalization to compositional tasks, which are indispensable for real-world applications. This work introduces UI-NEXUS, a comprehensive benchmark designed to evaluate mobile agents on three categories of compositional operations: Simple Concatenation, Context Transition, and Deep Dive. UI-NEXUS supports interactive evaluation in 20 fully controllable local utility app environments, as well as 30 online Chinese and English service apps. It comprises 100 interactive task templates with an average optimal step count of 14.05. Experimental results across a range of mobile agents with agentic workflow or agent-as-a-model show that UI-NEXUS presents significant challenges. Specifically, existing agents generally struggle to balance performance and efficiency, exhibiting representative failure modes such as under-execution, over-execution, and attention drift, causing visible atomic-to-compositional generalization gap. Inspired by these findings, we propose AGENT-NEXUS, a lightweight and efficient scheduling system to tackle compositional mobile tasks. AGENT-NEXUS extrapolates the abilities of existing mobile agents by dynamically decomposing long-horizon tasks to a series of self-contained atomic subtasks. AGENT-NEXUS achieves 24% to 40% task success rate improvement for existing mobile agents on compositional operation tasks within the UI-NEXUS benchmark without significantly sacrificing inference overhead. The demo video, dataset, and code are available on the project page at https://ui-nexus.github.io."
+    },
+    "relations": [
+      "cached graph W4385574370"
+    ],
+    "document": {
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/2506.08972",
+      "sha256": "17d42e15c1b73476abbac4777745d8b1512dbd81a267aa9aabb647b93114809f",
+      "file": "blobs/17/17d42e15c1b73476abbac4777745d8b1512dbd81a267aa9aabb647b93114809f"
+    },
+    "excerpts": [
+      {
+        "quote": "Benchmarks like Android-in-the-Wild [16], AndroidControl [19], Meta-GUI [50] and Mind2Web [51] provide large-scale annotated GUI data split into training and test sets for offline evaluation.",
+        "context": "• Offline action prediction benchmarks test GUI agents’ step-level action accuracy against static golden trajectories. Agents predict the next action given task details, current observation and history, evaluated against annotated golden actions. Benchmarks like Android-in-the-Wild [16], AndroidControl [19], Meta-GUI [50] and Mind2Web [51] provide large-scale annotated GUI data split into training and test sets for offline evaluation.",
+        "page": 4,
+        "section": "2.2 GUI Agent Evaluation",
+        "anchor": "[50]",
+        "span_id": "S-52ccab710b84",
+        "block": 53,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          53
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-9e8cd8ed25fe",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      }
+    ],
+    "kind": "背景引用",
+    "status": "VERIFIED",
+    "reason": "The citing authors list Meta-GUI alongside Android-in-the-Wild, AndroidControl, and Mind2Web as benchmarks that provide large-scale annotated GUI data split into training and test sets for offline evaluation.",
+    "confidence": 0.9,
+    "classifier": "llm",
+    "labels": [
+      "背景引用"
+    ],
+    "support": {
+      "背景引用": [
+        "S-52ccab710b84"
+      ]
+    },
+    "findings": [
+      {
+        "label": "背景引用",
+        "span_id": "S-52ccab710b84",
+        "quote": "Benchmarks like Android-in-the-Wild [16], AndroidControl [19], Meta-GUI [50] and Mind2Web [51] provide large-scale annotated GUI data split into training and test sets for offline evaluation.",
+        "reason": "The citing authors list Meta-GUI alongside Android-in-the-Wild, AndroidControl, and Mind2Web as benchmarks that provide large-scale annotated GUI data split into training and test sets for offline evaluation.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "The citing authors list Meta-GUI alongside Android-in-the-Wild, AndroidControl, and Mind2Web as benchmarks that provide large-scale annotated GUI data split into training and test sets for offline evaluation.",
+        "citing_action": "The citing authors list Meta-GUI alongside Android-in-the-Wild, AndroidControl, and Mind2Web as benchmarks that provide large-scale annotated GUI data split into training and test sets for offline evaluation.",
+        "limitations": ""
+      }
+    ],
+    "reference": {
+      "reference_id": "R-9e8cd8ed25fe",
+      "method": "arxiv_id",
+      "text": "Liangtai Sun, Xingyu Chen, Lu Chen, Tianle Dai, Zichen Zhu, and Kai Yu. Meta-gui: Towards multi-modal conversational agents on mobile gui. arXiv preprint arXiv:2205.11029, 2022.",
+      "page": 13,
+      "number": 50,
+      "author_key": "sun",
+      "year_key": "2022"
+    },
+    "stage": "classified",
+    "author_overlap": "未发现作者重合线索"
+  },
+  "map": {
+    "S1": {
+      "evidence_id": "S-52ccab710b84",
+      "document_id": "17d42e15c1b73476abbac4777745d8b1512dbd81a267aa9aabb647b93114809f",
+      "page": 4,
+      "section": "2.2 GUI Agent Evaluation",
+      "text": "Benchmarks like Android-in-the-Wild [16], AndroidControl [19], Meta-GUI [50] and Mind2Web [51] provide large-scale annotated GUI data split into training and test sets for offline evaluation.",
+      "anchor": "[50]",
+      "paragraph_id": 53,
+      "source_hash": "17d42e15c1b73476abbac4777745d8b1512dbd81a267aa9aabb647b93114809f",
+      "grouped": true,
+      "location": "body",
+      "end_page": 4
+    },
+    "S2": {
+      "evidence_id": "S-e01e722d418082d2f224",
+      "document_id": "17d42e15c1b73476abbac4777745d8b1512dbd81a267aa9aabb647b93114809f",
+      "page": 4,
+      "section": "2.2 GUI Agent Evaluation",
+      "paragraph_id": 53,
+      "offset": 247,
+      "text": "Benchmarks like Android-in-the-Wild [16], AndroidControl [19], Meta-GUI [50] and Mind2Web [51] provide large-scale annotated GUI data split into training and test sets for offline evaluation.",
+      "anchor": "",
+      "source_hash": "17d42e15c1b73476abbac4777745d8b1512dbd81a267aa9aabb647b93114809f"
+    }
+  },
+  "seconds": 27.94,
+  "cost": {
+    "model": 2
+  }
+}

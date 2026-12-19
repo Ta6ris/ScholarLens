@@ -1,0 +1,1179 @@
+{
+  "key": "META-GUI",
+  "id": "C96",
+  "fp": "c1299ef62e4a9dba49468b86d953dde8e758b1f4b6bc7dbc881169412e7cfdf2",
+  "title": "Can Current Task-oriented Dialogue Models Automate Real-world Scenarios in the Wild?",
+  "eid": "E-dd30f04e7119",
+  "origin": "external",
+  "stage": "classified",
+  "stop": "FINISHED",
+  "claims": [
+    {
+      "kind": "BACKGROUND_MENTION",
+      "evidence": [
+        "S1"
+      ],
+      "statement": "The survey describes Sun et al. (2022) as deeply related work to WebTOD.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": false,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-d1213bf943bd58f1f0e0",
+      "anchor_id": "S-a4aa269f9f47",
+      "proof": "Sun et al. (2022) conduct a deeply related work of WebTOD.",
+      "page": 7,
+      "supporting_evidence_ids": [
+        "S-a4aa269f9f47"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-a4aa269f9f47",
+          "document_id": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+          "page": 7,
+          "section": "4.3.1 Direction 1: Read GUI as Text",
+          "text": "Sun et al. (2022) conduct a deeply related work of WebTOD.",
+          "anchor": "Sun et al. (2022)",
+          "paragraph_id": 114,
+          "source_hash": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+          "grouped": false,
+          "location": "body",
+          "end_page": 7
+        }
+      ],
+      "attribution_scope": "unique",
+      "reason": "The survey describes Sun et al. (2022) as deeply related work to WebTOD.",
+      "action": "The survey describes Sun et al. (2022) as deeply related work to WebTOD.",
+      "contribution": "The survey describes Sun et al. (2022) as deeply related work to WebTOD.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2022.emnlp-main.449",
+      "citing_work_id": "10.48550/arxiv.2212.10504",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S1",
+            "id": "S1",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S1",
+        "behavior": "S1",
+        "qualifier": null,
+        "original_grouped": false,
+        "text": "Sun et al. (2022) conduct a deeply related work of WebTOD.",
+        "page": 7,
+        "normalizations": [],
+        "per_anchor": {
+          "S1": {
+            "page": 7,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "attribution": "",
+        "source": "S1"
+      },
+      "finding_id": "F-f421ccb1eb82"
+    },
+    {
+      "kind": "BACKGROUND_MENTION",
+      "evidence": [
+        "S3"
+      ],
+      "statement": "The WebTOD section introduces Sun et al. (2022) among prior studies, jointly with Nakano et al. (2021) and Adept (2022).",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": true,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-41fc6be477ef0be103e4",
+      "anchor_id": "S-52a5760a8bf7",
+      "proof": "This section introduces the concept of WebTOD along with challenges and previous studies (Nakano et al., 2021; Sun et al., 2022; Adept, 2022).",
+      "page": 5,
+      "supporting_evidence_ids": [
+        "S-52a5760a8bf7"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-52a5760a8bf7",
+          "document_id": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+          "page": 5,
+          "section": "4 WebTOD",
+          "text": "This section introduces the concept of WebTOD along with challenges and previous studies (Nakano et al., 2021; Sun et al., 2022; Adept, 2022).",
+          "anchor": "Sun et al., 2022",
+          "paragraph_id": 84,
+          "source_hash": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+          "grouped": true,
+          "location": "body",
+          "end_page": 5
+        }
+      ],
+      "attribution_scope": "joint",
+      "reason": "The WebTOD section introduces Sun et al. (2022) among prior studies, jointly with Nakano et al. (2021) and Adept (2022).",
+      "action": "The WebTOD section introduces Sun et al. (2022) among prior studies, jointly with Nakano et al. (2021) and Adept (2022).",
+      "contribution": "The WebTOD section introduces Sun et al. (2022) among prior studies, jointly with Nakano et al. (2021) and Adept (2022).",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2022.emnlp-main.449",
+      "citing_work_id": "10.48550/arxiv.2212.10504",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S3",
+            "id": "S3",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S3",
+        "behavior": "S3",
+        "qualifier": null,
+        "original_grouped": true,
+        "text": "This section introduces the concept of WebTOD along with challenges and previous studies (Nakano et al., 2021; Sun et al., 2022; Adept, 2022).",
+        "page": 5,
+        "normalizations": [],
+        "per_anchor": {
+          "S3": {
+            "page": 5,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "attribution": "",
+        "source": "S3"
+      },
+      "finding_id": "F-eda223f0817d"
+    }
+  ],
+  "shown": [
+    "S-a4aa269f9f47",
+    "S-fac3c2158845",
+    "S-52a5760a8bf7",
+    "S-08dd65fd2e85e3df99ef"
+  ],
+  "B": false,
+  "A": false,
+  "independent": false,
+  "snippets": [
+    {
+      "span_id": "S-a4aa269f9f47",
+      "text": "Sun et al. (2022) conduct a deeply related work of WebTOD.",
+      "page": 7,
+      "section": "4.3.1 Direction 1: Read GUI as Text",
+      "marker": "Sun et al. (2022)",
+      "grouped": false,
+      "version": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+      "location": "body",
+      "next_sentence": "They study how a machine can interact with a mobile app interface for six TOD domains, weather, calendar, search, taxi, restaurant, and hotel.",
+      "other_anchors": 2
+    },
+    {
+      "span_id": "S-fac3c2158845",
+      "text": "Sun et al. (2022) also leverage visual features by obtaining elements-level image features from",
+      "page": 7,
+      "section": "4.3.2 Direction 2: Using Visual Information",
+      "marker": "Sun et al. (2022)",
+      "grouped": false,
+      "version": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+      "location": "body",
+      "next_sentence": "",
+      "other_anchors": 2
+    },
+    {
+      "span_id": "S-52a5760a8bf7",
+      "text": "This section introduces the concept of WebTOD along with challenges and previous studies (Nakano et al., 2021; Sun et al., 2022; Adept, 2022).",
+      "page": 5,
+      "section": "4 WebTOD",
+      "marker": "Sun et al., 2022",
+      "grouped": true,
+      "version": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+      "location": "body",
+      "next_sentence": "Imagine a TOD system that can interact with various types of graphic user interfaces (GUIs) such as web/mobile interfaces as illustrated in Figure 2.",
+      "other_anchors": 2
+    }
+  ],
+  "cases": [],
+  "status": "UNKNOWN",
+  "issues": [
+    "read_context:S1",
+    "The S2 sentence ends mid-clause ('obtaining elements-level image features from') — this could establish the target's multimodal/visual method contribution; need the complete sentence.",
+    "No material evidence gap remains: the survey's only treatment of META-GUI/Sun et al. (2022) is as closely related prior WebTOD work (saved as two background mentions, including the joint introduction with Nakano et al. 2021 and Adept 2022); no use, reuse, evaluation, or comparison involving the target is attributed, so there is no further anchor to read that could change the report. Minor residual: the S2 sentence on visual features is truncated after 'element-level image features from' and its surrounding context (already read) does not supply the missing source, so no additional supported claim can be extracted."
+  ],
+  "steps": [
+    {
+      "visible": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "before": [],
+      "errors": [],
+      "added": [
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "details": [],
+      "seen_saved": null,
+      "menu_repair": [
+        "read_context",
+        "read_context:S1"
+      ],
+      "menu_key": "read_context:S1",
+      "question": "read_context:S1",
+      "where": "read_context:S1",
+      "actual": [
+        "read_context",
+        "S-a4aa269f9f47"
+      ],
+      "receipt": [],
+      "saved_after": [],
+      "after": [],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "read_context:S1"
+      ]
+    },
+    {
+      "visible": [
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "before": [],
+      "errors": [],
+      "added": [
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "details": [],
+      "seen_saved": 0,
+      "menu_key": "read_context:S2",
+      "question": "The S2 sentence ends mid-clause ('obtaining elements-level image features from') — this could establish the target's multimodal/visual method contribution; need the complete sentence.",
+      "where": "read_context:S2",
+      "actual": [
+        "read_context",
+        "S-fac3c2158845"
+      ],
+      "receipt": [],
+      "saved_after": [],
+      "after": [],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "read_context:S1",
+        "The S2 sentence ends mid-clause ('obtaining elements-level image features from') — this could establish the target's multimodal/visual method contribution; need the complete sentence."
+      ]
+    },
+    {
+      "visible": [
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "before": [],
+      "errors": [],
+      "added": [
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S25"
+      ],
+      "reviews": [
+        [],
+        []
+      ],
+      "proposals": [
+        {
+          "kind": "BACKGROUND_MENTION",
+          "source": {
+            "id": "S1"
+          },
+          "statement": "The survey describes Sun et al. (2022) as deeply related work to WebTOD."
+        },
+        {
+          "kind": "BACKGROUND_MENTION",
+          "source": {
+            "id": "S3"
+          },
+          "joint": true,
+          "statement": "The WebTOD section introduces Sun et al. (2022) among prior studies, jointly with Nakano et al. (2021) and Adept (2022)."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S1",
+              "id": "S1",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S1",
+          "behavior": "S1",
+          "qualifier": null,
+          "original_grouped": false,
+          "text": "Sun et al. (2022) conduct a deeply related work of WebTOD.",
+          "page": 7,
+          "normalizations": [],
+          "per_anchor": {
+            "S1": {
+              "page": 7,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "attribution": "",
+          "source": "S1",
+          "accepted_id": "C-d1213bf943bd58f1f0e0"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S3",
+              "id": "S3",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S3",
+          "behavior": "S3",
+          "qualifier": null,
+          "original_grouped": true,
+          "text": "This section introduces the concept of WebTOD along with challenges and previous studies (Nakano et al., 2021; Sun et al., 2022; Adept, 2022).",
+          "page": 5,
+          "normalizations": [],
+          "per_anchor": {
+            "S3": {
+              "page": 5,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "attribution": "",
+          "source": "S3",
+          "accepted_id": "C-41fc6be477ef0be103e4"
+        }
+      ],
+      "seen_saved": 0,
+      "menu_key": "read_page:8",
+      "question": "S2 is truncated after 'element-level image features from'; page 8 may complete the sentence and identify the visual feature source, which could change the method characterization.",
+      "where": "read_page:8",
+      "actual": [
+        "read_page",
+        "8"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "BACKGROUND_MENTION",
+          "source": "S1",
+          "status": "saved",
+          "id": "C-d1213bf943bd58f1f0e0",
+          "issues": []
+        },
+        {
+          "index": 1,
+          "kind": "BACKGROUND_MENTION",
+          "source": "S3",
+          "status": "saved",
+          "id": "C-41fc6be477ef0be103e4",
+          "issues": []
+        }
+      ],
+      "saved_after": [
+        "C-d1213bf943bd58f1f0e0",
+        "C-41fc6be477ef0be103e4"
+      ],
+      "after": [
+        "C-d1213bf943bd58f1f0e0",
+        "C-41fc6be477ef0be103e4"
+      ],
+      "new": [
+        "C-41fc6be477ef0be103e4",
+        "C-d1213bf943bd58f1f0e0"
+      ],
+      "revised": [],
+      "related": [],
+      "progress": "FACT",
+      "unresolved": [
+        "read_context:S1",
+        "The S2 sentence ends mid-clause ('obtaining elements-level image features from') — this could establish the target's multimodal/visual method contribution; need the complete sentence."
+      ]
+    },
+    {
+      "visible": [
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S25",
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "before": [
+        "C-d1213bf943bd58f1f0e0",
+        "C-41fc6be477ef0be103e4"
+      ],
+      "errors": [],
+      "added": [],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "finish",
+      "details": [],
+      "seen_saved": 2,
+      "question": "No material evidence gap remains: the survey's only treatment of META-GUI/Sun et al. (2022) is as closely related prior WebTOD work (saved as two background mentions, including the joint introduction with Nakano et al. 2021 and Adept 2022); no use, reuse, evaluation, or comparison involving the target is attributed, so there is no further anchor to read that could change the report. Minor residual: the S2 sentence on visual features is truncated after 'element-level image features from' and its surrounding context (already read) does not supply the missing source, so no additional supported claim can be extracted.",
+      "where": "",
+      "legacy_errors": [],
+      "resolved": {},
+      "open_gaps": null,
+      "receipt": [],
+      "saved_after": [
+        "C-d1213bf943bd58f1f0e0",
+        "C-41fc6be477ef0be103e4"
+      ],
+      "after": [
+        "C-d1213bf943bd58f1f0e0",
+        "C-41fc6be477ef0be103e4"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "NONE",
+      "unresolved": [
+        "read_context:S1",
+        "The S2 sentence ends mid-clause ('obtaining elements-level image features from') — this could establish the target's multimodal/visual method contribution; need the complete sentence.",
+        "No material evidence gap remains: the survey's only treatment of META-GUI/Sun et al. (2022) is as closely related prior WebTOD work (saved as two background mentions, including the joint introduction with Nakano et al. 2021 and Adept 2022); no use, reuse, evaluation, or comparison involving the target is attributed, so there is no further anchor to read that could change the report. Minor residual: the S2 sentence on visual features is truncated after 'element-level image features from' and its surrounding context (already read) does not supply the missing source, so no additional supported claim can be extracted."
+      ]
+    }
+  ],
+  "visible": true,
+  "profiles": [],
+  "basis": {
+    "status": "UNKNOWN",
+    "limitation": "Incomplete author identifiers or affiliations"
+  },
+  "evidence": {
+    "evidence_id": "E-dd30f04e7119",
+    "target": {
+      "title": "META-GUI: Towards Multi-modal Conversational Agents on Mobile GUI",
+      "year": 2022,
+      "published": "2022-01-01",
+      "doi": "10.18653/v1/2022.emnlp-main.449",
+      "openalex_id": "https://openalex.org/W4385574370",
+      "semantic_id": "",
+      "arxiv_id": "2205.11029",
+      "authors": [
+        {
+          "name": "Liangtai Sun",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5111220718",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xingyu Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-6729-2277",
+          "openalex_id": "https://openalex.org/A5100387346",
+          "semantic_id": ""
+        },
+        {
+          "name": "Lu Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-5685-7017",
+          "openalex_id": "https://openalex.org/A5100432093",
+          "semantic_id": ""
+        },
+        {
+          "name": "Tianle Dai",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zichen Zhu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-9321-5662",
+          "openalex_id": "https://openalex.org/A5067207088",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "openalex_id": "https://openalex.org/A5043098653",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 130,
+      "count_source": "OpenAlex",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "landing": [
+        "https://doi.org/10.18653/v1/2022.emnlp-main.449",
+        "http://arxiv.org/abs/2205.11029"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://aclanthology.org/2022.emnlp-main.449.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2205.11029",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4385574370"
+      ],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2026": 40,
+        "2025": 56,
+        "2024": 30,
+        "2023": 3,
+        "2022": 1
+      },
+      "citation_percentile": 0.96998877,
+      "fwci": 5.1337,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "Task-oriented dialogue (TOD) systems have been widely used by mobile phone intelligent assistants to accomplish tasks such as calendar scheduling or hotel reservation. Current TOD systems usually focus on multi-turn text/speech interaction, then they would call back-end APIs designed for TODs to perform the task. However, this API-based architecture greatly limits the information-searching capability of intelligent assistants and may even lead to task failure if TOD-specific APIs are not available or the task is too complicated to be executed by the provided APIs. In this paper, we propose a new TOD architecture: GUI-based task-oriented dialogue system (GUI-TOD). A GUI-TOD system can directly perform GUI operations on real APPs and execute tasks without invoking TOD-specific backend APIs. Furthermore, we release META-GUI, a dataset for training a Multi-modal convErsaTional Agent on mobile GUI. We also propose a multi-model action prediction and response model, which show promising results on META-GUI. The dataset, codes and leaderboard are publicly available."
+    },
+    "citing": {
+      "title": "Can Current Task-oriented Dialogue Models Automate Real-world Scenarios in the Wild?",
+      "year": 2022,
+      "published": "2022-12-20",
+      "doi": "10.48550/arxiv.2212.10504",
+      "openalex_id": "https://openalex.org/W4312091810",
+      "semantic_id": "",
+      "arxiv_id": "2212.10504",
+      "authors": [
+        {
+          "name": "Sang-Woo Lee",
+          "affiliations": [
+            "NAVER Cloud (South Korea)",
+            "New York University",
+            "Naver (South Korea)"
+          ],
+          "orcid": "https://orcid.org/0000-0001-5432-4770",
+          "openalex_id": "https://openalex.org/A5100436183",
+          "semantic_id": ""
+        },
+        {
+          "name": "Sungdong Kim",
+          "affiliations": [
+            "New York University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-0940-5886",
+          "openalex_id": "https://openalex.org/A5102709667",
+          "semantic_id": ""
+        },
+        {
+          "name": "Donghyeon Ko",
+          "affiliations": [
+            "NAVER Cloud (South Korea)",
+            "Naver (South Korea)"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5165993030",
+          "semantic_id": ""
+        },
+        {
+          "name": "Donghoon Ham",
+          "affiliations": [
+            "NAVER Cloud (South Korea)",
+            "Naver (South Korea)"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5049912042",
+          "semantic_id": ""
+        },
+        {
+          "name": "Young-Ki Hong",
+          "affiliations": [
+            "NAVER Cloud (South Korea)",
+            "Naver (South Korea)"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5109593259",
+          "semantic_id": ""
+        },
+        {
+          "name": "Shin Ah Oh",
+          "affiliations": [
+            "NAVER Cloud (South Korea)",
+            "Naver (South Korea)"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5112882355",
+          "semantic_id": ""
+        },
+        {
+          "name": "Hyunhoon Jung",
+          "affiliations": [
+            "NAVER Cloud (South Korea)",
+            "Naver (South Korea)"
+          ],
+          "orcid": "https://orcid.org/0000-0002-5161-2782",
+          "openalex_id": "https://openalex.org/A5006893167",
+          "semantic_id": ""
+        },
+        {
+          "name": "Wangkyo Jung",
+          "affiliations": [
+            "NAVER Cloud (South Korea)",
+            "Naver (South Korea)"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5022167045",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kyunghyun Cho",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0000-0003-1669-3211",
+          "openalex_id": "https://openalex.org/A5091175785",
+          "semantic_id": ""
+        },
+        {
+          "name": "Donghyun Kwak",
+          "affiliations": [
+            "NAVER Cloud (South Korea)",
+            "Naver (South Korea)"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5005340561",
+          "semantic_id": ""
+        },
+        {
+          "name": "Hyungsuk Noh",
+          "affiliations": [
+            "NAVER Cloud (South Korea)",
+            "Naver (South Korea)"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5165993029",
+          "semantic_id": ""
+        },
+        {
+          "name": "Woomyoung Park",
+          "affiliations": [
+            "NAVER Cloud (South Korea)",
+            "Naver (South Korea)"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5065451615",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 3,
+      "count_source": "OpenAlex",
+      "venue": "arXiv",
+      "landing": [
+        "http://arxiv.org/abs/2212.10504"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://arxiv.org/pdf/2212.10504",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4312091810"
+      ],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2025": 1,
+        "2024": 2
+      },
+      "citation_percentile": null,
+      "fwci": null,
+      "work_type": "preprint",
+      "metrics_retrieved_at": "2026-12-15T14:54:38+00:00",
+      "abstract": "Task-oriented dialogue (TOD) systems are mainly based on the slot-filling-based TOD (SF-TOD) framework, in which dialogues are broken down into smaller, controllable units (i.e., slots) to fulfill a specific task. A series of approaches based on this framework achieved remarkable success on various TOD benchmarks. However, we argue that the current TOD benchmarks are limited to surrogate real-world scenarios and that the current TOD models are still a long way to cover the scenarios. In this position paper, we first identify current status and limitations of SF-TOD systems. After that, we explore the WebTOD framework, the alternative direction for building a scalable TOD system when a web/mobile interface is available. In WebTOD, the dialogue system learns how to understand the web/mobile interface that the human agent interacts with, powered by a large-scale language model."
+    },
+    "relations": [
+      "cached graph W4385574370"
+    ],
+    "document": {
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/2212.10504",
+      "sha256": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+      "file": "blobs/ee/eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7"
+    },
+    "excerpts": [
+      {
+        "quote": "This section introduces the concept of WebTOD along with challenges and previous studies (Nakano et al., 2021; Sun et al., 2022; Adept, 2022).",
+        "context": "This section introduces the concept of WebTOD along with challenges and previous studies (Nakano et al., 2021; Sun et al., 2022; Adept, 2022). Imagine a TOD system that can interact with various types of graphic user interfaces (GUIs) such as web/mobile interfaces as illustrated in Figure 2. By learning how to interact with elements such as buttons and text boxes on the web and mobile interfaces, the system can imitate a human agent by executing necessary actions on the web/mobile. WebTOD is such a system that can execute actions to the GUIs and make a response based on the results of interactions with the interface, as a human agent uses GUIs to provide proper services. For example, WebTOD could be integrated into the kiosk",
+        "page": 5,
+        "section": "4 WebTOD",
+        "anchor": "Sun et al., 2022",
+        "span_id": "S-52a5760a8bf7",
+        "block": 84,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 5,
+        "blocks": [
+          84
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-554a58becf87",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "Sun et al. (2022) conduct a deeply related work of WebTOD.",
+        "context": "Sun et al. (2022) conduct a deeply related work of WebTOD. They study how a machine can interact with a mobile app interface for six TOD domains, weather, calendar, search, taxi, restaurant, and hotel. Specifically, they detect actionable elements in the model app by extracting them from a layout file, which describes a structure of a specific UI of an Android app. The texts of extracted elements along with conversational history are fed into a model to predict the proper next action.",
+        "page": 7,
+        "section": "4.3.1 Direction 1: Read GUI as Text",
+        "anchor": "Sun et al. (2022)",
+        "span_id": "S-a4aa269f9f47",
+        "block": 114,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 7,
+        "blocks": [
+          114
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-554a58becf87",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "Sun et al. (2022) also leverage visual features by obtaining elements-level image features from",
+        "context": "Sun et al. (2022) also leverage visual features by obtaining elements-level image features from",
+        "page": 7,
+        "section": "4.3.2 Direction 2: Using Visual Information",
+        "anchor": "Sun et al. (2022)",
+        "span_id": "S-fac3c2158845",
+        "block": 118,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 7,
+        "blocks": [
+          118
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-554a58becf87",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      }
+    ],
+    "kind": "背景引用",
+    "status": "VERIFIED",
+    "reason": "The survey describes Sun et al. (2022) as deeply related work to WebTOD. The WebTOD section introduces Sun et al. (2022) among prior studies, jointly with Nakano et al. (2021) and Adept (2022).",
+    "confidence": 0.9,
+    "classifier": "llm",
+    "labels": [
+      "背景引用"
+    ],
+    "support": {
+      "背景引用": [
+        "S-a4aa269f9f47",
+        "S-52a5760a8bf7"
+      ]
+    },
+    "findings": [
+      {
+        "label": "背景引用",
+        "span_id": "S-a4aa269f9f47",
+        "quote": "Sun et al. (2022) conduct a deeply related work of WebTOD.",
+        "reason": "The survey describes Sun et al. (2022) as deeply related work to WebTOD.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "The survey describes Sun et al. (2022) as deeply related work to WebTOD.",
+        "citing_action": "The survey describes Sun et al. (2022) as deeply related work to WebTOD.",
+        "limitations": ""
+      },
+      {
+        "label": "背景引用",
+        "span_id": "S-52a5760a8bf7",
+        "quote": "This section introduces the concept of WebTOD along with challenges and previous studies (Nakano et al., 2021; Sun et al., 2022; Adept, 2022).",
+        "reason": "The WebTOD section introduces Sun et al. (2022) among prior studies, jointly with Nakano et al. (2021) and Adept (2022).",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "The WebTOD section introduces Sun et al. (2022) among prior studies, jointly with Nakano et al. (2021) and Adept (2022).",
+        "citing_action": "The WebTOD section introduces Sun et al. (2022) among prior studies, jointly with Nakano et al. (2021) and Adept (2022).",
+        "limitations": ""
+      }
+    ],
+    "reference": {
+      "reference_id": "R-554a58becf87",
+      "method": "title_author",
+      "text": "Liangtai Sun, Xingyu Chen, Lu Chen, Tianle Dai, Zichen Zhu, and Kai Yu. 2022. Meta-gui: Towards multi-modal conversational agents on mobile gui. In EMNLP.",
+      "page": 11,
+      "number": null,
+      "author_key": "sun",
+      "year_key": "2022"
+    },
+    "stage": "classified",
+    "author_overlap": "未发现作者重合线索"
+  },
+  "map": {
+    "S1": {
+      "evidence_id": "S-a4aa269f9f47",
+      "document_id": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+      "page": 7,
+      "section": "4.3.1 Direction 1: Read GUI as Text",
+      "text": "Sun et al. (2022) conduct a deeply related work of WebTOD.",
+      "anchor": "Sun et al. (2022)",
+      "paragraph_id": 114,
+      "source_hash": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+      "grouped": false,
+      "location": "body",
+      "end_page": 7
+    },
+    "S2": {
+      "evidence_id": "S-fac3c2158845",
+      "document_id": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+      "page": 7,
+      "section": "4.3.2 Direction 2: Using Visual Information",
+      "text": "Sun et al. (2022) also leverage visual features by obtaining elements-level image features from",
+      "anchor": "Sun et al. (2022)",
+      "paragraph_id": 118,
+      "source_hash": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+      "grouped": false,
+      "location": "body",
+      "end_page": 7
+    },
+    "S3": {
+      "evidence_id": "S-52a5760a8bf7",
+      "document_id": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+      "page": 5,
+      "section": "4 WebTOD",
+      "text": "This section introduces the concept of WebTOD along with challenges and previous studies (Nakano et al., 2021; Sun et al., 2022; Adept, 2022).",
+      "anchor": "Sun et al., 2022",
+      "paragraph_id": 84,
+      "source_hash": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+      "grouped": true,
+      "location": "body",
+      "end_page": 5
+    },
+    "S4": {
+      "evidence_id": "S-08dd65fd2e85e3df99ef",
+      "document_id": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+      "page": 7,
+      "section": "4.3.1 Direction 1: Read GUI as Text",
+      "text": "Sun et al. (2022) conduct a deeply related work of WebTOD. They study how a machine can interact with a mobile app interface for six TOD domains, weather, calendar, search, taxi, restaurant, and hotel.",
+      "anchor": "Sun et al. (2022)",
+      "paragraph_id": 114,
+      "source_hash": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+      "grouped": false,
+      "location": "body",
+      "end_page": 7,
+      "context_of": "S-a4aa269f9f47",
+      "same_block": true
+    },
+    "S5": {
+      "evidence_id": "S-fd49d212d40fd29d3291",
+      "document_id": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+      "page": 7,
+      "section": "4.3.1 Direction 1: Read GUI as Text",
+      "text": "Sun et al. (2022) conduct a deeply related work of WebTOD. They study how a machine can interact with a mobile app interface for six TOD domains, weather, calendar, search, taxi, restaurant, and hotel. Specifically, they detect actionable elements in the model app by extracting them from a layout file, which describes a structure of a specific UI of an Android app. The texts of extracted elements along with conversational history are fed into a model to predict the proper next action.",
+      "anchor": "Sun et al. (2022)",
+      "paragraph_id": 114,
+      "source_hash": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+      "grouped": false,
+      "location": "body",
+      "end_page": 7,
+      "context_of": "S-a4aa269f9f47"
+    },
+    "S6": {
+      "evidence_id": "S-c679af080ba28fc5604d",
+      "document_id": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+      "page": 7,
+      "section": "4.3.1 Direction 1: Read GUI as Text",
+      "paragraph_id": 112,
+      "offset": 0,
+      "text": "To interact with the interface with only text, it is important to define effective text forms to understand and perform actions.",
+      "anchor": "",
+      "source_hash": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7"
+    },
+    "S7": {
+      "evidence_id": "S-53ab114605171bc8994f",
+      "document_id": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+      "page": 7,
+      "section": "4.3.1 Direction 1: Read GUI as Text",
+      "paragraph_id": 113,
+      "offset": 0,
+      "text": "natbot is an opensource project about GPT-3 model controlling a web browser2.",
+      "anchor": "",
+      "source_hash": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7"
+    },
+    "S8": {
+      "evidence_id": "S-cf40787a0f66301646e6",
+      "document_id": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+      "page": 7,
+      "section": "4.3.1 Direction 1: Read GUI as Text",
+      "paragraph_id": 113,
+      "offset": 78,
+      "text": "First, it parses the browser elements of a specific web page in text form.",
+      "anchor": "",
+      "source_hash": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7"
+    },
+    "S9": {
+      "evidence_id": "S-f4578979055783258c56",
+      "document_id": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+      "page": 7,
+      "section": "4.3.1 Direction 1: Read GUI as Text",
+      "paragraph_id": 113,
+      "offset": 153,
+      "text": "Link, image, button, and text box are examples of browser elements.",
+      "anchor": "",
+      "source_hash": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7"
+    },
+    "S10": {
+      "evidence_id": "S-fef54fc5275984d9e26c",
+      "document_id": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+      "page": 7,
+      "section": "4.3.1 Direction 1: Read GUI as Text",
+      "paragraph_id": 113,
+      "offset": 221,
+      "text": "Then, it inputs the list of parsed elements into InstructGPT (Ouyang et al., 2022) to make the model conduct actions on the web page to achieve a goal such as making a reservation at a restaurant.",
+      "anchor": "",
+      "source_hash": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7"
+    },
+    "S11": {
+      "evidence_id": "S-e98fad8ace68db074525",
+      "document_id": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+      "page": 7,
+      "section": "4.3.1 Direction 1: Read GUI as Text",
+      "paragraph_id": 113,
+      "offset": 418,
+      "text": "It allows limited actions for the control, e.g., scrolling, clicking, and typing and an element is one of the candidates for natbot to act on.",
+      "anchor": "",
+      "source_hash": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7"
+    },
+    "S12": {
+      "evidence_id": "S-1ebf649d3183ad363f12",
+      "document_id": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+      "page": 7,
+      "section": "4.3.2 Direction 2: Using Visual Information",
+      "paragraph_id": 116,
+      "offset": 0,
+      "text": "Sometimes, the text does not contain enough information in terms of representing the state of GUIs.",
+      "anchor": "",
+      "source_hash": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7"
+    },
+    "S13": {
+      "evidence_id": "S-76ca1f25e244113cfb0f",
+      "document_id": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+      "page": 7,
+      "section": "4.3.2 Direction 2: Using Visual Information",
+      "paragraph_id": 116,
+      "offset": 100,
+      "text": "We discuss two reasons here.",
+      "anchor": "",
+      "source_hash": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7"
+    },
+    "S14": {
+      "evidence_id": "S-1ea702a630d463364302",
+      "document_id": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+      "page": 7,
+      "section": "4.3.2 Direction 2: Using Visual Information",
+      "paragraph_id": 116,
+      "offset": 129,
+      "text": "First, the web/mobile",
+      "anchor": "",
+      "source_hash": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7"
+    },
+    "S15": {
+      "evidence_id": "S-4448750b802aa34d62ba",
+      "document_id": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+      "page": 7,
+      "section": "4.3.2 Direction 2: Using Visual Information",
+      "paragraph_id": 117,
+      "offset": 0,
+      "text": "UIs consist of hierarchical elements and sometimes their structural information would be missed by parsing them as text sequences.",
+      "anchor": "",
+      "source_hash": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7"
+    },
+    "S16": {
+      "evidence_id": "S-32bd1b501be201ce1d32",
+      "document_id": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+      "page": 7,
+      "section": "4.3.2 Direction 2: Using Visual Information",
+      "paragraph_id": 117,
+      "offset": 131,
+      "text": "Second, some of the information on the web/mobile page is given as an actual image, which may include text.",
+      "anchor": "",
+      "source_hash": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7"
+    },
+    "S17": {
+      "evidence_id": "S-c9a29fea6fb6058efcca",
+      "document_id": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+      "page": 7,
+      "section": "4.3.2 Direction 2: Using Visual Information",
+      "paragraph_id": 117,
+      "offset": 239,
+      "text": "An example is an image-based advertisement that contains textual product information.",
+      "anchor": "",
+      "source_hash": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7"
+    },
+    "S18": {
+      "evidence_id": "S-71a6746f21f012860c1b",
+      "document_id": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+      "page": 7,
+      "section": "4.3.2 Direction 2: Using Visual Information",
+      "paragraph_id": 118,
+      "offset": 0,
+      "text": "Sun et al. (2022) also leverage visual features by obtaining elements-level image features from",
+      "anchor": "",
+      "source_hash": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7"
+    },
+    "S19": {
+      "evidence_id": "S-b0a933de87c8448bec4c",
+      "document_id": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+      "page": 8,
+      "section": "5.2 Leveraging Human-to-Human Dialogues",
+      "paragraph_id": 127,
+      "offset": 0,
+      "text": "can leverage these logs and app/web interfaces the agents use.",
+      "anchor": "",
+      "source_hash": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7"
+    },
+    "S20": {
+      "evidence_id": "S-297cf58cf4411ef2b199",
+      "document_id": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+      "page": 8,
+      "section": "5.2 Leveraging Human-to-Human Dialogues",
+      "paragraph_id": 127,
+      "offset": 63,
+      "text": "Imagine there exist dialogue logs between human clients and human agents in targetdomain real situations and action logs through an app/mobile interface created by human agents in the middle.",
+      "anchor": "",
+      "source_hash": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7"
+    },
+    "S21": {
+      "evidence_id": "S-d97f748e5e6957cb5ee8",
+      "document_id": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+      "page": 8,
+      "section": "5.2 Leveraging Human-to-Human Dialogues",
+      "paragraph_id": 127,
+      "offset": 255,
+      "text": "These logs can be used for training the TOD model.",
+      "anchor": "",
+      "source_hash": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7"
+    },
+    "S22": {
+      "evidence_id": "S-6a6ceeb1372775570a22",
+      "document_id": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+      "page": 8,
+      "section": "5.2 Leveraging Human-to-Human Dialogues",
+      "paragraph_id": 127,
+      "offset": 306,
+      "text": "The customer service center scenario introduced in Section 3.2 shows an example log.",
+      "anchor": "",
+      "source_hash": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7"
+    },
+    "S23": {
+      "evidence_id": "S-d11acb971bbefb8afe6c",
+      "document_id": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+      "page": 8,
+      "section": "5.2 Leveraging Human-to-Human Dialogues",
+      "paragraph_id": 128,
+      "offset": 0,
+      "text": "Suppose that a customer service center collects enormous conversation and execution logs.",
+      "anchor": "",
+      "source_hash": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7"
+    },
+    "S24": {
+      "evidence_id": "S-6e7514594c10e340f2c3",
+      "document_id": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+      "page": 8,
+      "section": "5.2 Leveraging Human-to-Human Dialogues",
+      "paragraph_id": 128,
+      "offset": 90,
+      "text": "It diminishes the need to collect training data and thus decreases the implementation cost of the TOD system.",
+      "anchor": "",
+      "source_hash": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7"
+    },
+    "S25": {
+      "evidence_id": "S-b9a141c7ce376d97c105",
+      "document_id": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7",
+      "page": 8,
+      "section": "6.1 Overcoming Limitations of SF-TOD",
+      "paragraph_id": 129,
+      "offset": 0,
+      "text": "To overcome the limitations discussed in Section 3, various approaches have been proposed.",
+      "anchor": "",
+      "source_hash": "eec7b7920ce7ee51e8a628ea92848d35822f42c0d2f8daa8b920599049057ce7"
+    }
+  },
+  "seconds": 125.11,
+  "cost": {
+    "model": 5
+  }
+}

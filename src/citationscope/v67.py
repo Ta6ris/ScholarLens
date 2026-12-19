@@ -7,6 +7,12 @@ prefix = "v67:"
 
 
 def ask(model,packet,paths,st,idx,ref,edge):
+    if st.get("version")=="V7.2":
+        packet["linked_action"]=(
+            "For a single marked target followed immediately by an explicit We use/adopt/build on "
+            "sentence repeating that exact target name, bind BOTH via source.id and outcome.id + "
+            "verbatim complete outcome.quote (ACTUAL_USE or METHOD_ADOPTION). No implicit subjects, "
+            "other objects, or speculative actions. Prefer a self-contained marked action when available.")
     steps=st["steps"]
     reads=[s for s in steps if s.get("actual")]
     stale=0

@@ -218,14 +218,46 @@ def command(action,paths,used):
 def investigate(edge,scholarly,model,document,blocks,tried,contribution,*,adapter=None):
     store=model.store
     loc=v6.find_location(blocks,edge)
+    handoff=getattr(model,"preview_handoff",None)
+    if handoff is not None:
+        from .v68 import alternate_location
+        if getattr(model,"recover_numbered",False):
+            from .v71 import rebound as alternate_location
+        loc=alternate_location(store,blocks,edge.target,loc)
     if hasattr(adapter,"alternate_location"):
         loc=adapter.alternate_location(store,blocks,edge.target,loc)
+    if getattr(model,"restored",False):
+        from .v85 import appendix,resolve
+        blocks=appendix(blocks)
+        loc,_=resolve(blocks,edge.target)
+    enhanced=getattr(model,"v87",False)
+    if enhanced:
+        from . import v87
+        extra=v87.expand(loc,blocks,edge)
     idx=v6.DocumentIndex(document,blocks,loc)
     key=getattr(adapter,"prefix","v62:" if adapter else "v61:")+v6.digest([edge.model_dump(),idx.digest,contribution,model.settings.openai_model,list(idx.bound)])
     st=store.get(key) or dict(records={},revisions=[],rejected=[],steps=[],pool={},used=[],stop="",binding="",gaps=[],pin=[])
     if st["binding"]:
         loc=v6.find_location(blocks,edge,st["binding"])
         idx=v6.DocumentIndex(document,blocks,loc)
+    if getattr(model,"link_actions",False):
+        from .v72 import attach
+        st["version"]="V7.2"
+        if getattr(model,"society_check",False):
+            st["semantic_review"]=True
+        if getattr(model,"global_order",False):
+            st["direct_inheritance"]=True
+            if getattr(model,"close_review",False):
+                st["close_review"]=True
+                if getattr(model,"contributions",None):
+                    st["contributions"]=model.contributions
+                    if getattr(model,"evidence_chain",False):
+                        st["evidence_chain"]=True
+        attach(idx,blocks)
+    if enhanced:
+        st["v87"]=True
+        for span in extra:
+            idx.fragments[span.span_id]["link"]=span.probe_source
     pool=st["pool"]
     def add(rows):
         seen={r["evidence_id"] for r in pool.values()}
@@ -238,7 +270,22 @@ def investigate(edge,scholarly,model,document,blocks,tried,contribution,*,adapte
                 seen.add(row["evidence_id"])
         return new
     if not pool:
-        add(adapter.initial(idx) if adapter else v6.initial(idx))
+        if handoff is None:
+            add(adapter.initial(idx) if adapter else v6.initial(idx))
+        else:
+            from .v7 import first_screen
+            if st.get("direct_inheritance"):
+                from .v82 import screen as choose
+                screen=choose(idx,handoff,edge.target)
+            else:
+                screen=first_screen(idx,handoff)
+            if enhanced:
+                screen=[r for r in screen if not r.get("link")]
+            add(screen)
+            if enhanced:
+                add([idx.fragments[s.span_id] for s in extra])
+            if st.get("version")=="V7.2":
+                add([idx.neighbors[r["evidence_id"]] for r in screen if r["evidence_id"] in idx.neighbors][:(5 if st.get("close_review") else 3)])
     for turn in range(len(st["steps"]),min(8,model.settings.research_steps)):
         if st["stop"]:
             break
@@ -265,6 +312,9 @@ def investigate(edge,scholarly,model,document,blocks,tried,contribution,*,adapte
             reference=loc.reference.model_dump() if loc.reference else None,visible=visible,schema=schema(visible,paths),
             saved={k:q["statement"] for k,q in st["records"].items()},remaining=8-turn,unresolved=st["gaps"][-6:],
             exhausted=st["used"],available=list(paths),resolve=[k for k in paths if k in ("compare","reparse")])
+        if handoff is not None:
+            packet["submit_ids"]=[k for k,r in visible.items() if r["evidence_id"] in idx.bound]
+            packet["submission_rule"]="Only submit_ids are direct sources. Other text is context. Resolve missing references before a claim, or finish with a gap."
         reply=adapter.ask(model,packet,paths,st,idx,loc.reference,edge) if adapter else model.ask("facts_v61",packet)
         step=dict(visible=shown,before=before,errors=[],added=[],reviews=[],proposals=[],executed=False,action="invalid")
         st["steps"].append(step)
@@ -314,20 +364,43 @@ def investigate(edge,scholarly,model,document,blocks,tried,contribution,*,adapte
                 details[int(n)]["repair_result"]=[err,d]
                 if not err:
                     step.setdefault("recovered",[]).append(int(n))
-        if action.get("op")=="finish" and hasattr(adapter,"repair"):
+        if st.get("contributions") and action.get("op")=="finish":
+            from .v84 import review_close
+            if review_close(st,step,min(8,model.settings.research_steps)-turn,model):
+                if enhanced:
+                    st["pending"]={f"P{turn+1}.{n}":dict(kind=q.get("kind"),source=q.get("source"),
+                        statement=q.get("statement"),error=e[0]) for n,(q,e) in enumerate(zip(facts,step["reviews"]))
+                        if e and e[0]!="duplicate_fact" and isinstance(q,dict)}
+                    step["pending"]=st["pending"]
+                action={"op":"review"}
+        elif action.get("op")=="finish" and hasattr(adapter,"repair"):
             adapter.repair(step,st,visible,idx,loc.reference,edge,model)
         for n,errors in enumerate(step["reviews"]):
             if n not in step.get("recovered",[]):
                 step["errors"].extend(errors)
                 if errors:
                     st["pin"].extend(x["id"] for x in details[n].get("ids",[]))
+        if st.get("close_review") and action.get("op")=="finish":
+            from .v83 import reconsider
+            action=reconsider(step,st,paths) or action
         try:
-            tool,arg=command(action,paths,st["used"])
+            tool,arg=("review","") if step.get("review_close") else command(action,paths,st["used"])
         except ValueError as exc:
             step["errors"].append("next:"+str(exc)[:120])
         else:
             step["executed"]=True
-            if tool=="finish":
+            if step.get("review_close"):
+                step["action"]="review"
+            elif tool=="finish":
+                if st.get("pending_kinds"):
+                    accepted={r["kind"] for cid,r in st["records"].items() if cid not in st["before_review"]}
+                    if set(st["pending_kinds"])-accepted:
+                        step["errors"].append("unresolved_at_close")
+                if enhanced:
+                    step["legacy_errors"]=list(step["errors"])
+                    if st.get("pending") and "unresolved_at_close" in step["errors"]:
+                        step["errors"].remove("unresolved_at_close")
+                    v87.settle(st,step,reply)
                 if st["records"]:
                     st["stop"]="PARTIAL" if step["errors"] else "FINISHED"
                 else:
@@ -342,6 +415,8 @@ def investigate(edge,scholarly,model,document,blocks,tried,contribution,*,adapte
                     step["redisplayed"]=arg
                 elif tool=="anchor":
                     step["added"]=add([idx.fragments[arg]])
+                    if st.get("close_review") and arg in idx.neighbors:
+                        step["added"]+=add([idx.neighbors[arg]])
                 elif tool in ("compare","reparse"):
                     candidate=v6.find_location(blocks,edge,tool)
                     if candidate.excerpts:

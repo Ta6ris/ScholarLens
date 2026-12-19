@@ -1,5 +1,5 @@
 const $ = id => document.getElementById(id)
-const pages = {home:['◫','调研总览'], paired:['⇄','V8.7 配对实验'], rank:['≡','代表作筛选'], graph:['◎','影响力图谱'], evidence:['▤','证据浏览'], eco:['◇','开源与产业'], trace:['↳','智能体轨迹'], eval:['▥','实验评测'], new:['＋','发起调研']}
+const pages = {home:['◫','调研总览'], rank:['≡','代表作筛选'], graph:['◎','影响力图谱'], evidence:['▤','证据浏览'], eco:['◇','开源与产业'], trace:['↳','智能体轨迹'], eval:['▥','实验评测'], new:['＋','发起调研']}
 let baseline, liveRun, meta, data, run, page='home', timer, step=0, currentId='', graphObserver
 const esc = value => String(value ?? '—').replace(/[&<>"']/g, c => '&#'+c.charCodeAt(0)+';')
 const tag = (s,dim=false) => `<span class="tag ${dim?'dim':''}">${esc(s)}</span>`
@@ -41,7 +41,7 @@ async function load(name){
   }
   if(name!==$('runs').value)return
   baseline=null
-  if(name!=='kaiyu-deep-1215' && result.manifest.scope.scholar==='Kai Yu' && meta.runs.includes('kaiyu-deep-1215')){
+  if(!result.frozen && name!=='kaiyu-deep-1215' && result.manifest.scope.scholar==='Kai Yu' && meta.runs.includes('kaiyu-deep-1215')){
     const previous=await api('result/kaiyu-deep-1215').catch(()=>null)
     if(name!==$('runs').value)return
     baseline=previous
@@ -55,11 +55,16 @@ async function load(name){
 async function init(){
   meta=await api('runs')
   $('runs').innerHTML=meta.runs.map(name=>opt(name,name)).join('')
-  $('runs').onchange=()=>load($('runs').value)
+  $('runs').onchange=()=>{
+    const url=new URL(location.href)
+    url.searchParams.set('run',$('runs').value)
+    url.searchParams.set('view',page)
+    history.replaceState(null,'',url)
+    load($('runs').value)
+  }
   const requested=new URLSearchParams(location.search).get('run')
   if(meta.runs.includes(requested))$('runs').value=requested
-  if(new URLSearchParams(location.search).get('view')==='paired')show('paired')
-  else if(meta.runs.length) await load($('runs').value)
+  if(meta.runs.length) await load($('runs').value)
   else show('new')
   await live()
   setInterval(live,5000)
@@ -78,13 +83,17 @@ function show(tab){
   clearInterval(timer)
   graphObserver?.disconnect()
   page=tab
+  if(run){
+    const url=new URL(location.href)
+    url.searchParams.set('view',page)
+    url.searchParams.set('run',run)
+    history.replaceState(null,'',url)
+  }
   $('live').hidden=tab==='eco'
   $('section').textContent=pages[page][1]
   document.querySelector('nav').innerHTML=Object.entries(pages).filter(([k])=>k!=='new').map(([k,[icon,label]])=>`<button data-tab="${k}" class="${page===k?'active':''}"><span>${icon}</span>${label}</button>`).join('')
-  $('runs').hidden=tab==='paired'
-  if(tab==='paired')$('live').hidden=true
-  if(!data&&tab!=='new'&&tab!=='paired'){location.href='/?view='+tab;return}
-  ;({home,paired,rank,graph,evidence,eco,trace,eval:evaluation,new:launch})[page]()
+  if(!data&&tab!=='new')return
+  ;({home,rank,graph,evidence,eco,trace,eval:evaluation,new:launch})[page]()
   window.scrollTo(0,0)
 }
 function comparison(){
@@ -103,19 +112,28 @@ function home(){
   const c=data.coverage,s=data.manifest.scope
   const ids=[...new Set(data.high_value_evidence.map(x=>x.evidence_id))]
   $('view').innerHTML=`<div class="row"><div>${title(s.scholar_zh+'  '+s.scholar,s.institution_zh+'  ·  '+s.from_year+'–'+s.to_year+'  ·  '+data.manifest.started_at.slice(0,10))}</div>
-  ${!c.attempted?tag('待核查正文',true):data.validation?.valid?tag('✓ 自动回查通过'):tag('尚未通过回查',true)}</div>`+
-  metrics([['代表作',works().length],['候选引用关系',c.candidates],['取得全文的关系',c.pdf_obtained],['高价值引用论文',c.high_value.distinct_papers]])+
-  comparison()+
+  ${!c.attempted?tag('待核查正文',true):data.validation?.valid?tag('✓ 自动回查通过'):data.frozen?tag('V8.7 · 冻结调查'):tag('尚未通过回查',true)}</div>`+
+  metrics([['代表作',works().length],[data.frozen?'冻结引用关系':'候选引用关系',c.candidates],['取得全文的关系',c.pdf_obtained],['高价值引用论文',c.high_value.distinct_papers]])+
+  (data.frozen?card('<div class="row"><b>固定代表作 · 各调查 20 篇</b>'+goto('rank','查看检索过程')+'</div><p>沿用 V8.6 的候选顺序与身份核验。高价值数量为自动判定，含 1 篇争议案例。作者独立性尚未确认。</p>'+goto('graph','查看影响力图谱')+'　'+goto('eval','查看实验评测')):comparison())+
   `<div class="grid">${card('<div class="row"><h2>代表作与核查进度</h2>'+goto('rank','选文依据')+'</div>'+
   works().map(w=>entry(`<b>${esc(w.title)}</b><div class="sub">定位 ${w.body_located} 条 · 核实 ${w.status.VERIFIED||0} 条</div>`+bar('已尝试',w.attempted,w.candidates))).join(''))}
   <div>${card('<h2>从全文到结论</h2>'+bar('匹配全文',c.pdf_obtained,c.attempted)+bar('定位引用',c.body_located,c.pdf_obtained)+bar('核实用途',c.status.VERIFIED||0,c.body_located)+'<small>每项以其上一阶段为分母，按引用关系计。</small>')}
   <br>${card('<h2>引用用途</h2>'+Object.entries(c.verified_labels).map(([k,v])=>bar(k,v,c.status.VERIFIED)).join('')+'<small>同一关系可包含多个用途。</small>')}</div></div>`+
   card('<div class="row"><h2>高价值证据</h2>'+goto('evidence','全部证据')+'</div>'+ '<p class="sub">有正向证据的论文 '+c.high_value.b_papers+' 篇，其中含已核实重要引用者的论文 '+c.high_value.a_papers+' 篇。署名仅说明参与，评价归于论文作者集体。</p>'+ (ids.map(id=>{
     const e=data.evidence.find(x=>x.evidence_id===id)
-    return entry(tag(workName(e.target.title))+button(id,e.citing.title)+'<p>'+esc(high(id)[0].attribution_reason)+'</p>')
+    return entry(tag(workName(e.target.title))+button(id,e.citing.title)+(e.note?tag('复核有争议',true):'')+'<p>'+esc(high(id)[0].attribution_reason)+'</p>')
   }).join('')||'本轮尚无已核实的高价值证据。'))
 }
 function rank(){
+  if(data.frozen){
+    $('view').innerHTML=title('代表作与引用检索','两篇代表作由实验指定。下列检索与排序来自历史快照，V8.7 复用 V8.6 冻结顺序，仅重新调查正文。')+
+    works().map(w=>card('<div class="row"><h2>'+esc(w.key)+'</h2>'+tag(w.start+' 至 '+w.until)+'</div>'+
+      metrics([['来源记录',w.raw],['候选池',w.pool],['排序列表',w.ranked],['正文调查',w.picks.length]])+
+      '<details><summary>检索来源与返回状态 · '+esc(w.query)+'</summary>'+table(['来源','状态','返回量'],w.sources.map(s=>[esc(s.source),esc(s.status),esc(s.count)]))+'</details>'+
+      '<h3>冻结候选与筛选依据</h3>'+w.picks.map((p,i)=>entry(tag('#'+(i+1)+' · '+p.cid,true)+button(p.id,p.title)+(p.grade?tag(p.grade):'')+
+      '<p>'+esc(p.why)+'</p><small>'+esc(p.sources.join(' · '))+'</small>')).join(''))).join('<br>')
+    return
+  }
   const rows=data.representative_ranking
   $('view').innerHTML=title('代表作筛选','按学术排序展示候选。试查中的技术词与作者姓名只用于排序，生态缺失项不记零分。')+
   card(`<div class="tools"><label>生态权重模拟 <input type="range" min="0" max="60" value="20" id="weight"></label><b id="percent"></b><label><input type="checkbox" id="only"> 只看入选</label></div><div id="ranking"></div>`)
@@ -150,9 +168,9 @@ function evidence(){
     <select id="type"><option value="">全部用途</option>${['高价值','待复核','未取得全文',...Object.keys(data.coverage.verified_labels)].map(t=>opt(t,t)).join('')}</select></div>`+card('<div id="list"></div>')
   function draw(){
     const t=$('type').value,w=$('work').value,q=$('query').value.toLowerCase()
-    const rows=data.evidence.filter(e=>(!w||e.target.title===w)&&(!q||JSON.stringify([e.evidence_id,e.citing.title,e.excerpts,e.reason]).toLowerCase().includes(q))&&
+    const rows=data.evidence.filter(e=>(!w||e.target.title===w)&&(!q||JSON.stringify([e.candidate,e.evidence_id,e.citing.title,e.excerpts,e.reason]).toLowerCase().includes(q))&&
       (!t||e.labels.includes(t)||(t==='高价值'&&high(e.evidence_id).length)||(t==='待复核'&&e.status==='NEEDS_REVIEW')||(t==='未取得全文'&&!e.document)))
-    $('list').innerHTML='<h2>'+rows.length+' 条核查记录</h2>'+rows.map(e=>entry(impact(e.evidence_id)+button(e.evidence_id,e.citing.title)+'<br>'+tag(workName(e.target.title),true)+(e.labels.length?e.labels.map(l=>tag(l)).join(''):tag(e.document?'待复核':'未取得全文',true))+'<small>'+esc(e.evidence_id)+'</small>')).join('')
+    $('list').innerHTML='<h2>'+rows.length+' 条核查记录</h2>'+rows.map(e=>entry(impact(e.evidence_id)+(e.note?tag('复核有争议',true):'')+button(e.evidence_id,e.citing.title)+'<br>'+tag(workName(e.target.title),true)+(e.labels.length?e.labels.map(l=>tag(l)).join(''):tag(e.document?'待复核':'未取得全文',true))+'<small>'+esc(e.evidence_id)+'</small>')).join('')
   }
   $('work').onchange=$('type').onchange=$('query').oninput=draw
   draw()
@@ -168,7 +186,7 @@ async function detail(id){
   const claims=(data.impact_claims||[]).filter(c=>c.evidence_id===id)
   const independence=data.research_evaluation?.independence[id]
   $('detail').innerHTML=`<h2>${esc(e.citing.title)}</h2>${tag(e.target.title,true)} ${buttonTrace(id)}
-  <div class="dual"><div id="pdf">${link(url,'打开公开全文')}</div><div><h3>核查结果 · ${esc(id)}</h3><p>${esc(e.reason)}</p>
+  <div class="dual"><div id="pdf">${link(url,'打开公开全文')}</div><div><h3>核查结果 · ${esc(id)}</h3><p>${esc(e.reason)}</p>${e.note?entry(tag('复核有争议')+esc(e.note)):''}${data.frozen?tag(e.candidate)+' '+tag(e.independence,true):''}
   <p>${tag(e.author_overlap||'作者重合情况未知',true)}</p>
   ${independence?entry(tag(independence.status,true)+' '+esc(independence.basis||independence.limitation||'')):''}
   ${research?entry('<b>调查停止</b> '+tag(research.stop,true)+'<p>'+esc(research.reason)+'</p>'+
@@ -241,6 +259,10 @@ function graph(){
 }
 async function eco(){
   const root=$('view'), current=run
+  if(data.frozen){
+    root.innerHTML=title('开源与产业','本轮仅调查论文引用，未运行生态分析。可切换至包含生态结果的运行记录。')
+    return
+  }
   const result=data.ecosystem_impact
   const archived=meta.runs.includes(ecosystemRun)&&run!==ecosystemRun ?
     '/?run='+encodeURIComponent(ecosystemRun)+'&view=eco' : ''
@@ -264,7 +286,7 @@ async function eco(){
 }
 function trace(){
   const rows=data.agent.filter(x=>!currentId||x.evidence_ids?.includes(currentId))
-  $('view').innerHTML=title('智能体轨迹','按真实事件顺序回放，单步检查触发原因、工具返回与后续决策。')+
+  $('view').innerHTML=title('智能体轨迹',data.frozen?'按代表作、冻结排名和调查轮次回放。点击论文编号可查看原文。':'按真实事件顺序回放，单步检查触发原因、工具返回与后续决策。')+
     `<div class="tools"><button id="play" class="primary">播放</button><button id="prev">上一步</button><button id="next">下一步</button><button data-tab="trace">全部事件</button>${esc(currentId||run)}</div><div class="dual">${card('<div id="trace"></div>')}${card('<div id="event"></div>')}</div>`
   function stop(){clearInterval(timer);timer=null;$('play').textContent='播放'}
   function draw(){
@@ -292,11 +314,24 @@ function trace(){
   draw()
 }
 function evaluation(){
+  if(data.frozen){
+    const rows=works().map(w=>{
+      const {previous:a,current:b}=data.summary[w.key]
+      const diff=(x,y)=>esc(x+' → '+y)
+      return [esc(w.key),diff(a.B,b.B),diff(a.A,b.A),diff(a.substantive,b.substantive),diff(a.stops.FINISHED,b.stops.FINISHED),diff(a.steps,b.steps)]
+    })
+    $('view').innerHTML=title('实验评测','V8.6 → V8.7 · 同一批 40 篇 PDF · deepseek-v4.1-flash-1017')+
+      card(table(['代表作','B 类（含 A）','A 类','非背景事实篇数','正常收尾','决策轮数'],rows)+
+      '<p>原有 11 篇 B 类均保留，按论文和正向类型计保留 13 / 16 项。新增 3 篇中有 1 篇归属存疑。两版均无已确认独立的 B 类。</p>'+
+      '<p>按旧收尾规则重算新轨迹，19 篇可正常结束。新规则允许 3 篇撤回主张，另有 5 篇因明确缺口转为部分完成。</p>'+
+      data.evidence.filter(e=>e.note).map(e=>entry(button(e.evidence_id,e.citing.title)+esc(e.note))).join(''))
+    return
+  }
   const c=data.coverage,v=data.validation,x=data.experiments
   const lab=data.research_evaluation
   $('view').innerHTML=title('实验评测','自动指标衡量覆盖和可回查性。人工语义评分待独立标注。')+
   metrics([['决策次数',c.decisions],['回查关系',v?.checked_evidence],['验证错误',v?.errors?.length],['模型响应解析',c.model_request_outcomes.parsed||0]])+
-  comparison()+ '<br>'+card('<h2>未核实原因</h2>'+Object.entries({fulltext_unavailable:'未取得全文',reference_unresolved:'参考文献未匹配',reference_only:'未找到正文',located_unknown:'引用用途存疑'}).map(([k,v])=>{
+  (data.frozen?card('<div class="row"><b>固定代表作 · 各调查 20 篇</b>'+goto('rank','查看检索过程')+'</div><p>沿用 V8.6 的候选顺序与身份核验。高价值数量为自动判定，含 1 篇争议案例。作者独立性尚未确认。</p>'+goto('graph','查看影响力图谱')+'　'+goto('eval','查看实验评测')):comparison())+ '<br>'+card('<h2>未核实原因</h2>'+Object.entries({fulltext_unavailable:'未取得全文',reference_unresolved:'参考文献未匹配',reference_only:'未找到正文',located_unknown:'引用用途存疑'}).map(([k,v])=>{
     const items=data.evidence.filter(e=>e.stage===k)
     return '<details><summary>'+v+' · '+items.length+'</summary>'+items.map(e=>entry(button(e.evidence_id,e.citing.title)+'<p>'+esc(e.reason)+'</p>')).join('')+'</details>'
   }).join(''))+'<br>'+
@@ -352,19 +387,7 @@ document.addEventListener('click',async event=>{
   const b=event.target.closest('button')
   if(!b)return
   const x=b.dataset
-  if(x.tab){
-    if(x.tab==='paired'||page==='paired'){
-      const url=new URL(location.href)
-      url.searchParams.set('view',x.tab)
-      history.replaceState(null,'',url)
-      if(page==='paired'&&!data&&x.tab!=='new'&&x.tab!=='paired'){
-        if(meta.runs.length)await load($('runs').value)
-        else show('new')
-        return
-      }
-    }
-    currentId='';step=0;show(x.tab)
-  }
+  if(x.tab){currentId='';step=0;show(x.tab)}
   if(x.id)await detail(x.id)
   if(x.trace){document.querySelector('dialog').close();currentId=x.trace;step=0;show('trace')}
   if(x.control){

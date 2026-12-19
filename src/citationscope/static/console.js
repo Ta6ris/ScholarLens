@@ -1,5 +1,5 @@
 const $ = id => document.getElementById(id)
-const pages = {home:['◫','调研总览'], rank:['≡','代表作筛选'], graph:['◎','影响力图谱'], evidence:['▤','证据浏览'], eco:['◇','开源与产业'], trace:['↳','智能体轨迹'], eval:['▥','实验评测'], new:['＋','发起调研']}
+const pages = {home:['◫','调研总览'], paired:['⇄','V8.7 配对实验'], rank:['≡','代表作筛选'], graph:['◎','影响力图谱'], evidence:['▤','证据浏览'], eco:['◇','开源与产业'], trace:['↳','智能体轨迹'], eval:['▥','实验评测'], new:['＋','发起调研']}
 let baseline, liveRun, meta, data, run, page='home', timer, step=0, currentId='', graphObserver
 const esc = value => String(value ?? '—').replace(/[&<>"']/g, c => '&#'+c.charCodeAt(0)+';')
 const tag = (s,dim=false) => `<span class="tag ${dim?'dim':''}">${esc(s)}</span>`
@@ -58,7 +58,8 @@ async function init(){
   $('runs').onchange=()=>load($('runs').value)
   const requested=new URLSearchParams(location.search).get('run')
   if(meta.runs.includes(requested))$('runs').value=requested
-  if(meta.runs.length) await load($('runs').value)
+  if(new URLSearchParams(location.search).get('view')==='paired')show('paired')
+  else if(meta.runs.length) await load($('runs').value)
   else show('new')
   await live()
   setInterval(live,5000)
@@ -80,8 +81,10 @@ function show(tab){
   $('live').hidden=tab==='eco'
   $('section').textContent=pages[page][1]
   document.querySelector('nav').innerHTML=Object.entries(pages).filter(([k])=>k!=='new').map(([k,[icon,label]])=>`<button data-tab="${k}" class="${page===k?'active':''}"><span>${icon}</span>${label}</button>`).join('')
-  if(!data&&tab!=='new')return
-  ;({home,rank,graph,evidence,eco,trace,eval:evaluation,new:launch})[page]()
+  $('runs').hidden=tab==='paired'
+  if(tab==='paired')$('live').hidden=true
+  if(!data&&tab!=='new'&&tab!=='paired'){location.href='/?view='+tab;return}
+  ;({home,paired,rank,graph,evidence,eco,trace,eval:evaluation,new:launch})[page]()
   window.scrollTo(0,0)
 }
 function comparison(){
@@ -349,7 +352,19 @@ document.addEventListener('click',async event=>{
   const b=event.target.closest('button')
   if(!b)return
   const x=b.dataset
-  if(x.tab){currentId='';step=0;show(x.tab)}
+  if(x.tab){
+    if(x.tab==='paired'||page==='paired'){
+      const url=new URL(location.href)
+      url.searchParams.set('view',x.tab)
+      history.replaceState(null,'',url)
+      if(page==='paired'&&!data&&x.tab!=='new'&&x.tab!=='paired'){
+        if(meta.runs.length)await load($('runs').value)
+        else show('new')
+        return
+      }
+    }
+    currentId='';step=0;show(x.tab)
+  }
   if(x.id)await detail(x.id)
   if(x.trace){document.querySelector('dialog').close();currentId=x.trace;step=0;show('trace')}
   if(x.control){

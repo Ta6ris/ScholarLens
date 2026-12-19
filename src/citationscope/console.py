@@ -36,6 +36,43 @@ def folder(run):
     return root / run
 
 
+@app.get("/api/paired")
+def paired_results():
+    import csv
+    path = root / "v87-main-01" / "paired.csv"
+    if not path.is_file():
+        raise HTTPException(404, "缺少 V8.7 配对结果")
+    with path.open(encoding="utf-8-sig", newline="") as stream:
+        rows = list(csv.DictReader(stream))
+    notes = json.loads(path.with_name("review-notes.txt").read_text(encoding="utf8"))
+    for row in rows:
+        row["note"] = notes.get(row["target"] + "/" + row["id"], "")
+    return rows
+
+
+@app.get("/api/paired/{index}")
+def paired_detail(index: int):
+    rows = paired_results()
+    if not 0 <= index < len(rows):
+        raise HTTPException(404)
+    row = rows[index]
+    result = []
+    for version in ("v86-main-01", "v87-main-01"):
+        for path in (root / version / "relations").glob("*.json"):
+            r = json.loads(path.read_text(encoding="utf8"))
+            if (r["key"], r["id"]) != (row["target"], row["id"]):
+                continue
+            result.append(dict(
+                pdf=r["evidence"]["document"]["sha256"], stop=r["stop"],
+                claims=[{k: c[k] for k in ("kind", "statement", "proof", "page")} for c in r["claims"]],
+                steps=[{k: s.get(k) for k in ("action", "where", "question", "errors", "resolved", "new")}
+                       for s in r["steps"]]))
+            break
+    if len(result) != 2 or result[0]["pdf"] != result[1]["pdf"]:
+        raise HTTPException(409, "配对原文不一致")
+    return result
+
+
 @app.get("/api/runs")
 def runs():
     settings = Settings()

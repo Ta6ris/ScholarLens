@@ -215,15 +215,12 @@ const graphKinds = {
   '明确正面评价':'#2d7860',
   '方法采用':'#376da5',
   '方法扩展':'#725697',
-  '其他':'#637581',
-  '开源与产业资源':'#9a5c24',
-  '已核验引用者':'#187a80'
+  '知名学者引用':'#9a5c24',
+  '其他':'#637581'
 }
 const graphLayers = [
-  ['high','高价值引用','当前作品暂无已确认的高价值引用证据。'],
-  ['all','全部引用','当前作品暂无引用论文记录。'],
-  ['people','引用者','当前作品暂无已核验且关联到引用证据的作者或团队。'],
-  ['resources','资源','当前作品暂无关联的开源与产业资源。']
+  ['high','高价值引用','当前作品暂无已确认的高价值引用证据或知名学者引用。'],
+  ['all','全部引用','当前作品暂无引用论文记录。']
 ]
 const citationLabels = row => [...new Set([row.kind,...(row.labels||[])].filter(Boolean))]
 const graphCitationKind = kind => ['明确正面评价','方法采用','方法扩展'].includes(kind) ? kind : '其他'
@@ -259,7 +256,7 @@ function graphPapers(rows){
 }
 
 function graph(){
-  $('view').innerHTML=title('影响力图谱','选择一篇代表作，点击节点查看引用证据、引用者身份或资源来源。')+
+  $('view').innerHTML=title('影响力图谱','选择一篇代表作，点击节点查看引用证据或引用者身份。')+
     `<div class="graph-controls">
       <label for="target">目标作品 <select id="target">${works().map(w=>opt(w.title,workName(w.title))).join('')}</select></label>
       <div id="graph-layers" class="graph-layers" role="group" aria-label="图谱范围">
@@ -303,7 +300,7 @@ function graph(){
     positions=[]
     let top=(height-contentHeight)/2
     for(const {kind,nodes} of groups){
-      ctx.font=`600 ${graphCitationKind(kind)==='其他'?12:14}px Segoe UI, Microsoft YaHei, sans-serif`
+      ctx.font=`600 ${kind==='其他'?12:14}px Segoe UI, Microsoft YaHei, sans-serif`
       ctx.textAlign='left'
       ctx.fillStyle=graphKinds[kind]
       ctx.fillText(kind+' · '+nodes.length,columns===2?padding:92,top+11)
@@ -328,7 +325,7 @@ function graph(){
     for(const position of positions){
       const {node,x,y,side,labelX,labelWidth,left,right}=position
       const color=graphKinds[node.kind]
-      const emphasized=graphCitationKind(node.kind)!=='其他'
+      const emphasized=node.kind!=='其他'
       const labelOffset=emphasized?19:15
       position.hitBottom=y+labelOffset+2
       if(node===active){
@@ -395,8 +392,6 @@ function graph(){
         bases.map(basis=>`<p class="sub">${esc(basis)}</p>`).join('')+
         [...sources.values()].map(d=>link(d.source,d.title)||esc(d.title)).join(' · ')+
         `<div class="graph-evidence-links">${evidenceLinks(node.rows)}</div>`
-    }else if(node.resource){
-      content=tag(node.label,true)+' '+link(node.resource.url,'打开资源来源')
     }else{
       content=labels(node.rows)+(node.highCount?tag(node.highCount+' 条高价值证据'):'')+
         `<div class="graph-evidence-links">${evidenceLinks(node.rows)}</div>`
@@ -423,7 +418,7 @@ function graph(){
       const label=profile.team_id?'已核验团队':'已核验作者'
       const name=profile.name||profile.team_id
       const key=profile.team_id||profile.person_id||JSON.stringify([name,profile.identifiers,profile.affiliations])
-      if(!people.has(key))people.set(key,{name,label,kind:'已核验引用者',profiles:[],evidence:new Map()})
+      if(!people.has(key))people.set(key,{name,label,kind:'知名学者引用',profiles:[],evidence:new Map()})
       const person=people.get(key)
       person.profiles.push(profile)
       person.evidence.set(row.evidence_id,row)
@@ -432,26 +427,19 @@ function graph(){
     $('graph-stats').innerHTML=[['引用论文',papers.length],['高价值证据',highCount],['已核验引用者',people.size]]
       .map(([label,total])=>`<span>${label} <strong>${count(total)}</strong></span>`).join('')
 
-    let nodes
-    if(layer==='people'){
-      nodes=[...people.values()].map(person=>({...person,rows:[...person.evidence.values()]}))
-    }else if(layer==='resources'){
-      nodes=(data.ecosystem||[]).filter(x=>x.target===work)
-        .map(resource=>({resource,name:resource.name,label:resource.platform,kind:'开源与产业资源'}))
-    }else{
-      nodes=papers.flatMap(paper=>{
-        const highRows=paper.rows.filter(row=>cases.has(row.evidence_id))
-        if(layer==='high'&&!highRows.length)return []
-        const primary=highRows.length?highRows:paper.rows
-        const row=primary.find(item=>graphCitationKind(item.kind)!=='其他')||primary[0]
-        const kind=graphCitationKind(row.kind)
-        return [{...paper,kind,label:kind,highCount:highRows.reduce((sum,row)=>sum+cases.get(row.evidence_id).size,0)}]
-      })
-    }
+    const nodes=papers.flatMap(paper=>{
+      const highRows=paper.rows.filter(row=>cases.has(row.evidence_id))
+      if(layer==='high'&&!highRows.length)return []
+      const primary=highRows.length?highRows:paper.rows
+      const row=primary.find(item=>graphCitationKind(item.kind)!=='其他')||primary[0]
+      const kind=graphCitationKind(row.kind)
+      return [{...paper,kind,label:kind,highCount:highRows.reduce((sum,row)=>sum+cases.get(row.evidence_id).size,0)}]
+    })
+    nodes.push(...[...people.values()].map(person=>({...person,rows:[...person.evidence.values()]})))
     groups=Object.keys(graphKinds).map(kind=>({kind,nodes:nodes.filter(node=>node.kind===kind)}))
       .filter(group=>group.nodes.length)
     $('graph-legend').innerHTML=groups.map(({kind})=>
-      `<span class="${graphCitationKind(kind)==='其他'?'':'graph-legend-emphasis'}"><i style="background:${graphKinds[kind]}"></i>${kind==='其他'?'背景、一般引用及其他':kind}</span>`).join('')
+      `<span class="${kind==='其他'?'':'graph-legend-emphasis'}"><i style="background:${graphKinds[kind]}"></i>${kind==='其他'?'背景、一般引用及其他':kind}</span>`).join('')
     $('graph-legend').hidden=!groups.length
     $('graph-empty').hidden=!!groups.length
     $('graph-empty').textContent=graphLayers.find(([key])=>key===layer)[2]

@@ -58,11 +58,12 @@ td:first-child{min-width:180px}
 th{color:var(--muted);font-weight:500}
 form label{display:grid;gap:5px}
 form input,form select{color:var(--ink);font-size:15px;width:100%}
-.graph-controls,.graph-layers,.graph-stats,.graph-legend{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px}
-.graph-controls{justify-content:space-between;margin:16px 0 12px}
-.graph-controls label{display:flex;align-items:center;gap:8px;max-width:100%}
-.graph-controls select{min-width:0;font-size:14px;padding:6px 10px}
-.graph-layers{gap:4px;padding:3px;background:#eaf0f2;border-radius:9px}
+.graph-stats,.graph-legend{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px}
+.graph-controls,.graph-layers{display:flex;align-items:center}
+.graph-controls{gap:10px;margin:16px 0 12px}
+.graph-controls label{display:flex;align-items:center;gap:8px;min-width:0;white-space:nowrap}
+.graph-controls select{min-width:0;max-width:280px;font-size:14px;padding:6px 10px}
+.graph-layers{flex:none;gap:4px;padding:3px;background:#eaf0f2;border-radius:9px}
 .graph-layers button{border:0;background:transparent;padding:5px 11px;font-size:13px}
 .graph-layers button[aria-pressed="true"]{background:#fff;color:var(--teal);font-weight:650}
 .graph-layers button:focus-visible,#map:focus-visible{outline:2px solid var(--teal);outline-offset:-2px}

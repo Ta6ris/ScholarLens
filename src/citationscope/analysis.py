@@ -282,7 +282,28 @@ def inspect(edge: Citation, scholarly: Scholarly, model: Model, previous: Eviden
             if not document:
                 document, blocks = try_links(edge.paper, known_links(edge.paper), scholarly, tried)
             if getattr(model.settings, "research_level", 0) and model.settings.llm_enabled:
-                if model.settings.mechanism("progress") or model.settings.mechanism("claims"):
+                if model.settings.harness_version in {"V6.7","V6.8"}:
+                    if model.settings.harness_version == "V6.8":
+                        from .v68 import investigate
+                    else:
+                        from .v67 import investigate
+                    if not document:
+                        document, blocks = try_links(edge.paper, fallback_links(edge.paper, scholarly), scholarly, tried)
+                elif model.settings.harness_version == "V6.6":
+                    from .v66 import investigate
+                elif model.settings.harness_version == "V6.5":
+                    from .v65 import investigate
+                elif model.settings.harness_version == "V6.4":
+                    from .v64 import investigate
+                elif model.settings.harness_version == "V6.3":
+                    from .v63 import investigate
+                elif model.settings.harness_version == "V6.2":
+                    from .v62 import investigate
+                elif model.settings.harness_version == "V6.1":
+                    from .v61 import investigate
+                elif model.settings.harness_version == "V6":
+                    from .v6 import investigate
+                elif model.settings.mechanism("progress") or model.settings.mechanism("claims"):
                     from .research_runtime import investigate
                 else:
                     from .research import investigate

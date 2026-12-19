@@ -1,0 +1,125 @@
+{
+  "history": {
+    "kaiyu-deepseek-h5": {
+      "final": 200,
+      "requests": 1434
+    },
+    "kaiyu-v5-top5-all-20261217": {
+      "final": 428,
+      "requests": 2421
+    }
+  },
+  "official": 400,
+  "located": 225,
+  "classified": 108,
+  "unknown_stops": {
+    "TOOL_FAILURE": 45,
+    "PARTIALLY_VERIFIED": 9,
+    "LIMIT_REACHED": 53,
+    "INSUFFICIENT_EVIDENCE": 10
+  },
+  "submits": 1129,
+  "stalled": 951,
+  "all_submit": 59,
+  "verified": 224,
+  "projection": {
+    "mapped": 189,
+    "unmapped_type": 13,
+    "attribution_gate": 22
+  },
+  "native_cases": 6,
+  "high_works": 5,
+  "current_configured_only": {
+    "openalex_api_key": false,
+    "semantic_scholar_api_key": false,
+    "brave_search_api_key": false
+  },
+  "historical_auth": [
+    {
+      "event_id": 10777,
+      "at": "2026-12-17T15:45:37+00:00",
+      "event": "identity_tool_status",
+      "tool": "search_public_web",
+      "status": "AUTH_REQUIRED"
+    }
+  ],
+  "retrieval": {
+    "queries_proposed": 22,
+    "query_success": {
+      "numerator": 20,
+      "denominator": 21,
+      "rate": 0.9523809523809523
+    },
+    "executions": {
+      "SUCCESS": 17,
+      "PARTIAL": 1,
+      "RATE_LIMITED": 2,
+      "EMPTY": 2
+    },
+    "source_contribution": {
+      "crossref": 89,
+      "semantic": 3
+    },
+    "qualified_leads": 95,
+    "graph_overlap": {
+      "numerator": 4,
+      "denominator": 95,
+      "rate": 0.042105263157894736
+    },
+    "new_unverified_candidates": 91,
+    "new_confirmed_relations": 0,
+    "incremental_share_of_confirmed": {
+      "numerator": 0,
+      "denominator": 400,
+      "rate": 0.0
+    },
+    "new_high_value_works": 0
+  },
+  "outcomes": {
+    "reference_unresolved": 2,
+    "fulltext_unavailable": 26
+  },
+  "missing_lead_reasons": "unknown: no per-lead elimination log",
+  "http": {
+    "cache_hit": 562,
+    "source_cooldown": 348,
+    "http_404": 4,
+    "downloaded": 261,
+    "http_400": 3,
+    "http_429": 3,
+    "http_403": 29,
+    "body_transfer_timeout": 9,
+    "http_405": 2,
+    "ReadTimeout": 1,
+    "ConnectTimeout": 1,
+    "not_pdf": 7,
+    "ConnectError": 20,
+    "http_503": 2,
+    "body_size_limit": 6
+  },
+  "tools": "local fixed PDF only; web, identity and alternate versions disabled",
+  "mobile": {
+    "title": "Towards Multi-modal Conversational Agents on Mobile GUI",
+    "doi": "",
+    "openalex_id": "",
+    "arxiv_id": "",
+    "semantic_id": "",
+    "candidates": [
+      "E-e527e4da4b12"
+    ],
+    "formal": [],
+    "outcome": [
+      {
+        "event_id": 11776,
+        "at": "2026-12-17T16:43:21+00:00",
+        "event": "active_lead_outcome",
+        "evidence_id": "E-e527e4da4b12",
+        "target": "towards multi modal conversational agents on mobile gui",
+        "paper": "10.18653/v1/2022.emnlp-main.449",
+        "confirmed": false,
+        "stop": "LIMIT_REACHED",
+        "stage": "reference_unresolved"
+      }
+    ]
+  }
+}

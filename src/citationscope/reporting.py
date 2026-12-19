@@ -95,7 +95,7 @@ def statistics(store: Store, cases: list[HighValueEvidence] | None = None) -> di
     total = summarize(edges)
     model_events = [row for row in store.events("llm") if row.get("prompt") == "citation_analysis"]
     config = store.get("research_config") or {}
-    unified = config.get("harness") == "V5" and "entities" not in config.get("disabled", [])
+    unified = config.get("harness") in {"V5", "V6.7", "V6.8"} and "entities" not in config.get("disabled", [])
     return {
         **total,
         "high_value": case_counts(cases, evidence, unified=unified),
@@ -628,7 +628,7 @@ def _export_snapshot(store: Store, output: Path) -> None:
                      " [研究评测与实体索引](research_evaluation.json)\n")
     if records:
         resources = sum(any(c["kind"]=="DATASET_REUSE" for c in r["claims"]) for r in current.values())
-        trained = sum(any(c["role"]=="retraining" for c in r["claims"]) for r in current.values())
+        trained = sum(any(c.get("role")=="retraining" for c in r["claims"]) for r in current.values())
         markdown += (f"\n## 自主调查补充记录\n\n在 {len(current)} 条调查关系中，"
                      f"{resources} 条含资源复用，{trained} 条含基线重训。两者可重叠，"
                      "不自动计入严格正向论文数。详见 [逐项主张](impact_claims.jsonl) 与 [调查轨迹](research_traces.jsonl)。"

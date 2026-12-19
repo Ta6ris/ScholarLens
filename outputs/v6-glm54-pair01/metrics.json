@@ -1,0 +1,118 @@
+{
+  "planned": 8,
+  "missing": [],
+  "replacements": [],
+  "all_requests": 122,
+  "preflight": 2,
+  "lead_counts": {
+    "(False, True, 'fulltext_unavailable')": 26,
+    "(False, False, 'unknown')": 63,
+    "(True, True, 'unknown')": 4,
+    "(False, True, 'reference_unresolved')": 2
+  },
+  "V5-R": {
+    "located": 8,
+    "decision": 2,
+    "substantive": 1,
+    "only_unknown": 6,
+    "technical": 0,
+    "budget": 6,
+    "requests": 78,
+    "input_tokens": "unknown",
+    "output_tokens": "unknown",
+    "cache": 0,
+    "steps": 63,
+    "valid_facts": 6,
+    "mapped": 4,
+    "strict": 0,
+    "resources": 1,
+    "joint": 1,
+    "invalid_turns": 14,
+    "failed_requests": 10,
+    "repeated_invalid": 0,
+    "n": 8,
+    "seconds": 3193.1,
+    "reported_input": 347590,
+    "reported_output": 181736,
+    "missing_usage": 5,
+    "steps_exhausted": 7,
+    "request_median": 10.0,
+    "request_max": 12,
+    "strict_works": 0,
+    "independence": {
+      "UNKNOWN": 8
+    },
+    "kinds": {
+      "BACKGROUND_MENTION": 2,
+      "PROTOCOL_REUSE": 2,
+      "BENCHMARK_COMPARISON": 2
+    },
+    "stop": {
+      "LIMIT_REACHED": 6,
+      "PARTIALLY_VERIFIED": 2
+    }
+  },
+  "V6": {
+    "located": 8,
+    "decision": 5,
+    "substantive": 3,
+    "only_unknown": 3,
+    "technical": 0,
+    "budget": 0,
+    "requests": 42,
+    "input_tokens": 98578,
+    "output_tokens": 111196,
+    "cache": 0,
+    "steps": 42,
+    "valid_facts": 14,
+    "mapped": 12,
+    "strict": 2,
+    "resources": 1,
+    "joint": 5,
+    "invalid_turns": 29,
+    "failed_requests": 0,
+    "repeated_invalid": 2,
+    "n": 8,
+    "seconds": 1607.32,
+    "reported_input": 98578,
+    "reported_output": 111196,
+    "missing_usage": 0,
+    "steps_exhausted": 3,
+    "request_median": 5.5,
+    "request_max": 8,
+    "strict_works": 2,
+    "independence": {
+      "UNKNOWN": 8
+    },
+    "kinds": {
+      "METHOD_ADOPTION": 1,
+      "BACKGROUND_MENTION": 7,
+      "BENCHMARK_COMPARISON": 3,
+      "POSITIVE_EVALUATION": 1,
+      "PROTOCOL_REUSE": 2
+    },
+    "stop": {
+      "FINISHED": 6,
+      "NO_PROGRESS": 2
+    }
+  },
+  "paired": 8,
+  "decision_matrix": {
+    "both": 2,
+    "V5-R": 0,
+    "V6": 3,
+    "neither": 3
+  },
+  "substantive_matrix": {
+    "both": 1,
+    "V5-R": 0,
+    "V6": 2,
+    "neither": 5
+  },
+  "strict_matrix": {
+    "both": 0,
+    "V5-R": 0,
+    "V6": 2,
+    "neither": 6
+  }
+}

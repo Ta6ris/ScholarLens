@@ -73,7 +73,7 @@ def main():
             notes.extend([f"## {k} {n} · {y['id']} · [{y['title']}]({doc['url']})","",
                 f"{x['stop']} → {y['stop']} · legacy {legacy(y)} · B {x['B']} → {y['B']} · A {y['A']} · {y['status']} · [JSON]({file})",""])
             for i,s in enumerate(y["steps"],1):
-                notes.append(f"- {i}. {s.get('where') or s['action']} · {s.get('question','')} · saved {len(s['new'])} · {s['errors']}")
+                notes.append(f"- {i}. {s.get('where') or s['action']} · {s.get('question','')} · saved {len(s.get('new', []))} · {s['errors']}")
                 if s.get("resolved"):
                     notes.append("  - "+str(s["resolved"]))
             for q in y["claims"]:

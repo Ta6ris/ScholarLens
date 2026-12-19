@@ -184,3 +184,16 @@ citationscope --config configs/kaiyu_fresh_impact.json --run-id kaiyu-fresh-loca
 10 条冻结关系的人工标注模板与复算命令见 [evaluation](evaluation/README.md)。已有基线的页面抽查记录见 [manual_audit.md](outputs/kaiyu-release/manual_audit.md)。
 
 旧版答辩材料位于 [deliverables](deliverables/)。安装 Pandoc 后可用 `python tools/make_course_materials.py outputs/kaiyu-refined --output data/refined-course-materials` 生成新版材料。
+
+## V8.9 按方向自动选择一篇代表作
+
+在项目根目录使用新输出目录。第一步默认调用一次项目模型，第二步启动正式引用调查，会消耗模型预算。
+
+```powershell
+.venv\Scripts\python.exe tools/choose_v89.py --focus "对话系统" --out outputs/my-focus
+.venv\Scripts\python.exe -m citationscope.v8 read --config outputs/my-focus/config.json --out outputs/my-focus/read
+```
+
+省略 --focus 表示不限方向。支持对话系统、语音合成、多模态交互和英文词组匹配。--offline 仅对第一步生效。默认从 configs/kaiyu-publications（由 kaiyu-v67-main-3 提取） 读取俞凯的发表记录，可用 --source 指向同一学者的新版归档。只复用 paper 与 attribution，按 V8.9 年份过滤并合并版本。
+
+ranking.json 按标题命中、摘要命中、未命中分层，方向为空时统一排序。层内采用基础学术评分，指定方向时对发表至少八年且最近三个完整年度有引用记录的作品加 0.10。模型从最高匹配层前 25 篇推荐一篇，加 0.05，理由见 model_reason。模型不可用或返回无效时回退到规则，mode 为 rules。无匹配时停止。选定后才按 DOI 匹配冻结库，找不到时保留排名并停止。config.json 的 works 保留原冻结清单，实际调查范围以 inputs 和 read/selection.json 的 targets 为准。

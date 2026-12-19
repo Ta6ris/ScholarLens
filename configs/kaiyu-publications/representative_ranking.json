@@ -1,0 +1,2680 @@
+[
+  {
+    "paper": {
+      "title": "A Heterogeneous Graph to Abstract Syntax Tree Framework for Text-to-SQL",
+      "year": 2023,
+      "doi": "10.1109/tpami.2023.3298895",
+      "openalex_id": "",
+      "semantic_id": "",
+      "arxiv_id": "",
+      "authors": [
+        {
+          "name": "Ruisheng Cao"
+        },
+        {
+          "name": "Lu Chen"
+        },
+        {
+          "name": "Jieyu Li"
+        },
+        {
+          "name": "Hanchong Zhang"
+        },
+        {
+          "name": "Hongshen Xu"
+        },
+        {
+          "name": "Wangyou Zhang"
+        },
+        {
+          "name": "Kai Yu"
+        }
+      ],
+      "cited_by_count": 8,
+      "count_source": "Crossref",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "pdf_links": [],
+      "topic": "Natural Language Processing and Conversational Agent",
+      "citation_history": {},
+      "citation_percentile": null,
+      "work_type": "",
+      "metrics_retrieved_at": "2026-12-15T12:49:53+00:00",
+      "abstract": ""
+    },
+    "attribution": "主页列出该作，Crossref 的标题、年份及作者名单交叉确认。"
+  },
+  {
+    "paper": {
+      "title": "A Survey on Speech Large Language Models for Understanding",
+      "year": 2026,
+      "doi": "10.1109/jstsp.2025.3640535",
+      "openalex_id": "https://openalex.org/W4417002762",
+      "semantic_id": "",
+      "arxiv_id": "2410.18908",
+      "authors": [
+        {
+          "name": "Jing Peng"
+        },
+        {
+          "name": "Yucheng Wang"
+        },
+        {
+          "name": "Bohan Li"
+        },
+        {
+          "name": "Yiwei Guo"
+        },
+        {
+          "name": "Hankun Wang"
+        },
+        {
+          "name": "YanGui Fang"
+        },
+        {
+          "name": "Yu Xi"
+        },
+        {
+          "name": "Haoyu Li"
+        },
+        {
+          "name": "Xu Li"
+        },
+        {
+          "name": "Ke Zhang"
+        },
+        {
+          "name": "Shuai Wang"
+        },
+        {
+          "name": "Kai Yu"
+        }
+      ],
+      "cited_by_count": 163,
+      "count_source": "OpenAlex",
+      "venue": "IEEE Journal of Selected Topics in Signal Processing",
+      "pdf_links": [
+        {
+          "url": "https://arxiv.org/pdf/2410.18908",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.175321809.95815200/v1",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "topic": "Review and Perspective",
+      "citation_history": {
+        "2026": 109,
+        "2025": 53,
+        "2024": 1
+      },
+      "citation_percentile": 0.99780345,
+      "work_type": "article",
+      "metrics_retrieved_at": "2026-12-15T13:48:04+00:00",
+      "abstract": "Speech understanding is essential for interpreting the diverse forms of information embedded in spoken language, including linguistic, paralinguistic, and non-linguistic cues that are vital for effective human-computer interaction. The rapid advancement of large language models (LLMs) has catalyzed the emergence of Speech Large Language Models (Speech LLMs), which marks a transformative shift toward general-purpose speech understanding systems. To further clarify and systematically delineate task objectives, in this paper, we formally define the concept of speech understanding and introduce a structured taxonomy encompassing its informational, functional, and format dimensions. Within this scope of definition, we present a comprehensive review of current Speech LLMs, analyzing their architectures through a three-stage abstraction: Modality Feature Extraction, Modality Information Fusion, and LLM Inference. In addition, we examine training strategies, discuss representative datasets, and review evaluation methodologies adopted in the field. Based on empirical analyses and experimental evidence, we identify two key challenges currently facing Speech LLMs-instruction sensitivity and degradation in semantic reasoning-and propose concrete directions for addressing these issues. Through this systematic and detailed survey, we aim to offer a foundational reference for researchers and practitioners working toward more robust, generalizable, and human-aligned Speech LLMs."
+    },
+    "attribution": "OpenAlex 作者 ID https://openalex.org/A5043098653 已与机构及主页论文或用户 ORCID 交叉核验。 同时收录于学者主页。"
+  },
+  {
+    "paper": {
+      "title": "ACT-SQL: In-Context Learning for Text-to-SQL with Automatically-Generated Chain-of-Thought",
+      "year": 2023,
+      "doi": "10.18653/v1/2023.findings-emnlp.227",
+      "openalex_id": "https://openalex.org/W4389519829",
+      "semantic_id": "",
+      "arxiv_id": "2310.17342",
+      "authors": [
+        {
+          "name": "Hanchong Zhang"
+        },
+        {
+          "name": "Ruisheng Cao"
+        },
+        {
+          "name": "Lu Chen"
+        },
+        {
+          "name": "Hongshen Xu"
+        },
+        {
+          "name": "Kai Yu"
+        }
+      ],
+      "cited_by_count": 149,
+      "count_source": "OpenAlex",
+      "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+      "pdf_links": [
+        {
+          "url": "https://aclanthology.org/2023.findings-emnlp.227.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2310.17342",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "topic": "Topic Modeling",
+      "citation_history": {
+        "2026": 69,
+        "2025": 62,
+        "2024": 17,
+        "2023": 1
+      },
+      "citation_percentile": 0.98247473,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "2026-12-15T13:48:04+00:00",
+      "abstract": "Recently Large Language Models (LLMs) have been proven to have strong abilities in various domains and tasks. We study the problem of prompt designing in the text-to-SQL task and attempt to improve the LLMs’ reasoning ability when generating SQL queries. Besides the trivial few-shot in-context learning setting, we design our chain-of-thought (CoT) prompt with a similar method to schema linking. We provide a method named ACT-SQL to automatically generate auto-CoT exemplars and thus the whole process doesn’t need manual labeling. Our approach is cost-saving since we only use the LLMs’ API call once when generating one SQL query. Furthermore, we extend our in-context learning method to the multi-turn text-to-SQL task. The experiment results show that the LLMs’ performance can benefit from our ACT-SQL approach. Our approach achieves SOTA performance on the Spider dev set among existing in-context learning approaches."
+    },
+    "attribution": "OpenAlex 作者 ID https://openalex.org/A5043098653 已与机构及主页论文或用户 ORCID 交叉核验。"
+  },
+  {
+    "paper": {
+      "title": "AHAMask: Reliable Task Specification for Large Audio Language Models Without Instructions",
+      "year": 2026,
+      "doi": "10.1609/aaai.v40i26.39299",
+      "openalex_id": "",
+      "semantic_id": "",
+      "arxiv_id": "",
+      "authors": [
+        {
+          "name": "Yiwei Guo"
+        },
+        {
+          "name": "Bohan Li"
+        },
+        {
+          "name": "Hankun Wang"
+        },
+        {
+          "name": "Zhihan Li"
+        },
+        {
+          "name": "Shuai Wang"
+        },
+        {
+          "name": "Xie Chen"
+        },
+        {
+          "name": "Kai Yu"
+        }
+      ],
+      "cited_by_count": 1,
+      "count_source": "Crossref",
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "pdf_links": [],
+      "topic": "Speech and Audio Processing",
+      "citation_history": {},
+      "citation_percentile": null,
+      "work_type": "",
+      "metrics_retrieved_at": "2026-12-15T12:49:40+00:00",
+      "abstract": ""
+    },
+    "attribution": "主页列出该作，Crossref 的标题、年份及作者名单交叉确认。"
+  },
+  {
+    "paper": {
+      "title": "Angular Softmax for Short-Duration Text-independent Speaker Verification",
+      "year": 2018,
+      "doi": "10.21437/interspeech.2018-1545",
+      "openalex_id": "https://openalex.org/W2888968865",
+      "semantic_id": "",
+      "arxiv_id": "",
+      "authors": [
+        {
+          "name": "Zili Huang"
+        },
+        {
+          "name": "Shuai Wang"
+        },
+        {
+          "name": "Kai Yu"
+        }
+      ],
+      "cited_by_count": 110,
+      "count_source": "OpenAlex",
+      "venue": "Interspeech (USB)",
+      "pdf_links": [],
+      "topic": "Speech Recognition and Synthesis",
+      "citation_history": {
+        "2026": 6,
+        "2025": 7,
+        "2024": 11,
+        "2023": 12,
+        "2022": 15,
+        "2021": 15,
+        "2020": 20,
+        "2019": 21,
+        "2018": 2
+      },
+      "citation_percentile": 0.95440766,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "2026-12-15T13:48:04+00:00",
+      "abstract": "Recently, researchers propose to build deep learning based end-to-end speaker verification (SV) systems and achieve competitive results compared with the standard i-vector approach. In addition to deep learning architectures, optimization metric, such as softmax loss or triplet loss, is important for extracting speaker embeddings which are discriminative and generalizable to unseen speakers. In this paper, angular softmax (A-softmax) loss is introduced to improve speaker embedding quality. It is investigated in two SV frameworks: a CNN based end-to-end SV framework and an i-vector SV framework where deep discriminant analysis is used for channel compensation. Experimental results on a short-duration text-independent speaker verification dataset generated from SRE reveal that A-softmax achieves significant performance improvement compared with other metrics in both frameworks."
+    },
+    "attribution": "OpenAlex 作者 ID https://openalex.org/A5043098653 已与机构及主页论文或用户 ORCID 交叉核验。"
+  },
+  {
+    "paper": {
+      "title": "AniTalker: Animate Vivid and Diverse Talking Faces through Identity-Decoupled Facial Motion Encoding",
+      "year": 2024,
+      "doi": "10.1145/3664647.3681198",
+      "openalex_id": "https://openalex.org/W4403791206",
+      "semantic_id": "",
+      "arxiv_id": "2405.03121",
+      "authors": [
+        {
+          "name": "Tao Liu"
+        },
+        {
+          "name": "Feilong Chen"
+        },
+        {
+          "name": "Shuai Fan"
+        },
+        {
+          "name": "Chenpeng Du"
+        },
+        {
+          "name": "Qi Chen"
+        },
+        {
+          "name": "Xie Chen"
+        },
+        {
+          "name": "Kai Yu"
+        }
+      ],
+      "cited_by_count": 94,
+      "count_source": "OpenAlex",
+      "venue": "ACM International Conference on Multimedia (ACM MM)",
+      "pdf_links": [
+        {
+          "url": "https://arxiv.org/pdf/2405.03121",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "topic": "Generative Adversarial Networks and Image Synthesis",
+      "citation_history": {
+        "2026": 48,
+        "2025": 39,
+        "2024": 6,
+        "2023": 1
+      },
+      "citation_percentile": 0.97430713,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "2026-12-15T13:48:04+00:00",
+      "abstract": "The paper introduces AniTalker, an innovative framework designed to generate lifelike talking faces from a single portrait. Unlike existing models that primarily focus on verbal cues such as lip synchronization and fail to capture the complex dynamics of facial expressions and nonverbal cues, AniTalker employs a universal motion representation. This innovative representation effectively captures a wide range of facial dynamics, including subtle expressions and head movements. AniTalker enhances motion depiction through two self-supervised learning strategies: the first involves reconstructing target video frames from source frames within the same identity to learn subtle motion representations, and the second develops an identity encoder using metric learning while actively minimizing mutual information between the identity and motion encoders. This approach ensures that the motion representation is dynamic and devoid of identity-specific details, significantly reducing the need for labeled data. Additionally, the integration of a diffusion model with a variance adapter allows for the generation of diverse and controllable facial animations. This method not only demonstrates AniTalker's capability to create detailed and realistic facial movements but also underscores its potential in crafting dynamic avatars for real-world applications. Synthetic results can be viewed at https://github.com/X-LANCE/AniTalker."
+    },
+    "attribution": "OpenAlex 作者 ID https://openalex.org/A5043098653 已与机构及主页论文或用户 ORCID 交叉核验。"
+  },
+  {
+    "paper": {
+      "title": "ChemDFM-X: towards large multimodal model for chemistry",
+      "year": 2024,
+      "doi": "10.1007/s11432-024-4243-0",
+      "openalex_id": "",
+      "semantic_id": "",
+      "arxiv_id": "",
+      "authors": [
+        {
+          "name": "Zihan Zhao"
+        },
+        {
+          "name": "Bo Chen"
+        },
+        {
+          "name": "Jingpiao Li"
+        },
+        {
+          "name": "Lu Chen"
+        },
+        {
+          "name": "Liyang Wen"
+        },
+        {
+          "name": "Pengyu Wang"
+        },
+        {
+          "name": "Zichen Zhu"
+        },
+        {
+          "name": "Danyang Zhang"
+        },
+        {
+          "name": "Yansi Li"
+        },
+        {
+          "name": "Zhongyang Dai"
+        },
+        {
+          "name": "Xin Chen"
+        },
+        {
+          "name": "Kai Yu"
+        }
+      ],
+      "cited_by_count": 14,
+      "count_source": "Crossref",
+      "venue": "Science China Information Sciences",
+      "pdf_links": [],
+      "topic": "Multi-modal LLM and Interaction",
+      "citation_history": {},
+      "citation_percentile": null,
+      "work_type": "",
+      "metrics_retrieved_at": "2026-12-15T12:50:05+00:00",
+      "abstract": ""
+    },
+    "attribution": "主页列出该作，Crossref 的标题、年份及作者名单交叉确认。"
+  },
+  {
+    "paper": {
+      "title": "Continuous F0 Modeling for HMM Based Statistical Parametric Speech Synthesis",
+      "year": 2010,
+      "doi": "10.1109/tasl.2010.2076805",
+      "openalex_id": "https://openalex.org/W2029434926",
+      "semantic_id": "",
+      "arxiv_id": "",
+      "authors": [
+        {
+          "name": "Kai Yu"
+        },
+        {
+          "name": "S.J. Young"
+        }
+      ],
+      "cited_by_count": 139,
+      "count_source": "OpenAlex",
+      "venue": "IEEE Transactions on Audio Speech and Language Processing",
+      "pdf_links": [],
+      "topic": "Speech Recognition and Synthesis",
+      "citation_history": {
+        "2025": 4,
+        "2024": 2,
+        "2023": 5,
+        "2022": 2,
+        "2021": 6,
+        "2020": 7,
+        "2019": 12,
+        "2018": 14,
+        "2017": 13,
+        "2016": 19,
+        "2015": 14,
+        "2014": 17,
+        "2013": 10,
+        "2012": 11
+      },
+      "citation_percentile": 0.96289033,
+      "work_type": "article",
+      "metrics_retrieved_at": "2026-12-15T13:48:04+00:00",
+      "abstract": "The modeling of fundamental frequency, or F0, in HMM-based speech synthesis is a critical factor in delivering speech which is both natural and accurately conveys all of the many nuances of the message. However, F0 modeling is difficult because F0 values are normally considered to depend on a binary voicing decision such that they are continuous in voiced regions and undefined in unvoiced regions. F0 is therefore a discontinuous function of time. multi-space probability distribution HMM (MSDHMM) is a widely used solution to this problem. The MSDHMM essentially uses a joint distribution of discrete voicing labels and the discontinuous F0 observations. However, due to the discontinuity assumption, the MSDHMM provides a rather weak F0 trajectory model. In this paper, F0 is viewed as being a continuous function of time and this is achieved by assuming that F0 can be observed within unvoiced regions as well as voiced regions. This provides a continuous F0 data stream which can be modeled by standard HMMs. Voicing labels are modeled either implicitly or explicitly in order to perform voicing classification and a globally tied distribution (GTD) technique is used to achieve robust F0 estimation. Both objective measures and subjective listening tests demonstrate that continuous F0 modeling yields better synthesized F0 trajectories and significant improvements to the naturalness of synthesized speech compared to using the MSDHMM model."
+    },
+    "attribution": "OpenAlex 作者 ID https://openalex.org/A5043098653 已与机构及主页论文或用户 ORCID 交叉核验。"
+  },
+  {
+    "paper": {
+      "title": "DEPA: Self-Supervised Audio Embedding for Depression Detection",
+      "year": 2021,
+      "doi": "10.1145/3474085.3479236",
+      "openalex_id": "https://openalex.org/W3206733826",
+      "semantic_id": "",
+      "arxiv_id": "1910.13028",
+      "authors": [
+        {
+          "name": "Pingyue Zhang"
+        },
+        {
+          "name": "Mengyue Wu"
+        },
+        {
+          "name": "Heinrich Dinkel"
+        },
+        {
+          "name": "Kai Yu"
+        }
+      ],
+      "cited_by_count": 101,
+      "count_source": "OpenAlex",
+      "venue": "ACM International Conference on Multimedia (ACM MM)",
+      "pdf_links": [
+        {
+          "url": "https://arxiv.org/pdf/1910.13028",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "topic": "Emotion and Mood Recognition",
+      "citation_history": {
+        "2026": 25,
+        "2025": 23,
+        "2024": 22,
+        "2023": 15,
+        "2022": 11,
+        "2021": 3,
+        "2020": 2
+      },
+      "citation_percentile": 0.93086974,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "2026-12-15T13:48:04+00:00",
+      "abstract": "Depression detection research has increased over the last few decades, one major bottleneck of which is the limited data availability and representation learning. Recently, self-supervised learning has seen success in pretraining text embeddings and has been applied broadly on related tasks with sparse data, while pretrained audio embeddings based on self-supervised learning are rarely investigated. This paper proposes DEPA, a self-supervised, pretrained dep ression a udio embedding method for depression detection. An encoder-decoder network is used to extract DEPA on in-domain depressed datasets (DAIC and MDD) and out-domain (Switchboard, Alzheimer's) datasets. With DEPA as the audio embedding extracted at response-level, a significant performance gain is achieved on downstream tasks, evaluated on both sparse datasets like DAIC and large major depression disorder dataset (MDD). This paper not only exhibits itself as a novel embedding extracting method capturing response-level representation for depression detection but more significantly, is an exploration of self-supervised learning in a specific task within audio processing."
+    },
+    "attribution": "OpenAlex 作者 ID https://openalex.org/A5043098653 已与机构及主页论文或用户 ORCID 交叉核验。"
+  },
+  {
+    "paper": {
+      "title": "Deep feature for text-dependent speaker verification",
+      "year": 2015,
+      "doi": "10.1016/j.specom.2015.07.003",
+      "openalex_id": "https://openalex.org/W1006777433",
+      "semantic_id": "",
+      "arxiv_id": "",
+      "authors": [
+        {
+          "name": "Yuan Liu"
+        },
+        {
+          "name": "Yanmin Qian"
+        },
+        {
+          "name": "Nanxin Chen"
+        },
+        {
+          "name": "Tianfan Fu"
+        },
+        {
+          "name": "Ya Zhang"
+        },
+        {
+          "name": "Kai Yu"
+        }
+      ],
+      "cited_by_count": 174,
+      "count_source": "OpenAlex",
+      "venue": "Speech Communication",
+      "pdf_links": [],
+      "topic": "Speech Recognition and Synthesis",
+      "citation_history": {
+        "2026": 1,
+        "2025": 6,
+        "2024": 12,
+        "2023": 10,
+        "2022": 11,
+        "2021": 25,
+        "2020": 25,
+        "2019": 22,
+        "2018": 24,
+        "2017": 22,
+        "2016": 16
+      },
+      "citation_percentile": 0.99123265,
+      "work_type": "article",
+      "metrics_retrieved_at": "2026-12-15T13:48:04+00:00",
+      "abstract": ""
+    },
+    "attribution": "OpenAlex 作者 ID https://openalex.org/A5043098653 已与机构及主页论文或用户 ORCID 交叉核验。"
+  },
+  {
+    "paper": {
+      "title": "Detect, Attend and Extract: Keyword Guided Target Speaker Extraction",
+      "year": 2026,
+      "doi": "10.24963/ijcai.2026/644",
+      "openalex_id": "",
+      "semantic_id": "",
+      "arxiv_id": "",
+      "authors": [
+        {
+          "name": "Haoyu Li"
+        },
+        {
+          "name": "Yu Xi"
+        },
+        {
+          "name": "Yidi Jiang"
+        },
+        {
+          "name": "Shuai Wang"
+        },
+        {
+          "name": "Kate Knill"
+        },
+        {
+          "name": "Mark Gales"
+        },
+        {
+          "name": "Haizhou Li"
+        },
+        {
+          "name": "Kai Yu"
+        }
+      ],
+      "cited_by_count": 1,
+      "count_source": "Crossref",
+      "venue": "Proceedings of the Thirty-Fifth International Joint Conference on Artificial Intelligence",
+      "pdf_links": [],
+      "topic": "Speech and Audio Processing",
+      "citation_history": {},
+      "citation_percentile": null,
+      "work_type": "",
+      "metrics_retrieved_at": "2026-12-15T12:49:35+00:00",
+      "abstract": ""
+    },
+    "attribution": "主页列出该作，Crossref 的标题、年份及作者名单交叉确认。"
+  },
+  {
+    "paper": {
+      "title": "Developing ChemDFM as a large language foundation model for chemistry",
+      "year": 2025,
+      "doi": "10.1016/j.xcrp.2025.102523",
+      "openalex_id": "https://openalex.org/W4409485028",
+      "semantic_id": "",
+      "arxiv_id": "2401.14818",
+      "authors": [
+        {
+          "name": "Zihan Zhao"
+        },
+        {
+          "name": "Da Ma"
+        },
+        {
+          "name": "Lu Chen"
+        },
+        {
+          "name": "Liangtai Sun"
+        },
+        {
+          "name": "Zihao Li"
+        },
+        {
+          "name": "Yi Xia"
+        },
+        {
+          "name": "Bo Chen"
+        },
+        {
+          "name": "Hongshen Xu"
+        },
+        {
+          "name": "Zichen Zhu"
+        },
+        {
+          "name": "Su Zhu"
+        },
+        {
+          "name": "Shuai Fan"
+        },
+        {
+          "name": "Guodong Shen  Kai Yu"
+        },
+        {
+          "name": "Xin Chen"
+        }
+      ],
+      "cited_by_count": 201,
+      "count_source": "OpenAlex",
+      "venue": "Cell Reports Physical Science",
+      "pdf_links": [
+        {
+          "url": "https://arxiv.org/pdf/2401.14818",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "topic": "Natural Language Processing and Conversational Agent",
+      "citation_history": {
+        "2026": 121,
+        "2025": 63,
+        "2024": 17
+      },
+      "citation_percentile": 0.99829631,
+      "work_type": "article",
+      "metrics_retrieved_at": "2026-12-15T13:48:04+00:00",
+      "abstract": "Artificial intelligence (AI) plays an increasingly important role in chemical research. However, most models currently used in chemistry are specialist models for specific tasks. A more generic and efficient solution would be an AI model that could address many tasks and support free-form dialogue in the broad field of chemistry. In its utmost form, such a generalist AI chemist could be referred to as chemical general intelligence. Large language models (LLMs) have recently logged tremendous success, showing emerging task generalization and free-form dialogue capabilities. However, domain knowledge of chemistry is largely missing when training general-domain LLMs, greatly hindering their performance in chemistry. To this end, we developed ChemDFM, a pioneering LLM for chemistry trained on 34 billion tokens from chemical literature and fine-tuned using 2.7 million instructions. As a result, it can understand and reason with chemical knowledge in free-form dialogue. Evaluations show that ChemDFM significantly surpasses most representative open-source LLMs."
+    },
+    "attribution": "OpenAlex 作者 ID https://openalex.org/A5043098653 已与机构及主页论文或用户 ORCID 交叉核验。 同时收录于学者主页。"
+  },
+  {
+    "paper": {
+      "title": "DiSRouter: Distributed Self-Routing for LLM Selections",
+      "year": 2026,
+      "doi": "",
+      "openalex_id": "",
+      "semantic_id": "",
+      "arxiv_id": "",
+      "authors": [
+        {
+          "name": "Hang Zheng"
+        },
+        {
+          "name": "Hongshen Xu"
+        },
+        {
+          "name": "Yongkai Lin"
+        },
+        {
+          "name": "Shuai Fan"
+        },
+        {
+          "name": "Lu Chen"
+        },
+        {
+          "name": "Kai Yu"
+        }
+      ],
+      "cited_by_count": null,
+      "count_source": "",
+      "venue": "",
+      "pdf_links": [],
+      "topic": "Natural Language Processing and Conversational Agent",
+      "citation_history": {},
+      "citation_percentile": null,
+      "work_type": "",
+      "metrics_retrieved_at": "",
+      "abstract": ""
+    },
+    "attribution": "学者主页条目列出目标学者，外部 DOI 元数据未匹配。"
+  },
+  {
+    "paper": {
+      "title": "Discriminative spoken language understanding using word confusion networks",
+      "year": 2012,
+      "doi": "10.1109/slt.2012.6424218",
+      "openalex_id": "https://openalex.org/W1989996186",
+      "semantic_id": "",
+      "arxiv_id": "",
+      "authors": [
+        {
+          "name": "Matthew Henderson"
+        },
+        {
+          "name": "Milica Gašić"
+        },
+        {
+          "name": "Blaise Thomson"
+        },
+        {
+          "name": "Pirros Tsiakoulis"
+        },
+        {
+          "name": "Kai Yu"
+        },
+        {
+          "name": "S.J. Young"
+        }
+      ],
+      "cited_by_count": 125,
+      "count_source": "OpenAlex",
+      "venue": "IEEE Spoken Language Technology Workshop (SLT)",
+      "pdf_links": [],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2024": 3,
+        "2023": 4,
+        "2022": 4,
+        "2021": 8,
+        "2020": 36,
+        "2019": 12,
+        "2018": 10,
+        "2017": 5,
+        "2016": 11,
+        "2015": 13,
+        "2014": 12,
+        "2013": 7
+      },
+      "citation_percentile": 0.98491296,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "2026-12-15T13:48:04+00:00",
+      "abstract": "Current commercial dialogue systems typically use hand-crafted grammars for Spoken Language Understanding (SLU) operating on the top one or two hypotheses output by the speech recogniser. These systems are expensive to develop and they suffer from significant degradation in performance when faced with recognition errors. This paper presents a robust method for SLU based on features extracted from the full posterior distribution of recognition hypotheses encoded in the form of word confusion networks. Following [1], the system uses SVM classifiers operating on n-gram features, trained on unaligned input/output pairs. Performance is evaluated on both an off-line corpus and on-line in a live user trial. It is shown that a statistical discriminative approach to SLU operating on the full posterior ASR output distribution can substantially improve performance both in terms of accuracy and overall dialogue reward. Furthermore, additional gains can be obtained by incorporating features from the previous system output."
+    },
+    "attribution": "OpenAlex 作者 ID https://openalex.org/A5043098653 已与机构及主页论文或用户 ORCID 交叉核验。"
+  },
+  {
+    "paper": {
+      "title": "End-to-end Monaural Multi-speaker ASR System without Pretraining",
+      "year": 2019,
+      "doi": "10.1109/icassp.2019.8682822",
+      "openalex_id": "https://openalex.org/W2963574857",
+      "semantic_id": "",
+      "arxiv_id": "1811.02062",
+      "authors": [
+        {
+          "name": "Xuankai Chang"
+        },
+        {
+          "name": "Yanmin Qian"
+        },
+        {
+          "name": "Kai Yu"
+        },
+        {
+          "name": "Shinji Watanabe"
+        }
+      ],
+      "cited_by_count": 94,
+      "count_source": "OpenAlex",
+      "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+      "pdf_links": [
+        {
+          "url": "https://arxiv.org/pdf/1811.02062",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "topic": "Speech Recognition and Synthesis",
+      "citation_history": {
+        "2026": 6,
+        "2025": 10,
+        "2024": 7,
+        "2023": 14,
+        "2022": 15,
+        "2021": 17,
+        "2020": 16,
+        "2019": 9
+      },
+      "citation_percentile": 0.94440576,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "2026-12-15T13:48:04+00:00",
+      "abstract": "Recently, end-to-end models have become a popular approach as an alternative to traditional hybrid models in automatic speech recognition (ASR). The multi-speaker speech separation and recognition task is a central task in cocktail party problem. In this paper, we present a state-of-the-art monaural multi-speaker end-to-end automatic speech recognition model. In contrast to previous studies on the monaural multi-speaker speech recognition, this end-to-end framework is trained to recognize multiple label sequences completely from scratch. The system only requires the speech mixture and corresponding label sequences, without needing any indeterminate supervisions obtained from non-mixture speech or corresponding labels/alignments. Moreover, we exploited using the individual attention module for each separated speaker and the scheduled sampling to further improve the performance. Finally, we evaluate the proposed model on the 2-speaker mixed speech generated from the WSJ corpus and the wsj0-2mix dataset, which is a speech separation and recognition benchmark. The experiments demonstrate that the proposed methods can improve the performance of the end-to-end model in separating the overlapping speech and recognizing the separated streams. From the results, the proposed model leads to ~ 10.0% relative performance gains in terms of CER and WER respectively."
+    },
+    "attribution": "OpenAlex 作者 ID https://openalex.org/A5043098653 已与机构及主页论文或用户 ORCID 交叉核验。"
+  },
+  {
+    "paper": {
+      "title": "End-to-end spoofing detection with raw waveform CLDNNS",
+      "year": 2017,
+      "doi": "10.1109/icassp.2017.7953080",
+      "openalex_id": "https://openalex.org/W2592641653",
+      "semantic_id": "",
+      "arxiv_id": "2007.13060",
+      "authors": [
+        {
+          "name": "Heinrich Dinkel"
+        },
+        {
+          "name": "Nanxin Chen"
+        },
+        {
+          "name": "Yanmin Qian"
+        },
+        {
+          "name": "Kai Yu"
+        }
+      ],
+      "cited_by_count": 90,
+      "count_source": "OpenAlex",
+      "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+      "pdf_links": [
+        {
+          "url": "https://arxiv.org/pdf/2007.13060",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "topic": "Speech Recognition and Synthesis",
+      "citation_history": {
+        "2026": 7,
+        "2025": 7,
+        "2024": 10,
+        "2023": 13,
+        "2022": 9,
+        "2021": 10,
+        "2020": 11,
+        "2019": 11,
+        "2018": 11,
+        "2017": 1
+      },
+      "citation_percentile": 0.94069833,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "2026-12-15T13:48:04+00:00",
+      "abstract": "Albeit recent progress in speaker verification generates powerful models, malicious attacks in the form of spoofed speech, are generally not coped with. Recent results in ASVSpoof2015 and BTAS2016 challenges indicate that spoof-aware features are a possible solution to this problem. Most successful methods in both challenges focus on spoof-aware features, rather than focusing on a powerful classifier. In this paper we present a novel raw waveform based deep model for spoofing detection, which jointly acts as a feature extractor and classifier, thus allowing it to directly classify speech signals. This approach can be considered as an end-to-end classifier, which removes the need for any pre- or post-processing on the data, making training and evaluation a streamlined process, consuming less time than other neural-network based approaches. The experiments on the BTAS2016 dataset show that the system performance is significantly improved by the proposed raw waveform convolutional long short term neural network (CLDNN), from the previous best published 1.26% half total error rate (HTER) to the current 0.82% HTER. Moreover it shows that the proposed system also performs well under the unknown (RE-PH2-PH3,RE-LPPH2-PH3) conditions."
+    },
+    "attribution": "OpenAlex 作者 ID https://openalex.org/A5043098653 已与机构及主页论文或用户 ORCID 交叉核验。"
+  },
+  {
+    "paper": {
+      "title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+      "year": 2025,
+      "doi": "10.18653/v1/2025.acl-long.313",
+      "openalex_id": "https://openalex.org/W4412945617",
+      "semantic_id": "",
+      "arxiv_id": "2410.06885",
+      "authors": [
+        {
+          "name": "Yushen Chen"
+        },
+        {
+          "name": "Zhikang Niu"
+        },
+        {
+          "name": "Ziyang Ma"
+        },
+        {
+          "name": "Keqi Deng"
+        },
+        {
+          "name": "Chunhui Wang"
+        },
+        {
+          "name": "JianZhao JianZhao"
+        },
+        {
+          "name": "Kai Yu"
+        },
+        {
+          "name": "Xie Chen"
+        }
+      ],
+      "cited_by_count": 771,
+      "count_source": "OpenAlex",
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "pdf_links": [
+        {
+          "url": "https://aclanthology.org/2025.acl-long.313.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2410.06885",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "topic": "Speech Recognition and Synthesis",
+      "citation_history": {
+        "2026": 568,
+        "2025": 192,
+        "2024": 11
+      },
+      "citation_percentile": 0.99961286,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "2026-12-15T13:48:04+00:00",
+      "abstract": "This paper introduces F5-TTS, a fully non-autoregressive text-to-speech system based on flow matching with Diffusion Transformer (DiT). Without requiring complex designs such as duration model, text encoder, and phoneme alignment, the text input is simply padded with filler tokens to the same length as input speech, and then the denoising is performed for speech generation, which was originally proved feasible by E2 TTS. However, the original design of E2 TTS makes it hard to follow due to its slow convergence and low robustness. To address these issues, we first model the input with ConvNeXt to refine the text representation, making it easy to align with the speech. We further propose an inference-time Sway Sampling strategy, which significantly improves our model’s performance and efficiency. This sampling strategy for flow step can be easily applied to existing flow matching based models without retraining. Our design allows faster training and achieves an inference RTF of 0.15, which is greatly improved compared to state-of-the-art diffusion-based TTS models. Trained on a public 100K hours multilingual dataset, our F5-TTS exhibits highly natural and expressive zero-shot ability, seamless code-switching capability, and speed control efficiency. We have released all codes and checkpoints to promote community development, at https://SWivid.github.io/F5-TTS/ ."
+    },
+    "attribution": "OpenAlex 作者 ID https://openalex.org/A5043098653 已与机构及主页论文或用户 ORCID 交叉核验。"
+  },
+  {
+    "paper": {
+      "title": "Is LLM a Reliable Reviewer? A Comprehensive Evaluation of LLM on Automatic Paper Reviewing Tasks",
+      "year": 2024,
+      "doi": "10.63317/48d359hjdvog",
+      "openalex_id": "https://openalex.org/W7131776479",
+      "semantic_id": "",
+      "arxiv_id": "",
+      "authors": [
+        {
+          "name": "Ruiyang Zhou"
+        },
+        {
+          "name": "Lu Chen"
+        },
+        {
+          "name": "Kai Yu"
+        }
+      ],
+      "cited_by_count": 255,
+      "count_source": "OpenAlex",
+      "venue": "Language Resources and Evaluation Conference (LREC)",
+      "pdf_links": [
+        {
+          "url": "http://www.lrec-conf.org/proceedings/lrec-coling-2024/pdf/2024.main-1.816.pdf",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "topic": "Topic Modeling",
+      "citation_history": {
+        "2026": 148,
+        "2025": 98,
+        "2024": 8
+      },
+      "citation_percentile": 0.99184129,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "2026-12-15T13:48:04+00:00",
+      "abstract": "The use of large language models (LLM), especially ChatGPT, to help with research has come into practice. Researchers use it for timely advice and hope to obtain in-depth feedback. However, can LLM be a qualified and reliable reviewer? Although there already exist several review-related datasets, few works have carefully and thoroughly inspected model's capability as a reviewer, especially the correctness of generated reviews. In this paper, we first evaluate GPT-3.5 and GPT-4 (the current top-performing LLM) on 2 types of tasks under different settings: the score prediction task and the review generation task. In addition, we propose a dataset containing 196 review-revision multiple-choice questions (RR-MCQ) with detailed labels from the review-rebuttal forum in ICLR-2023. By asking questions from technical details to the overall presentation and quality, our RR-MCQ data provides a more complete model ability assessment. The results show that LLM is generally helpful, but great caution is needed as it always makes mistakes. Although it can give passable decisions (> 60% accuracy) on single options, completely correct answers are still rare (about 20%); models are still weak on long paper processing, zero-shot scoring, and giving critical feedback like human reviewers."
+    },
+    "attribution": "OpenAlex 作者 ID https://openalex.org/A5043098653 已与机构及主页论文或用户 ORCID 交叉核验。"
+  },
+  {
+    "paper": {
+      "title": "LGESQL: Line Graph Enhanced Text-to-SQL Model with Mixed Local and Non-Local Relations",
+      "year": 2021,
+      "doi": "10.18653/v1/2021.acl-long.198",
+      "openalex_id": "https://openalex.org/W3175488485",
+      "semantic_id": "",
+      "arxiv_id": "2106.01093",
+      "authors": [
+        {
+          "name": "Ruisheng Cao"
+        },
+        {
+          "name": "Lu Chen"
+        },
+        {
+          "name": "Zhi Chen"
+        },
+        {
+          "name": "Yanbin Zhao"
+        },
+        {
+          "name": "Su Zhu"
+        },
+        {
+          "name": "Kai Yu"
+        }
+      ],
+      "cited_by_count": 277,
+      "count_source": "OpenAlex",
+      "venue": "",
+      "pdf_links": [
+        {
+          "url": "https://aclanthology.org/2021.acl-long.198.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2106.01093",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "topic": "Topic Modeling",
+      "citation_history": {
+        "2026": 60,
+        "2025": 64,
+        "2024": 47,
+        "2023": 67,
+        "2022": 29,
+        "2021": 10
+      },
+      "citation_percentile": 0.98457846,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "2026-12-15T13:48:04+00:00",
+      "abstract": "This work aims to tackle the challenging heterogeneous graph encoding problem in the text-to-SQL task. Previous methods are typically node-centric and merely utilize different weight matrices to parameterize edge types, which 1) ignore the rich semantics embedded in the topological structure of edges, and 2) fail to distinguish local and non-local relations for each node. To this end, we propose a Line Graph Enhanced Text-to-SQL (LGESQL) model to mine the underlying relational features without constructing meta-paths. By virtue of the line graph, messages propagate more efficiently through not only connections between nodes, but also the topology of directed edges. Furthermore, both local and non-local relations are integrated distinctively during the graph iteration. We also design an auxiliary task called graph pruning to improve the discriminative capability of the encoder. Our framework achieves state-of-the-art results (62.8% with Glove, 72.0% with Electra) on the cross-domain text-to-SQL benchmark Spider at the time of writing."
+    },
+    "attribution": "OpenAlex 作者 ID https://openalex.org/A5043098653 已与机构及主页论文或用户 ORCID 交叉核验。"
+  },
+  {
+    "paper": {
+      "title": "Large Language Models Are Semi-Parametric Reinforcement Learning Agents.",
+      "year": 2023,
+      "doi": "10.52202/075280-3419",
+      "openalex_id": "https://openalex.org/W7133189646",
+      "semantic_id": "",
+      "arxiv_id": "2306.07929",
+      "authors": [
+        {
+          "name": "Danyang Zhang"
+        },
+        {
+          "name": "Lu Chen"
+        },
+        {
+          "name": "Situo Zhang"
+        },
+        {
+          "name": "Hongshen Xu"
+        },
+        {
+          "name": "Zihan Zhao"
+        },
+        {
+          "name": "Kai Yu"
+        }
+      ],
+      "cited_by_count": 116,
+      "count_source": "OpenAlex",
+      "venue": "neural information processing systems",
+      "pdf_links": [
+        {
+          "url": "https://arxiv.org/pdf/2306.07929",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/f6b22ac37beb5da61efd4882082c9ecd-Paper-Conference.pdf",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "topic": "Natural Language Processing and Conversational Agent",
+      "citation_history": {
+        "2026": 45,
+        "2025": 42,
+        "2024": 26,
+        "2023": 2,
+        "2022": 1
+      },
+      "citation_percentile": 0.97616885,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "2026-12-15T13:48:04+00:00",
+      "abstract": "Inspired by the insights in cognitive science with respect to human memory and reasoning mechanism, a novel evolvable LLM-based (Large Language Model) agent framework is proposed as REMEMBERER. By equipping the LLM with a long-term experience memory, REMEMBERER is capable of exploiting the experiences from the past episodes even for different task goals, which excels an LLM-based agent with fixed exemplars or equipped with a transient working memory. We further introduce Reinforcement Learning with Experience Memory (RLEM) to update the memory. Thus, the whole system can learn from the experiences of both success and failure, and evolve its capability without fine-tuning the parameters of the LLM. In this way, the proposed REMEMBERER constitutes a semi-parametric RL agent. Extensive experiments are conducted on two RL task sets to evaluate the proposed framework. The average results with different initialization and training sets exceed the prior SOTA by 4% and 2% for the success rate on two task sets and demonstrate the superiority and robustness of REMEMBERER."
+    },
+    "attribution": "OpenAlex 作者 ID https://openalex.org/A5043098653 已与机构及主页论文或用户 ORCID 交叉核验。 同时收录于学者主页。"
+  },
+  {
+    "paper": {
+      "title": "META-GUI: Towards Multi-modal Conversational Agents on Mobile GUI",
+      "year": 2022,
+      "doi": "10.18653/v1/2022.emnlp-main.449",
+      "openalex_id": "https://openalex.org/W4385574370",
+      "semantic_id": "",
+      "arxiv_id": "2205.11029",
+      "authors": [
+        {
+          "name": "Liangtai Sun"
+        },
+        {
+          "name": "Xingyu Chen"
+        },
+        {
+          "name": "Lu Chen"
+        },
+        {
+          "name": "Tianle Dai"
+        },
+        {
+          "name": "Zichen Zhu"
+        },
+        {
+          "name": "Kai Yu"
+        }
+      ],
+      "cited_by_count": 130,
+      "count_source": "OpenAlex",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "pdf_links": [
+        {
+          "url": "https://aclanthology.org/2022.emnlp-main.449.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2205.11029",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2026": 40,
+        "2025": 56,
+        "2024": 30,
+        "2023": 3,
+        "2022": 1
+      },
+      "citation_percentile": 0.96998877,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "2026-12-15T13:48:04+00:00",
+      "abstract": "Task-oriented dialogue (TOD) systems have been widely used by mobile phone intelligent assistants to accomplish tasks such as calendar scheduling or hotel reservation. Current TOD systems usually focus on multi-turn text/speech interaction, then they would call back-end APIs designed for TODs to perform the task. However, this API-based architecture greatly limits the information-searching capability of intelligent assistants and may even lead to task failure if TOD-specific APIs are not available or the task is too complicated to be executed by the provided APIs. In this paper, we propose a new TOD architecture: GUI-based task-oriented dialogue system (GUI-TOD). A GUI-TOD system can directly perform GUI operations on real APPs and execute tasks without invoking TOD-specific backend APIs. Furthermore, we release META-GUI, a dataset for training a Multi-modal convErsaTional Agent on mobile GUI. We also propose a multi-model action prediction and response model, which show promising results on META-GUI. The dataset, codes and leaderboard are publicly available."
+    },
+    "attribution": "OpenAlex 作者 ID https://openalex.org/A5043098653 已与机构及主页论文或用户 ORCID 交叉核验。"
+  },
+  {
+    "paper": {
+      "title": "MMAR: A Challenging Benchmark for Deep Reasoning in Speech, Audio, Music, and Their Mix",
+      "year": 2025,
+      "doi": "10.52202/085713-2252",
+      "openalex_id": "https://openalex.org/W4417287138",
+      "semantic_id": "",
+      "arxiv_id": "2505.13032",
+      "authors": [
+        {
+          "name": "Ziyang Ma"
+        },
+        {
+          "name": "Yinghao Ma"
+        },
+        {
+          "name": "Yanqiao Zhu"
+        },
+        {
+          "name": "Chen Yang"
+        },
+        {
+          "name": "Yi-Wen Chao"
+        },
+        {
+          "name": "Ruiyang Xu"
+        },
+        {
+          "name": "Wenxi Chen"
+        },
+        {
+          "name": "Yuanzhe Chen"
+        },
+        {
+          "name": "Zhuo Chen"
+        },
+        {
+          "name": "Jian Cong"
+        },
+        {
+          "name": "Kai Li"
+        },
+        {
+          "name": "Kai Li"
+        },
+        {
+          "name": "S Y Li"
+        },
+        {
+          "name": "Xinfeng Li"
+        },
+        {
+          "name": "Xiquan Li"
+        },
+        {
+          "name": "Zheng Lian"
+        },
+        {
+          "name": "Yuzhe Liang"
+        },
+        {
+          "name": "Minghao Liu"
+        },
+        {
+          "name": "Zhikang Niu"
+        },
+        {
+          "name": "Tianrui Wang"
+        },
+        {
+          "name": "Yu-Ping Wang"
+        },
+        {
+          "name": "Yuxuan Wang"
+        },
+        {
+          "name": "Yihao Wu"
+        },
+        {
+          "name": "Guanrou Yang"
+        },
+        {
+          "name": "Jianwei Yu"
+        },
+        {
+          "name": "Ruibin Yuan"
+        },
+        {
+          "name": "Zhisheng Zheng"
+        },
+        {
+          "name": "Ziya Zhou"
+        },
+        {
+          "name": "Haina Zhu"
+        },
+        {
+          "name": "Wei Xue"
+        },
+        {
+          "name": "Emmanouil Benetos"
+        },
+        {
+          "name": "Kai Yu"
+        },
+        {
+          "name": "Eng Siong Chng"
+        },
+        {
+          "name": "Xie Chen"
+        }
+      ],
+      "cited_by_count": 249,
+      "count_source": "OpenAlex",
+      "venue": "neural information processing systems",
+      "pdf_links": [
+        {
+          "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/610a7d6507d55be70c6d13d0b663227d-Paper-Datasets_and_Benchmarks_Track.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2505.13032",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://qmro.qmul.ac.uk/xmlui/bitstream/123456789/113995/2/Ma%20MMAR%3a%20A%20Challenging%202025%20Published.pdf",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "topic": "Multimodal Machine Learning Applications",
+      "citation_history": {
+        "2026": 219,
+        "2025": 30
+      },
+      "citation_percentile": 0.99698941,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "2026-12-15T13:48:04+00:00",
+      "abstract": "We introduce MMAR, a new benchmark designed to evaluate the deep reasoning capabilities of Audio-Language Models (ALMs) across massive multi-disciplinary tasks. MMAR comprises 1,000 meticulously curated audio-question-answer triplets, collected from real-world internet videos and refined through iterative error corrections and quality checks to ensure high quality. Unlike existing benchmarks that are limited to specific domains of sound, music, or speech, MMAR extends them to a broad spectrum of real-world audio scenarios, including mixed-modality combinations of sound, music, and speech. Each question in MMAR is hierarchically categorized across four reasoning layers: Signal, Perception, Semantic, and Cultural, with additional sub-categories within each layer to reflect task diversity and complexity. To further foster research in this area, we annotate every question with a Chain-of-Thought (CoT) rationale to promote future advancements in audio reasoning. Each item in the benchmark demands multi-step deep reasoning beyond surface-level understanding. Moreover, a part of the questions requires graduate-level perceptual and domain-specific knowledge, elevating the benchmark's difficulty and depth. We evaluate MMAR using a broad set of models, including Large Audio-Language Models (LALMs), Large Audio Reasoning Models (LARMs), Omni Language Models (OLMs), Large Language Models (LLMs), and Large Reasoning Models (LRMs), with audio caption inputs. The performance of these models on MMAR highlights the benchmark's challenging nature, and our analysis further reveals critical li"
+    },
+    "attribution": "OpenAlex 作者 ID https://openalex.org/A5043098653 已与机构及主页论文或用户 ORCID 交叉核验。"
+  },
+  {
+    "paper": {
+      "title": "Margin Matters: Towards More Discriminative Deep Neural Network Embeddings for Speaker Recognition",
+      "year": 2019,
+      "doi": "10.1109/apsipaasc47483.2019.9023039",
+      "openalex_id": "https://openalex.org/W3010925296",
+      "semantic_id": "",
+      "arxiv_id": "1906.07317",
+      "authors": [
+        {
+          "name": "Xu Xiang"
+        },
+        {
+          "name": "Shuai Wang"
+        },
+        {
+          "name": "Houjun Huang"
+        },
+        {
+          "name": "Yanmin Qian"
+        },
+        {
+          "name": "Kai Yu"
+        }
+      ],
+      "cited_by_count": 198,
+      "count_source": "OpenAlex",
+      "venue": "Asia-Pacific Signal and Information Processing Association Annual Summit and Conference (APSIPA ASC)",
+      "pdf_links": [
+        {
+          "url": "https://arxiv.org/pdf/1906.07317",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "topic": "Speech Recognition and Synthesis",
+      "citation_history": {
+        "2026": 20,
+        "2025": 29,
+        "2024": 39,
+        "2023": 37,
+        "2022": 29,
+        "2021": 25,
+        "2020": 17,
+        "2019": 1
+      },
+      "citation_percentile": 0.95795154,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "2026-12-15T13:48:04+00:00",
+      "abstract": "Recently, speaker embeddings extracted from a speaker discriminative deep neural network (DNN) yield better performance than the conventional methods such as i-vector. In most cases, the DNN speaker classifier is trained using cross entropy loss with softmax. However, this kind of loss function does not explicitly encourage inter-class separability and intra-class compactness. As a result, the embeddings are not optimal for speaker recognition tasks. In this paper, to address this issue, three different margin based losses which not only separate classes but also demand a fixed margin between classes are introduced to deep speaker embedding learning. It could be demonstrated that the margin is the key to obtain more discriminative speaker embeddings. Experiments are conducted on two public text independent tasks: VoxCeleb1 and Speaker in The Wild (SITW). The proposed approach can achieve the state-of-the-art performance, with 25% ~ 30% equal error rate (EER) reduction on both tasks when compared to strong baselines using cross entropy loss with softmax, obtaining 2.238% EER on VoxCeleb1 test set and 2.761% EER on SITW core-core test set, respectively."
+    },
+    "attribution": "OpenAlex 作者 ID https://openalex.org/A5043098653 已与机构及主页论文或用户 ORCID 交叉核验。"
+  },
+  {
+    "paper": {
+      "title": "MobA: Multifaceted Memory-Enhanced Adaptive Planning for Efficient Mobile Task Automation",
+      "year": 2025,
+      "doi": "10.18653/v1/2025.naacl-demo.43",
+      "openalex_id": "",
+      "semantic_id": "",
+      "arxiv_id": "",
+      "authors": [
+        {
+          "name": "Zichen Zhu"
+        },
+        {
+          "name": "Hao Tang"
+        },
+        {
+          "name": "Yansi Li"
+        },
+        {
+          "name": "Dingye Liu"
+        },
+        {
+          "name": "Hongshen Xu"
+        },
+        {
+          "name": "Kunyao Lan"
+        },
+        {
+          "name": "Danyang Zhang"
+        },
+        {
+          "name": "Yixuan Jiang"
+        },
+        {
+          "name": "Hao Zhou"
+        },
+        {
+          "name": "Chenrun Wang"
+        },
+        {
+          "name": "Situo Zhang"
+        },
+        {
+          "name": "Liangtai Sun"
+        },
+        {
+          "name": "Yixiao Wang"
+        },
+        {
+          "name": "Yuheng Sun"
+        },
+        {
+          "name": "Lu Chen"
+        },
+        {
+          "name": "Kai Yu"
+        }
+      ],
+      "cited_by_count": 4,
+      "count_source": "Crossref",
+      "venue": "Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (System Demonstrations)",
+      "pdf_links": [],
+      "topic": "Multi-modal LLM and Interaction",
+      "citation_history": {},
+      "citation_percentile": null,
+      "work_type": "",
+      "metrics_retrieved_at": "2026-12-15T12:49:56+00:00",
+      "abstract": ""
+    },
+    "attribution": "主页列出该作，Crossref 的标题、年份及作者名单交叉确认。"
+  },
+  {
+    "paper": {
+      "title": "Multi-task learning for text-dependent speaker verification",
+      "year": 2015,
+      "doi": "10.21437/interspeech.2015-81",
+      "openalex_id": "https://openalex.org/W2406778302",
+      "semantic_id": "",
+      "arxiv_id": "",
+      "authors": [
+        {
+          "name": "Nanxin Chen"
+        },
+        {
+          "name": "Yanmin Qian"
+        },
+        {
+          "name": "Kai Yu"
+        }
+      ],
+      "cited_by_count": 106,
+      "count_source": "OpenAlex",
+      "venue": "Interspeech (USB)",
+      "pdf_links": [],
+      "topic": "Speech Recognition and Synthesis",
+      "citation_history": {
+        "2026": 1,
+        "2025": 6,
+        "2024": 6,
+        "2023": 8,
+        "2022": 10,
+        "2021": 17,
+        "2020": 13,
+        "2019": 9,
+        "2018": 12,
+        "2017": 10,
+        "2016": 11,
+        "2015": 2
+      },
+      "citation_percentile": 0.971206,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "2026-12-15T13:48:04+00:00",
+      "abstract": "Text-dependent speaker verification uses short utterances and verifies both speaker identity and text contents. Due to this nature, traditional state-of-the-art speaker verification approaches, such as i-vector, may not work well. Recently, there has been interest of applying deep learning to speaker verification, however in previous works, standalone deep learning systems have not achieved state-of-the-art performance and they have to be used in system combination or as tandem features to obtain gains. In this paper, a novel multi-task deep learning framework is proposed for text-dependent speaker verification. First, multi-task deep learning is employed to learn both speaker identity and text information. With the learned network, utterance level average of the outputs of the last hidden layer, referred to as j-vector, means joint-vector, is extracted. Discriminant function, with classes defined as multi-task labels on both speaker and text, is then applied to the j-vectors as the decision function for the closed-set recognition, and Probabilistic Linear Discriminant Analysis (PLDA), with classes defined as on the multi-task labels, is applied to the j-vectors for the verification. Experiments on the RSR2015 corpus showed that the j-vector approach leads to good result on the evaluation data. The proposed multi-task deep learning system achieved 0.54% EER, 0.14% EER for the closed-set condition."
+    },
+    "attribution": "OpenAlex 作者 ID https://openalex.org/A5043098653 已与机构及主页论文或用户 ORCID 交叉核验。"
+  },
+  {
+    "paper": {
+      "title": "Phrase-Based Statistical Language Generation Using Graphical Models and Active Learning",
+      "year": 2010,
+      "doi": "",
+      "openalex_id": "https://openalex.org/W2161181481",
+      "semantic_id": "",
+      "arxiv_id": "",
+      "authors": [
+        {
+          "name": "François Mairesse"
+        },
+        {
+          "name": "Milica Gašić"
+        },
+        {
+          "name": "Filip Jurčíček"
+        },
+        {
+          "name": "Simon Keizer"
+        },
+        {
+          "name": "Blaise Thomson"
+        },
+        {
+          "name": "Kai Yu"
+        },
+        {
+          "name": "S.J. Young"
+        }
+      ],
+      "cited_by_count": 158,
+      "count_source": "OpenAlex",
+      "venue": "Cambridge University Engineering Department Publications Database",
+      "pdf_links": [],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2026": 1,
+        "2025": 3,
+        "2024": 11,
+        "2023": 11,
+        "2022": 13,
+        "2021": 8,
+        "2020": 12,
+        "2019": 18,
+        "2018": 22,
+        "2017": 11,
+        "2016": 14,
+        "2015": 8,
+        "2014": 12,
+        "2013": 3,
+        "2012": 6
+      },
+      "citation_percentile": 0.91683116,
+      "work_type": "article",
+      "metrics_retrieved_at": "2026-12-15T13:48:04+00:00",
+      "abstract": "Most previous work on trainable language generation has focused on two paradigms: (a) using a statistical model to rank a set of generated utterances, or (b) using statistics to inform the generation decision process. Both approaches rely on the existence of a handcrafted generator, which limits their scalability to new domains. This paper presents BAGEL, a statistical language generator which uses dynamic Bayesian networks to learn from semantically-aligned data produced by 42 untrained annotators. A human evaluation shows that BAGEL can generate natural and informative utterances from unseen inputs in the information presentation domain. Additionally, generation performance on sparse datasets is improved significantly by using certainty-based active learning, yielding ratings close to the human gold standard with a fraction of the data. 1"
+    },
+    "attribution": "OpenAlex 作者 ID https://openalex.org/A5043098653 已与机构及主页论文或用户 ORCID 交叉核验。"
+  },
+  {
+    "paper": {
+      "title": "Real user evaluation of spoken dialogue systems using Amazon Mechanical Turk",
+      "year": 2011,
+      "doi": "10.21437/interspeech.2011-766",
+      "openalex_id": "https://openalex.org/W2172501646",
+      "semantic_id": "",
+      "arxiv_id": "",
+      "authors": [
+        {
+          "name": "Filip Jurčíček"
+        },
+        {
+          "name": "Simon Keizer"
+        },
+        {
+          "name": "Milica Gašić"
+        },
+        {
+          "name": "François Mairesse"
+        },
+        {
+          "name": "Blaise Thomson"
+        },
+        {
+          "name": "Kai Yu"
+        },
+        {
+          "name": "S.J. Young"
+        }
+      ],
+      "cited_by_count": 92,
+      "count_source": "OpenAlex",
+      "venue": "Interspeech (USB)",
+      "pdf_links": [],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2025": 4,
+        "2024": 2,
+        "2023": 2,
+        "2022": 2,
+        "2021": 3,
+        "2020": 3,
+        "2019": 6,
+        "2018": 12,
+        "2017": 12,
+        "2016": 11,
+        "2015": 3,
+        "2014": 11,
+        "2013": 9,
+        "2012": 6
+      },
+      "citation_percentile": 0.98443735,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "2026-12-15T13:48:04+00:00",
+      "abstract": "This paper describes a framework for evaluation of spoken dialogue systems. Typically, evaluation of dialogue systems is performed in a controlled test environment with carefully selected and instructed users. However, this approach is very demanding. An alternative is to recruit a large group of users who evaluate the dialogue systems in a remote setting under virtually no supervision. Crowdsourcing technology, for example Amazon Mechanical Turk (AMT), provides an efficient way of recruiting subjects. This paper describes an evaluation framework for spoken dialogue systems using AMT users and compares the obtained results with a recent trial in which the systems were tested by locally recruited users. The results suggest that the use of crowdsourcing technology is feasible and it can provide reliable results."
+    },
+    "attribution": "OpenAlex 作者 ID https://openalex.org/A5043098653 已与机构及主页论文或用户 ORCID 交叉核验。"
+  },
+  {
+    "paper": {
+      "title": "Recent Advances in Discrete Speech Tokens: A Review",
+      "year": 2026,
+      "doi": "10.1109/tpami.2025.3643619",
+      "openalex_id": "https://openalex.org/W4417305271",
+      "semantic_id": "",
+      "arxiv_id": "2502.06490",
+      "authors": [
+        {
+          "name": "Yiwei Guo"
+        },
+        {
+          "name": "Zhihan Li"
+        },
+        {
+          "name": "Hankun Wang"
+        },
+        {
+          "name": "Bohan Li"
+        },
+        {
+          "name": "Chongtian Shao"
+        },
+        {
+          "name": "Hanglei Zhang"
+        },
+        {
+          "name": "Chenpeng Du"
+        },
+        {
+          "name": "Xie Chen"
+        },
+        {
+          "name": "Shujie Liu"
+        },
+        {
+          "name": "Kai Yu"
+        }
+      ],
+      "cited_by_count": 102,
+      "count_source": "OpenAlex",
+      "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "pdf_links": [
+        {
+          "url": "https://arxiv.org/pdf/2502.06490",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "topic": "Review and Perspective",
+      "citation_history": {
+        "2026": 71,
+        "2025": 31
+      },
+      "citation_percentile": 0.99550046,
+      "work_type": "article",
+      "metrics_retrieved_at": "2026-12-15T13:48:04+00:00",
+      "abstract": "The rapid advancement of speech generation technologies in the era of large language models (LLMs) has established discrete speech tokens as a foundational paradigm for speech representation. These tokens, characterized by their discrete, compact, and concise nature, are not only advantageous for efficient transmission and storage, but also inherently compatible with the language modeling framework, enabling seamless integration of speech into text-dominated LLM architectures. Current research categorizes discrete speech tokens into two principal classes: acoustic tokens and semantic tokens, each of which has evolved into a rich research domain characterized by unique design philosophies and methodological approaches. This survey systematically synthesizes the existing taxonomy and recent innovations in discrete speech tokenization, conducts a critical examination of the strengths and limitations of each paradigm, and presents systematic experimental comparisons across token types. Furthermore, we identify persistent challenges in the field and propose potential research directions, aiming to offer actionable insights to inspire future advancements in the development and application of discrete speech tokens."
+    },
+    "attribution": "OpenAlex 作者 ID https://openalex.org/A5043098653 已与机构及主页论文或用户 ORCID 交叉核验。 同时收录于学者主页。"
+  },
+  {
+    "paper": {
+      "title": "Reducing Tool Hallucination via Reliability Alignment",
+      "year": 2025,
+      "doi": "",
+      "openalex_id": "",
+      "semantic_id": "",
+      "arxiv_id": "",
+      "authors": [
+        {
+          "name": "Hongshen Xu"
+        },
+        {
+          "name": "Zichen Zhu"
+        },
+        {
+          "name": "Lei Pan"
+        },
+        {
+          "name": "Zihan Wang"
+        },
+        {
+          "name": "Su Zhu"
+        },
+        {
+          "name": "Da Ma"
+        },
+        {
+          "name": "Ruisheng Cao"
+        },
+        {
+          "name": "Lu Chen"
+        },
+        {
+          "name": "Kai Yu"
+        }
+      ],
+      "cited_by_count": null,
+      "count_source": "",
+      "venue": "",
+      "pdf_links": [],
+      "topic": "Natural Language Processing and Conversational Agent",
+      "citation_history": {},
+      "citation_percentile": null,
+      "work_type": "",
+      "metrics_retrieved_at": "",
+      "abstract": ""
+    },
+    "attribution": "学者主页条目列出目标学者，外部 DOI 元数据未匹配。"
+  },
+  {
+    "paper": {
+      "title": "Rejection Improves Reliability: Training LLMs to Refuse Unknown Questions Using RL from Knowledge Feedback",
+      "year": 2024,
+      "doi": "10.48550/arxiv.2403.18349",
+      "openalex_id": "https://openalex.org/W4393300178",
+      "semantic_id": "",
+      "arxiv_id": "2403.18349",
+      "authors": [
+        {
+          "name": "Hongshen Xu"
+        },
+        {
+          "name": "Zichen Zhu"
+        },
+        {
+          "name": "Situo Zhang"
+        },
+        {
+          "name": "Da Ma"
+        },
+        {
+          "name": "Shuai Fan"
+        },
+        {
+          "name": "Lu Chen"
+        },
+        {
+          "name": "Kai Yu"
+        }
+      ],
+      "cited_by_count": 95,
+      "count_source": "OpenAlex",
+      "venue": "arXiv",
+      "pdf_links": [
+        {
+          "url": "https://arxiv.org/pdf/2403.18349",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "topic": "Natural Language Processing and Conversational Agent",
+      "citation_history": {
+        "2026": 44,
+        "2025": 46,
+        "2024": 5
+      },
+      "citation_percentile": null,
+      "work_type": "preprint",
+      "metrics_retrieved_at": "2026-12-15T13:48:04+00:00",
+      "abstract": "Large Language Models (LLMs) often generate erroneous outputs, known as hallucinations, due to their limitations in discerning questions beyond their knowledge scope. While addressing hallucination has been a focal point in research, previous efforts primarily concentrate on enhancing correctness without giving due consideration to the significance of rejection mechanisms. In this paper, we conduct a comprehensive examination of the role of rejection, introducing the notion of model reliability along with corresponding metrics. These metrics measure the model's ability to provide accurate responses while adeptly rejecting questions exceeding its knowledge boundaries, thereby minimizing hallucinations. To improve the inherent reliability of LLMs, we present a novel alignment framework called Reinforcement Learning from Knowledge Feedback (RLKF). RLKF leverages knowledge feedback to dynamically determine the model's knowledge boundary and trains a reliable reward model to encourage the refusal of out-of-knowledge questions. Experimental results on mathematical questions affirm the substantial efficacy of RLKF in significantly enhancing LLM reliability."
+    },
+    "attribution": "OpenAlex 作者 ID https://openalex.org/A5043098653 已与机构及主页论文或用户 ORCID 交叉核验。 同时收录于学者主页。"
+  },
+  {
+    "paper": {
+      "title": "Reshaping deep neural network for fast decoding by node-pruning",
+      "year": 2014,
+      "doi": "10.1109/icassp.2014.6853595",
+      "openalex_id": "https://openalex.org/W2084910356",
+      "semantic_id": "",
+      "arxiv_id": "",
+      "authors": [
+        {
+          "name": "Tianxing He"
+        },
+        {
+          "name": "Yuchen Fan"
+        },
+        {
+          "name": "Yanmin Qian"
+        },
+        {
+          "name": "Tian Tan"
+        },
+        {
+          "name": "Kai Yu"
+        }
+      ],
+      "cited_by_count": 132,
+      "count_source": "OpenAlex",
+      "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+      "pdf_links": [],
+      "topic": "Speech Recognition and Synthesis",
+      "citation_history": {
+        "2026": 1,
+        "2025": 8,
+        "2024": 10,
+        "2023": 9,
+        "2022": 12,
+        "2021": 16,
+        "2020": 17,
+        "2019": 12,
+        "2018": 13,
+        "2017": 17,
+        "2016": 10,
+        "2015": 6,
+        "2014": 1
+      },
+      "citation_percentile": 0.97760288,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "2026-12-15T13:48:04+00:00",
+      "abstract": "Although deep neural networks (DNN) has achieved significant accuracy improvements in speech recognition, it is computationally expensive to deploy large-scale DNN in decoding due to huge number of parameters. Weights truncation and decomposition methods have been proposed to speed up decoding by exploiting the sparseness of DNN. This paper summarizes different approaches of restructuring DNN and proposes a new node pruning approach to reshape DNN for fast decoding. In this approach, hidden nodes of a fully trained DNN are pruned with certain importance function and the reshaped DNN is retuned using back-propagation. The approach requires no modification on code and can directly save computational costs during decoding. Furthermore, it is complementary to weight decomposition methods. Experiments on a switchboard task shows that, by using the proposed node-pruning approach, DNN complexity can be reduced to 37.9%. The complexity can be further reduced to 12.3% without accuracy loss when node-pruning is combined with weight decomposition."
+    },
+    "attribution": "OpenAlex 作者 ID https://openalex.org/A5043098653 已与机构及主页论文或用户 ORCID 交叉核验。"
+  },
+  {
+    "paper": {
+      "title": "SLAM-Omni: Timbre-Controllable Voice Interaction System with Single-Stage Training",
+      "year": 2025,
+      "doi": "10.18653/v1/2025.findings-acl.115",
+      "openalex_id": "https://openalex.org/W4412888872",
+      "semantic_id": "",
+      "arxiv_id": "2412.15649",
+      "authors": [
+        {
+          "name": "Wenxi Chen"
+        },
+        {
+          "name": "Ziyang Ma"
+        },
+        {
+          "name": "Ruiqi Yan"
+        },
+        {
+          "name": "Yuzhe Liang"
+        },
+        {
+          "name": "Xiquan Li"
+        },
+        {
+          "name": "Ruiyang Xu"
+        },
+        {
+          "name": "Zhikang Niu"
+        },
+        {
+          "name": "Yanqiao Zhu"
+        },
+        {
+          "name": "Yifan Yang"
+        },
+        {
+          "name": "Zhanxun Liu"
+        },
+        {
+          "name": "Kai Yu"
+        },
+        {
+          "name": "Yuxuan Hu"
+        },
+        {
+          "name": "Jinyu Li"
+        },
+        {
+          "name": "Yan Lu"
+        },
+        {
+          "name": "Shujie Liu"
+        },
+        {
+          "name": "Xie Chen"
+        }
+      ],
+      "cited_by_count": 91,
+      "count_source": "OpenAlex",
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+      "pdf_links": [
+        {
+          "url": "https://aclanthology.org/2025.findings-acl.115.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2412.15649",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "topic": "Speech Recognition and Synthesis",
+      "citation_history": {
+        "2026": 55,
+        "2025": 36
+      },
+      "citation_percentile": 0.9890427,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "2026-12-15T13:48:04+00:00",
+      "abstract": "Recent advancements highlight the potential of end-to-end real-time spoken dialogue systems, showcasing their low latency and high quality. In this paper, we introduce SLAM-Omni, a timbre-controllable, end-to-end voice interaction system with single-stage training. SLAM-Omni achieves zero-shot timbre control by modeling spoken language with semantic tokens and decoupling speaker information to a vocoder. By predicting grouped speech semantic tokens at each step, our method significantly reduces the sequence length of audio tokens, accelerating both training and inference. Additionally, we propose historical text prompting to compress dialogue history, facilitating efficient multi-round interactions. Comprehensive evaluations reveal that SLAM-Omni outperforms prior models of similar scale, requiring only 15 hours of training on 4 GPUs with limited data. Notably, it is the first spoken dialogue system to achieve competitive performance with a single-stage training approach, eliminating the need for pre-training on TTS or ASR tasks. Further experiments validate its multilingual and multi-turn dialogue capabilities on larger datasets."
+    },
+    "attribution": "OpenAlex 作者 ID https://openalex.org/A5043098653 已与机构及主页论文或用户 ORCID 交叉核验。"
+  },
+  {
+    "paper": {
+      "title": "Schema-Guided Multi-Domain Dialogue State Tracking with Graph Attention Neural Networks",
+      "year": 2020,
+      "doi": "10.1609/aaai.v34i05.6250",
+      "openalex_id": "https://openalex.org/W2998228050",
+      "semantic_id": "",
+      "arxiv_id": "",
+      "authors": [
+        {
+          "name": "Lu Chen"
+        },
+        {
+          "name": "Boer Lv"
+        },
+        {
+          "name": "Chi Wang"
+        },
+        {
+          "name": "Su Zhu"
+        },
+        {
+          "name": "Bowen Tan"
+        },
+        {
+          "name": "Kai Yu"
+        }
+      ],
+      "cited_by_count": 175,
+      "count_source": "OpenAlex",
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "pdf_links": [
+        {
+          "url": "https://ojs.aaai.org/index.php/AAAI/article/download/6250/6106",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2026": 8,
+        "2025": 8,
+        "2024": 26,
+        "2023": 33,
+        "2022": 42,
+        "2021": 39,
+        "2020": 16,
+        "2019": 2
+      },
+      "citation_percentile": 0.9767026,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "2026-12-15T13:48:04+00:00",
+      "abstract": "Dialogue state tracking (DST) aims at estimating the current dialogue state given all the preceding conversation. For multi-domain DST, the data sparsity problem is also a major obstacle due to the increased number of state candidates. Existing approaches generally predict the value for each slot independently and do not consider slot relations, which may aggravate the data sparsity problem. In this paper, we propose a Schema-guided multi-domain dialogue State Tracker with graph attention networks (SST) that predicts dialogue states from dialogue utterances and schema graphs which contain slot relations in edges. We also introduce a graph attention matching network to fuse information from utterances and graphs, and a recurrent graph attention network to control state updating. Experiment results show that our approach obtains new state-of-the-art performance on both MultiWOZ 2.0 and MultiWOZ 2.1 benchmarks."
+    },
+    "attribution": "OpenAlex 作者 ID https://openalex.org/A5043098653 已与机构及主页论文或用户 ORCID 交叉核验。"
+  },
+  {
+    "paper": {
+      "title": "SciEval: A Multi-Level Large Language Model Evaluation Benchmark for Scientific Research",
+      "year": 2024,
+      "doi": "10.1609/aaai.v38i17.29872",
+      "openalex_id": "https://openalex.org/W4393161039",
+      "semantic_id": "",
+      "arxiv_id": "2308.13149",
+      "authors": [
+        {
+          "name": "Liangtai Sun"
+        },
+        {
+          "name": "Han Yang"
+        },
+        {
+          "name": "Zihan Zhao"
+        },
+        {
+          "name": "Da Ma"
+        },
+        {
+          "name": "Zhennan Shen"
+        },
+        {
+          "name": "Baocai Chen"
+        },
+        {
+          "name": "Lu Chen"
+        },
+        {
+          "name": "Kai Yu"
+        }
+      ],
+      "cited_by_count": 212,
+      "count_source": "OpenAlex",
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "pdf_links": [
+        {
+          "url": "https://ojs.aaai.org/index.php/AAAI/article/download/29872/31521",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2308.13149",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "topic": "Topic Modeling",
+      "citation_history": {
+        "2026": 92,
+        "2025": 84,
+        "2024": 31,
+        "2023": 5
+      },
+      "citation_percentile": 0.98926693,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "2026-12-15T13:48:04+00:00",
+      "abstract": "Recently, there has been growing interest in using Large Language Models (LLMs) for scientific research. Numerous benchmarks have been proposed to evaluate the ability of LLMs for scientific research. However, current benchmarks are mostly based on pre-collected objective questions. This design suffers from data leakage problem and lacks the evaluation of subjective Q/A ability. In this paper, we propose SciEval, a comprehensive and multi-disciplinary evaluation benchmark to address these issues. Based on Bloom's taxonomy, SciEval covers four dimensions to systematically evaluate scientific research ability. In particular, we design a \"dynamic\" subset based on scientific principles to prevent evaluation from potential data leakage. Both objective and subjective questions are included in SciEval. These characteristics make SciEval a more effective benchmark for scientific research ability evaluation of LLMs. Comprehensive experiments on most advanced LLMs show that, although GPT-4 achieves SOTA performance compared to other LLMs, there is still substantial room for improvement, especially for dynamic questions. The codes and data are publicly available on https://github.com/OpenDFM/SciEval."
+    },
+    "attribution": "OpenAlex 作者 ID https://openalex.org/A5043098653 已与机构及主页论文或用户 ORCID 交叉核验。"
+  },
+  {
+    "paper": {
+      "title": "Spider2-V: How Far Are Multimodal Agents From Automating Data Science and Engineering Workflows?",
+      "year": 2024,
+      "doi": "10.52202/079017-3421",
+      "openalex_id": "https://openalex.org/W4415795910",
+      "semantic_id": "",
+      "arxiv_id": "2407.10956",
+      "authors": [
+        {
+          "name": "Ruisheng Cao"
+        },
+        {
+          "name": "Fangyu Lei"
+        },
+        {
+          "name": "Haoyuan Wu"
+        },
+        {
+          "name": "Jixuan Chen"
+        },
+        {
+          "name": "Yeqiao Fu"
+        },
+        {
+          "name": "Hongcheng Gao"
+        },
+        {
+          "name": "Xinzhuang Xiong"
+        },
+        {
+          "name": "H. Zhang"
+        },
+        {
+          "name": "Yuchen Mao"
+        },
+        {
+          "name": "Wenjing Hu"
+        },
+        {
+          "name": "Tianbao Xie"
+        },
+        {
+          "name": "Hongshen Xu"
+        },
+        {
+          "name": "Danyang Zhang"
+        },
+        {
+          "name": "Sida I. Wang"
+        },
+        {
+          "name": "Ruoxi Sun"
+        },
+        {
+          "name": "Pengcheng Yin"
+        },
+        {
+          "name": "Caiming Xiong"
+        },
+        {
+          "name": "Ansong Ni"
+        },
+        {
+          "name": "Qian Liu"
+        },
+        {
+          "name": "Victor Zhong"
+        },
+        {
+          "name": "Lu Chen"
+        },
+        {
+          "name": "Kai Yu"
+        },
+        {
+          "name": "Tao Yu"
+        }
+      ],
+      "cited_by_count": 112,
+      "count_source": "OpenAlex",
+      "venue": "neural information processing systems",
+      "pdf_links": [
+        {
+          "url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/c2f71567cd53464161cab3336e8fc865-Paper-Datasets_and_Benchmarks_Track.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2407.10956",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "topic": "Multimodal Machine Learning Applications",
+      "citation_history": {
+        "2026": 53,
+        "2025": 52,
+        "2024": 6,
+        "2023": 1
+      },
+      "citation_percentile": 0.97920919,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "2026-12-15T13:48:04+00:00",
+      "abstract": "Data science and engineering workflows often span multiple stages, from warehousing to orchestration, using tools like BigQuery, dbt, and Airbyte. As vision language models (VLMs) advance in multimodal understanding and code generation, VLM-based agents could potentially automate these workflows by generating SQL queries, Python code, and GUI operations. This automation can improve the productivity of experts while democratizing access to large-scale data analysis. In this paper, we introduce Spider2-V, the first multimodal agent benchmark focusing on professional data science and engineering workflows, featuring 494 real-world tasks in authentic computer environments and incorporating 20 enterprise-level professional applications. These tasks, derived from real-world use cases, evaluate the ability of a multimodal agent to perform data-related tasks by writing code and managing the GUI in enterprise data software systems. To balance realistic simulation with evaluation simplicity, we devote significant effort to developing automatic configurations for task setup and carefully crafting evaluation metrics for each task. Furthermore, we supplement multimodal agents with comprehensive documents of these enterprise data software systems. Our empirical evaluation reveals that existing state-of-the-art LLM/VLM-based agents do not reliably automate full data workflows (14.0% success). Even with step-by-step guidance, these agents still underperform in tasks that require fine-grained, knowledge-intensive GUI actions (16.2%) and involve remote cloud-hosted workspaces (10.6%). We hop"
+    },
+    "attribution": "OpenAlex 作者 ID https://openalex.org/A5043098653 已与机构及主页论文或用户 ORCID 交叉核验。"
+  },
+  {
+    "paper": {
+      "title": "Spoken language understanding from unaligned data using discriminative classification models",
+      "year": 2009,
+      "doi": "10.1109/icassp.2009.4960692",
+      "openalex_id": "https://openalex.org/W2159875193",
+      "semantic_id": "",
+      "arxiv_id": "",
+      "authors": [
+        {
+          "name": "François Mairesse"
+        },
+        {
+          "name": "Milica Gašić"
+        },
+        {
+          "name": "Filip Jurčíček"
+        },
+        {
+          "name": "Simon Keizer"
+        },
+        {
+          "name": "Blaise Thomson"
+        },
+        {
+          "name": "Kai Yu"
+        },
+        {
+          "name": "S.J. Young"
+        }
+      ],
+      "cited_by_count": 126,
+      "count_source": "OpenAlex",
+      "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+      "pdf_links": [],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2026": 1,
+        "2025": 2,
+        "2024": 7,
+        "2023": 3,
+        "2022": 3,
+        "2021": 5,
+        "2020": 29,
+        "2019": 8,
+        "2018": 7,
+        "2017": 6,
+        "2016": 9,
+        "2015": 6,
+        "2014": 7,
+        "2013": 15,
+        "2012": 3
+      },
+      "citation_percentile": 0.93656436,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "2026-12-15T13:48:04+00:00",
+      "abstract": "While data-driven methods for spoken language understanding reduce maintenance and portability costs compared with handcrafted parsers, the collection of word-level semantic annotations for training remains a time-consuming task. A recent line of research has focused on building generative models from unaligned semantic representations, using expectation-maximisation techniques to align semantic concepts. This paper presents an efficient, simple technique that parses a semantic tree by recursively calling discriminative semantic classification models. Results show that it outperforms methods based on the Hidden Vector State model and Markov Logic Networks, while performance is close to more complex grammar induction techniques. We also show that our method is robust to speech recognition errors, by improving over a handcrafted parser previously used for dialogue data collection."
+    },
+    "attribution": "OpenAlex 作者 ID https://openalex.org/A5043098653 已与机构及主页论文或用户 ORCID 交叉核验。"
+  },
+  {
+    "paper": {
+      "title": "TASU: Text-only Alignment for Speech Understanding",
+      "year": 2026,
+      "doi": "10.1109/icassp55912.2026.11460516",
+      "openalex_id": "",
+      "semantic_id": "",
+      "arxiv_id": "",
+      "authors": [
+        {
+          "name": "Jing Peng"
+        },
+        {
+          "name": "Yi Yang"
+        },
+        {
+          "name": "Xu Li"
+        },
+        {
+          "name": "Yu Xi"
+        },
+        {
+          "name": "Quanwei Tang"
+        },
+        {
+          "name": "Yangui Fang"
+        },
+        {
+          "name": "Junjie Li"
+        },
+        {
+          "name": "Kai Yu"
+        }
+      ],
+      "cited_by_count": 0,
+      "count_source": "Crossref",
+      "venue": "ICASSP 2026 - 2026 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+      "pdf_links": [],
+      "topic": "Speech and Audio Processing",
+      "citation_history": {},
+      "citation_percentile": null,
+      "work_type": "",
+      "metrics_retrieved_at": "2026-12-15T12:49:37+00:00",
+      "abstract": ""
+    },
+    "attribution": "主页列出该作，Crossref 的标题、年份及作者名单交叉确认。"
+  },
+  {
+    "paper": {
+      "title": "TDT-KWS: Fast and Accurate Keyword Spotting Using Token-and-Duration Transducer",
+      "year": 2024,
+      "doi": "10.1109/icassp48485.2024.10446909",
+      "openalex_id": "",
+      "semantic_id": "",
+      "arxiv_id": "",
+      "authors": [
+        {
+          "name": "Yu Xi"
+        },
+        {
+          "name": "Hao Li"
+        },
+        {
+          "name": "Baochen Yang"
+        },
+        {
+          "name": "Haoyu Li"
+        },
+        {
+          "name": "Hainan Xu"
+        },
+        {
+          "name": "Kai Yu"
+        }
+      ],
+      "cited_by_count": 9,
+      "count_source": "Crossref",
+      "venue": "ICASSP 2024 - 2024 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+      "pdf_links": [],
+      "topic": "Speech and Audio Processing",
+      "citation_history": {},
+      "citation_percentile": null,
+      "work_type": "",
+      "metrics_retrieved_at": "2026-12-15T12:49:46+00:00",
+      "abstract": ""
+    },
+    "attribution": "主页列出该作，Crossref 的标题、年份及作者名单交叉确认。"
+  },
+  {
+    "paper": {
+      "title": "The Hidden Information State model: A practical framework for POMDP-based spoken dialogue management",
+      "year": 2009,
+      "doi": "10.1016/j.csl.2009.04.001",
+      "openalex_id": "https://openalex.org/W2115101920",
+      "semantic_id": "",
+      "arxiv_id": "",
+      "authors": [
+        {
+          "name": "S.J. Young"
+        },
+        {
+          "name": "Milica Gašić"
+        },
+        {
+          "name": "Simon Keizer"
+        },
+        {
+          "name": "François Mairesse"
+        },
+        {
+          "name": "Jost Schatzmann"
+        },
+        {
+          "name": "Blaise Thomson"
+        },
+        {
+          "name": "Kai Yu"
+        }
+      ],
+      "cited_by_count": 567,
+      "count_source": "OpenAlex",
+      "venue": "Computer Speech & Language",
+      "pdf_links": [
+        {
+          "url": "https://hal.science/hal-00598186v1/file/PEER_stage2_10.1016%252Fj.csl.2009.04.001.pdf",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2026": 11,
+        "2025": 13,
+        "2024": 18,
+        "2023": 26,
+        "2022": 21,
+        "2021": 33,
+        "2020": 53,
+        "2019": 31,
+        "2018": 52,
+        "2017": 27,
+        "2016": 37,
+        "2015": 37,
+        "2014": 48,
+        "2013": 43,
+        "2012": 44
+      },
+      "citation_percentile": 0.998254,
+      "work_type": "article",
+      "metrics_retrieved_at": "2026-12-15T13:48:04+00:00",
+      "abstract": ""
+    },
+    "attribution": "OpenAlex 作者 ID https://openalex.org/A5043098653 已与机构及主页论文或用户 ORCID 交叉核验。"
+  },
+  {
+    "paper": {
+      "title": "Towards Multi-modal Conversational Agents on Mobile GUI",
+      "year": 2022,
+      "doi": "",
+      "openalex_id": "",
+      "semantic_id": "",
+      "arxiv_id": "",
+      "authors": [
+        {
+          "name": "Liangtai Sun"
+        },
+        {
+          "name": "Xingyu Chen"
+        },
+        {
+          "name": "Lu Chen"
+        },
+        {
+          "name": "Tianle Dai"
+        },
+        {
+          "name": "Zichen Zhu"
+        },
+        {
+          "name": "Kai Yu"
+        }
+      ],
+      "cited_by_count": null,
+      "count_source": "",
+      "venue": "",
+      "pdf_links": [],
+      "topic": "Multi-modal LLM and Interaction",
+      "citation_history": {},
+      "citation_percentile": null,
+      "work_type": "",
+      "metrics_retrieved_at": "",
+      "abstract": ""
+    },
+    "attribution": "学者主页条目列出目标学者，外部 DOI 元数据未匹配。"
+  },
+  {
+    "paper": {
+      "title": "Towards Universal Dialogue State Tracking",
+      "year": 2018,
+      "doi": "10.18653/v1/d18-1299",
+      "openalex_id": "https://openalex.org/W2963641152",
+      "semantic_id": "",
+      "arxiv_id": "1810.09587",
+      "authors": [
+        {
+          "name": "Liliang Ren"
+        },
+        {
+          "name": "Kaige Xie"
+        },
+        {
+          "name": "Chen Lü"
+        },
+        {
+          "name": "Kai Yu"
+        }
+      ],
+      "cited_by_count": 170,
+      "count_source": "OpenAlex",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "pdf_links": [
+        {
+          "url": "https://www.aclweb.org/anthology/D18-1299.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1810.09587",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2026": 4,
+        "2025": 12,
+        "2024": 11,
+        "2023": 26,
+        "2022": 27,
+        "2021": 26,
+        "2020": 35,
+        "2019": 29
+      },
+      "citation_percentile": 0.97121787,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "2026-12-15T13:48:04+00:00",
+      "abstract": "Dialogue state tracker is the core part of a spoken dialogue system. It estimates the beliefs of possible user’s goals at every dialogue turn. However, for most current approaches, it’s difficult to scale to large dialogue domains. They have one or more of following limitations: (a) Some models don’t work in the situation where slot values in ontology changes dynamically; (b) The number of model parameters is proportional to the number of slots; (c) Some models extract features based on hand-crafted lexicons. To tackle these challenges, we propose StateNet, a universal dialogue state tracker. It is independent of the number of values, shares parameters across all slots, and uses pre-trained word vectors instead of explicit semantic dictionaries. Our experiments on two datasets show that our approach not only overcomes the limitations, but also significantly outperforms the performance of state-of-the-art approaches."
+    },
+    "attribution": "OpenAlex 作者 ID https://openalex.org/A5043098653 已与机构及主页论文或用户 ORCID 交叉核验。"
+  },
+  {
+    "paper": {
+      "title": "Towards a new generation of artificial intelligence in China",
+      "year": 2020,
+      "doi": "10.1038/s42256-020-0183-4",
+      "openalex_id": "https://openalex.org/W3035639004",
+      "semantic_id": "",
+      "arxiv_id": "",
+      "authors": [
+        {
+          "name": "Fei Qing Wu"
+        },
+        {
+          "name": "Cewu Lu"
+        },
+        {
+          "name": "Mingjie Zhu"
+        },
+        {
+          "name": "Hao Chen"
+        },
+        {
+          "name": "Jun Zhu"
+        },
+        {
+          "name": "Kai Yu"
+        },
+        {
+          "name": "Lei Li"
+        },
+        {
+          "name": "Ming Li"
+        },
+        {
+          "name": "Qianfeng Chen"
+        },
+        {
+          "name": "Xi Li"
+        },
+        {
+          "name": "Xudong Cao"
+        },
+        {
+          "name": "Zhongyuan Wang"
+        },
+        {
+          "name": "Zheng-Jun Zha"
+        },
+        {
+          "name": "Yueting Zhuang"
+        },
+        {
+          "name": "Yunhe Pan"
+        }
+      ],
+      "cited_by_count": 366,
+      "count_source": "OpenAlex",
+      "venue": "Nature Machine Intelligence",
+      "pdf_links": [],
+      "topic": "Artificial Intelligence Applications",
+      "citation_history": {
+        "2026": 79,
+        "2025": 98,
+        "2024": 81,
+        "2023": 45,
+        "2022": 33,
+        "2021": 26,
+        "2020": 4
+      },
+      "citation_percentile": 0.98164264,
+      "work_type": "article",
+      "metrics_retrieved_at": "2026-12-15T13:48:04+00:00",
+      "abstract": ""
+    },
+    "attribution": "OpenAlex 作者 ID https://openalex.org/A5043098653 已与机构及主页论文或用户 ORCID 交叉核验。"
+  },
+  {
+    "paper": {
+      "title": "VALL-T: Decoder-Only Generative Transducer for Robust and Decoding-Controllable Text-to-Speech",
+      "year": 2025,
+      "doi": "10.1109/icassp49660.2025.10890943",
+      "openalex_id": "",
+      "semantic_id": "",
+      "arxiv_id": "",
+      "authors": [
+        {
+          "name": "Chenpeng Du"
+        },
+        {
+          "name": "Yiwei Guo"
+        },
+        {
+          "name": "Hankun Wang"
+        },
+        {
+          "name": "Yifan Yang"
+        },
+        {
+          "name": "Zhikang Niu"
+        },
+        {
+          "name": "Shuai Wang"
+        },
+        {
+          "name": "Hui Zhang"
+        },
+        {
+          "name": "Xie Chen"
+        },
+        {
+          "name": "Kai Yu"
+        }
+      ],
+      "cited_by_count": 15,
+      "count_source": "Crossref",
+      "venue": "ICASSP 2025 - 2025 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+      "pdf_links": [],
+      "topic": "Speech and Audio Processing",
+      "citation_history": {},
+      "citation_percentile": null,
+      "work_type": "",
+      "metrics_retrieved_at": "2026-12-15T12:49:43+00:00",
+      "abstract": ""
+    },
+    "attribution": "主页列出该作，Crossref 的标题、年份及作者名单交叉确认。"
+  },
+  {
+    "paper": {
+      "title": "VQTalker: Towards Multilingual Talking Avatars Through Facial Motion Tokenization",
+      "year": 2025,
+      "doi": "10.1609/aaai.v39i6.32595",
+      "openalex_id": "",
+      "semantic_id": "",
+      "arxiv_id": "",
+      "authors": [
+        {
+          "name": "Tao Liu"
+        },
+        {
+          "name": "Ziyang Ma"
+        },
+        {
+          "name": "Qi Chen"
+        },
+        {
+          "name": "Feilong Chen"
+        },
+        {
+          "name": "Shuai Fan"
+        },
+        {
+          "name": "Xie Chen"
+        },
+        {
+          "name": "Kai Yu"
+        }
+      ],
+      "cited_by_count": 3,
+      "count_source": "Crossref",
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "pdf_links": [],
+      "topic": "Multi-modal LLM and Interaction",
+      "citation_history": {},
+      "citation_percentile": null,
+      "work_type": "",
+      "metrics_retrieved_at": "2026-12-15T12:49:59+00:00",
+      "abstract": ""
+    },
+    "attribution": "主页列出该作，Crossref 的标题、年份及作者名单交叉确认。"
+  },
+  {
+    "paper": {
+      "title": "Very Deep Convolutional Neural Networks for Noise Robust Speech Recognition",
+      "year": 2016,
+      "doi": "10.1109/taslp.2016.2602884",
+      "openalex_id": "https://openalex.org/W2515753980",
+      "semantic_id": "",
+      "arxiv_id": "",
+      "authors": [
+        {
+          "name": "Yanmin Qian"
+        },
+        {
+          "name": "Mengxiao Bi"
+        },
+        {
+          "name": "Tian Tan"
+        },
+        {
+          "name": "Kai Yu"
+        }
+      ],
+      "cited_by_count": 377,
+      "count_source": "OpenAlex",
+      "venue": "IEEE/ACM Transactions on Audio Speech and Language Processing",
+      "pdf_links": [],
+      "topic": "Speech Recognition and Synthesis",
+      "citation_history": {
+        "2026": 9,
+        "2025": 18,
+        "2024": 26,
+        "2023": 40,
+        "2022": 46,
+        "2021": 44,
+        "2020": 49,
+        "2019": 55,
+        "2018": 57,
+        "2017": 29,
+        "2016": 2
+      },
+      "citation_percentile": 0.99667602,
+      "work_type": "article",
+      "metrics_retrieved_at": "2026-12-15T13:48:04+00:00",
+      "abstract": "Although great progress has been made in automatic speech recognition, significant performance degradation still exists in noisy environments. Recently, very deep convolutional neural networks (CNNs) have been successfully applied to computer vision and speech recognition tasks. Based on our previous work on very deep CNNs, in this paper this architecture is further developed to improve recognition accuracy for noise robust speech recognition. In the proposed very deep CNN architecture, we study the best configuration for the sizes of filters, pooling, and input feature maps: the sizes of filters and poolings are reduced and dimensions of input features are extended to allow for adding more convolutional layers. Then the appropriate pooling, padding, and input feature map selection strategies are investigated and applied to the very deep CNN to make it more robust for speech recognition. In addition, an in-depth analysis of the architecture reveals key characteristics, such as compact model scale, fast convergence speed, and noise robustness. The proposed new model is evaluated on two tasks: Aurora4 task with multiple additive noise types and channel mismatch, and the AMI meeting transcription task with significant reverberation. Experiments on both tasks show that the proposed very deep CNNs can significantly reduce word error rate (WER) for noise robust speech recognition. The best architecture obtains a 10.0% relative reduction over the traditional CNN on AMI, competitive with the long short-term memory recurrent neural networks (LSTM-RNN) acoustic model. On Aurora4, eve"
+    },
+    "attribution": "OpenAlex 作者 ID https://openalex.org/A5043098653 已与机构及主页论文或用户 ORCID 交叉核验。"
+  },
+  {
+    "paper": {
+      "title": "VoiceFlow: Efficient Text-To-Speech with Rectified Flow Matching",
+      "year": 2024,
+      "doi": "10.1109/icassp48485.2024.10445948",
+      "openalex_id": "https://openalex.org/W4392904491",
+      "semantic_id": "",
+      "arxiv_id": "2309.05027",
+      "authors": [
+        {
+          "name": "Yiwei Guo"
+        },
+        {
+          "name": "Chenpeng Du"
+        },
+        {
+          "name": "Ziyang Ma"
+        },
+        {
+          "name": "Xie Chen"
+        },
+        {
+          "name": "Kai Yu"
+        }
+      ],
+      "cited_by_count": 99,
+      "count_source": "OpenAlex",
+      "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+      "pdf_links": [
+        {
+          "url": "https://arxiv.org/pdf/2309.05027",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "topic": "Speech Recognition and Synthesis",
+      "citation_history": {
+        "2026": 32,
+        "2025": 48,
+        "2024": 18,
+        "2023": 1
+      },
+      "citation_percentile": 0.97378245,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "2026-12-15T13:48:04+00:00",
+      "abstract": "Although diffusion models in text-to-speech have become a popular choice due to their strong generative ability, the intrinsic complexity of sampling from diffusion models harms their efficiency. Alternatively, we propose VoiceFlow, an acoustic model that utilizes a rectified flow matching algorithm to achieve high synthesis quality with a limited number of sampling steps. VoiceFlow formulates the process of generating mel-spectrograms into an ordinary differential equation conditional on text inputs, whose vector field is then estimated. The rectified flow technique then effectively straightens its sampling trajectory for efficient synthesis. Subjective and objective evaluations on both single and multi-speaker corpora showed the superior synthesis quality of VoiceFlow compared to the diffusion counterpart. Ablation studies further verified the validity of the rectified flow technique in VoiceFlow."
+    },
+    "attribution": "OpenAlex 作者 ID https://openalex.org/A5043098653 已与机构及主页论文或用户 ORCID 交叉核验。"
+  },
+  {
+    "paper": {
+      "title": "WebSRC: A Dataset for Web-Based Structural Reading Comprehension",
+      "year": 2021,
+      "doi": "10.18653/v1/2021.emnlp-main.343",
+      "openalex_id": "https://openalex.org/W3121976951",
+      "semantic_id": "",
+      "arxiv_id": "2101.09465",
+      "authors": [
+        {
+          "name": "Xingyu Chen"
+        },
+        {
+          "name": "Zihan Zhao"
+        },
+        {
+          "name": "Lu Chen"
+        },
+        {
+          "name": "Jiabao Ji"
+        },
+        {
+          "name": "Danyang Zhang"
+        },
+        {
+          "name": "Ao Luo"
+        },
+        {
+          "name": "Yuxuan Xiong"
+        },
+        {
+          "name": "Kai Yu"
+        }
+      ],
+      "cited_by_count": 146,
+      "count_source": "OpenAlex",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "pdf_links": [
+        {
+          "url": "https://aclanthology.org/2021.emnlp-main.343.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2101.09465",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "topic": "Information Retrieval and Search Behavior",
+      "citation_history": {
+        "2026": 36,
+        "2025": 43,
+        "2024": 34,
+        "2023": 20,
+        "2022": 13
+      },
+      "citation_percentile": 0.98690516,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "2026-12-15T13:48:04+00:00",
+      "abstract": "Web search is an essential way for humans to obtain information, but it’s still a great challenge for machines to understand the contents of web pages. In this paper, we introduce the task of web-based structural reading comprehension. Given a web page and a question about it, the task is to find an answer from the web page. This task requires a system not only to understand the semantics of texts but also the structure of the web page. Moreover, we proposed WebSRC, a novel Web-based Structural Reading Comprehension dataset. WebSRC consists of 400K question-answer pairs, which are collected from 6.4K web pages with corresponding HTML source code, screenshots, and metadata. Each question in WebSRC requires a certain structural understanding of a web page to answer, and the answer is either a text span on the web page or yes/no. We evaluate various strong baselines on our dataset to show the difficulty of our task. We also investigate the usefulness of structural information and visual features. Our dataset and baselines have been publicly available."
+    },
+    "attribution": "OpenAlex 作者 ID https://openalex.org/A5043098653 已与机构及主页论文或用户 ORCID 交叉核验。"
+  }
+]

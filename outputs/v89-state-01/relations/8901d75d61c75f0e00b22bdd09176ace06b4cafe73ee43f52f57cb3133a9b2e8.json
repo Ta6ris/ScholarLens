@@ -1,0 +1,1225 @@
+{
+  "key": "StateNet",
+  "id": "C33",
+  "fp": "8901d75d61c75f0e00b22bdd09176ace06b4cafe73ee43f52f57cb3133a9b2e8",
+  "title": "Scalable and Accurate Dialogue State Tracking via Hierarchical Sequence Generation",
+  "eid": "E-f3e1eefb4522",
+  "origin": "initial",
+  "stage": "classified",
+  "stop": "FINISHED",
+  "claims": [
+    {
+      "kind": "BACKGROUND_MENTION",
+      "evidence": [
+        "S1",
+        "S5"
+      ],
+      "statement": "StateNet supports online training or inference with dynamically changing slots and values, but its inference time complexity is proportional to the number of slots, a tradeoff noted immediately afterward.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": false,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-12b146066092478637e9",
+      "anchor_id": "S-441609b9eb80",
+      "proof": "StateNet (Ren et al., 2018) achieves state-ofthe-art performance with the property that its parameters are independent of the number of slot values in the candidate set, and it also supports online training or inference with dynamically changing slots and values.",
+      "page": 8,
+      "supporting_evidence_ids": [
+        "S-441609b9eb80",
+        "S-6cdd451fc4a06ac86712"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-441609b9eb80",
+          "document_id": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70",
+          "page": 8,
+          "section": "5 Related Work",
+          "text": "StateNet (Ren et al., 2018) achieves state-ofthe-art performance with the property that its parameters are independent of the number of slot values in the candidate set, and it also supports online training or inference with dynamically changing slots and values.",
+          "anchor": "Ren et al., 2018)",
+          "paragraph_id": 122,
+          "source_hash": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70",
+          "grouped": false,
+          "location": "body",
+          "end_page": 8,
+          "following": "Given a slot that needs tracking, it only needs to perform inference once to make the prediction for a turn, but this also means that its inference time complexity is proportional to the number of slots."
+        },
+        {
+          "evidence_id": "S-6cdd451fc4a06ac86712",
+          "document_id": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70",
+          "page": 8,
+          "section": "5 Related Work",
+          "text": "StateNet (Ren et al., 2018) achieves state-ofthe-art performance with the property that its parameters are independent of the number of slot values in the candidate set, and it also supports online training or inference with dynamically changing slots and values. Given a slot that needs tracking, it only needs to perform inference once to make the prediction for a turn, but this also means that its inference time complexity is proportional to the number of slots.",
+          "anchor": "Ren et al., 2018)",
+          "paragraph_id": 122,
+          "source_hash": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70",
+          "grouped": false,
+          "location": "body",
+          "end_page": 8,
+          "context_of": "S-441609b9eb80",
+          "same_block": true
+        }
+      ],
+      "attribution_scope": "unique",
+      "reason": "StateNet supports online training or inference with dynamically changing slots and values, but its inference time complexity is proportional to the number of slots, a tradeoff noted immediately afterward.",
+      "action": "StateNet supports online training or inference with dynamically changing slots and values, but its inference time complexity is proportional to the number of slots, a tradeoff noted immediately afterward.",
+      "contribution": "StateNet supports online training or inference with dynamically changing slots and values, but its inference time complexity is proportional to the number of slots, a tradeoff noted immediately afterward.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/d18-1299",
+      "citing_work_id": "10.18653/v1/d19-1196",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S1",
+            "id": "S1",
+            "offset": 0,
+            "method": "exact"
+          },
+          {
+            "raw": "S5",
+            "id": "S5",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S1",
+        "behavior": "S1",
+        "qualifier": null,
+        "original_grouped": false,
+        "text": "StateNet (Ren et al., 2018) achieves state-ofthe-art performance with the property that its parameters are independent of the number of slot values in the candidate set, and it also supports online training or inference with dynamically changing slots and values.",
+        "page": 8,
+        "normalizations": [],
+        "per_anchor": {
+          "S1": {
+            "page": 8,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "attribution": "The first sentence identifies StateNet's online/dynamic support; the linked continuation qualifies it with slot-proportional inference cost.",
+        "source": "S1",
+        "outcome": {
+          "id": "S5",
+          "parent": "S1",
+          "page": 8,
+          "offset": 264,
+          "length": 203,
+          "quote": "Given a slot that needs tracking, it only needs to perform inference once to make the prediction for a turn, but this also means that its inference time complexity is proportional to the number of slots.",
+          "evidence_id": "S-6cdd451fc4a06ac86712"
+        }
+      },
+      "finding_id": "F-e71f821d068f"
+    }
+  ],
+  "shown": [
+    "S-441609b9eb80",
+    "S-eaa5ffe858a9",
+    "S-c988da9a0296",
+    "S-d416bb808fe1",
+    "S-6cdd451fc4a06ac86712"
+  ],
+  "B": false,
+  "A": false,
+  "independent": false,
+  "snippets": [
+    {
+      "span_id": "S-441609b9eb80",
+      "text": "StateNet (Ren et al., 2018) achieves state-ofthe-art performance with the property that its parameters are independent of the number of slot values in the candidate set, and it also supports online training or inference with dynamically changing slots and values.",
+      "page": 8,
+      "section": "5 Related Work",
+      "marker": "Ren et al., 2018)",
+      "grouped": false,
+      "version": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70",
+      "location": "body",
+      "next_sentence": "Given a slot that needs tracking, it only needs to perform inference once to make the prediction for a turn, but this also means that its inference time complexity is proportional to the number of slots.",
+      "other_anchors": 3
+    },
+    {
+      "span_id": "S-eaa5ffe858a9",
+      "text": "NBT-CNN (Mrksic et al., 2017) O(mn) MD-DST (Rastogi et al., 2017) O(n) GLAD (Zhong et al., 2018) O(mn) StateNet PSI (Ren et al., 2018) O(n) TRADE (Wu et al., 2019) O(n) HyST (Goel et al., 2019) O(n) DSTRead (Gao et al., 2019) O(n)",
+      "page": 1,
+      "section": "1 Introduction",
+      "marker": "Ren et al., 2018)",
+      "grouped": true,
+      "version": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70",
+      "location": "body",
+      "next_sentence": "",
+      "other_anchors": 3
+    },
+    {
+      "span_id": "S-c988da9a0296",
+      "text": "Since the name slot rarely occurs in the dataset, it is not included in our experiments, following previous literature (Ren et al., 2018; Liu and Perez, 2017).",
+      "page": 6,
+      "section": "4.1 Experimental Setting",
+      "marker": "Ren et al., 2018",
+      "grouped": true,
+      "version": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70",
+      "location": "body",
+      "next_sentence": "Our model is also tested on the multi-domain dataset, MultiWoZ (Budzianowski et al., 2018).",
+      "other_anchors": 3
+    }
+  ],
+  "cases": [],
+  "status": "COAUTHOR",
+  "issues": [
+    "duplicate_fact",
+    "need_independent_anchor_or_joint",
+    "No material gap remains: the only target-specific performance evidence is a table row, which cannot by itself support an evaluation, and the earlier S1 evaluative phrase was rejected as unresolved. A non-tabular prose sentence attributing a specific metric advantage to StateNet would change that conclusion.",
+    "Need prose around Table 3 that explicitly compares COMER with StateNet, since the table row alone cannot support an evaluation or comparison.",
+    "Is there any other citing-paper passage that explicitly compares COMER with StateNet in prose or gives a distinct attributed evaluation beyond the already-visible background claim?",
+    "Stop: the target’s substantive background claim and linked complexity limitation are already saved; the remaining grouped table/protocol anchors lack independent target attribution or prose support, so no additional checkable fact can be accepted without repeating declined evidence."
+  ],
+  "steps": [
+    {
+      "visible": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "before": [],
+      "errors": [
+        "advantage_unresolved"
+      ],
+      "added": [
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12"
+      ],
+      "reviews": [
+        [
+          "advantage_unresolved"
+        ],
+        []
+      ],
+      "proposals": [
+        {
+          "kind": "POSITIVE_EVALUATION",
+          "source": {
+            "id": "S1",
+            "advantage": "achieves state-ofthe-art performance"
+          },
+          "beneficiary": "target",
+          "statement": "The citing paper credits StateNet with achieving state-of-the-art performance and with having parameters independent of the number of candidate slot values, supporting a positive assessment of the target.",
+          "reason": "The sentence names StateNet (Ren et al., 2018) and directly evaluates its performance and parameter independence."
+        },
+        {
+          "kind": "BACKGROUND_MENTION",
+          "source": {
+            "id": "S1"
+          },
+          "outcome": {
+            "id": "S5",
+            "quote": "Given a slot that needs tracking, it only needs to perform inference once to make the prediction for a turn, but this also means that its inference time complexity is proportional to the number of slots."
+          },
+          "statement": "StateNet supports online training or inference with dynamically changing slots and values, but its inference time complexity is proportional to the number of slots, a tradeoff noted immediately afterward.",
+          "reason": "The first sentence identifies StateNet's online/dynamic support; the linked continuation qualifies it with slot-proportional inference cost."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "field_moves": [],
+      "optional": [],
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S1",
+              "id": "S1",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S1": {
+              "page": 8,
+              "issues": [
+                "advantage_unresolved"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S1": 8
+          },
+          "source": "S1"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S1",
+              "id": "S1",
+              "offset": 0,
+              "method": "exact"
+            },
+            {
+              "raw": "S5",
+              "id": "S5",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S1",
+          "behavior": "S1",
+          "qualifier": null,
+          "original_grouped": false,
+          "text": "StateNet (Ren et al., 2018) achieves state-ofthe-art performance with the property that its parameters are independent of the number of slot values in the candidate set, and it also supports online training or inference with dynamically changing slots and values.",
+          "page": 8,
+          "normalizations": [],
+          "per_anchor": {
+            "S1": {
+              "page": 8,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "attribution": "The first sentence identifies StateNet's online/dynamic support; the linked continuation qualifies it with slot-proportional inference cost.",
+          "source": "S1",
+          "outcome": {
+            "id": "S5",
+            "parent": "S1",
+            "page": 8,
+            "offset": 264,
+            "length": 203,
+            "quote": "Given a slot that needs tracking, it only needs to perform inference once to make the prediction for a turn, but this also means that its inference time complexity is proportional to the number of slots.",
+            "evidence_id": "S-6cdd451fc4a06ac86712"
+          },
+          "accepted_id": "C-12b146066092478637e9"
+        }
+      ],
+      "seen_saved": 0,
+      "menu_key": "read_section:4.3 Results",
+      "question": "What explicit comparison, if any, does Section 4.3 state between COMER and StateNet in the results, including dataset and metric?",
+      "where": "read_section:4.3 Results",
+      "actual": [
+        "read_section",
+        "4.3 Results"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "POSITIVE_EVALUATION",
+          "source": "S1",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "advantage_unresolved"
+          ]
+        },
+        {
+          "index": 1,
+          "kind": "BACKGROUND_MENTION",
+          "source": "S1",
+          "status": "saved",
+          "id": "C-12b146066092478637e9",
+          "issues": []
+        }
+      ],
+      "saved_after": [
+        "C-12b146066092478637e9"
+      ],
+      "after": [
+        "C-12b146066092478637e9"
+      ],
+      "new": [
+        "C-12b146066092478637e9"
+      ],
+      "revised": [],
+      "related": [],
+      "progress": "FACT",
+      "unresolved": [
+        "advantage_unresolved"
+      ]
+    },
+    {
+      "visible": [
+        "S1",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "before": [
+        "C-12b146066092478637e9"
+      ],
+      "errors": [
+        "duplicate_fact",
+        "need_independent_anchor_or_joint"
+      ],
+      "added": [],
+      "reviews": [
+        [
+          "duplicate_fact"
+        ],
+        [
+          "need_independent_anchor_or_joint"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "BACKGROUND_MENTION",
+          "source": {
+            "id": "S1"
+          },
+          "statement": "StateNet is described as having parameters independent of the number of slot values in the candidate set."
+        },
+        {
+          "kind": "PROTOCOL_REUSE",
+          "source": {
+            "id": "S3"
+          },
+          "statement": "Because the name slot rarely occurs in the dataset, the authors exclude it from their experiments, following prior literature including Ren et al. (2018) and Liu and Perez (2017)."
+        }
+      ],
+      "executed": true,
+      "action": "review",
+      "field_moves": [],
+      "optional": [],
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S1",
+              "id": "S1",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S1",
+          "behavior": "S1",
+          "qualifier": null,
+          "original_grouped": false,
+          "text": "StateNet (Ren et al., 2018) achieves state-ofthe-art performance with the property that its parameters are independent of the number of slot values in the candidate set, and it also supports online training or inference with dynamically changing slots and values.",
+          "page": 8,
+          "normalizations": [],
+          "per_anchor": {
+            "S1": {
+              "page": 8,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S1": 8
+          },
+          "source": "S1"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S3",
+              "id": "S3",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S3": {
+              "page": 6,
+              "issues": [
+                "need_independent_anchor_or_joint"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S3": 6
+          },
+          "source": "S3"
+        }
+      ],
+      "seen_saved": 1,
+      "question": "No material gap remains: the only target-specific performance evidence is a table row, which cannot by itself support an evaluation, and the earlier S1 evaluative phrase was rejected as unresolved. A non-tabular prose sentence attributing a specific metric advantage to StateNet would change that conclusion.",
+      "where": "",
+      "review_close": true,
+      "pending": {
+        "P2.1": {
+          "kind": "PROTOCOL_REUSE",
+          "source": {
+            "id": "S3"
+          },
+          "statement": "Because the name slot rarely occurs in the dataset, the authors exclude it from their experiments, following prior literature including Ren et al. (2018) and Liu and Perez (2017).",
+          "error": "need_independent_anchor_or_joint"
+        }
+      },
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "BACKGROUND_MENTION",
+          "source": "S1",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "duplicate_fact"
+          ]
+        },
+        {
+          "index": 1,
+          "kind": "PROTOCOL_REUSE",
+          "source": "S3",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "need_independent_anchor_or_joint"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-12b146066092478637e9"
+      ],
+      "after": [
+        "C-12b146066092478637e9"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "NONE",
+      "unresolved": [
+        "advantage_unresolved",
+        "duplicate_fact",
+        "need_independent_anchor_or_joint",
+        "No material gap remains: the only target-specific performance evidence is a table row, which cannot by itself support an evaluation, and the earlier S1 evaluative phrase was rejected as unresolved. A non-tabular prose sentence attributing a specific metric advantage to StateNet would change that conclusion."
+      ]
+    },
+    {
+      "visible": [
+        "S1",
+        "S3",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S2",
+        "S4"
+      ],
+      "before": [
+        "C-12b146066092478637e9"
+      ],
+      "errors": [],
+      "added": [
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "field_moves": [],
+      "optional": [],
+      "details": [],
+      "seen_saved": 1,
+      "menu_key": "read_page:7",
+      "question": "Need prose around Table 3 that explicitly compares COMER with StateNet, since the table row alone cannot support an evaluation or comparison.",
+      "where": "read_page:7",
+      "actual": [
+        "read_page",
+        "7"
+      ],
+      "receipt": [],
+      "saved_after": [
+        "C-12b146066092478637e9"
+      ],
+      "after": [
+        "C-12b146066092478637e9"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "advantage_unresolved",
+        "duplicate_fact",
+        "need_independent_anchor_or_joint",
+        "No material gap remains: the only target-specific performance evidence is a table row, which cannot by itself support an evaluation, and the earlier S1 evaluative phrase was rejected as unresolved. A non-tabular prose sentence attributing a specific metric advantage to StateNet would change that conclusion.",
+        "Need prose around Table 3 that explicitly compares COMER with StateNet, since the table row alone cannot support an evaluation or comparison."
+      ]
+    },
+    {
+      "visible": [
+        "S1",
+        "S3",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S2",
+        "S4"
+      ],
+      "before": [
+        "C-12b146066092478637e9"
+      ],
+      "errors": [],
+      "added": [
+        "S20",
+        "S21"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "field_moves": [],
+      "optional": [],
+      "details": [],
+      "seen_saved": 1,
+      "menu_key": "search_document",
+      "question": "Is there any other citing-paper passage that explicitly compares COMER with StateNet in prose or gives a distinct attributed evaluation beyond the already-visible background claim?",
+      "where": "search_document",
+      "actual": [
+        "search_document",
+        "StateNet"
+      ],
+      "receipt": [],
+      "saved_after": [
+        "C-12b146066092478637e9"
+      ],
+      "after": [
+        "C-12b146066092478637e9"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "advantage_unresolved",
+        "duplicate_fact",
+        "need_independent_anchor_or_joint",
+        "No material gap remains: the only target-specific performance evidence is a table row, which cannot by itself support an evaluation, and the earlier S1 evaluative phrase was rejected as unresolved. A non-tabular prose sentence attributing a specific metric advantage to StateNet would change that conclusion.",
+        "Need prose around Table 3 that explicitly compares COMER with StateNet, since the table row alone cannot support an evaluation or comparison.",
+        "Is there any other citing-paper passage that explicitly compares COMER with StateNet in prose or gives a distinct attributed evaluation beyond the already-visible background claim?"
+      ]
+    },
+    {
+      "visible": [
+        "S1",
+        "S3",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S2",
+        "S4"
+      ],
+      "before": [
+        "C-12b146066092478637e9"
+      ],
+      "errors": [],
+      "added": [],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "finish",
+      "field_moves": [],
+      "optional": [],
+      "details": [],
+      "seen_saved": 1,
+      "question": "Stop: the target’s substantive background claim and linked complexity limitation are already saved; the remaining grouped table/protocol anchors lack independent target attribution or prose support, so no additional checkable fact can be accepted without repeating declined evidence.",
+      "where": "",
+      "legacy_errors": [
+        "unresolved_at_close"
+      ],
+      "resolved": {
+        "P2.1": {
+          "decision": "withdraw",
+          "reason": "The source attributes the name-slot exclusion jointly to Ren et al. and Liu and Perez, and no independent anchor permits assigning that protocol specifically to the target."
+        }
+      },
+      "open_gaps": [],
+      "receipt": [],
+      "saved_after": [
+        "C-12b146066092478637e9"
+      ],
+      "after": [
+        "C-12b146066092478637e9"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "NONE",
+      "unresolved": [
+        "duplicate_fact",
+        "need_independent_anchor_or_joint",
+        "No material gap remains: the only target-specific performance evidence is a table row, which cannot by itself support an evaluation, and the earlier S1 evaluative phrase was rejected as unresolved. A non-tabular prose sentence attributing a specific metric advantage to StateNet would change that conclusion.",
+        "Need prose around Table 3 that explicitly compares COMER with StateNet, since the table row alone cannot support an evaluation or comparison.",
+        "Is there any other citing-paper passage that explicitly compares COMER with StateNet in prose or gives a distinct attributed evaluation beyond the already-visible background claim?",
+        "Stop: the target’s substantive background claim and linked complexity limitation are already saved; the remaining grouped table/protocol anchors lack independent target attribution or prose support, so no additional checkable fact can be accepted without repeating declined evidence."
+      ]
+    }
+  ],
+  "visible": true,
+  "profiles": [],
+  "basis": {
+    "status": "COAUTHOR",
+    "author_position": 1,
+    "matching_ids": {
+      "openalex_id": "a5055976235"
+    }
+  },
+  "evidence": {
+    "evidence_id": "E-f3e1eefb4522",
+    "target": {
+      "title": "Towards Universal Dialogue State Tracking",
+      "year": 2018,
+      "published": "2018-01-01",
+      "doi": "10.18653/v1/d18-1299",
+      "openalex_id": "https://openalex.org/W2963641152",
+      "semantic_id": "",
+      "arxiv_id": "1810.09587",
+      "authors": [
+        {
+          "name": "Liliang Ren",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5055976235",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kaige Xie",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5032594507",
+          "semantic_id": ""
+        },
+        {
+          "name": "Chen Lü",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0003-1927-2391",
+          "openalex_id": "https://openalex.org/A5100605099",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "openalex_id": "https://openalex.org/A5043098653",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 170,
+      "count_source": "OpenAlex",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "landing": [
+        "https://doi.org/10.18653/v1/d18-1299",
+        "http://arxiv.org/abs/1810.09587"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://www.aclweb.org/anthology/D18-1299.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1810.09587",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W2963641152"
+      ],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2026": 4,
+        "2025": 12,
+        "2024": 11,
+        "2023": 26,
+        "2022": 27,
+        "2021": 26,
+        "2020": 35,
+        "2019": 29
+      },
+      "citation_percentile": 0.97121787,
+      "fwci": 6.4019,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "Dialogue state tracker is the core part of a spoken dialogue system. It estimates the beliefs of possible user’s goals at every dialogue turn. However, for most current approaches, it’s difficult to scale to large dialogue domains. They have one or more of following limitations: (a) Some models don’t work in the situation where slot values in ontology changes dynamically; (b) The number of model parameters is proportional to the number of slots; (c) Some models extract features based on hand-crafted lexicons. To tackle these challenges, we propose StateNet, a universal dialogue state tracker. It is independent of the number of values, shares parameters across all slots, and uses pre-trained word vectors instead of explicit semantic dictionaries. Our experiments on two datasets show that our approach not only overcomes the limitations, but also significantly outperforms the performance of state-of-the-art approaches."
+    },
+    "citing": {
+      "title": "Scalable and Accurate Dialogue State Tracking via Hierarchical Sequence Generation",
+      "year": 2019,
+      "published": "2019-01-01",
+      "doi": "10.18653/v1/d19-1196",
+      "openalex_id": "https://openalex.org/W2970404807",
+      "semantic_id": "",
+      "arxiv_id": "",
+      "authors": [
+        {
+          "name": "Liliang Ren",
+          "affiliations": [
+            "University of California San Diego"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5055976235",
+          "semantic_id": ""
+        },
+        {
+          "name": "Jianmo Ni",
+          "affiliations": [
+            "University of California San Diego"
+          ],
+          "orcid": "https://orcid.org/0000-0002-6863-8073",
+          "openalex_id": "https://openalex.org/A5077817759",
+          "semantic_id": ""
+        },
+        {
+          "name": "Julian John McAuley",
+          "affiliations": [
+            "University of California San Diego"
+          ],
+          "orcid": "https://orcid.org/0000-0003-0955-7588",
+          "openalex_id": "https://openalex.org/A5021827617",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 84,
+      "count_source": "OpenAlex",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "landing": [
+        "https://doi.org/10.18653/v1/d19-1196",
+        "https://escholarship.org/uc/item/3kr0p102"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://www.aclweb.org/anthology/D19-1196.pdf",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W2970404807"
+      ],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2026": 2,
+        "2025": 3,
+        "2024": 11,
+        "2023": 13,
+        "2022": 15,
+        "2021": 20,
+        "2020": 18,
+        "2019": 2
+      },
+      "citation_percentile": 0.94269648,
+      "fwci": 3.299,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "Existing approaches to dialogue state tracking rely on pre-defined ontologies consisting of a set of all possible slot types and values. Though such approaches exhibit promising performance on single-domain benchmarks, they suffer from computational complexity that increases proportionally to the number of pre-defined slots that need tracking. This issue becomes more severe when it comes to multi-domain dialogues which include larger numbers of slots. In this paper, we investigate how to approach DST using a generation framework without the pre-defined ontology list. Given each turn of user utterance and system response, we directly generate a sequence of belief states by applying a hierarchical encoder-decoder structure. In this way, the computational complexity of our model will be a constant regardless of the number of pre-defined slots. Experiments on both the multi-domain and the single domain dialogue state tracking dataset show that our model not only scales easily with the increasing number of pre-defined domains and slots but also reaches the state-of-the-art performance."
+    },
+    "relations": [
+      "OpenAlex cites:W2963641152 page=1",
+      "OpenAlex publication_date:desc",
+      "OpenAlex publication_date:asc",
+      "OpenAlex cited_by_count:desc",
+      "cached graph W2963641152"
+    ],
+    "document": {
+      "source": "OpenAlex OA",
+      "url": "https://aclanthology.org/D19-1196.pdf",
+      "sha256": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70",
+      "file": "blobs/81/81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70"
+    },
+    "excerpts": [
+      {
+        "quote": "NBT-CNN (Mrksic et al., 2017) O(mn) MD-DST (Rastogi et al., 2017) O(n) GLAD (Zhong et al., 2018) O(mn) StateNet PSI (Ren et al., 2018) O(n) TRADE (Wu et al., 2019) O(n) HyST (Goel et al., 2019) O(n) DSTRead (Gao et al., 2019) O(n)",
+        "context": "NBT-CNN (Mrksic et al., 2017) O(mn) MD-DST (Rastogi et al., 2017) O(n) GLAD (Zhong et al., 2018) O(mn) StateNet PSI (Ren et al., 2018) O(n) TRADE (Wu et al., 2019) O(n) HyST (Goel et al., 2019) O(n) DSTRead (Gao et al., 2019) O(n)",
+        "page": 1,
+        "section": "1 Introduction",
+        "anchor": "Ren et al., 2018)",
+        "span_id": "S-eaa5ffe858a9",
+        "block": 9,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          9
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-e4532c62a22b",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "Since the name slot rarely occurs in the dataset, it is not included in our experiments, following previous literature (Ren et al., 2018; Liu and Perez, 2017).",
+        "context": "of 1,200 dialogues from the restaurant reservation domain with three pre-defined slots: food, price range, and area. Since the name slot rarely occurs in the dataset, it is not included in our experiments, following previous literature (Ren et al., 2018; Liu and Perez, 2017). Our model is also tested on the multi-domain dataset, MultiWoZ (Budzianowski et al., 2018). It has a more complex ontology with 7 domains and 25 predefined slots. Since the combined slot-value pairs representation of the belief states has to be applied for the model with O(n) ITC, the total number of slots is 35. The statistics of these two datsets are shown in Table 2.",
+        "page": 6,
+        "section": "4.1 Experimental Setting",
+        "anchor": "Ren et al., 2018",
+        "span_id": "S-c988da9a0296",
+        "block": 89,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 6,
+        "blocks": [
+          89
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-e4532c62a22b",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "Baselines (Mrksic et al., 2017) 70.8% 25.83% O(mn) NBT-CNN (Mrksic et al., 2017) 84.2% - O(mn) StateNet PSI (Ren et al., 2018) 88.9% - O(n) GLAD (Nouri and Hosseini-Asl, 2018) 88.5% 35.58% O(mn) HyST (ensemble) (Goel et al., 2019) - 44.22% O(n) DSTRead (ensemble) (Gao et al., 2019) - 42.12% O(n) TRADE (Wu et al., 2019) - 48.62% O(n) COMER 88.6% 45.72% O(1)",
+        "context": "Baselines (Mrksic et al., 2017) 70.8% 25.83% O(mn) NBT-CNN (Mrksic et al., 2017) 84.2% - O(mn) StateNet PSI (Ren et al., 2018) 88.9% - O(n) GLAD (Nouri and Hosseini-Asl, 2018) 88.5% 35.58% O(mn) HyST (ensemble) (Goel et al., 2019) - 44.22% O(n) DSTRead (ensemble) (Gao et al., 2019) - 42.12% O(n) TRADE (Wu et al., 2019) - 48.62% O(n) COMER 88.6% 45.72% O(1)",
+        "page": 7,
+        "section": "4.3 Results",
+        "anchor": "Ren et al., 2018)",
+        "span_id": "S-d416bb808fe1",
+        "block": 105,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 7,
+        "blocks": [
+          105
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-e4532c62a22b",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "StateNet (Ren et al., 2018) achieves state-ofthe-art performance with the property that its parameters are independent of the number of slot values in the candidate set, and it also supports online training or inference with dynamically changing slots and values.",
+        "context": "StateNet (Ren et al., 2018) achieves state-ofthe-art performance with the property that its parameters are independent of the number of slot values in the candidate set, and it also supports online training or inference with dynamically changing slots and values. Given a slot that needs tracking, it only needs to perform inference once to make the prediction for a turn, but this also means that its inference time complexity is proportional to the number of slots.",
+        "page": 8,
+        "section": "5 Related Work",
+        "anchor": "Ren et al., 2018)",
+        "span_id": "S-441609b9eb80",
+        "block": 122,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 8,
+        "blocks": [
+          122
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-e4532c62a22b",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      }
+    ],
+    "kind": "背景引用",
+    "status": "VERIFIED",
+    "reason": "StateNet supports online training or inference with dynamically changing slots and values, but its inference time complexity is proportional to the number of slots, a tradeoff noted immediately afterward.",
+    "confidence": 0.9,
+    "classifier": "llm",
+    "labels": [
+      "背景引用"
+    ],
+    "support": {
+      "背景引用": [
+        "S-441609b9eb80"
+      ]
+    },
+    "findings": [
+      {
+        "label": "背景引用",
+        "span_id": "S-441609b9eb80",
+        "quote": "StateNet (Ren et al., 2018) achieves state-ofthe-art performance with the property that its parameters are independent of the number of slot values in the candidate set, and it also supports online training or inference with dynamically changing slots and values.",
+        "reason": "StateNet supports online training or inference with dynamically changing slots and values, but its inference time complexity is proportional to the number of slots, a tradeoff noted immediately afterward.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "StateNet supports online training or inference with dynamically changing slots and values, but its inference time complexity is proportional to the number of slots, a tradeoff noted immediately afterward.",
+        "citing_action": "StateNet supports online training or inference with dynamically changing slots and values, but its inference time complexity is proportional to the number of slots, a tradeoff noted immediately afterward.",
+        "limitations": ""
+      }
+    ],
+    "reference": {
+      "reference_id": "R-e4532c62a22b",
+      "method": "title_author",
+      "text": "Liliang Ren, Kaige Xie, Lu Chen, and Kai Yu. 2018. Towards universal dialogue state tracking. In EMNLP.",
+      "page": 10,
+      "number": null,
+      "author_key": "ren",
+      "year_key": "2018"
+    },
+    "stage": "classified",
+    "author_overlap": "标识符确认作者重合"
+  },
+  "map": {
+    "S1": {
+      "evidence_id": "S-441609b9eb80",
+      "document_id": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70",
+      "page": 8,
+      "section": "5 Related Work",
+      "text": "StateNet (Ren et al., 2018) achieves state-ofthe-art performance with the property that its parameters are independent of the number of slot values in the candidate set, and it also supports online training or inference with dynamically changing slots and values.",
+      "anchor": "Ren et al., 2018)",
+      "paragraph_id": 122,
+      "source_hash": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70",
+      "grouped": false,
+      "location": "body",
+      "end_page": 8
+    },
+    "S2": {
+      "evidence_id": "S-eaa5ffe858a9",
+      "document_id": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70",
+      "page": 1,
+      "section": "1 Introduction",
+      "text": "NBT-CNN (Mrksic et al., 2017) O(mn) MD-DST (Rastogi et al., 2017) O(n) GLAD (Zhong et al., 2018) O(mn) StateNet PSI (Ren et al., 2018) O(n) TRADE (Wu et al., 2019) O(n) HyST (Goel et al., 2019) O(n) DSTRead (Gao et al., 2019) O(n)",
+      "anchor": "Ren et al., 2018)",
+      "paragraph_id": 9,
+      "source_hash": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70",
+      "grouped": true,
+      "location": "body",
+      "end_page": 1
+    },
+    "S3": {
+      "evidence_id": "S-c988da9a0296",
+      "document_id": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70",
+      "page": 6,
+      "section": "4.1 Experimental Setting",
+      "text": "Since the name slot rarely occurs in the dataset, it is not included in our experiments, following previous literature (Ren et al., 2018; Liu and Perez, 2017).",
+      "anchor": "Ren et al., 2018",
+      "paragraph_id": 89,
+      "source_hash": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70",
+      "grouped": true,
+      "location": "body",
+      "end_page": 6
+    },
+    "S4": {
+      "evidence_id": "S-d416bb808fe1",
+      "document_id": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70",
+      "page": 7,
+      "section": "4.3 Results",
+      "text": "Baselines (Mrksic et al., 2017) 70.8% 25.83% O(mn) NBT-CNN (Mrksic et al., 2017) 84.2% - O(mn) StateNet PSI (Ren et al., 2018) 88.9% - O(n) GLAD (Nouri and Hosseini-Asl, 2018) 88.5% 35.58% O(mn) HyST (ensemble) (Goel et al., 2019) - 44.22% O(n) DSTRead (ensemble) (Gao et al., 2019) - 42.12% O(n) TRADE (Wu et al., 2019) - 48.62% O(n) COMER 88.6% 45.72% O(1)",
+      "anchor": "Ren et al., 2018)",
+      "paragraph_id": 105,
+      "source_hash": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70",
+      "grouped": true,
+      "location": "body",
+      "end_page": 7
+    },
+    "S5": {
+      "evidence_id": "S-6cdd451fc4a06ac86712",
+      "document_id": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70",
+      "page": 8,
+      "section": "5 Related Work",
+      "text": "StateNet (Ren et al., 2018) achieves state-ofthe-art performance with the property that its parameters are independent of the number of slot values in the candidate set, and it also supports online training or inference with dynamically changing slots and values. Given a slot that needs tracking, it only needs to perform inference once to make the prediction for a turn, but this also means that its inference time complexity is proportional to the number of slots.",
+      "anchor": "Ren et al., 2018)",
+      "paragraph_id": 122,
+      "source_hash": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70",
+      "grouped": false,
+      "location": "body",
+      "end_page": 8,
+      "context_of": "S-441609b9eb80",
+      "same_block": true
+    },
+    "S6": {
+      "evidence_id": "S-a92a48d9970bcbf6e551",
+      "document_id": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70",
+      "page": 6,
+      "section": "4.3 Results",
+      "paragraph_id": 100,
+      "offset": 0,
+      "text": "To measure the actual inference time multiplier of our model, we evaluate the runtime of the bestperforming models on the validation sets of both the WoZ2.0 and MultiWoZ datasets.",
+      "anchor": "",
+      "source_hash": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70"
+    },
+    "S7": {
+      "evidence_id": "S-d46b82196221c71e4201",
+      "document_id": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70",
+      "page": 6,
+      "section": "4.3 Results",
+      "paragraph_id": 100,
+      "offset": 180,
+      "text": "During evaluation, we set the batch size to 1 to avoid the influence of data parallelism and sequence padding.",
+      "anchor": "",
+      "source_hash": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70"
+    },
+    "S8": {
+      "evidence_id": "S-4f025453d7c2488ca590",
+      "document_id": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70",
+      "page": 6,
+      "section": "4.3 Results",
+      "paragraph_id": 100,
+      "offset": 291,
+      "text": "On the validation set of WoZ2.0, we obtain a runtime of 65.6 seconds, while on MultiWoZ, the runtime is 835.2 seconds.",
+      "anchor": "",
+      "source_hash": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70"
+    },
+    "S9": {
+      "evidence_id": "S-38343b183c6952f37a1a",
+      "document_id": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70",
+      "page": 6,
+      "section": "4.3 Results",
+      "paragraph_id": 100,
+      "offset": 410,
+      "text": "Results are averaged across 5 runs.",
+      "anchor": "",
+      "source_hash": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70"
+    },
+    "S10": {
+      "evidence_id": "S-2231f304b5fb89f586b7",
+      "document_id": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70",
+      "page": 6,
+      "section": "4.3 Results",
+      "paragraph_id": 100,
+      "offset": 446,
+      "text": "Considering that the validation set of MultiWoZ is 5 times larger than that of WoZ2.0, the actual inference time multiplier is 2.54 for our model.",
+      "anchor": "",
+      "source_hash": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70"
+    },
+    "S11": {
+      "evidence_id": "S-9642a91be4e94e5556e2",
+      "document_id": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70",
+      "page": 6,
+      "section": "4.3 Results",
+      "paragraph_id": 100,
+      "offset": 593,
+      "text": "Since the actual inference time multiplier roughly of the same magnitude as the theoretical value of 2.15, we can confirm empirically that we have the O(1) inference time complexity and thus obtain full scalability to the number of slots and values pre-defined in an ontology.",
+      "anchor": "",
+      "source_hash": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70"
+    },
+    "S12": {
+      "evidence_id": "S-36c2221626b77943cb7f",
+      "document_id": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70",
+      "page": 6,
+      "section": "4.3 Results",
+      "paragraph_id": 101,
+      "offset": 0,
+      "text": "Table 3 compares our model with the previous state-of-the-art on both the WoZ2.0 test set and the MultiWoZ test set.",
+      "anchor": "",
+      "source_hash": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70"
+    },
+    "S13": {
+      "evidence_id": "S-5bb0a975977661a4a614",
+      "document_id": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70",
+      "page": 7,
+      "section": "4.3 Results",
+      "paragraph_id": 102,
+      "offset": 0,
+      "text": "DST Models Joint Acc.",
+      "anchor": "",
+      "source_hash": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70"
+    },
+    "S14": {
+      "evidence_id": "S-67fbe98b0bcc1d6ce434",
+      "document_id": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70",
+      "page": 7,
+      "section": "4.3 Results",
+      "paragraph_id": 103,
+      "offset": 0,
+      "text": "Joint Acc.",
+      "anchor": "",
+      "source_hash": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70"
+    },
+    "S15": {
+      "evidence_id": "S-a312147fcdb608a5cf20",
+      "document_id": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70",
+      "page": 7,
+      "section": "4.3 Results",
+      "paragraph_id": 103,
+      "offset": 11,
+      "text": "MultiWoZ ITC",
+      "anchor": "",
+      "source_hash": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70"
+    },
+    "S16": {
+      "evidence_id": "S-4b5952334779d05fff70",
+      "document_id": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70",
+      "page": 7,
+      "section": "4.3 Results",
+      "paragraph_id": 104,
+      "offset": 0,
+      "text": "WoZ 2.0",
+      "anchor": "",
+      "source_hash": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70"
+    },
+    "S17": {
+      "evidence_id": "S-2331b6db93a8ba1af272",
+      "document_id": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70",
+      "page": 7,
+      "section": "4.3 Results",
+      "paragraph_id": 105,
+      "offset": 0,
+      "text": "Baselines (Mrksic et al., 2017) 70.8% 25.83% O(mn) NBT-CNN (Mrksic et al., 2017) 84.2% - O(mn) StateNet PSI (Ren et al., 2018) 88.9% - O(n) GLAD (Nouri and Hosseini-Asl, 2018) 88.5% 35.58% O(mn) HyST (ensemble) (Goel et al., 2019) - 44.22% O(n) DSTRead (ensemble) (Gao et al., 2019) - 42.12% O(n) TRADE (Wu et al., 2019) - 48.62% O(n) COMER 88.6% 45.72% O(1)",
+      "anchor": "",
+      "source_hash": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70"
+    },
+    "S18": {
+      "evidence_id": "S-ad37bf81c5d5a2e4d119",
+      "document_id": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70",
+      "page": 7,
+      "section": "4.3 Results",
+      "paragraph_id": 106,
+      "offset": 0,
+      "text": "Table 3: The joint goal accuracy of the DST models on the WoZ2.0 test set and the MultiWoZ test set.",
+      "anchor": "",
+      "source_hash": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70"
+    },
+    "S19": {
+      "evidence_id": "S-d99a419309c4fb9e7519",
+      "document_id": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70",
+      "page": 7,
+      "section": "4.3 Results",
+      "paragraph_id": 106,
+      "offset": 101,
+      "text": "We also include the Inference Time Complexity (ITC) for each model as a metric for scalability.",
+      "anchor": "",
+      "source_hash": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70"
+    },
+    "S20": {
+      "evidence_id": "S-0e6ee1d0384afbf2572b",
+      "document_id": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70",
+      "page": 1,
+      "section": "1 Introduction",
+      "paragraph_id": 9,
+      "offset": 0,
+      "text": "NBT-CNN (Mrksic et al., 2017) O(mn) MD-DST (Rastogi et al., 2017) O(n) GLAD (Zhong et al., 2018) O(mn) StateNet PSI (Ren et al., 2018) O(n) TRADE (Wu et al., 2019) O(n) HyST (Goel et al., 2019) O(n) DSTRead (Gao et al., 2019) O(n)",
+      "anchor": "",
+      "source_hash": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70"
+    },
+    "S21": {
+      "evidence_id": "S-d4bc43eb34ed4b46d50d",
+      "document_id": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70",
+      "page": 8,
+      "section": "5 Related Work",
+      "paragraph_id": 122,
+      "offset": 0,
+      "text": "StateNet (Ren et al., 2018) achieves state-ofthe-art performance with the property that its parameters are independent of the number of slot values in the candidate set, and it also supports online training or inference with dynamically changing slots and values.",
+      "anchor": "",
+      "source_hash": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70"
+    }
+  },
+  "assessment": {
+    "facts": [],
+    "stage": "classified",
+    "state": "classified"
+  },
+  "seconds": 224.98,
+  "cost": {
+    "model": 5
+  }
+}

@@ -30,7 +30,11 @@ def ask(model, packet, paths, st, idx, ref, edge, *, prompt="facts_v62"):
     packet["saved"] = {k:[q["kind"],q["statement"],q["evidence"]] for k,q in st["records"].items()}
     packet["remaining"] = min(8,model.settings.research_steps)-len(st["steps"])
     packet["unseen"] = {k:idx.fragments[arg]["text"][:140] for k,(op,arg) in paths.items() if op=="anchor"}
-    if getattr(model,"evidence_guide",False):
+    if st.get("v88"):
+        from .v88 import guide
+        guide(packet,st,idx)
+        prompt="facts_v88"
+    elif getattr(model,"evidence_guide",False):
         from .v73 import guide
         guide(packet,paths,idx)
         if getattr(model,"portfolio",False):
@@ -51,8 +55,11 @@ def ask(model, packet, paths, st, idx, ref, edge, *, prompt="facts_v62"):
                             if st.get("evidence_chain"):
                                 from .v85 import guide as chain_guide
                                 chain_guide(packet,st)
-    if st.get("v87"):
-        from .v87 import guide
+    if st.get("v87") and not st.get("v88"):
+        if st.get("v89"):
+            from .v89 import guide
+        else:
+            from .v87 import guide
         guide(packet,st,idx)
     reply = model.ask(prompt,packet)
     if reply is None:

@@ -558,6 +558,9 @@ def deep(rt,d,x):
                 cases=[c.model_dump(mode="json") for c in cases],profiles=profiles,
                 independent=basis["status"]=="INDEPENDENT",status=basis["status"],basis=basis,
                 evidence=ev.model_dump(mode="json"),issues=trace["issues"],steps=trace["steps"],map=rows)
+    if getattr(rt.model,"v89",False):
+        from .v89 import disposition
+        result["assessment"]=disposition(result)
     result.update(seconds=round(time.time()-begin,2),cost=Counter(q["kind"] for q in rt.ledger.rows if q["relation"]==fp))
     save(path,result)
     rt.ledger.relation=""

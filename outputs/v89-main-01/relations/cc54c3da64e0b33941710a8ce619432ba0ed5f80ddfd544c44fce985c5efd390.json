@@ -1,0 +1,1201 @@
+{
+  "key": "META-GUI",
+  "id": "C32",
+  "fp": "cc54c3da64e0b33941710a8ce619432ba0ed5f80ddfd544c44fce985c5efd390",
+  "title": "LlamaTouch: A Faithful and Scalable Testbed for Mobile UI Task Automation",
+  "eid": "E-2df3674c052a",
+  "origin": "initial",
+  "stage": "classified",
+  "stop": "FINISHED",
+  "claims": [
+    {
+      "kind": "BACKGROUND_MENTION",
+      "evidence": [
+        "S1"
+      ],
+      "statement": "LlamaTouch cites META-GUI [26] only within a grouped citation [18, 25, 26] when arguing that evaluating mobile agents on deterministic smartphone states from static datasets cannot reveal their true capabilities, i.e., META-GUI is used as background for the limitation of dataset-based evaluation rather than as a system LlamaTouch adopts or evaluates.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "Therefore, simply evaluating mobile agents using deterministic smartphone states from datasets cannot uncover their true capabilities [18, 25, 26].",
+      "joint": true,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-5a12a0aaf92524743d2a",
+      "anchor_id": "S-3c398a53b75c",
+      "proof": "Therefore, simply evaluating mobile agents using deterministic smartphone states from datasets cannot uncover their true capabilities [18, 25, 26].",
+      "page": 2,
+      "supporting_evidence_ids": [
+        "S-3c398a53b75c"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-3c398a53b75c",
+          "document_id": "e1f2378a6deabb41ad636a6abb72b25470bcd176f209cfd4b10070ee34dd1644",
+          "page": 2,
+          "section": "1 INTRODUCTION",
+          "text": "Therefore, simply evaluating mobile agents using deterministic smartphone states from datasets cannot uncover their true capabilities [18, 25, 26].",
+          "anchor": "[18, 25, 26]",
+          "paragraph_id": 36,
+          "source_hash": "e1f2378a6deabb41ad636a6abb72b25470bcd176f209cfd4b10070ee34dd1644",
+          "grouped": true,
+          "location": "body",
+          "end_page": 2
+        }
+      ],
+      "attribution_scope": "joint",
+      "reason": "LlamaTouch cites META-GUI [26] only within a grouped citation [18, 25, 26] when arguing that evaluating mobile agents on deterministic smartphone states from static datasets cannot reveal their true capabilities, i.e., META-GUI is used as background for the limitation of dataset-based evaluation rather than as a system LlamaTouch adopts or evaluates.",
+      "action": "LlamaTouch cites META-GUI [26] only within a grouped citation [18, 25, 26] when arguing that evaluating mobile agents on deterministic smartphone states from static datasets cannot reveal their true capabilities, i.e., META-GUI is used as background for the limitation of dataset-based evaluation rather than as a system LlamaTouch adopts or evaluates.",
+      "contribution": "LlamaTouch cites META-GUI [26] only within a grouped citation [18, 25, 26] when arguing that evaluating mobile agents on deterministic smartphone states from static datasets cannot reveal their true capabilities, i.e., META-GUI is used as background for the limitation of dataset-based evaluation rather than as a system LlamaTouch adopts or evaluates.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2022.emnlp-main.449",
+      "citing_work_id": "10.1145/3654777.3676382",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S1",
+            "id": "S1",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S1",
+        "behavior": "S1",
+        "qualifier": null,
+        "original_grouped": true,
+        "text": "Therefore, simply evaluating mobile agents using deterministic smartphone states from datasets cannot uncover their true capabilities [18, 25, 26].",
+        "page": 2,
+        "normalizations": [],
+        "per_anchor": {
+          "S1": {
+            "page": 2,
+            "issues": []
+          }
+        },
+        "fields": {
+          "clause": {
+            "id": "S1",
+            "offset": 0,
+            "length": 147
+          }
+        },
+        "attribution": "",
+        "source": "S1"
+      },
+      "finding_id": "F-81ae7403c628"
+    },
+    {
+      "kind": "BACKGROUND_MENTION",
+      "evidence": [
+        "S2"
+      ],
+      "statement": "LlamaTouch groups META-GUI [26] with prior work [15, 25, 26, 30, 35, 37] that evaluates mobile agents by exact action match on established datasets, characterizing this as the most popular prior evaluation approach rather than reporting use of META-GUI's protocol.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "(2) The most popular approach used in most prior work [15, 25, 26, 30, 35, 37] is exact action match on established datasets, akin to traditional machine learning evaluations.",
+      "joint": true,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-935156af712a7f7dc0c0",
+      "anchor_id": "S-fdff9a7d692b",
+      "proof": "(2) The most popular approach used in most prior work [15, 25, 26, 30, 35, 37] is exact action match on established datasets, akin to traditional machine learning evaluations.",
+      "page": 2,
+      "supporting_evidence_ids": [
+        "S-fdff9a7d692b"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-fdff9a7d692b",
+          "document_id": "e1f2378a6deabb41ad636a6abb72b25470bcd176f209cfd4b10070ee34dd1644",
+          "page": 2,
+          "section": "1 INTRODUCTION",
+          "text": "(2) The most popular approach used in most prior work [15, 25, 26, 30, 35, 37] is exact action match on established datasets, akin to traditional machine learning evaluations.",
+          "anchor": "[15, 25, 26, 30, 35, 37]",
+          "paragraph_id": 37,
+          "source_hash": "e1f2378a6deabb41ad636a6abb72b25470bcd176f209cfd4b10070ee34dd1644",
+          "grouped": true,
+          "location": "body",
+          "end_page": 2
+        }
+      ],
+      "attribution_scope": "joint",
+      "reason": "LlamaTouch groups META-GUI [26] with prior work [15, 25, 26, 30, 35, 37] that evaluates mobile agents by exact action match on established datasets, characterizing this as the most popular prior evaluation approach rather than reporting use of META-GUI's protocol.",
+      "action": "LlamaTouch groups META-GUI [26] with prior work [15, 25, 26, 30, 35, 37] that evaluates mobile agents by exact action match on established datasets, characterizing this as the most popular prior evaluation approach rather than reporting use of META-GUI's protocol.",
+      "contribution": "LlamaTouch groups META-GUI [26] with prior work [15, 25, 26, 30, 35, 37] that evaluates mobile agents by exact action match on established datasets, characterizing this as the most popular prior evaluation approach rather than reporting use of META-GUI's protocol.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2022.emnlp-main.449",
+      "citing_work_id": "10.1145/3654777.3676382",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S2",
+            "id": "S2",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S2",
+        "behavior": "S2",
+        "qualifier": null,
+        "original_grouped": true,
+        "text": "(2) The most popular approach used in most prior work [15, 25, 26, 30, 35, 37] is exact action match on established datasets, akin to traditional machine learning evaluations.",
+        "page": 2,
+        "normalizations": [],
+        "per_anchor": {
+          "S2": {
+            "page": 2,
+            "issues": []
+          }
+        },
+        "fields": {
+          "clause": {
+            "id": "S2",
+            "offset": 0,
+            "length": 175
+          }
+        },
+        "attribution": "",
+        "source": "S2"
+      },
+      "finding_id": "F-d91b63f3ccf1"
+    },
+    {
+      "kind": "BACKGROUND_MENTION",
+      "evidence": [
+        "S4"
+      ],
+      "statement": "LlamaTouch cites META-GUI [26] jointly with other learning-based agents [18, 25, 26, 37] that learn from previous mobile interaction traces and whose capabilities are described as still confined by their training data, a limitation attributed to the group rather than specifically to META-GUI.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "(2) Learning-based agents [18, 25, 26, 37] utilize deep learning techniques to learn from previous mobile interaction traces, but their capabilities are still confined by their training data.",
+      "joint": true,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-2ea90aef738f7e6cce31",
+      "anchor_id": "S-c71a72cb0530",
+      "proof": "(2) Learning-based agents [18, 25, 26, 37] utilize deep learning techniques to learn from previous mobile interaction traces, but their capabilities are still confined by their training data.",
+      "page": 3,
+      "supporting_evidence_ids": [
+        "S-c71a72cb0530"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-c71a72cb0530",
+          "document_id": "e1f2378a6deabb41ad636a6abb72b25470bcd176f209cfd4b10070ee34dd1644",
+          "page": 3,
+          "section": "1 INTRODUCTION",
+          "text": "(2) Learning-based agents [18, 25, 26, 37] utilize deep learning techniques to learn from previous mobile interaction traces, but their capabilities are still confined by their training data.",
+          "anchor": "[18, 25, 26, 37]",
+          "paragraph_id": 55,
+          "source_hash": "e1f2378a6deabb41ad636a6abb72b25470bcd176f209cfd4b10070ee34dd1644",
+          "grouped": true,
+          "location": "body",
+          "end_page": 3
+        }
+      ],
+      "attribution_scope": "joint",
+      "reason": "LlamaTouch cites META-GUI [26] jointly with other learning-based agents [18, 25, 26, 37] that learn from previous mobile interaction traces and whose capabilities are described as still confined by their training data, a limitation attributed to the group rather than specifically to META-GUI.",
+      "action": "LlamaTouch cites META-GUI [26] jointly with other learning-based agents [18, 25, 26, 37] that learn from previous mobile interaction traces and whose capabilities are described as still confined by their training data, a limitation attributed to the group rather than specifically to META-GUI.",
+      "contribution": "LlamaTouch cites META-GUI [26] jointly with other learning-based agents [18, 25, 26, 37] that learn from previous mobile interaction traces and whose capabilities are described as still confined by their training data, a limitation attributed to the group rather than specifically to META-GUI.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2022.emnlp-main.449",
+      "citing_work_id": "10.1145/3654777.3676382",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S4",
+            "id": "S4",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S4",
+        "behavior": "S4",
+        "qualifier": null,
+        "original_grouped": true,
+        "text": "(2) Learning-based agents [18, 25, 26, 37] utilize deep learning techniques to learn from previous mobile interaction traces, but their capabilities are still confined by their training data.",
+        "page": 3,
+        "normalizations": [],
+        "per_anchor": {
+          "S4": {
+            "page": 3,
+            "issues": []
+          }
+        },
+        "fields": {
+          "clause": {
+            "id": "S4",
+            "offset": 0,
+            "length": 191
+          }
+        },
+        "attribution": "",
+        "source": "S4"
+      },
+      "finding_id": "F-44a47ae8651c"
+    }
+  ],
+  "shown": [
+    "S-3c398a53b75c",
+    "S-fdff9a7d692b",
+    "S-5b19f1b88f4e",
+    "S-c71a72cb0530",
+    "S-b2a3f3a3160b"
+  ],
+  "B": false,
+  "A": false,
+  "independent": false,
+  "snippets": [
+    {
+      "span_id": "S-3c398a53b75c",
+      "text": "Therefore, simply evaluating mobile agents using deterministic smartphone states from datasets cannot uncover their true capabilities [18, 25, 26].",
+      "page": 2,
+      "section": "1 INTRODUCTION",
+      "marker": "[18, 25, 26]",
+      "grouped": true,
+      "version": "e1f2378a6deabb41ad636a6abb72b25470bcd176f209cfd4b10070ee34dd1644",
+      "location": "body",
+      "next_sentence": "",
+      "other_anchors": 6
+    },
+    {
+      "span_id": "S-fdff9a7d692b",
+      "text": "(2) The most popular approach used in most prior work [15, 25, 26, 30, 35, 37] is exact action match on established datasets, akin to traditional machine learning evaluations.",
+      "page": 2,
+      "section": "1 INTRODUCTION",
+      "marker": "[15, 25, 26, 30, 35, 37]",
+      "grouped": true,
+      "version": "e1f2378a6deabb41ad636a6abb72b25470bcd176f209cfd4b10070ee34dd1644",
+      "location": "body",
+      "next_sentence": "The key idea is to ask annotators to generate a correct sequence of actions that succeed on the task as data labels, and then compare agent-generated actions to these labels.",
+      "other_anchors": 6
+    },
+    {
+      "span_id": "S-5b19f1b88f4e",
+      "text": "✓ ✗ ✗ ✗ PixelHelp [18] ✓ ✗ ✗ ✗ AndroidEnv [28] ✗ ✓ ✗ ✗ META-GUI [26] ✓ ✗ ✗ ✗ MoTIF [8] ✓ ✗ ✗ ✗ AITW [25] ✓ ✗ ✗ ✗ Mobile-Env [38] ✓ ✓ ✗ ✗ AndroidArena [34] ✓ ✓ ✗ ✗ WebArena [39] Web ✓ ✓ ✗ ✓ LlamaTouch Mobile ✓ ✓ ✓ ✓",
+      "page": 3,
+      "section": "1 INTRODUCTION",
+      "marker": "[26]",
+      "grouped": true,
+      "version": "e1f2378a6deabb41ad636a6abb72b25470bcd176f209cfd4b10070ee34dd1644",
+      "location": "body",
+      "next_sentence": "",
+      "other_anchors": 6
+    }
+  ],
+  "cases": [],
+  "status": "UNKNOWN",
+  "issues": [
+    "Need detail on how this citing paper describes or uses META-GUI (dataset contents, evaluation protocol, any model retraining) beyond grouped background mentions.",
+    "Does LlamaTouch substantively use or evaluate the META-GUI dataset/model, beyond grouped background mentions?"
+  ],
+  "steps": [
+    {
+      "visible": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "before": [],
+      "errors": [],
+      "added": [
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "field_moves": [],
+      "optional": [],
+      "details": [],
+      "seen_saved": 0,
+      "menu_key": "read_section:2.2 Mobile UI Task Automation Benchmarks",
+      "question": "Need detail on how this citing paper describes or uses META-GUI (dataset contents, evaluation protocol, any model retraining) beyond grouped background mentions.",
+      "where": "read_section:2.2 Mobile UI Task Automation Benchmarks",
+      "actual": [
+        "read_section",
+        "2.2 Mobile UI Task Automation Benchmarks"
+      ],
+      "receipt": [],
+      "saved_after": [],
+      "after": [],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "Need detail on how this citing paper describes or uses META-GUI (dataset contents, evaluation protocol, any model retraining) beyond grouped background mentions."
+      ]
+    },
+    {
+      "visible": [
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "before": [],
+      "errors": [],
+      "added": [
+        "S13"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "field_moves": [],
+      "optional": [],
+      "details": [],
+      "seen_saved": 0,
+      "menu_key": "search_document",
+      "question": "Does LlamaTouch substantively use or evaluate the META-GUI dataset/model, beyond grouped background mentions?",
+      "where": "search_document",
+      "actual": [
+        "search_document",
+        "META-GUI"
+      ],
+      "receipt": [],
+      "saved_after": [],
+      "after": [],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "Need detail on how this citing paper describes or uses META-GUI (dataset contents, evaluation protocol, any model retraining) beyond grouped background mentions.",
+        "Does LlamaTouch substantively use or evaluate the META-GUI dataset/model, beyond grouped background mentions?"
+      ]
+    },
+    {
+      "visible": [
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "before": [],
+      "errors": [],
+      "added": [],
+      "reviews": [
+        [],
+        [],
+        []
+      ],
+      "proposals": [
+        {
+          "kind": "BACKGROUND_MENTION",
+          "source": {
+            "id": "S1",
+            "clause": "Therefore, simply evaluating mobile agents using deterministic smartphone states from datasets cannot uncover their true capabilities [18, 25, 26]."
+          },
+          "joint": true,
+          "statement": "LlamaTouch cites META-GUI [26] only within a grouped citation [18, 25, 26] when arguing that evaluating mobile agents on deterministic smartphone states from static datasets cannot reveal their true capabilities, i.e., META-GUI is used as background for the limitation of dataset-based evaluation rather than as a system LlamaTouch adopts or evaluates."
+        },
+        {
+          "kind": "BACKGROUND_MENTION",
+          "source": {
+            "id": "S2",
+            "clause": "(2) The most popular approach used in most prior work [15, 25, 26, 30, 35, 37] is exact action match on established datasets, akin to traditional machine learning evaluations."
+          },
+          "joint": true,
+          "statement": "LlamaTouch groups META-GUI [26] with prior work [15, 25, 26, 30, 35, 37] that evaluates mobile agents by exact action match on established datasets, characterizing this as the most popular prior evaluation approach rather than reporting use of META-GUI's protocol."
+        },
+        {
+          "kind": "BACKGROUND_MENTION",
+          "source": {
+            "id": "S4",
+            "clause": "(2) Learning-based agents [18, 25, 26, 37] utilize deep learning techniques to learn from previous mobile interaction traces, but their capabilities are still confined by their training data."
+          },
+          "joint": true,
+          "statement": "LlamaTouch cites META-GUI [26] jointly with other learning-based agents [18, 25, 26, 37] that learn from previous mobile interaction traces and whose capabilities are described as still confined by their training data, a limitation attributed to the group rather than specifically to META-GUI."
+        }
+      ],
+      "executed": true,
+      "action": "finish",
+      "field_moves": [],
+      "optional": [],
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S1",
+              "id": "S1",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S1",
+          "behavior": "S1",
+          "qualifier": null,
+          "original_grouped": true,
+          "text": "Therefore, simply evaluating mobile agents using deterministic smartphone states from datasets cannot uncover their true capabilities [18, 25, 26].",
+          "page": 2,
+          "normalizations": [],
+          "per_anchor": {
+            "S1": {
+              "page": 2,
+              "issues": []
+            }
+          },
+          "fields": {
+            "clause": {
+              "id": "S1",
+              "offset": 0,
+              "length": 147
+            }
+          },
+          "attribution": "",
+          "source": "S1",
+          "accepted_id": "C-5a12a0aaf92524743d2a"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S2",
+              "id": "S2",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S2",
+          "behavior": "S2",
+          "qualifier": null,
+          "original_grouped": true,
+          "text": "(2) The most popular approach used in most prior work [15, 25, 26, 30, 35, 37] is exact action match on established datasets, akin to traditional machine learning evaluations.",
+          "page": 2,
+          "normalizations": [],
+          "per_anchor": {
+            "S2": {
+              "page": 2,
+              "issues": []
+            }
+          },
+          "fields": {
+            "clause": {
+              "id": "S2",
+              "offset": 0,
+              "length": 175
+            }
+          },
+          "attribution": "",
+          "source": "S2",
+          "accepted_id": "C-935156af712a7f7dc0c0"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S4",
+              "id": "S4",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S4",
+          "behavior": "S4",
+          "qualifier": null,
+          "original_grouped": true,
+          "text": "(2) Learning-based agents [18, 25, 26, 37] utilize deep learning techniques to learn from previous mobile interaction traces, but their capabilities are still confined by their training data.",
+          "page": 3,
+          "normalizations": [],
+          "per_anchor": {
+            "S4": {
+              "page": 3,
+              "issues": []
+            }
+          },
+          "fields": {
+            "clause": {
+              "id": "S4",
+              "offset": 0,
+              "length": 191
+            }
+          },
+          "attribution": "",
+          "source": "S4",
+          "accepted_id": "C-2ea90aef738f7e6cce31"
+        }
+      ],
+      "seen_saved": 0,
+      "question": "No material gap remains: META-GUI appears in LlamaTouch only inside grouped background citations about static-dataset evaluation and learning-based agents, with no independent sentence showing dataset reuse, model reuse, method extension, retraining, or a target-specific evaluation; the table row (S3, ✓/✗ marks) and grouped anchor sentences are insufficient for a distinct comparison claim. Evidence that could change this conclusion would be an unexamined LlamaTouch sentence explicitly using the META-GUI dataset/model or reporting a META-GUI-specific result.",
+      "where": "",
+      "legacy_errors": [],
+      "resolved": {},
+      "open_gaps": null,
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "BACKGROUND_MENTION",
+          "source": "S1",
+          "status": "saved",
+          "id": "C-5a12a0aaf92524743d2a",
+          "issues": []
+        },
+        {
+          "index": 1,
+          "kind": "BACKGROUND_MENTION",
+          "source": "S2",
+          "status": "saved",
+          "id": "C-935156af712a7f7dc0c0",
+          "issues": []
+        },
+        {
+          "index": 2,
+          "kind": "BACKGROUND_MENTION",
+          "source": "S4",
+          "status": "saved",
+          "id": "C-2ea90aef738f7e6cce31",
+          "issues": []
+        }
+      ],
+      "saved_after": [
+        "C-5a12a0aaf92524743d2a",
+        "C-935156af712a7f7dc0c0",
+        "C-2ea90aef738f7e6cce31"
+      ],
+      "after": [
+        "C-5a12a0aaf92524743d2a",
+        "C-935156af712a7f7dc0c0",
+        "C-2ea90aef738f7e6cce31"
+      ],
+      "new": [
+        "C-2ea90aef738f7e6cce31",
+        "C-5a12a0aaf92524743d2a",
+        "C-935156af712a7f7dc0c0"
+      ],
+      "revised": [],
+      "related": [],
+      "progress": "FACT",
+      "unresolved": [
+        "Need detail on how this citing paper describes or uses META-GUI (dataset contents, evaluation protocol, any model retraining) beyond grouped background mentions.",
+        "Does LlamaTouch substantively use or evaluate the META-GUI dataset/model, beyond grouped background mentions?"
+      ]
+    }
+  ],
+  "visible": true,
+  "profiles": [],
+  "basis": {
+    "status": "UNKNOWN",
+    "limitation": "Incomplete author identifiers or affiliations"
+  },
+  "evidence": {
+    "evidence_id": "E-2df3674c052a",
+    "target": {
+      "title": "META-GUI: Towards Multi-modal Conversational Agents on Mobile GUI",
+      "year": 2022,
+      "published": "2022-01-01",
+      "doi": "10.18653/v1/2022.emnlp-main.449",
+      "openalex_id": "https://openalex.org/W4385574370",
+      "semantic_id": "",
+      "arxiv_id": "2205.11029",
+      "authors": [
+        {
+          "name": "Liangtai Sun",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5111220718",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xingyu Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-6729-2277",
+          "openalex_id": "https://openalex.org/A5100387346",
+          "semantic_id": ""
+        },
+        {
+          "name": "Lu Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-5685-7017",
+          "openalex_id": "https://openalex.org/A5100432093",
+          "semantic_id": ""
+        },
+        {
+          "name": "Tianle Dai",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zichen Zhu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-9321-5662",
+          "openalex_id": "https://openalex.org/A5067207088",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "openalex_id": "https://openalex.org/A5043098653",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 130,
+      "count_source": "OpenAlex",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "landing": [
+        "https://doi.org/10.18653/v1/2022.emnlp-main.449",
+        "http://arxiv.org/abs/2205.11029"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://aclanthology.org/2022.emnlp-main.449.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2205.11029",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4385574370"
+      ],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2026": 40,
+        "2025": 56,
+        "2024": 30,
+        "2023": 3,
+        "2022": 1
+      },
+      "citation_percentile": 0.96998877,
+      "fwci": 5.1337,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "Task-oriented dialogue (TOD) systems have been widely used by mobile phone intelligent assistants to accomplish tasks such as calendar scheduling or hotel reservation. Current TOD systems usually focus on multi-turn text/speech interaction, then they would call back-end APIs designed for TODs to perform the task. However, this API-based architecture greatly limits the information-searching capability of intelligent assistants and may even lead to task failure if TOD-specific APIs are not available or the task is too complicated to be executed by the provided APIs. In this paper, we propose a new TOD architecture: GUI-based task-oriented dialogue system (GUI-TOD). A GUI-TOD system can directly perform GUI operations on real APPs and execute tasks without invoking TOD-specific backend APIs. Furthermore, we release META-GUI, a dataset for training a Multi-modal convErsaTional Agent on mobile GUI. We also propose a multi-model action prediction and response model, which show promising results on META-GUI. The dataset, codes and leaderboard are publicly available."
+    },
+    "citing": {
+      "title": "LlamaTouch: A Faithful and Scalable Testbed for Mobile UI Task Automation",
+      "year": 2024,
+      "published": "2024-10-11",
+      "doi": "10.1145/3654777.3676382",
+      "openalex_id": "https://openalex.org/W4403333972",
+      "semantic_id": "",
+      "arxiv_id": "2404.16054",
+      "authors": [
+        {
+          "name": "Li Lyna Zhang",
+          "affiliations": [
+            "Beijing University of Posts and Telecommunications",
+            "State Key Laboratory of Networking and Switching Technology"
+          ],
+          "orcid": "https://orcid.org/0000-0003-0779-8310",
+          "openalex_id": "https://openalex.org/A5047883479",
+          "semantic_id": ""
+        },
+        {
+          "name": "Shihe Wang",
+          "affiliations": [
+            "Beijing University of Posts and Telecommunications",
+            "State Key Laboratory of Networking and Switching Technology"
+          ],
+          "orcid": "https://orcid.org/0009-0001-6883-2036",
+          "openalex_id": "https://openalex.org/A5042671591",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xianqing Jia",
+          "affiliations": [
+            "Beijing University of Posts and Telecommunications",
+            "State Key Laboratory of Networking and Switching Technology"
+          ],
+          "orcid": "https://orcid.org/0000-0001-7309-2936",
+          "openalex_id": "https://openalex.org/A5084563214",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zhihan Zheng",
+          "affiliations": [
+            "Beijing University of Posts and Telecommunications",
+            "State Key Laboratory of Networking and Switching Technology"
+          ],
+          "orcid": "https://orcid.org/0009-0004-8896-4222",
+          "openalex_id": "https://openalex.org/A5111357593",
+          "semantic_id": ""
+        },
+        {
+          "name": "Yunhe Yan",
+          "affiliations": [
+            "Beijing University of Posts and Telecommunications",
+            "State Key Laboratory of Networking and Switching Technology"
+          ],
+          "orcid": "https://orcid.org/0009-0001-1798-9826",
+          "openalex_id": "https://openalex.org/A5113148266",
+          "semantic_id": ""
+        },
+        {
+          "name": "Longxi Gao",
+          "affiliations": [
+            "Beijing University of Posts and Telecommunications",
+            "State Key Laboratory of Networking and Switching Technology"
+          ],
+          "orcid": "https://orcid.org/0009-0003-9762-1160",
+          "openalex_id": "https://openalex.org/A5100590599",
+          "semantic_id": ""
+        },
+        {
+          "name": "Yuanchun Li",
+          "affiliations": [
+            "Tsinghua University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-1591-2526",
+          "openalex_id": "https://openalex.org/A5100628298",
+          "semantic_id": ""
+        },
+        {
+          "name": "Mengwei Xu",
+          "affiliations": [
+            "Beijing University of Posts and Telecommunications",
+            "State Key Laboratory of Networking and Switching Technology"
+          ],
+          "orcid": "https://orcid.org/0000-0001-6271-6993",
+          "openalex_id": "https://openalex.org/A5089690212",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 78,
+      "count_source": "OpenAlex",
+      "venue": "ACM Symposium on User Interface Software and Technology (UIST)",
+      "landing": [
+        "https://doi.org/10.1145/3654777.3676382",
+        "http://arxiv.org/abs/2404.16054"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://arxiv.org/pdf/2404.16054",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4403333972"
+      ],
+      "topic": "Software Testing and Debugging Techniques",
+      "citation_history": {
+        "2026": 34,
+        "2025": 36,
+        "2024": 8
+      },
+      "citation_percentile": 0.99122165,
+      "fwci": 12.2342,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "2026-12-15T14:54:35+00:00",
+      "abstract": "The emergent large language/multimodal models facilitate the evolution of mobile agents, especially in mobile UI task automation. However, existing evaluation approaches, which rely on human validation or established datasets to compare agent-predicted actions with predefined action sequences, are unscalable and unfaithful. To overcome these limitations, this paper presents LlamaTouch, a testbed for on-device mobile UI task execution and faithful, scalable task evaluation. By observing that the task execution process only transfers UI states, LlamaTouch employs a novel evaluation approach that only assesses whether an agent traverses all manually annotated, essential application/system states. LlamaTouch comprises three key techniques: (1) On-device task execution that enables mobile agents to interact with realistic mobile environments for task execution. (2) Fine-grained UI component annotation that merges pixel-level screenshots and textual screen hierarchies to explicitly identify and precisely annotate essential UI components with a rich set of designed annotation primitives. (3) A multi-level application state matching algorithm that utilizes exact and fuzzy matching to accurately detect critical information in each screen, even with unpredictable UI layout/content dynamics. LlamaTouch currently incorporates four mobile agents and 496 tasks, encompassing both tasks in the widely-used datasets and our self-constructed ones to cover more diverse mobile applications. Evaluation results demonstrate LlamaTouch’s high faithfulness of evaluation in real-world mobile environments and its better scalability than human validation. LlamaTouch also enables easy task annotation and integration of new mobile agents. Code and dataset are publicly available at https://github.com/LlamaTouch/LlamaTouch."
+    },
+    "relations": [
+      "cached cites:W4385574370 page=1 size=50",
+      "cached cites:W4385574370 page=1 size=44",
+      "cached graph W4385574370"
+    ],
+    "document": {
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/2404.16054",
+      "sha256": "e1f2378a6deabb41ad636a6abb72b25470bcd176f209cfd4b10070ee34dd1644",
+      "file": "blobs/e1/e1f2378a6deabb41ad636a6abb72b25470bcd176f209cfd4b10070ee34dd1644"
+    },
+    "excerpts": [
+      {
+        "quote": "Therefore, simply evaluating mobile agents using deterministic smartphone states from datasets cannot uncover their true capabilities [18, 25, 26].",
+        "context": "Despite claims of powerful task automation capabilities achieved by recent LLM-powered mobile agents, their evaluation methods are somewhat flawed. Unlike traditional machine learning models evaluated on well-established static datasets, mobile agents need to interact with the dynamic and indeterministic states of a smartphone (e.g., network connectivity, dynamic content) as inputs. Additionally, mobile devices use touch and gesture-based interactions (e.g., swipe, pinch), leading to diverse and ambiguous inputs. This variability complicates static action-based matching algorithms. Therefore, simply evaluating mobile agents using deterministic smartphone states from datasets cannot uncover their true capabilities [18, 25, 26].",
+        "page": 2,
+        "section": "1 INTRODUCTION",
+        "anchor": "[18, 25, 26]",
+        "span_id": "S-3c398a53b75c",
+        "block": 36,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          36
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-bc63dbb841d2",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "(2) The most popular approach used in most prior work [15, 25, 26, 30, 35, 37] is exact action match on established datasets, akin to traditional machine learning evaluations.",
+        "context": "In general, there are two methods to evaluate mobile UI automation tasks, but neither achieves both high faithfulness and scalability. (1) The most intuitive approach is to request humans to verify the completion of tasks. However, human evaluation is difficult to reproduce [9], and the requisite human effort increases with the number of agents, tasks, and evaluation platforms. (2) The most popular approach used in most prior work [15, 25, 26, 30, 35, 37] is exact action match on established datasets, akin to traditional machine learning evaluations. The key idea is to ask annotators to generate a correct sequence of actions that succeed on the task as data labels, and then compare agent-generated actions to these labels. Although this approach allows for some error tolerance, e.g., the variations in click positions on the screen [25], it cannot cover all possible and “infinite” paths to complete a UI automation task. Consequently, it leads to a significantly higher false negative rate. For example, for the task “Reserve a rental car in Los Angeles from June 1st-7th, with a budget of up to $60 per day on Expedia”, the sequence of three filtering actions can be interchanged. Only taking one of these execution paths as the reference may incorrectly verify a task that is essentially completed. Moreover, LLM-powered agents are known to be able to self-correct their wrong actions [23], which is critical to enhancing UI task automation capabilities, yet is impossible to evaluate in a static dataset. These limitations are further demonstrated in §2.2.",
+        "page": 2,
+        "section": "1 INTRODUCTION",
+        "anchor": "[15, 25, 26, 30, 35, 37]",
+        "span_id": "S-fdff9a7d692b",
+        "block": 37,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          37
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-bc63dbb841d2",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "✓ ✗ ✗ ✗ PixelHelp [18] ✓ ✗ ✗ ✗ AndroidEnv [28] ✗ ✓ ✗ ✗ META-GUI [26] ✓ ✗ ✗ ✗ MoTIF [8] ✓ ✗ ✗ ✗ AITW [25] ✓ ✗ ✗ ✗ Mobile-Env [38] ✓ ✓ ✗ ✗ AndroidArena [34] ✓ ✓ ✗ ✗ WebArena [39] Web ✓ ✓ ✗ ✓ LlamaTouch Mobile ✓ ✓ ✓ ✓",
+        "context": "✓ ✗ ✗ ✗ PixelHelp [18] ✓ ✗ ✗ ✗ AndroidEnv [28] ✗ ✓ ✗ ✗ META-GUI [26] ✓ ✗ ✗ ✗ MoTIF [8] ✓ ✗ ✗ ✗ AITW [25] ✓ ✗ ✗ ✗ Mobile-Env [38] ✓ ✓ ✗ ✗ AndroidArena [34] ✓ ✓ ✗ ✗ WebArena [39] Web ✓ ✓ ✗ ✓ LlamaTouch Mobile ✓ ✓ ✓ ✓",
+        "page": 3,
+        "section": "1 INTRODUCTION",
+        "anchor": "[26]",
+        "span_id": "S-5b19f1b88f4e",
+        "block": 52,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          52
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-bc63dbb841d2",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "(2) Learning-based agents [18, 25, 26, 37] utilize deep learning techniques to learn from previous mobile interaction traces, but their capabilities are still confined by their training data.",
+        "context": "Mobile agents have simplified the cumbersome and dull operations on smartphones for users. The progression of mobile agents for mobile UI task automation can be categorized into three phases. (1) API-based agents like Google Assistant [14] and Apple Siri [6] interact with applications through predefined application programming interfaces. This approach is reliable while limited in structured and predictable tasks. (2) Learning-based agents [18, 25, 26, 37] utilize deep learning techniques to learn from previous mobile interaction traces, but their capabilities are still confined by their training data. (3) Recently, LLMs and multi-modality LLMs have revolutionized the capabilities of mobile agents [15, 22, 29, 30]. These models, owing to their vast knowledge base, can understand complex, realworld mobile screens. Mobile agents powered by these models can accurately interpret natural language instructions and translate them into actionable tasks on smartphone screens. This evolution marks a significant leap in the flexibility and adaptability of mobile agents.",
+        "page": 3,
+        "section": "1 INTRODUCTION",
+        "anchor": "[18, 25, 26, 37]",
+        "span_id": "S-c71a72cb0530",
+        "block": 55,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          55
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-bc63dbb841d2",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "Widely-used controllers include deep learning models tailored for specific applications [18, 25, 26, 37], LLMs (e.g., GPT-4, Llama) [16, 29, 30], and multi-modality LLMs (e.g., GPT-4V) [15, 35, 36].",
+        "context": "Mobile UI task automation agents typically operate with the following components. Controller is the brain of mobile agents. It interprets task instructions and UI contexts, and then generates actions to be executed on the current UI context. Widely-used controllers include deep learning models tailored for specific applications [18, 25, 26, 37], LLMs (e.g., GPT-4, Llama) [16, 29, 30], and multi-modality LLMs (e.g., GPT-4V) [15, 35, 36]. Input: UI Representation. Existing mobile agents take a task description and UI representations as the input of their controller. There are two basic types of UI representations: screenshot and view hierarchy (VH). A screenshot is a visual capture of the current screen. A VH provides a textual tree-like structure of the UI elements present on a screen, including their properties such as type, position, and text contents. On top of screenshots and VHs, some controllers further extract UI semantics to enhance UI understanding. For example, Yan et al. [35] overlay numeric tags on top of each text and icon detected by OCR tools; AXNav [27] converts screenshots to bounding boxes and labels, making them comprehensible to LLMs. Further processing based on VH, such as converting it to simple HTML representations, is also widely utilized [29, 30].",
+        "page": 3,
+        "section": "1 INTRODUCTION",
+        "anchor": "[18, 25, 26, 37]",
+        "span_id": "S-b2a3f3a3160b",
+        "block": 56,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          56
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-bc63dbb841d2",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "(1) Concrete coordinates on the screen [15, 25, 26, 37]: This operates as a direct interaction with the screen, similar to human operations.",
+        "context": "Output: Action. The output of controllers consists of actions to be executed on the current screen, such as click, swipe, and input text. Action parameters can be abstracted at different levels depending on the agent’s design and input format. (1) Concrete coordinates on the screen [15, 25, 26, 37]: This operates as a direct interaction with the screen, similar to human operations. (2) Icon marker [35, 36]: The output target will specify a specific icon or graphical element within the UI representation. (3) HTML index [16, 29, 30]: By ingesting HTML representations, controllers will give a concrete HTML index as the action target, which matches specific elements (icons or text) on the screen.",
+        "page": 3,
+        "section": "1 INTRODUCTION",
+        "anchor": "[15, 25, 26, 37]",
+        "span_id": "S-6e6be492aeb5",
+        "block": 57,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          57
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-bc63dbb841d2",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "• Step-wise action match is widely-utilized in evaluating mobile agents on well-established datasets [25, 26, 30, 37].",
+        "context": "• Step-wise action match is widely-utilized in evaluating mobile agents on well-established datasets [25, 26, 30, 37]. It compares the agent-generated action sequences in real-world environments with ground-truth action sequences in the dataset. When two action sequences are identical, the task is treated as completed. We utilize the action match algorithm in AITW [25]: two actions are matched only if they have identical action types and parameters. • Longest common subsequence (LCS)-based action match is proposed in AndroidArena [34]. It is built upon step-wise action match by tolerating redundant actions between ground-truth ones. Two action sequences are matched when the execution action sequence contains the ground-truth sequence as the subsequence. • LlamaTouch that compares agent execution traces with our annotated essential states to check whether a task is completed. • Human validates whether a task is completed based on the agent execution traces. Humans are instructed not only to focus on the action (and its parameter) on each UI representation, but also the whole application state transfer during task execution. The results of human validation are treated as ground truth for comparing the accuracy of the three evaluation approaches.",
+        "page": 9,
+        "section": "4. System state match is usually more efficient and accurate than",
+        "anchor": "[25, 26, 30, 37]",
+        "span_id": "S-14d7b68455ab",
+        "block": 262,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 9,
+        "blocks": [
+          262
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-bc63dbb841d2",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      }
+    ],
+    "kind": "背景引用",
+    "status": "VERIFIED",
+    "reason": "LlamaTouch cites META-GUI [26] only within a grouped citation [18, 25, 26] when arguing that evaluating mobile agents on deterministic smartphone states from static datasets cannot reveal their true capabilities, i.e., META-GUI is used as background for the limitation of dataset-based evaluation rather than as a system LlamaTouch adopts or evaluates. LlamaTouch groups META-GUI [26] with prior work [15, 25, 26, 30, 35, 37] that evaluates mobile agents by exact action match on established datasets, characterizing this as the most popular prior evaluation approach rather than reporting use of META-GUI's protocol. LlamaTouch cites META-GUI [26] jointly with other learning-based agents [18, 25, 26, 37] that learn from previous mobile interaction traces and whose capabilities are described as still confined by their training data, a limitation attributed to the group rather than specifically to META-GUI.",
+    "confidence": 0.9,
+    "classifier": "llm",
+    "labels": [
+      "背景引用"
+    ],
+    "support": {
+      "背景引用": [
+        "S-3c398a53b75c",
+        "S-fdff9a7d692b",
+        "S-c71a72cb0530"
+      ]
+    },
+    "findings": [
+      {
+        "label": "背景引用",
+        "span_id": "S-3c398a53b75c",
+        "quote": "Therefore, simply evaluating mobile agents using deterministic smartphone states from datasets cannot uncover their true capabilities [18, 25, 26].",
+        "reason": "LlamaTouch cites META-GUI [26] only within a grouped citation [18, 25, 26] when arguing that evaluating mobile agents on deterministic smartphone states from static datasets cannot reveal their true capabilities, i.e., META-GUI is used as background for the limitation of dataset-based evaluation rather than as a system LlamaTouch adopts or evaluates.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "LlamaTouch cites META-GUI [26] only within a grouped citation [18, 25, 26] when arguing that evaluating mobile agents on deterministic smartphone states from static datasets cannot reveal their true capabilities, i.e., META-GUI is used as background for the limitation of dataset-based evaluation rather than as a system LlamaTouch adopts or evaluates.",
+        "citing_action": "LlamaTouch cites META-GUI [26] only within a grouped citation [18, 25, 26] when arguing that evaluating mobile agents on deterministic smartphone states from static datasets cannot reveal their true capabilities, i.e., META-GUI is used as background for the limitation of dataset-based evaluation rather than as a system LlamaTouch adopts or evaluates.",
+        "limitations": ""
+      },
+      {
+        "label": "背景引用",
+        "span_id": "S-fdff9a7d692b",
+        "quote": "(2) The most popular approach used in most prior work [15, 25, 26, 30, 35, 37] is exact action match on established datasets, akin to traditional machine learning evaluations.",
+        "reason": "LlamaTouch groups META-GUI [26] with prior work [15, 25, 26, 30, 35, 37] that evaluates mobile agents by exact action match on established datasets, characterizing this as the most popular prior evaluation approach rather than reporting use of META-GUI's protocol.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "LlamaTouch groups META-GUI [26] with prior work [15, 25, 26, 30, 35, 37] that evaluates mobile agents by exact action match on established datasets, characterizing this as the most popular prior evaluation approach rather than reporting use of META-GUI's protocol.",
+        "citing_action": "LlamaTouch groups META-GUI [26] with prior work [15, 25, 26, 30, 35, 37] that evaluates mobile agents by exact action match on established datasets, characterizing this as the most popular prior evaluation approach rather than reporting use of META-GUI's protocol.",
+        "limitations": ""
+      },
+      {
+        "label": "背景引用",
+        "span_id": "S-c71a72cb0530",
+        "quote": "(2) Learning-based agents [18, 25, 26, 37] utilize deep learning techniques to learn from previous mobile interaction traces, but their capabilities are still confined by their training data.",
+        "reason": "LlamaTouch cites META-GUI [26] jointly with other learning-based agents [18, 25, 26, 37] that learn from previous mobile interaction traces and whose capabilities are described as still confined by their training data, a limitation attributed to the group rather than specifically to META-GUI.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "LlamaTouch cites META-GUI [26] jointly with other learning-based agents [18, 25, 26, 37] that learn from previous mobile interaction traces and whose capabilities are described as still confined by their training data, a limitation attributed to the group rather than specifically to META-GUI.",
+        "citing_action": "LlamaTouch cites META-GUI [26] jointly with other learning-based agents [18, 25, 26, 37] that learn from previous mobile interaction traces and whose capabilities are described as still confined by their training data, a limitation attributed to the group rather than specifically to META-GUI.",
+        "limitations": ""
+      }
+    ],
+    "reference": {
+      "reference_id": "R-bc63dbb841d2",
+      "method": "arxiv_id",
+      "text": "Liangtai Sun, Xingyu Chen, Lu Chen, Tianle Dai, Zichen Zhu, and Kai Yu. 2022. META-GUI: Towards Multi-modal Conversational Agents on Mobile GUI. arXiv preprint arXiv:2205.11029 (2022).",
+      "page": 12,
+      "number": 26,
+      "author_key": "sun",
+      "year_key": "2022"
+    },
+    "stage": "classified",
+    "author_overlap": "未发现作者重合线索"
+  },
+  "map": {
+    "S1": {
+      "evidence_id": "S-3c398a53b75c",
+      "document_id": "e1f2378a6deabb41ad636a6abb72b25470bcd176f209cfd4b10070ee34dd1644",
+      "page": 2,
+      "section": "1 INTRODUCTION",
+      "text": "Therefore, simply evaluating mobile agents using deterministic smartphone states from datasets cannot uncover their true capabilities [18, 25, 26].",
+      "anchor": "[18, 25, 26]",
+      "paragraph_id": 36,
+      "source_hash": "e1f2378a6deabb41ad636a6abb72b25470bcd176f209cfd4b10070ee34dd1644",
+      "grouped": true,
+      "location": "body",
+      "end_page": 2
+    },
+    "S2": {
+      "evidence_id": "S-fdff9a7d692b",
+      "document_id": "e1f2378a6deabb41ad636a6abb72b25470bcd176f209cfd4b10070ee34dd1644",
+      "page": 2,
+      "section": "1 INTRODUCTION",
+      "text": "(2) The most popular approach used in most prior work [15, 25, 26, 30, 35, 37] is exact action match on established datasets, akin to traditional machine learning evaluations.",
+      "anchor": "[15, 25, 26, 30, 35, 37]",
+      "paragraph_id": 37,
+      "source_hash": "e1f2378a6deabb41ad636a6abb72b25470bcd176f209cfd4b10070ee34dd1644",
+      "grouped": true,
+      "location": "body",
+      "end_page": 2
+    },
+    "S3": {
+      "evidence_id": "S-5b19f1b88f4e",
+      "document_id": "e1f2378a6deabb41ad636a6abb72b25470bcd176f209cfd4b10070ee34dd1644",
+      "page": 3,
+      "section": "1 INTRODUCTION",
+      "text": "✓ ✗ ✗ ✗ PixelHelp [18] ✓ ✗ ✗ ✗ AndroidEnv [28] ✗ ✓ ✗ ✗ META-GUI [26] ✓ ✗ ✗ ✗ MoTIF [8] ✓ ✗ ✗ ✗ AITW [25] ✓ ✗ ✗ ✗ Mobile-Env [38] ✓ ✓ ✗ ✗ AndroidArena [34] ✓ ✓ ✗ ✗ WebArena [39] Web ✓ ✓ ✗ ✓ LlamaTouch Mobile ✓ ✓ ✓ ✓",
+      "anchor": "[26]",
+      "paragraph_id": 52,
+      "source_hash": "e1f2378a6deabb41ad636a6abb72b25470bcd176f209cfd4b10070ee34dd1644",
+      "grouped": true,
+      "location": "body",
+      "end_page": 3
+    },
+    "S4": {
+      "evidence_id": "S-c71a72cb0530",
+      "document_id": "e1f2378a6deabb41ad636a6abb72b25470bcd176f209cfd4b10070ee34dd1644",
+      "page": 3,
+      "section": "1 INTRODUCTION",
+      "text": "(2) Learning-based agents [18, 25, 26, 37] utilize deep learning techniques to learn from previous mobile interaction traces, but their capabilities are still confined by their training data.",
+      "anchor": "[18, 25, 26, 37]",
+      "paragraph_id": 55,
+      "source_hash": "e1f2378a6deabb41ad636a6abb72b25470bcd176f209cfd4b10070ee34dd1644",
+      "grouped": true,
+      "location": "body",
+      "end_page": 3
+    },
+    "S5": {
+      "evidence_id": "S-b2a3f3a3160b",
+      "document_id": "e1f2378a6deabb41ad636a6abb72b25470bcd176f209cfd4b10070ee34dd1644",
+      "page": 3,
+      "section": "1 INTRODUCTION",
+      "text": "Widely-used controllers include deep learning models tailored for specific applications [18, 25, 26, 37], LLMs (e.g., GPT-4, Llama) [16, 29, 30], and multi-modality LLMs (e.g., GPT-4V) [15, 35, 36].",
+      "anchor": "[18, 25, 26, 37]",
+      "paragraph_id": 56,
+      "source_hash": "e1f2378a6deabb41ad636a6abb72b25470bcd176f209cfd4b10070ee34dd1644",
+      "grouped": true,
+      "location": "body",
+      "end_page": 3
+    },
+    "S6": {
+      "evidence_id": "S-07f6c0f8d594830aec9c",
+      "document_id": "e1f2378a6deabb41ad636a6abb72b25470bcd176f209cfd4b10070ee34dd1644",
+      "page": 3,
+      "section": "2.2 Mobile UI Task Automation Benchmarks",
+      "paragraph_id": 58,
+      "offset": 0,
+      "text": "As shown in Table 1, a variety of datasets and environments are proposed to evaluate mobile agents in UI task automation, but none of them achieve both faithfulness and scalability.",
+      "anchor": "",
+      "source_hash": "e1f2378a6deabb41ad636a6abb72b25470bcd176f209cfd4b10070ee34dd1644"
+    },
+    "S7": {
+      "evidence_id": "S-b1f08ca386c18170b705",
+      "document_id": "e1f2378a6deabb41ad636a6abb72b25470bcd176f209cfd4b10070ee34dd1644",
+      "page": 3,
+      "section": "2.2 Mobile UI Task Automation Benchmarks",
+      "paragraph_id": 59,
+      "offset": 0,
+      "text": "Some work such as Rico [10], PixelHelp [18], and AITW [25], provides static datasets with task descriptions, UI representations, and actions sequences.",
+      "anchor": "",
+      "source_hash": "e1f2378a6deabb41ad636a6abb72b25470bcd176f209cfd4b10070ee34dd1644"
+    },
+    "S8": {
+      "evidence_id": "S-9ecabb3c3e83a0b45ba5",
+      "document_id": "e1f2378a6deabb41ad636a6abb72b25470bcd176f209cfd4b10070ee34dd1644",
+      "page": 3,
+      "section": "2.2 Mobile UI Task Automation Benchmarks",
+      "paragraph_id": 59,
+      "offset": 152,
+      "text": "Mobile agents predict concrete actions on static UI representations, which are compared with the ground-truth actions in the datasets.",
+      "anchor": "",
+      "source_hash": "e1f2378a6deabb41ad636a6abb72b25470bcd176f209cfd4b10070ee34dd1644"
+    },
+    "S9": {
+      "evidence_id": "S-c1859c51be30b316568f",
+      "document_id": "e1f2378a6deabb41ad636a6abb72b25470bcd176f209cfd4b10070ee34dd1644",
+      "page": 3,
+      "section": "2.2 Mobile UI Task Automation Benchmarks",
+      "paragraph_id": 59,
+      "offset": 287,
+      "text": "While this approach is straightforward, it is",
+      "anchor": "",
+      "source_hash": "e1f2378a6deabb41ad636a6abb72b25470bcd176f209cfd4b10070ee34dd1644"
+    },
+    "S10": {
+      "evidence_id": "S-a709b3afa39629f4fc27",
+      "document_id": "e1f2378a6deabb41ad636a6abb72b25470bcd176f209cfd4b10070ee34dd1644",
+      "page": 3,
+      "section": "2.2 Mobile UI Task Automation Benchmarks",
+      "paragraph_id": 60,
+      "offset": 0,
+      "text": "Ground-truth input text in dataset",
+      "anchor": "",
+      "source_hash": "e1f2378a6deabb41ad636a6abb72b25470bcd176f209cfd4b10070ee34dd1644"
+    },
+    "S11": {
+      "evidence_id": "S-35e060abbd35d34748ff",
+      "document_id": "e1f2378a6deabb41ad636a6abb72b25470bcd176f209cfd4b10070ee34dd1644",
+      "page": 3,
+      "section": "2.2 Mobile UI Task Automation Benchmarks",
+      "paragraph_id": 61,
+      "offset": 0,
+      "text": "False negative",
+      "anchor": "",
+      "source_hash": "e1f2378a6deabb41ad636a6abb72b25470bcd176f209cfd4b10070ee34dd1644"
+    },
+    "S12": {
+      "evidence_id": "S-4d8ce7207e256a5727e6",
+      "document_id": "e1f2378a6deabb41ad636a6abb72b25470bcd176f209cfd4b10070ee34dd1644",
+      "page": 3,
+      "section": "2.2 Mobile UI Task Automation Benchmarks",
+      "paragraph_id": 62,
+      "offset": 0,
+      "text": "input text",
+      "anchor": "",
+      "source_hash": "e1f2378a6deabb41ad636a6abb72b25470bcd176f209cfd4b10070ee34dd1644"
+    },
+    "S13": {
+      "evidence_id": "S-b90acd1a283744e99577",
+      "document_id": "e1f2378a6deabb41ad636a6abb72b25470bcd176f209cfd4b10070ee34dd1644",
+      "page": 3,
+      "section": "1 INTRODUCTION",
+      "paragraph_id": 52,
+      "offset": 0,
+      "text": "✓ ✗ ✗ ✗ PixelHelp [18] ✓ ✗ ✗ ✗ AndroidEnv [28] ✗ ✓ ✗ ✗ META-GUI [26] ✓ ✗ ✗ ✗ MoTIF [8] ✓ ✗ ✗ ✗ AITW [25] ✓ ✗ ✗ ✗ Mobile-Env [38] ✓ ✓ ✗ ✗ AndroidArena [34] ✓ ✓ ✗ ✗ WebArena [39] Web ✓ ✓ ✗ ✓ LlamaTouch Mobile ✓ ✓ ✓ ✓",
+      "anchor": "",
+      "source_hash": "e1f2378a6deabb41ad636a6abb72b25470bcd176f209cfd4b10070ee34dd1644"
+    }
+  },
+  "assessment": {
+    "facts": [],
+    "stage": "classified",
+    "state": "classified"
+  },
+  "seconds": 45.42,
+  "cost": {
+    "model": 3
+  }
+}

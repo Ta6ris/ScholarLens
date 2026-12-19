@@ -1,0 +1,2214 @@
+{
+  "key": "F5-TTS",
+  "id": "C53",
+  "fp": "35472ddaad9d7db64462f22947034d15178db3af55076fb6eb6c4618d1fc9685",
+  "title": "Cross-Lingual F5-TTS: Towards Language-Agnostic Voice Cloning and Speech Synthesis",
+  "eid": "E-8af3dec2e998",
+  "origin": "initial",
+  "stage": "classified",
+  "stop": "FINISHED",
+  "claims": [
+    {
+      "kind": "BACKGROUND_MENTION",
+      "evidence": [
+        "S6"
+      ],
+      "statement": "F5-TTS is a fully flow-matching-based TTS system with a diffusion transformer, trained on text-guided speech-infilling using OT-CFM.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": false,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-675c023ffe26d06cfc28",
+      "anchor_id": "S-77ea4cff6cde",
+      "proof": "F5-TTS is a fully flow-Matching-based TTS system with diffusion transformer (DiT), which is trained on the text-guided speech-infilling task using OT-CFM.",
+      "page": 2,
+      "supporting_evidence_ids": [
+        "S-77ea4cff6cde"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-77ea4cff6cde",
+          "document_id": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+          "page": 2,
+          "section": "2.1. Preliminary on Flow-matching-based TTS",
+          "text": "F5-TTS is a fully flow-Matching-based TTS system with diffusion transformer (DiT), which is trained on the text-guided speech-infilling task using OT-CFM.",
+          "anchor": "F5-TTS",
+          "paragraph_id": 24,
+          "source_hash": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+          "grouped": false,
+          "location": "body",
+          "end_page": 2
+        }
+      ],
+      "attribution_scope": "unique",
+      "reason": "F5-TTS is a fully flow-matching-based TTS system with a diffusion transformer, trained on text-guided speech-infilling using OT-CFM.",
+      "action": "F5-TTS is a fully flow-matching-based TTS system with a diffusion transformer, trained on text-guided speech-infilling using OT-CFM.",
+      "contribution": "F5-TTS is a fully flow-matching-based TTS system with a diffusion transformer, trained on text-guided speech-infilling using OT-CFM.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2025.acl-long.313",
+      "citing_work_id": "2509.14579",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S6",
+            "id": "S6",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S6",
+        "behavior": "S6",
+        "qualifier": null,
+        "original_grouped": false,
+        "text": "F5-TTS is a fully flow-Matching-based TTS system with diffusion transformer (DiT), which is trained on the text-guided speech-infilling task using OT-CFM.",
+        "page": 2,
+        "normalizations": [],
+        "per_anchor": {
+          "S6": {
+            "page": 2,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "attribution": "The sentence describes the target system's architecture and training objective in the preliminary section.",
+        "source": "S6"
+      },
+      "finding_id": "F-02a796c93b0e"
+    },
+    {
+      "kind": "BENCHMARK_COMPARISON",
+      "evidence": [
+        "S10"
+      ],
+      "statement": "The citing Cross-Lingual F5-TTS reports performance comparable to F5-TTS on LibriSpeech-PC test-clean and Seed-TTS-eval while additionally supporting cross-lingual voice cloning, i.e., parity with the target on the standard benchmarks alongside an extended capability.",
+      "beneficiary": "citing",
+      "advantage": "",
+      "modification": "",
+      "clause": "Our approach achieves comparable performance to F5-TTS on LibriSpeech-PC test-clean and Seed-TTS-eval, while successfully extending its capabilities to cross-lingual scenarios with promising results.",
+      "joint": false,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-8a80dd5f0e00039497ff",
+      "anchor_id": "S-cf3a30b05d72",
+      "proof": "Our approach achieves comparable performance to F5-TTS on LibriSpeech-PC test-clean and Seed-TTS-eval, while successfully extending its capabilities to cross-lingual scenarios with promising results. 1",
+      "page": 1,
+      "supporting_evidence_ids": [
+        "S-cf3a30b05d72"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-cf3a30b05d72",
+          "document_id": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+          "page": 1,
+          "section": "1. INTRODUCTION",
+          "text": "Our approach achieves comparable performance to F5-TTS on LibriSpeech-PC test-clean and Seed-TTS-eval, while successfully extending its capabilities to cross-lingual scenarios with promising results. 1",
+          "anchor": "F5-TTS",
+          "paragraph_id": 13,
+          "source_hash": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+          "grouped": false,
+          "location": "body",
+          "end_page": 1
+        }
+      ],
+      "attribution_scope": "unique",
+      "reason": "The citing Cross-Lingual F5-TTS reports performance comparable to F5-TTS on LibriSpeech-PC test-clean and Seed-TTS-eval while additionally supporting cross-lingual voice cloning, i.e., parity with the target on the standard benchmarks alongside an extended capability.",
+      "action": "The citing Cross-Lingual F5-TTS reports performance comparable to F5-TTS on LibriSpeech-PC test-clean and Seed-TTS-eval while additionally supporting cross-lingual voice cloning, i.e., parity with the target on the standard benchmarks alongside an extended capability.",
+      "contribution": "The citing Cross-Lingual F5-TTS reports performance comparable to F5-TTS on LibriSpeech-PC test-clean and Seed-TTS-eval while additionally supporting cross-lingual voice cloning, i.e., parity with the target on the standard benchmarks alongside an extended capability.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2025.acl-long.313",
+      "citing_work_id": "2509.14579",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S10",
+            "id": "S10",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S10",
+        "behavior": "S10",
+        "qualifier": null,
+        "original_grouped": false,
+        "text": "Our approach achieves comparable performance to F5-TTS on LibriSpeech-PC test-clean and Seed-TTS-eval, while successfully extending its capabilities to cross-lingual scenarios with promising results. 1",
+        "page": 1,
+        "normalizations": [],
+        "per_anchor": {
+          "S10": {
+            "page": 1,
+            "issues": []
+          }
+        },
+        "fields": {
+          "clause": {
+            "id": "S10",
+            "offset": 0,
+            "length": 199
+          }
+        },
+        "attribution": "Actor: the citing paper's own approach; action: compared against F5-TTS on two named test sets; the wording 'comparable performance to F5-TTS' plus 'extending its capabilities' shows the comparison direction and the added cross-lingual capability without claiming superiority.",
+        "source": "S10"
+      },
+      "finding_id": "F-6e5027b28d9e"
+    },
+    {
+      "kind": "BENCHMARK_COMPARISON",
+      "evidence": [
+        "S20"
+      ],
+      "statement": "The citing Cross-Lingual F5-TTS reports an explicit tradeoff: although its transcript-free approach enables cross-lingual voice cloning, it shows reduced capability in transferring subtle speaker characteristics such as accents and emotions compared to the original F5-TTS, i.e., the target retains an advantage in fine-grained prosodic/style transfer.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": false,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-2ebe657ff53b61e415b2",
+      "anchor_id": "S-7dbe559b577a",
+      "proof": "Although our transcript-free approach enables cross-lingual voice cloning, it shows reduced capability in transferring subtle speaker characteristics such as accents and emotions compared to the original F5-TTS.",
+      "page": 4,
+      "supporting_evidence_ids": [
+        "S-7dbe559b577a"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-7dbe559b577a",
+          "document_id": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+          "page": 4,
+          "section": "5. CONCLUSION",
+          "text": "Although our transcript-free approach enables cross-lingual voice cloning, it shows reduced capability in transferring subtle speaker characteristics such as accents and emotions compared to the original F5-TTS.",
+          "anchor": "F5-TTS",
+          "paragraph_id": 101,
+          "source_hash": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+          "grouped": false,
+          "location": "body",
+          "end_page": 4
+        }
+      ],
+      "attribution_scope": "unique",
+      "reason": "The citing Cross-Lingual F5-TTS reports an explicit tradeoff: although its transcript-free approach enables cross-lingual voice cloning, it shows reduced capability in transferring subtle speaker characteristics such as accents and emotions compared to the original F5-TTS, i.e., the target retains an advantage in fine-grained prosodic/style transfer.",
+      "action": "The citing Cross-Lingual F5-TTS reports an explicit tradeoff: although its transcript-free approach enables cross-lingual voice cloning, it shows reduced capability in transferring subtle speaker characteristics such as accents and emotions compared to the original F5-TTS, i.e., the target retains an advantage in fine-grained prosodic/style transfer.",
+      "contribution": "The citing Cross-Lingual F5-TTS reports an explicit tradeoff: although its transcript-free approach enables cross-lingual voice cloning, it shows reduced capability in transferring subtle speaker characteristics such as accents and emotions compared to the original F5-TTS, i.e., the target retains an advantage in fine-grained prosodic/style transfer.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2025.acl-long.313",
+      "citing_work_id": "2509.14579",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S20",
+            "id": "S20",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S20",
+        "behavior": "S20",
+        "qualifier": null,
+        "original_grouped": false,
+        "text": "Although our transcript-free approach enables cross-lingual voice cloning, it shows reduced capability in transferring subtle speaker characteristics such as accents and emotions compared to the original F5-TTS.",
+        "page": 4,
+        "normalizations": [],
+        "per_anchor": {
+          "S20": {
+            "page": 4,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "attribution": "",
+        "source": "S20"
+      },
+      "finding_id": "F-2e75c260bce9"
+    }
+  ],
+  "shown": [
+    "S-a275ab3fd2be",
+    "S-1470a1093bca",
+    "S-c029450d4290",
+    "S-81a101aecff4bed1",
+    "S-c03ad4f615da1d9c46ca",
+    "S-aa2e057798114a07beae",
+    "S-ef7e8cd3e8049b6a816e",
+    "S-4440ff775259",
+    "S-69e25784062d"
+  ],
+  "B": false,
+  "A": false,
+  "independent": false,
+  "snippets": [
+    {
+      "span_id": "S-4440ff775259",
+      "text": "We follow the evaluation setting of F5-TTS, adopting Seed-TTS-eval and LibriSpeech-PC test-clean [20] as our test set.",
+      "page": 3,
+      "section": "3.4. Evaluation",
+      "marker": "F5-TTS",
+      "grouped": false,
+      "version": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "location": "body",
+      "next_sentence": "We also build a multilingual cross-lingual test set with 473 samples of 3-8 second audio prompts from FLEURS [21], covering four languages (German, French, Hindi, Korean) to synthesize both English and Chinese speech.",
+      "other_anchors": 23
+    },
+    {
+      "span_id": "S-69e25784062d",
+      "text": "For inference, we follow the standard F5-TTS settings using Euler ODE solver with 32 function evaluations (NFE = 32), CFG strength 2.0, sway sampling coefficient -1.0, and pre-trained Vocos [19] as the vocoder.",
+      "page": 3,
+      "section": "3.3. Model Setup",
+      "marker": "F5-TTS",
+      "grouped": false,
+      "version": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "location": "body",
+      "next_sentence": "",
+      "other_anchors": 23
+    },
+    {
+      "span_id": "S-a275ab3fd2be",
+      "text": "Our baseline is open-sourced F5-TTS-Base [9], which employs a diffusion transformer (DiT) architecture with 22 layers, 16 attention heads, and 1024 dimensional embeddings.",
+      "page": 3,
+      "section": "3.3. Model Setup",
+      "marker": "[9]",
+      "grouped": false,
+      "version": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "location": "body",
+      "next_sentence": "The model is trained for 1.2M updates on eight NVIDIA A100 GPUs with a per-GPU batch size of 38,400 audio frames.",
+      "other_anchors": 23
+    }
+  ],
+  "cases": [],
+  "status": "POSSIBLE_OVERLAP",
+  "issues": [
+    "specific_resource_missing",
+    "Need the marked sentence confirming that the authors modify the F5-TTS framework by adding word-boundary information as an additional input, to support a METHOD_EXTENSION with both inheritance and a concrete change.",
+    "inheritance_missing",
+    "Need the exact conclusion sentence stating that the transcript-free cross-lingual model has reduced ability to transfer subtle speaker characteristics such as accents and emotions compared with the original F5-TTS, to record this tradeoff/limitation.",
+    "specific_resource_missing",
+    "Need the exact sentence in Section 2.3 showing how the speaking-rate predictor modifies or replaces F5-TTS's original length-ratio duration estimation, because a method-extension claim requires both explicit inheritance and a concrete change."
+  ],
+  "steps": [
+    {
+      "visible": [
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S1",
+        "S2"
+      ],
+      "before": [],
+      "errors": [
+        "inheritance_missing",
+        "joint_behavior_unresolved",
+        "specific_resource_missing"
+      ],
+      "added": [
+        "S10"
+      ],
+      "reviews": [
+        [
+          "inheritance_missing"
+        ],
+        [
+          "joint_behavior_unresolved"
+        ],
+        [
+          "specific_resource_missing"
+        ],
+        []
+      ],
+      "proposals": [
+        {
+          "kind": "METHOD_EXTENSION",
+          "source": {
+            "id": "S5",
+            "modification": "dropping audio prompt transcripts"
+          },
+          "statement": "Cross-Lingual F5-TTS builds on F5-TTS and extends it by dropping audio prompt transcripts to achieve cross-lingual zero-shot voice cloning.",
+          "reason": "The sentence explicitly states the proposed framework is based on F5-TTS and identifies dropping audio prompt transcripts as the concrete change."
+        },
+        {
+          "kind": "DATASET_REUSE",
+          "source": {
+            "id": "S1",
+            "clause": "We follow the evaluation setting of F5-TTS, adopting Seed-TTS-eval and LibriSpeech-PC test-clean [20] as our test set."
+          },
+          "joint": true,
+          "statement": "The authors adopt Seed-TTS-eval and LibriSpeech-PC test-clean as test sets, following F5-TTS's evaluation setting.",
+          "reason": "The sentence says they follow F5-TTS's evaluation setting and names the two test sets jointly adopted."
+        },
+        {
+          "kind": "PROTOCOL_REUSE",
+          "source": {
+            "id": "S2"
+          },
+          "statement": "For inference, the authors follow F5-TTS's standard settings, including Euler ODE with 32 function evaluations, CFG strength 2.0, sway sampling coefficient -1.0, and a pretrained Vocos vocoder.",
+          "reason": "The sentence explicitly says they follow the standard F5-TTS inference settings and lists those settings."
+        },
+        {
+          "kind": "BACKGROUND_MENTION",
+          "source": {
+            "id": "S6"
+          },
+          "statement": "F5-TTS is a fully flow-matching-based TTS system with a diffusion transformer, trained on text-guided speech-infilling using OT-CFM.",
+          "reason": "The sentence describes the target system's architecture and training objective in the preliminary section."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "field_moves": [],
+      "optional": [],
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S5",
+              "id": "S5",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S5": {
+              "page": 1,
+              "issues": [
+                "inheritance_missing"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S5": 1
+          },
+          "source": "S5"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S1",
+              "id": "S1",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S1": {
+              "page": 3,
+              "issues": [
+                "joint_behavior_unresolved"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S1": 3
+          },
+          "source": "S1"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S2",
+              "id": "S2",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S2": {
+              "page": 3,
+              "issues": [
+                "specific_resource_missing"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S2": 3
+          },
+          "source": "S2"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S6",
+              "id": "S6",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S6",
+          "behavior": "S6",
+          "qualifier": null,
+          "original_grouped": false,
+          "text": "F5-TTS is a fully flow-Matching-based TTS system with diffusion transformer (DiT), which is trained on the text-guided speech-infilling task using OT-CFM.",
+          "page": 2,
+          "normalizations": [],
+          "per_anchor": {
+            "S6": {
+              "page": 2,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "attribution": "The sentence describes the target system's architecture and training objective in the preliminary section.",
+          "source": "S6",
+          "accepted_id": "C-675c023ffe26d06cfc28"
+        }
+      ],
+      "seen_saved": 0,
+      "menu_key": "anchor:8",
+      "question": "What exact benchmark comparison and any qualification does anchor 8 report against F5-TTS?",
+      "where": "anchor:8",
+      "actual": [
+        "anchor",
+        "S-cf3a30b05d72"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "METHOD_EXTENSION",
+          "source": "S5",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "inheritance_missing"
+          ]
+        },
+        {
+          "index": 1,
+          "kind": "DATASET_REUSE",
+          "source": "S1",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "joint_behavior_unresolved"
+          ]
+        },
+        {
+          "index": 2,
+          "kind": "PROTOCOL_REUSE",
+          "source": "S2",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "specific_resource_missing"
+          ]
+        },
+        {
+          "index": 3,
+          "kind": "BACKGROUND_MENTION",
+          "source": "S6",
+          "status": "saved",
+          "id": "C-675c023ffe26d06cfc28",
+          "issues": []
+        }
+      ],
+      "saved_after": [
+        "C-675c023ffe26d06cfc28"
+      ],
+      "after": [
+        "C-675c023ffe26d06cfc28"
+      ],
+      "new": [
+        "C-675c023ffe26d06cfc28"
+      ],
+      "revised": [],
+      "related": [
+        "S10"
+      ],
+      "progress": "FACT",
+      "unresolved": [
+        "inheritance_missing",
+        "joint_behavior_unresolved",
+        "specific_resource_missing"
+      ]
+    },
+    {
+      "visible": [
+        "S5",
+        "S1",
+        "S2",
+        "S4",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S3"
+      ],
+      "before": [
+        "C-675c023ffe26d06cfc28"
+      ],
+      "errors": [],
+      "added": [
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17"
+      ],
+      "reviews": [
+        []
+      ],
+      "proposals": [
+        {
+          "kind": "BENCHMARK_COMPARISON",
+          "source": {
+            "id": "S10",
+            "clause": "Our approach achieves comparable performance to F5-TTS on LibriSpeech-PC test-clean and Seed-TTS-eval, while successfully extending its capabilities to cross-lingual scenarios with promising results."
+          },
+          "beneficiary": "citing",
+          "statement": "The citing Cross-Lingual F5-TTS reports performance comparable to F5-TTS on LibriSpeech-PC test-clean and Seed-TTS-eval while additionally supporting cross-lingual voice cloning, i.e., parity with the target on the standard benchmarks alongside an extended capability.",
+          "reason": "Actor: the citing paper's own approach; action: compared against F5-TTS on two named test sets; the wording 'comparable performance to F5-TTS' plus 'extending its capabilities' shows the comparison direction and the added cross-lingual capability without claiming superiority."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "field_moves": [],
+      "optional": [],
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S10",
+              "id": "S10",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S10",
+          "behavior": "S10",
+          "qualifier": null,
+          "original_grouped": false,
+          "text": "Our approach achieves comparable performance to F5-TTS on LibriSpeech-PC test-clean and Seed-TTS-eval, while successfully extending its capabilities to cross-lingual scenarios with promising results. 1",
+          "page": 1,
+          "normalizations": [],
+          "per_anchor": {
+            "S10": {
+              "page": 1,
+              "issues": []
+            }
+          },
+          "fields": {
+            "clause": {
+              "id": "S10",
+              "offset": 0,
+              "length": 199
+            }
+          },
+          "attribution": "Actor: the citing paper's own approach; action: compared against F5-TTS on two named test sets; the wording 'comparable performance to F5-TTS' plus 'extending its capabilities' shows the comparison direction and the added cross-lingual capability without claiming superiority.",
+          "source": "S10",
+          "accepted_id": "C-8a80dd5f0e00039497ff"
+        }
+      ],
+      "seen_saved": 1,
+      "menu_key": "read_section:2.2. MMS Forced Alignment",
+      "question": "Section 2.2 reportedly states the authors modify the F5-TTS framework to add word-boundary information as an extra input; I need that sentence as a submittable source to judge whether it is a genuine METHOD_EXTENSION of F5-TTS (inheritance plus concrete architectural change) rather than mere adoption.",
+      "where": "read_section:2.2. MMS Forced Alignment",
+      "actual": [
+        "read_section",
+        "2.2. MMS Forced Alignment"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "BENCHMARK_COMPARISON",
+          "source": "S10",
+          "status": "saved",
+          "id": "C-8a80dd5f0e00039497ff",
+          "issues": []
+        }
+      ],
+      "saved_after": [
+        "C-675c023ffe26d06cfc28",
+        "C-8a80dd5f0e00039497ff"
+      ],
+      "after": [
+        "C-675c023ffe26d06cfc28",
+        "C-8a80dd5f0e00039497ff"
+      ],
+      "new": [
+        "C-8a80dd5f0e00039497ff"
+      ],
+      "revised": [],
+      "related": [],
+      "progress": "FACT",
+      "unresolved": [
+        "inheritance_missing",
+        "joint_behavior_unresolved",
+        "specific_resource_missing"
+      ]
+    },
+    {
+      "visible": [
+        "S5",
+        "S1",
+        "S2",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S3",
+        "S4",
+        "S6",
+        "S10"
+      ],
+      "before": [
+        "C-675c023ffe26d06cfc28",
+        "C-8a80dd5f0e00039497ff"
+      ],
+      "errors": [],
+      "added": [
+        "S18",
+        "S19"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "field_moves": [],
+      "optional": [],
+      "details": [],
+      "seen_saved": 2,
+      "menu_key": "anchor:13",
+      "question": "Need the marked sentence confirming that the authors modify the F5-TTS framework by adding word-boundary information as an additional input, to support a METHOD_EXTENSION with both inheritance and a concrete change.",
+      "where": "anchor:13",
+      "actual": [
+        "anchor",
+        "S-9e73860ac855"
+      ],
+      "receipt": [],
+      "saved_after": [
+        "C-675c023ffe26d06cfc28",
+        "C-8a80dd5f0e00039497ff"
+      ],
+      "after": [
+        "C-675c023ffe26d06cfc28",
+        "C-8a80dd5f0e00039497ff"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [
+        "S18"
+      ],
+      "progress": "ANCHOR",
+      "unresolved": [
+        "inheritance_missing",
+        "joint_behavior_unresolved",
+        "specific_resource_missing",
+        "Need the marked sentence confirming that the authors modify the F5-TTS framework by adding word-boundary information as an additional input, to support a METHOD_EXTENSION with both inheritance and a concrete change."
+      ]
+    },
+    {
+      "visible": [
+        "S5",
+        "S1",
+        "S2",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S3",
+        "S4",
+        "S6",
+        "S10"
+      ],
+      "before": [
+        "C-675c023ffe26d06cfc28",
+        "C-8a80dd5f0e00039497ff"
+      ],
+      "errors": [
+        "inheritance_missing"
+      ],
+      "added": [
+        "S20",
+        "S21"
+      ],
+      "reviews": [
+        [
+          "inheritance_missing"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "METHOD_EXTENSION",
+          "source": {
+            "id": "S18",
+            "modification": "incorporate this word boundary information as an additional input alongside the original speech and text inputs"
+          },
+          "statement": "The authors modify the F5-TTS training framework to incorporate word-boundary information as an additional input alongside the original speech and text inputs, a concrete architectural extension of the target."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "field_moves": [],
+      "optional": [],
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S18",
+              "id": "S18",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S18": {
+              "page": 2,
+              "issues": [
+                "inheritance_missing"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S18": 2
+          },
+          "source": "S18"
+        }
+      ],
+      "seen_saved": 2,
+      "menu_key": "anchor:23",
+      "question": "Need the exact conclusion sentence stating that the transcript-free cross-lingual model has reduced ability to transfer subtle speaker characteristics such as accents and emotions compared with the original F5-TTS, to record this tradeoff/limitation.",
+      "where": "anchor:23",
+      "actual": [
+        "anchor",
+        "S-7dbe559b577a"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "METHOD_EXTENSION",
+          "source": "S18",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "inheritance_missing"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-675c023ffe26d06cfc28",
+        "C-8a80dd5f0e00039497ff"
+      ],
+      "after": [
+        "C-675c023ffe26d06cfc28",
+        "C-8a80dd5f0e00039497ff"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [
+        "S20"
+      ],
+      "progress": "ANCHOR",
+      "unresolved": [
+        "inheritance_missing",
+        "joint_behavior_unresolved",
+        "specific_resource_missing",
+        "Need the marked sentence confirming that the authors modify the F5-TTS framework by adding word-boundary information as an additional input, to support a METHOD_EXTENSION with both inheritance and a concrete change.",
+        "inheritance_missing",
+        "Need the exact conclusion sentence stating that the transcript-free cross-lingual model has reduced ability to transfer subtle speaker characteristics such as accents and emotions compared with the original F5-TTS, to record this tradeoff/limitation."
+      ]
+    },
+    {
+      "visible": [
+        "S5",
+        "S1",
+        "S2",
+        "S18",
+        "S15",
+        "S16",
+        "S17",
+        "S19",
+        "S20",
+        "S21",
+        "S3",
+        "S4",
+        "S6",
+        "S10"
+      ],
+      "before": [
+        "C-675c023ffe26d06cfc28",
+        "C-8a80dd5f0e00039497ff"
+      ],
+      "errors": [
+        "specific_resource_missing"
+      ],
+      "added": [
+        "S22",
+        "S23",
+        "S24",
+        "S25",
+        "S26",
+        "S27",
+        "S28"
+      ],
+      "reviews": [
+        [
+          "specific_resource_missing"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "PROTOCOL_REUSE",
+          "source": {
+            "id": "S1"
+          },
+          "statement": "The authors follow F5-TTS's evaluation setting and adopt Seed-TTS-eval and LibriSpeech-PC test-clean as the test set for evaluating Cross-Lingual F5-TTS.",
+          "reason": "S1 explicitly states that the authors follow F5-TTS's evaluation setting and names the adopted test sets, so this is a protocol reuse for evaluation rather than a claim about model inheritance."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "field_moves": [],
+      "optional": [],
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S1",
+              "id": "S1",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S1": {
+              "page": 3,
+              "issues": [
+                "specific_resource_missing"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S1": 3
+          },
+          "source": "S1"
+        }
+      ],
+      "seen_saved": 2,
+      "menu_key": "read_section:2.3. Speaking Rate Predictor",
+      "question": "Need the exact sentence in Section 2.3 showing how the speaking-rate predictor modifies or replaces F5-TTS's original length-ratio duration estimation, because a method-extension claim requires both explicit inheritance and a concrete change.",
+      "where": "read_section:2.3. Speaking Rate Predictor",
+      "actual": [
+        "read_section",
+        "2.3. Speaking Rate Predictor"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "PROTOCOL_REUSE",
+          "source": "S1",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "specific_resource_missing"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-675c023ffe26d06cfc28",
+        "C-8a80dd5f0e00039497ff"
+      ],
+      "after": [
+        "C-675c023ffe26d06cfc28",
+        "C-8a80dd5f0e00039497ff"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "specific_resource_missing",
+        "Need the marked sentence confirming that the authors modify the F5-TTS framework by adding word-boundary information as an additional input, to support a METHOD_EXTENSION with both inheritance and a concrete change.",
+        "inheritance_missing",
+        "Need the exact conclusion sentence stating that the transcript-free cross-lingual model has reduced ability to transfer subtle speaker characteristics such as accents and emotions compared with the original F5-TTS, to record this tradeoff/limitation.",
+        "specific_resource_missing",
+        "Need the exact sentence in Section 2.3 showing how the speaking-rate predictor modifies or replaces F5-TTS's original length-ratio duration estimation, because a method-extension claim requires both explicit inheritance and a concrete change."
+      ]
+    },
+    {
+      "visible": [
+        "S1",
+        "S2",
+        "S18",
+        "S22",
+        "S23",
+        "S24",
+        "S25",
+        "S26",
+        "S27",
+        "S28",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S10",
+        "S20"
+      ],
+      "before": [
+        "C-675c023ffe26d06cfc28",
+        "C-8a80dd5f0e00039497ff"
+      ],
+      "errors": [],
+      "added": [],
+      "reviews": [
+        []
+      ],
+      "proposals": [
+        {
+          "kind": "BENCHMARK_COMPARISON",
+          "source": {
+            "id": "S20"
+          },
+          "statement": "The citing Cross-Lingual F5-TTS reports an explicit tradeoff: although its transcript-free approach enables cross-lingual voice cloning, it shows reduced capability in transferring subtle speaker characteristics such as accents and emotions compared to the original F5-TTS, i.e., the target retains an advantage in fine-grained prosodic/style transfer."
+        }
+      ],
+      "executed": true,
+      "action": "finish",
+      "field_moves": [],
+      "optional": [],
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S20",
+              "id": "S20",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S20",
+          "behavior": "S20",
+          "qualifier": null,
+          "original_grouped": false,
+          "text": "Although our transcript-free approach enables cross-lingual voice cloning, it shows reduced capability in transferring subtle speaker characteristics such as accents and emotions compared to the original F5-TTS.",
+          "page": 4,
+          "normalizations": [],
+          "per_anchor": {
+            "S20": {
+              "page": 4,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "attribution": "",
+          "source": "S20",
+          "accepted_id": "C-2ebe657ff53b61e415b2"
+        }
+      ],
+      "seen_saved": 2,
+      "question": "No material gap remains for the target's role: its architecture/training formulation and benchmark parity are saved, and the citing authors' own stated limitation (weaker accent/emotion transfer than original F5-TTS) is now captured. Baseline-selection-only and re-proposed protocol/method-extension claims (S1/S2/S5/S18) were declined for insufficient inheritance or specificity and are not re-offered.",
+      "where": "",
+      "legacy_errors": [],
+      "resolved": {},
+      "open_gaps": [],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "BENCHMARK_COMPARISON",
+          "source": "S20",
+          "status": "saved",
+          "id": "C-2ebe657ff53b61e415b2",
+          "issues": []
+        }
+      ],
+      "saved_after": [
+        "C-675c023ffe26d06cfc28",
+        "C-8a80dd5f0e00039497ff",
+        "C-2ebe657ff53b61e415b2"
+      ],
+      "after": [
+        "C-675c023ffe26d06cfc28",
+        "C-8a80dd5f0e00039497ff",
+        "C-2ebe657ff53b61e415b2"
+      ],
+      "new": [
+        "C-2ebe657ff53b61e415b2"
+      ],
+      "revised": [],
+      "related": [],
+      "progress": "FACT",
+      "unresolved": [
+        "specific_resource_missing",
+        "Need the marked sentence confirming that the authors modify the F5-TTS framework by adding word-boundary information as an additional input, to support a METHOD_EXTENSION with both inheritance and a concrete change.",
+        "inheritance_missing",
+        "Need the exact conclusion sentence stating that the transcript-free cross-lingual model has reduced ability to transfer subtle speaker characteristics such as accents and emotions compared with the original F5-TTS, to record this tradeoff/limitation.",
+        "specific_resource_missing",
+        "Need the exact sentence in Section 2.3 showing how the speaking-rate predictor modifies or replaces F5-TTS's original length-ratio duration estimation, because a method-extension claim requires both explicit inheritance and a concrete change."
+      ]
+    }
+  ],
+  "visible": true,
+  "profiles": [],
+  "basis": {
+    "status": "POSSIBLE_OVERLAP",
+    "name_matches": [
+      "chunhui wang",
+      "kai yu",
+      "xie chen",
+      "yushen chen",
+      "zhikang niu"
+    ],
+    "first_page_matches": []
+  },
+  "evidence": {
+    "evidence_id": "E-8af3dec2e998",
+    "target": {
+      "title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+      "year": 2025,
+      "published": "2025-01-01",
+      "doi": "10.18653/v1/2025.acl-long.313",
+      "openalex_id": "https://openalex.org/W4412945617",
+      "semantic_id": "",
+      "arxiv_id": "2410.06885",
+      "authors": [
+        {
+          "name": "Yushen Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5079946802",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zhikang Niu",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "https://orcid.org/0009-0007-1880-7434",
+          "openalex_id": "https://openalex.org/A5108896784",
+          "semantic_id": ""
+        },
+        {
+          "name": "Ziyang Ma",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-8195-3262",
+          "openalex_id": "https://openalex.org/A5100438492",
+          "semantic_id": ""
+        },
+        {
+          "name": "Keqi Deng",
+          "affiliations": [
+            "University of Cambridge"
+          ],
+          "orcid": "https://orcid.org/0000-0003-1490-963X",
+          "openalex_id": "https://openalex.org/A5068367173",
+          "semantic_id": ""
+        },
+        {
+          "name": "Chunhui Wang",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0009-0009-7178-5742",
+          "openalex_id": "https://openalex.org/A5115695439",
+          "semantic_id": ""
+        },
+        {
+          "name": "JianZhao JianZhao",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5119204549",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "openalex_id": "https://openalex.org/A5043098653",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xie Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "https://orcid.org/0000-0001-7423-617X",
+          "openalex_id": "https://openalex.org/A5100329117",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 774,
+      "count_source": "OpenAlex",
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "landing": [
+        "https://doi.org/10.18653/v1/2025.acl-long.313",
+        "http://arxiv.org/abs/2410.06885"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://aclanthology.org/2025.acl-long.313.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2410.06885",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4412945617"
+      ],
+      "topic": "Speech Recognition and Synthesis",
+      "citation_history": {
+        "2026": 571,
+        "2025": 192,
+        "2024": 11
+      },
+      "citation_percentile": 0.99954396,
+      "fwci": 99.0009,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "This paper introduces F5-TTS, a fully non-autoregressive text-to-speech system based on flow matching with Diffusion Transformer (DiT). Without requiring complex designs such as duration model, text encoder, and phoneme alignment, the text input is simply padded with filler tokens to the same length as input speech, and then the denoising is performed for speech generation, which was originally proved feasible by E2 TTS. However, the original design of E2 TTS makes it hard to follow due to its slow convergence and low robustness. To address these issues, we first model the input with ConvNeXt to refine the text representation, making it easy to align with the speech. We further propose an inference-time Sway Sampling strategy, which significantly improves our model’s performance and efficiency. This sampling strategy for flow step can be easily applied to existing flow matching based models without retraining. Our design allows faster training and achieves an inference RTF of 0.15, which is greatly improved compared to state-of-the-art diffusion-based TTS models. Trained on a public 100K hours multilingual dataset, our F5-TTS exhibits highly natural and expressive zero-shot ability, seamless code-switching capability, and speed control efficiency. We have released all codes and checkpoints to promote community development, at https://SWivid.github.io/F5-TTS/ ."
+    },
+    "citing": {
+      "title": "Cross-Lingual F5-TTS: Towards Language-Agnostic Voice Cloning and Speech Synthesis",
+      "year": 2025,
+      "published": "2025-09-18",
+      "doi": "",
+      "openalex_id": "",
+      "semantic_id": "",
+      "arxiv_id": "2509.14579",
+      "authors": [
+        {
+          "name": "Qingyu Liu",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Yushen Chen",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zhikang Niu",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Chunhui Wang",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Yunting Yang",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Bowen Zhang",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Jian Zhao",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Pengcheng Zhu",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xie Chen",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": null,
+      "count_source": "",
+      "venue": "",
+      "landing": [
+        "http://arxiv.org/abs/2509.14579v4"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://arxiv.org/pdf/2509.14579",
+          "source": "arXiv"
+        }
+      ],
+      "sources": [
+        "https://export.arxiv.org/api/query?search_query=all%3A%22F5-TTS%22&max_results=10"
+      ],
+      "topic": "",
+      "citation_history": {},
+      "citation_percentile": null,
+      "fwci": null,
+      "work_type": "",
+      "metrics_retrieved_at": "",
+      "abstract": "Flow-matching-based text-to-speech (TTS) models have shown high-quality speech synthesis. However, most current flow-matching-based TTS models still rely on reference transcripts corresponding to the audio prompt for synthesis. This dependency prevents cross-lingual voice cloning when audio prompt transcripts are unavailable, particularly for unseen languages. The key challenges for flow-matching-based TTS models to remove audio prompt transcripts are identifying word boundaries during training and determining appropriate duration during inference. In this paper, we introduce Cross-Lingual F5-TTS, a framework that enables cross-lingual voice cloning without audio prompt transcripts. Our method preprocesses audio prompts by forced alignment to obtain word boundaries, enabling direct synthesis from audio prompts while excluding transcripts during training. To address the duration modeling challenge, we train speaking rate predictors at different linguistic granularities to derive duration from speaker pace. Experiments show that our approach matches the performance of F5-TTS while enabling cross-lingual voice cloning."
+    },
+    "relations": [
+      "arxiv search lead",
+      "openalex search lead",
+      "crossref search lead",
+      "OpenAlex cited_by_count:desc",
+      "arXiv recent lead"
+    ],
+    "document": {
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/2509.14579",
+      "sha256": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "file": "blobs/92/924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e"
+    },
+    "excerpts": [
+      {
+        "quote": "CROSS-LINGUAL F5-TTS: TOWARDS LANGUAGE-AGNOSTIC VOICE CLONING AND",
+        "context": "CROSS-LINGUAL F5-TTS: TOWARDS LANGUAGE-AGNOSTIC VOICE CLONING AND",
+        "page": 1,
+        "section": "章节未辨识",
+        "anchor": "F5-TTS",
+        "span_id": "S-6e040e6cb585",
+        "block": 0,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          0
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-c3fbf8357861",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "In this paper, we introduce Cross-Lingual F5-TTS, a framework that enables cross-lingual voice cloning without audio prompt transcripts.",
+        "context": "Flow-matching-based text-to-speech (TTS) models have shown high-quality speech synthesis. However, most current flow-matchingbased TTS models still rely on reference transcripts corresponding to the audio prompt for synthesis. This dependency prevents crosslingual voice cloning when audio prompt transcripts are unavailable, particularly for unseen languages. The key challenges for flowmatching-based TTS models to remove audio prompt transcripts are identifying word boundaries during training and determining appropriate duration during inference. In this paper, we introduce Cross-Lingual F5-TTS, a framework that enables cross-lingual voice cloning without audio prompt transcripts. Our method preprocesses audio prompts by forced alignment to obtain word boundaries, enabling direct synthesis from audio prompts while excluding transcripts during training. To address the duration modeling challenge, we train speaking rate predictors at different linguistic granularities to derive duration from speaker pace. Experiments show that our approach matches the performance of F5-TTS while enabling cross-lingual voice cloning.",
+        "page": 1,
+        "section": "ABSTRACT",
+        "anchor": "F5-TTS",
+        "span_id": "S-8cd08a00c278",
+        "block": 7,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          7
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-c3fbf8357861",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Experiments show that our approach matches the performance of F5-TTS while enabling cross-lingual voice cloning.",
+        "context": "Flow-matching-based text-to-speech (TTS) models have shown high-quality speech synthesis. However, most current flow-matchingbased TTS models still rely on reference transcripts corresponding to the audio prompt for synthesis. This dependency prevents crosslingual voice cloning when audio prompt transcripts are unavailable, particularly for unseen languages. The key challenges for flowmatching-based TTS models to remove audio prompt transcripts are identifying word boundaries during training and determining appropriate duration during inference. In this paper, we introduce Cross-Lingual F5-TTS, a framework that enables cross-lingual voice cloning without audio prompt transcripts. Our method preprocesses audio prompts by forced alignment to obtain word boundaries, enabling direct synthesis from audio prompts while excluding transcripts during training. To address the duration modeling challenge, we train speaking rate predictors at different linguistic granularities to derive duration from speaker pace. Experiments show that our approach matches the performance of F5-TTS while enabling cross-lingual voice cloning.",
+        "page": 1,
+        "section": "ABSTRACT",
+        "anchor": "F5-TTS",
+        "span_id": "S-f13cac58c115",
+        "block": 7,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          7
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-c3fbf8357861",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "The modeling methodologies of zero-shot TTS can be categorized into two types: autoregressive (AR) models [1–6] and non-autoregressive (NAR) models [7–12].",
+        "context": "Zero-shot Text-to-speech (TTS) aims to generate speech that closely resembles the voice of a given reference speech based on an input text. With the scaling of data and model size, existing TTS systems have shown superior capabilities in mimicking speaker characteristics and synthesizing more expressive speech. The modeling methodologies of zero-shot TTS can be categorized into two types: autoregressive (AR) models [1–6] and non-autoregressive (NAR) models [7–12].",
+        "page": 1,
+        "section": "1. INTRODUCTION",
+        "anchor": "[7–12]",
+        "span_id": "S-d0d7f895d6f0",
+        "block": 9,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          9
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-c3fbf8357861",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "E2 TTS [8] and F5-TTS [9] have achieved remarkable improvements with their simpler architectures.",
+        "context": "Among NAR models, flow-matching-based approaches have emerged as particularly promising. For example, VoiceBox [7] surpasses AR-based VALL-E [1] in Word Error Rate (WER) and Speech Similarity (SIM) with 20 times faster inference speed. E2 TTS [8] and F5-TTS [9] have achieved remarkable improvements with their simpler architectures. Recent cross-lingual TTS approaches, such as VALL-E X [13], have achieved impressive cross-lingual voice cloning capabilities by training on large-scale multilingual data. However, all these models still rely on audio prompt transcripts, which creates inherent challenges when reference transcripts are unavailable. Different flow-matching-based models also employ various duration modeling methods. While",
+        "page": 1,
+        "section": "1. INTRODUCTION",
+        "anchor": "[9]",
+        "span_id": "S-1c6aa11f8f3f",
+        "block": 10,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          10
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-c3fbf8357861",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "some flow-matching-based models use explicit phoneme duration predictors [7] , F5-TTS estimates duration by the ratio of the audio prompt transcript length and target text length.",
+        "context": "some flow-matching-based models use explicit phoneme duration predictors [7] , F5-TTS estimates duration by the ratio of the audio prompt transcript length and target text length. However, this mechanism breaks down in a cross-lingual context, as text-length ratios between different languages may not correspond to speech duration ratios.",
+        "page": 1,
+        "section": "1. INTRODUCTION",
+        "anchor": "F5-TTS",
+        "span_id": "S-0364bc265eb3",
+        "block": 12,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          12
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-c3fbf8357861",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "In this paper, we propose Cross-Lingual F5-TTS, a novel framework based on F5-TTS that achieves cross-lingual zero-shot voice cloning by dropping audio prompt transcripts.",
+        "context": "In this paper, we propose Cross-Lingual F5-TTS, a novel framework based on F5-TTS that achieves cross-lingual zero-shot voice cloning by dropping audio prompt transcripts. Leveraging the MMS [14] forced alignment, we preprocess our training data to identify word boundaries. To solve the challenge of duration prediction, we introduce dedicated speaking rate predictors at three linguistic granularities including phoneme, syllable, and word levels. These models are trained to estimate speaking rate from the audio prompt, providing a robust, language-independent mechanism for determining the duration of the target utterance. Our approach achieves comparable performance to F5-TTS on LibriSpeech-PC test-clean and Seed-TTS-eval, while successfully extending its capabilities to cross-lingual scenarios with promising results. 1",
+        "page": 1,
+        "section": "1. INTRODUCTION",
+        "anchor": "F5-TTS",
+        "span_id": "S-c029450d4290",
+        "block": 13,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          13
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-c3fbf8357861",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Our approach achieves comparable performance to F5-TTS on LibriSpeech-PC test-clean and Seed-TTS-eval, while successfully extending its capabilities to cross-lingual scenarios with promising results. 1",
+        "context": "In this paper, we propose Cross-Lingual F5-TTS, a novel framework based on F5-TTS that achieves cross-lingual zero-shot voice cloning by dropping audio prompt transcripts. Leveraging the MMS [14] forced alignment, we preprocess our training data to identify word boundaries. To solve the challenge of duration prediction, we introduce dedicated speaking rate predictors at three linguistic granularities including phoneme, syllable, and word levels. These models are trained to estimate speaking rate from the audio prompt, providing a robust, language-independent mechanism for determining the duration of the target utterance. Our approach achieves comparable performance to F5-TTS on LibriSpeech-PC test-clean and Seed-TTS-eval, while successfully extending its capabilities to cross-lingual scenarios with promising results. 1",
+        "page": 1,
+        "section": "1. INTRODUCTION",
+        "anchor": "F5-TTS",
+        "span_id": "S-cf3a30b05d72",
+        "block": 13,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          13
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-c3fbf8357861",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Flow-Matching-based models [7–9] have recently achieved remarkable performance in TTS tasks.",
+        "context": "Flow-Matching-based models [7–9] have recently achieved remarkable performance in TTS tasks. This approach offers significant advantages in terms of model simplicity. Specifically, by leveraging flow-matching, E2-TTS [8] and F5-TTS [9] eliminate additional components such as phoneme duration predictors and complex text encoders, thereby maintaining pipeline simplicity while achieving high-quality synthesis.",
+        "page": 1,
+        "section": "2.1. Preliminary on Flow-matching-based TTS",
+        "anchor": "[7–9]",
+        "span_id": "S-9c3fb99e4167",
+        "block": 14,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          14
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-c3fbf8357861",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "Specifically, by leveraging flow-matching, E2-TTS [8] and F5-TTS [9] eliminate additional components such as phoneme duration predictors and complex text encoders, thereby maintaining pipeline simplicity while achieving high-quality synthesis.",
+        "context": "Flow-Matching-based models [7–9] have recently achieved remarkable performance in TTS tasks. This approach offers significant advantages in terms of model simplicity. Specifically, by leveraging flow-matching, E2-TTS [8] and F5-TTS [9] eliminate additional components such as phoneme duration predictors and complex text encoders, thereby maintaining pipeline simplicity while achieving high-quality synthesis.",
+        "page": 1,
+        "section": "2.1. Preliminary on Flow-matching-based TTS",
+        "anchor": "[9]",
+        "span_id": "S-f6335820e41b",
+        "block": 14,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          14
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-c3fbf8357861",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "In this work, we employ F5-TTS as our baseline.",
+        "context": "In this work, we employ F5-TTS as our baseline. F5-TTS is a fully flow-Matching-based TTS system with diffusion transformer (DiT), which is trained on the text-guided speech-infilling task using OT-CFM. The model predicts masked speech m ⊙x1 given its surrounding speech (1 −m) ⊙x1, the noisy speech (1 −t)x0 + tx1 and the extended character sequence z.",
+        "page": 2,
+        "section": "2.1. Preliminary on Flow-matching-based TTS",
+        "anchor": "F5-TTS",
+        "span_id": "S-a48d246c1c85",
+        "block": 24,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          24
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-c3fbf8357861",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "F5-TTS is a fully flow-Matching-based TTS system with diffusion transformer (DiT), which is trained on the text-guided speech-infilling task using OT-CFM.",
+        "context": "In this work, we employ F5-TTS as our baseline. F5-TTS is a fully flow-Matching-based TTS system with diffusion transformer (DiT), which is trained on the text-guided speech-infilling task using OT-CFM. The model predicts masked speech m ⊙x1 given its surrounding speech (1 −m) ⊙x1, the noisy speech (1 −t)x0 + tx1 and the extended character sequence z.",
+        "page": 2,
+        "section": "2.1. Preliminary on Flow-matching-based TTS",
+        "anchor": "F5-TTS",
+        "span_id": "S-77ea4cff6cde",
+        "block": 24,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          24
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-c3fbf8357861",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "During training, we modify the F5-TTS framework to incorporate this word boundary information as an additional input alongside the original speech and text inputs, as shown in Figure 1.",
+        "context": "We apply MMS forced alignment to preprocess the Chinese and English subsets of Emilia dataset [16]. For each audio sample and its corresponding transcription, we extract the end time of each word. During training, we modify the F5-TTS framework to incorporate this word boundary information as an additional input alongside the original speech and text inputs, as shown in Figure 1. At each training step, we randomly select a word boundary within the transcript and partition the audio sample at this point. The audio segment preceding the selected boundary serves as the audio prompt, while we completely discard its corresponding transcript portion. The remaining audio segment is masked and becomes the target for synthesis.",
+        "page": 2,
+        "section": "2.2. MMS Forced Alignment",
+        "anchor": "F5-TTS",
+        "span_id": "S-9e73860ac855",
+        "block": 26,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          26
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-c3fbf8357861",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "In the original F5-TTS framework, duration is estimated using a simple length-ratio method where duration equals audio prompt duration multiplied by the ratio of target text length to reference text length.",
+        "context": "The elimination of audio prompt transcripts in our transcript-free training approach introduces a critical challenge for duration prediction in speech synthesis. In the original F5-TTS framework, duration is estimated using a simple length-ratio method where duration equals audio prompt duration multiplied by the ratio of target text length to reference text length. However, this mechanism becomes infeasible when audio prompt transcripts are unavailable. To address this challenge, we introduce a dedicated speaking rate predictor that estimates duration directly from the acoustic characteristics of the audio prompt.",
+        "page": 2,
+        "section": "2.3. Speaking Rate Predictor",
+        "anchor": "F5-TTS",
+        "span_id": "S-5f689f0812ba",
+        "block": 27,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          27
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-c3fbf8357861",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Training framework of Cross-Lingual F5-TTS.",
+        "context": "Fig. 1. Training framework of Cross-Lingual F5-TTS. MMS forced alignment produces word boundaries for training data, where the left segment serves as transcript-free audio prompt and the mel spectrogram of the right segment is masked for prediction.",
+        "page": 2,
+        "section": "2.3. Speaking Rate Predictor",
+        "anchor": "F5-TTS",
+        "span_id": "S-f0fc17ef5efb",
+        "block": 40,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          40
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-c3fbf8357861",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "This mechanism enables our Cross-Lingual F5-TTS to perform duration estimation without relying on audio prompt transcripts, thereby facilitating true cross-lingual voice cloning capabilities.",
+        "context": "During inference, our approach estimates the target generation duration through a straightforward process. The audio prompt is first fed into the speaking rate predictor to estimate the speaker’s characteristic pace in terms of phonemes, syllables, or words per second, and the target text is processed to count the corresponding linguistic units. The target audio duration is then calculated as the ratio of the linguistic unit count to the predicted speaking rate. This mechanism enables our Cross-Lingual F5-TTS to perform duration estimation without relying on audio prompt transcripts, thereby facilitating true cross-lingual voice cloning capabilities.",
+        "page": 3,
+        "section": "2.3. Speaking Rate Predictor",
+        "anchor": "F5-TTS",
+        "span_id": "S-e131b685d5f4",
+        "block": 83,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          83
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-c3fbf8357861",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "We train our Cross-Lingual F5-TTS on the Emilia dataset [16], a large-scale multilingual speech dataset collected from diverse realworld scenarios.",
+        "context": "We train our Cross-Lingual F5-TTS on the Emilia dataset [16], a large-scale multilingual speech dataset collected from diverse realworld scenarios. After filtering out transcription failures and misclassified language speech, we retain approximately 95K hours of English and Chinese audio data. To train our speaking rate predictor, we extract a balanced subset containing 500 hours each from the Chinese and English portions of Emilia as training data.",
+        "page": 3,
+        "section": "3.1. Dataset",
+        "anchor": "F5-TTS",
+        "span_id": "S-da0806669c00",
+        "block": 84,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          84
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-c3fbf8357861",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Our baseline is open-sourced F5-TTS-Base [9], which employs a diffusion transformer (DiT) architecture with 22 layers, 16 attention heads, and 1024 dimensional embeddings.",
+        "context": "Our baseline is open-sourced F5-TTS-Base [9], which employs a diffusion transformer (DiT) architecture with 22 layers, 16 attention heads, and 1024 dimensional embeddings. The model is trained for 1.2M updates on eight NVIDIA A100 GPUs with a per-GPU batch size of 38,400 audio frames. We use AdamW optimizer [18] with a learning rate that linearly warms up to 7.5 × 10−5 over the first 20k updates, followed by linear decay for the remaining training steps.",
+        "page": 3,
+        "section": "3.3. Model Setup",
+        "anchor": "[9]",
+        "span_id": "S-a275ab3fd2be",
+        "block": 86,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          86
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-c3fbf8357861",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "For inference, we follow the standard F5-TTS settings using Euler ODE solver with 32 function evaluations (NFE = 32), CFG strength 2.0, sway sampling coefficient -1.0, and pre-trained Vocos [19] as the vocoder.",
+        "context": "For inference, we follow the standard F5-TTS settings using Euler ODE solver with 32 function evaluations (NFE = 32), CFG strength 2.0, sway sampling coefficient -1.0, and pre-trained Vocos [19] as the vocoder.",
+        "page": 3,
+        "section": "3.3. Model Setup",
+        "anchor": "F5-TTS",
+        "span_id": "S-69e25784062d",
+        "block": 88,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          88
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-c3fbf8357861",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "We follow the evaluation setting of F5-TTS, adopting Seed-TTS-eval and LibriSpeech-PC test-clean [20] as our test set.",
+        "context": "We follow the evaluation setting of F5-TTS, adopting Seed-TTS-eval and LibriSpeech-PC test-clean [20] as our test set. We also build a multilingual cross-lingual test set with 473 samples of 3-8 second audio prompts from FLEURS [21], covering four languages (German, French, Hindi, Korean) to synthesize both English and Chinese speech. The evaluation is conducted using the following three metrics: Word Error Rate (WER) measures the intelligibility of synthesized speech by comparing its transcription with the ground truth text. We employ Whisper-large-V3 [22] and Paraformer-zh [23] for automatic recognition and compute WER accordingly. Speaker Similarity (SIM-o) quantifies the resemblance between the synthesized and the original target speeches. We use WavLM-largebased [24] speaker verification model to extract speaker embeddings and compute the cosine similarity between them. UTMOS [25] provides an automated assessment of speech naturalness through a pre-trained MOS prediction model. It estimates audio quality without requiring reference recordings or labels. While not an absolute subjective measure, UTMOS provides a practical and efficient way to evaluate the naturalness of synthetic speech.",
+        "page": 3,
+        "section": "3.4. Evaluation",
+        "anchor": "F5-TTS",
+        "span_id": "S-4440ff775259",
+        "block": 89,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          89
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-c3fbf8357861",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "In this work, we present Cross-Lingual F5-TTS, a novel framework that achieves cross-lingual zero-shot voice cloning by eliminating the dependency on audio prompt transcripts.",
+        "context": "In this work, we present Cross-Lingual F5-TTS, a novel framework that achieves cross-lingual zero-shot voice cloning by eliminating the dependency on audio prompt transcripts. Our approach addresses a fundamental limitation of existing NAR TTS models by leveraging MMS forced alignment to partition training data at word boundaries. To solve the consequent duration prediction challenge, we introduce dedicated speaking rate predictors that estimate duration directly from acoustic features using phoneme, syllable, or word-level granularities. Experimental results demonstrate that our method maintains comparable performance to the original F5-TTS on LibriSpeech-PC test-clean and Seed-TTS-eval, while successfully enabling cross-lingual voice cloning from speakers of unseen languages that the baseline cannot handle. The speaking rate predictor analysis reveals that finer-grained linguistic units including phoneme and syllable provide more reliable duration estimation. Although our transcript-free approach enables cross-lingual voice cloning, it shows reduced capability in transferring subtle speaker characteristics such as accents and emotions compared to the original F5-TTS. In future work, we plan to explore methods to compensate for the missing linguistic information from audio prompt transcripts, enabling Cross-Lingual F5-TTS to generate more expressive speech while maintaining its cross-lingual capabilities.",
+        "page": 4,
+        "section": "5. CONCLUSION",
+        "anchor": "F5-TTS",
+        "span_id": "S-1d89bc1f24f5",
+        "block": 101,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          101
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-c3fbf8357861",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Experimental results demonstrate that our method maintains comparable performance to the original F5-TTS on LibriSpeech-PC test-clean and Seed-TTS-eval, while successfully enabling cross-lingual voice cloning from speakers of unseen languages that the baseline cannot handle.",
+        "context": "In this work, we present Cross-Lingual F5-TTS, a novel framework that achieves cross-lingual zero-shot voice cloning by eliminating the dependency on audio prompt transcripts. Our approach addresses a fundamental limitation of existing NAR TTS models by leveraging MMS forced alignment to partition training data at word boundaries. To solve the consequent duration prediction challenge, we introduce dedicated speaking rate predictors that estimate duration directly from acoustic features using phoneme, syllable, or word-level granularities. Experimental results demonstrate that our method maintains comparable performance to the original F5-TTS on LibriSpeech-PC test-clean and Seed-TTS-eval, while successfully enabling cross-lingual voice cloning from speakers of unseen languages that the baseline cannot handle. The speaking rate predictor analysis reveals that finer-grained linguistic units including phoneme and syllable provide more reliable duration estimation. Although our transcript-free approach enables cross-lingual voice cloning, it shows reduced capability in transferring subtle speaker characteristics such as accents and emotions compared to the original F5-TTS. In future work, we plan to explore methods to compensate for the missing linguistic information from audio prompt transcripts, enabling Cross-Lingual F5-TTS to generate more expressive speech while maintaining its cross-lingual capabilities.",
+        "page": 4,
+        "section": "5. CONCLUSION",
+        "anchor": "F5-TTS",
+        "span_id": "S-17edaf4670f4",
+        "block": 101,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          101
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-c3fbf8357861",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Although our transcript-free approach enables cross-lingual voice cloning, it shows reduced capability in transferring subtle speaker characteristics such as accents and emotions compared to the original F5-TTS.",
+        "context": "In this work, we present Cross-Lingual F5-TTS, a novel framework that achieves cross-lingual zero-shot voice cloning by eliminating the dependency on audio prompt transcripts. Our approach addresses a fundamental limitation of existing NAR TTS models by leveraging MMS forced alignment to partition training data at word boundaries. To solve the consequent duration prediction challenge, we introduce dedicated speaking rate predictors that estimate duration directly from acoustic features using phoneme, syllable, or word-level granularities. Experimental results demonstrate that our method maintains comparable performance to the original F5-TTS on LibriSpeech-PC test-clean and Seed-TTS-eval, while successfully enabling cross-lingual voice cloning from speakers of unseen languages that the baseline cannot handle. The speaking rate predictor analysis reveals that finer-grained linguistic units including phoneme and syllable provide more reliable duration estimation. Although our transcript-free approach enables cross-lingual voice cloning, it shows reduced capability in transferring subtle speaker characteristics such as accents and emotions compared to the original F5-TTS. In future work, we plan to explore methods to compensate for the missing linguistic information from audio prompt transcripts, enabling Cross-Lingual F5-TTS to generate more expressive speech while maintaining its cross-lingual capabilities.",
+        "page": 4,
+        "section": "5. CONCLUSION",
+        "anchor": "F5-TTS",
+        "span_id": "S-7dbe559b577a",
+        "block": 101,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          101
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-c3fbf8357861",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "In future work, we plan to explore methods to compensate for the missing linguistic information from audio prompt transcripts, enabling Cross-Lingual F5-TTS to generate more expressive speech while maintaining its cross-lingual capabilities.",
+        "context": "In this work, we present Cross-Lingual F5-TTS, a novel framework that achieves cross-lingual zero-shot voice cloning by eliminating the dependency on audio prompt transcripts. Our approach addresses a fundamental limitation of existing NAR TTS models by leveraging MMS forced alignment to partition training data at word boundaries. To solve the consequent duration prediction challenge, we introduce dedicated speaking rate predictors that estimate duration directly from acoustic features using phoneme, syllable, or word-level granularities. Experimental results demonstrate that our method maintains comparable performance to the original F5-TTS on LibriSpeech-PC test-clean and Seed-TTS-eval, while successfully enabling cross-lingual voice cloning from speakers of unseen languages that the baseline cannot handle. The speaking rate predictor analysis reveals that finer-grained linguistic units including phoneme and syllable provide more reliable duration estimation. Although our transcript-free approach enables cross-lingual voice cloning, it shows reduced capability in transferring subtle speaker characteristics such as accents and emotions compared to the original F5-TTS. In future work, we plan to explore methods to compensate for the missing linguistic information from audio prompt transcripts, enabling Cross-Lingual F5-TTS to generate more expressive speech while maintaining its cross-lingual capabilities.",
+        "page": 4,
+        "section": "5. CONCLUSION",
+        "anchor": "F5-TTS",
+        "span_id": "S-1470a1093bca",
+        "block": 101,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          101
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-c3fbf8357861",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "F5-TTS is a fully flow-Matching-based TTS system with diffusion transformer (DiT), which is trained on the text-guided speech-infilling task using OT-CFM. The model predicts masked speech m ⊙x1 given its surrounding speech (1 −m) ⊙x1, the noisy speech (1 −t)x0 + tx1 and the extended character sequence z.",
+        "context": "F5-TTS is a fully flow-Matching-based TTS system with diffusion transformer (DiT), which is trained on the text-guided speech-infilling task using OT-CFM. The model predicts masked speech m ⊙x1 given its surrounding speech (1 −m) ⊙x1, the noisy speech (1 −t)x0 + tx1 and the extended character sequence z.",
+        "page": 2,
+        "section": "2.1. Preliminary on Flow-matching-based TTS",
+        "anchor": "F5-TTS",
+        "span_id": "S-81a101aecff4bed1",
+        "block": 24,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          24
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-c3fbf8357861",
+        "table_caption": "",
+        "probe_source": "continuation:S-77ea4cff6cde"
+      }
+    ],
+    "kind": "背景引用",
+    "status": "VERIFIED",
+    "reason": "F5-TTS is a fully flow-matching-based TTS system with a diffusion transformer, trained on text-guided speech-infilling using OT-CFM. The citing Cross-Lingual F5-TTS reports performance comparable to F5-TTS on LibriSpeech-PC test-clean and Seed-TTS-eval while additionally supporting cross-lingual voice cloning, i.e., parity with the target on the standard benchmarks alongside an extended capability. The citing Cross-Lingual F5-TTS reports an explicit tradeoff: although its transcript-free approach enables cross-lingual voice cloning, it shows reduced capability in transferring subtle speaker characteristics such as accents and emotions compared to the original F5-TTS, i.e., the target retains an advantage in fine-grained prosodic/style transfer.",
+    "confidence": 0.9,
+    "classifier": "llm",
+    "labels": [
+      "背景引用",
+      "基线比较"
+    ],
+    "support": {
+      "背景引用": [
+        "S-77ea4cff6cde"
+      ],
+      "基线比较": [
+        "S-cf3a30b05d72",
+        "S-7dbe559b577a"
+      ]
+    },
+    "findings": [
+      {
+        "label": "背景引用",
+        "span_id": "S-77ea4cff6cde",
+        "quote": "F5-TTS is a fully flow-Matching-based TTS system with diffusion transformer (DiT), which is trained on the text-guided speech-infilling task using OT-CFM.",
+        "reason": "F5-TTS is a fully flow-matching-based TTS system with a diffusion transformer, trained on text-guided speech-infilling using OT-CFM.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "F5-TTS is a fully flow-matching-based TTS system with a diffusion transformer, trained on text-guided speech-infilling using OT-CFM.",
+        "citing_action": "F5-TTS is a fully flow-matching-based TTS system with a diffusion transformer, trained on text-guided speech-infilling using OT-CFM.",
+        "limitations": ""
+      },
+      {
+        "label": "基线比较",
+        "span_id": "S-cf3a30b05d72",
+        "quote": "Our approach achieves comparable performance to F5-TTS on LibriSpeech-PC test-clean and Seed-TTS-eval, while successfully extending its capabilities to cross-lingual scenarios with promising results. 1",
+        "reason": "The citing Cross-Lingual F5-TTS reports performance comparable to F5-TTS on LibriSpeech-PC test-clean and Seed-TTS-eval while additionally supporting cross-lingual voice cloning, i.e., parity with the target on the standard benchmarks alongside an extended capability.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "The citing Cross-Lingual F5-TTS reports performance comparable to F5-TTS on LibriSpeech-PC test-clean and Seed-TTS-eval while additionally supporting cross-lingual voice cloning, i.e., parity with the target on the standard benchmarks alongside an extended capability.",
+        "citing_action": "The citing Cross-Lingual F5-TTS reports performance comparable to F5-TTS on LibriSpeech-PC test-clean and Seed-TTS-eval while additionally supporting cross-lingual voice cloning, i.e., parity with the target on the standard benchmarks alongside an extended capability.",
+        "limitations": ""
+      },
+      {
+        "label": "基线比较",
+        "span_id": "S-7dbe559b577a",
+        "quote": "Although our transcript-free approach enables cross-lingual voice cloning, it shows reduced capability in transferring subtle speaker characteristics such as accents and emotions compared to the original F5-TTS.",
+        "reason": "The citing Cross-Lingual F5-TTS reports an explicit tradeoff: although its transcript-free approach enables cross-lingual voice cloning, it shows reduced capability in transferring subtle speaker characteristics such as accents and emotions compared to the original F5-TTS, i.e., the target retains an advantage in fine-grained prosodic/style transfer.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "The citing Cross-Lingual F5-TTS reports an explicit tradeoff: although its transcript-free approach enables cross-lingual voice cloning, it shows reduced capability in transferring subtle speaker characteristics such as accents and emotions compared to the original F5-TTS, i.e., the target retains an advantage in fine-grained prosodic/style transfer.",
+        "citing_action": "The citing Cross-Lingual F5-TTS reports an explicit tradeoff: although its transcript-free approach enables cross-lingual voice cloning, it shows reduced capability in transferring subtle speaker characteristics such as accents and emotions compared to the original F5-TTS, i.e., the target retains an advantage in fine-grained prosodic/style transfer.",
+        "limitations": ""
+      }
+    ],
+    "reference": {
+      "reference_id": "R-c3fbf8357861",
+      "method": "title_author",
+      "text": "Y. Chen, Z. Niu, Z. Ma, K. Deng, C. Wang, J. JianZhao, K. Yu, and X. Chen, “F5-TTS: A fairytaler that fakes fluent and faithful speech with flow matching,” in Proc. ACL, 2025.",
+      "page": 5,
+      "number": 9,
+      "author_key": "chen",
+      "year_key": "2025"
+    },
+    "stage": "classified",
+    "author_overlap": "存在同名作者，待核验"
+  },
+  "map": {
+    "S1": {
+      "evidence_id": "S-4440ff775259",
+      "document_id": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "page": 3,
+      "section": "3.4. Evaluation",
+      "text": "We follow the evaluation setting of F5-TTS, adopting Seed-TTS-eval and LibriSpeech-PC test-clean [20] as our test set.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 89,
+      "source_hash": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "grouped": false,
+      "location": "body",
+      "end_page": 3
+    },
+    "S2": {
+      "evidence_id": "S-69e25784062d",
+      "document_id": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "page": 3,
+      "section": "3.3. Model Setup",
+      "text": "For inference, we follow the standard F5-TTS settings using Euler ODE solver with 32 function evaluations (NFE = 32), CFG strength 2.0, sway sampling coefficient -1.0, and pre-trained Vocos [19] as the vocoder.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 88,
+      "source_hash": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "grouped": false,
+      "location": "body",
+      "end_page": 3
+    },
+    "S3": {
+      "evidence_id": "S-a275ab3fd2be",
+      "document_id": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "page": 3,
+      "section": "3.3. Model Setup",
+      "text": "Our baseline is open-sourced F5-TTS-Base [9], which employs a diffusion transformer (DiT) architecture with 22 layers, 16 attention heads, and 1024 dimensional embeddings.",
+      "anchor": "[9]",
+      "paragraph_id": 86,
+      "source_hash": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "grouped": false,
+      "location": "body",
+      "end_page": 3
+    },
+    "S4": {
+      "evidence_id": "S-1470a1093bca",
+      "document_id": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "page": 4,
+      "section": "5. CONCLUSION",
+      "text": "In future work, we plan to explore methods to compensate for the missing linguistic information from audio prompt transcripts, enabling Cross-Lingual F5-TTS to generate more expressive speech while maintaining its cross-lingual capabilities.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 101,
+      "source_hash": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "grouped": false,
+      "location": "body",
+      "end_page": 4
+    },
+    "S5": {
+      "evidence_id": "S-c029450d4290",
+      "document_id": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "page": 1,
+      "section": "1. INTRODUCTION",
+      "text": "In this paper, we propose Cross-Lingual F5-TTS, a novel framework based on F5-TTS that achieves cross-lingual zero-shot voice cloning by dropping audio prompt transcripts.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 13,
+      "source_hash": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "grouped": false,
+      "location": "body",
+      "end_page": 1
+    },
+    "S6": {
+      "evidence_id": "S-81a101aecff4bed1",
+      "document_id": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "page": 2,
+      "section": "2.1. Preliminary on Flow-matching-based TTS",
+      "text": "F5-TTS is a fully flow-Matching-based TTS system with diffusion transformer (DiT), which is trained on the text-guided speech-infilling task using OT-CFM. The model predicts masked speech m ⊙x1 given its surrounding speech (1 −m) ⊙x1, the noisy speech (1 −t)x0 + tx1 and the extended character sequence z.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 24,
+      "source_hash": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "grouped": false,
+      "location": "body",
+      "end_page": 2,
+      "link": "continuation:S-77ea4cff6cde"
+    },
+    "S7": {
+      "evidence_id": "S-c03ad4f615da1d9c46ca",
+      "document_id": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "page": 3,
+      "section": "3.4. Evaluation",
+      "text": "We follow the evaluation setting of F5-TTS, adopting Seed-TTS-eval and LibriSpeech-PC test-clean [20] as our test set. We also build a multilingual cross-lingual test set with 473 samples of 3-8 second audio prompts from FLEURS [21], covering four languages (German, French, Hindi, Korean) to synthesize both English and Chinese speech.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 89,
+      "source_hash": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "grouped": false,
+      "location": "body",
+      "end_page": 3,
+      "context_of": "S-4440ff775259",
+      "same_block": true
+    },
+    "S8": {
+      "evidence_id": "S-aa2e057798114a07beae",
+      "document_id": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "page": 3,
+      "section": "3.3. Model Setup",
+      "text": "Our baseline is open-sourced F5-TTS-Base [9], which employs a diffusion transformer (DiT) architecture with 22 layers, 16 attention heads, and 1024 dimensional embeddings. The model is trained for 1.2M updates on eight NVIDIA A100 GPUs with a per-GPU batch size of 38,400 audio frames.",
+      "anchor": "[9]",
+      "paragraph_id": 86,
+      "source_hash": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "grouped": false,
+      "location": "body",
+      "end_page": 3,
+      "context_of": "S-a275ab3fd2be",
+      "same_block": true
+    },
+    "S9": {
+      "evidence_id": "S-ef7e8cd3e8049b6a816e",
+      "document_id": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "page": 1,
+      "section": "1. INTRODUCTION",
+      "text": "In this paper, we propose Cross-Lingual F5-TTS, a novel framework based on F5-TTS that achieves cross-lingual zero-shot voice cloning by dropping audio prompt transcripts. Leveraging the MMS [14] forced alignment, we preprocess our training data to identify word boundaries.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 13,
+      "source_hash": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "grouped": false,
+      "location": "body",
+      "end_page": 1,
+      "context_of": "S-c029450d4290",
+      "same_block": true
+    },
+    "S10": {
+      "evidence_id": "S-cf3a30b05d72",
+      "document_id": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "page": 1,
+      "section": "1. INTRODUCTION",
+      "text": "Our approach achieves comparable performance to F5-TTS on LibriSpeech-PC test-clean and Seed-TTS-eval, while successfully extending its capabilities to cross-lingual scenarios with promising results. 1",
+      "anchor": "F5-TTS",
+      "paragraph_id": 13,
+      "source_hash": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "grouped": false,
+      "location": "body",
+      "end_page": 1
+    },
+    "S11": {
+      "evidence_id": "S-1045d0b2977e8145ca31",
+      "document_id": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "page": 2,
+      "section": "2.2. MMS Forced Alignment",
+      "paragraph_id": 25,
+      "offset": 0,
+      "text": "To enable transcript-free voice cloning, we leverage the Massively Multilingual Speech (MMS) forced alignment tooling [14] to preprocess our training data and obtain precise word boundary information.",
+      "anchor": "",
+      "source_hash": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e"
+    },
+    "S12": {
+      "evidence_id": "S-aa76c879e0239b957a50",
+      "document_id": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "page": 2,
+      "section": "2.2. MMS Forced Alignment",
+      "paragraph_id": 25,
+      "offset": 201,
+      "text": "The MMS forced alignment system employs a multilingual Wav2Vec2-based acoustic model trained with Connectionist Temporal Classification [15] to generate posterior probabilities for audio frames.",
+      "anchor": "",
+      "source_hash": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e"
+    },
+    "S13": {
+      "evidence_id": "S-1644bf654a33cddc8ed7",
+      "document_id": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "page": 2,
+      "section": "2.2. MMS Forced Alignment",
+      "paragraph_id": 25,
+      "offset": 396,
+      "text": "For efficient processing of long audio recordings, MMS chunks audio files into 15-second segments to generate posterior probabilities, then concatenates them back into a unified alignment matrix.",
+      "anchor": "",
+      "source_hash": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e"
+    },
+    "S14": {
+      "evidence_id": "S-8510435d8cac128809e0",
+      "document_id": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "page": 2,
+      "section": "2.2. MMS Forced Alignment",
+      "paragraph_id": 26,
+      "offset": 0,
+      "text": "We apply MMS forced alignment to preprocess the Chinese and English subsets of Emilia dataset [16].",
+      "anchor": "",
+      "source_hash": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e"
+    },
+    "S15": {
+      "evidence_id": "S-22e08ed09e496717edbe",
+      "document_id": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "page": 2,
+      "section": "2.2. MMS Forced Alignment",
+      "paragraph_id": 26,
+      "offset": 100,
+      "text": "For each audio sample and its corresponding transcription, we extract the end time of each word.",
+      "anchor": "",
+      "source_hash": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e"
+    },
+    "S16": {
+      "evidence_id": "S-6d8d77a037d9559a61c1",
+      "document_id": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "page": 2,
+      "section": "2.2. MMS Forced Alignment",
+      "paragraph_id": 26,
+      "offset": 197,
+      "text": "During training, we modify the F5-TTS framework to incorporate this word boundary information as an additional input alongside the original speech and text inputs, as shown in Figure 1.",
+      "anchor": "",
+      "source_hash": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e"
+    },
+    "S17": {
+      "evidence_id": "S-f3a2e1e810e3df00e4b0",
+      "document_id": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "page": 2,
+      "section": "2.2. MMS Forced Alignment",
+      "paragraph_id": 26,
+      "offset": 383,
+      "text": "At each training step, we randomly select a word boundary within the transcript and partition the audio sample at this point.",
+      "anchor": "",
+      "source_hash": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e"
+    },
+    "S18": {
+      "evidence_id": "S-9e73860ac855",
+      "document_id": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "page": 2,
+      "section": "2.2. MMS Forced Alignment",
+      "text": "During training, we modify the F5-TTS framework to incorporate this word boundary information as an additional input alongside the original speech and text inputs, as shown in Figure 1.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 26,
+      "source_hash": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "grouped": false,
+      "location": "body",
+      "end_page": 2
+    },
+    "S19": {
+      "evidence_id": "S-2744d7f23e40e4b20044",
+      "document_id": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "page": 2,
+      "section": "2.2. MMS Forced Alignment",
+      "text": "During training, we modify the F5-TTS framework to incorporate this word boundary information as an additional input alongside the original speech and text inputs, as shown in Figure 1. At each training step, we randomly select a word boundary within the transcript and partition the audio sample at this point.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 26,
+      "source_hash": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "grouped": false,
+      "location": "body",
+      "end_page": 2,
+      "context_of": "S-9e73860ac855",
+      "same_block": true
+    },
+    "S20": {
+      "evidence_id": "S-7dbe559b577a",
+      "document_id": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "page": 4,
+      "section": "5. CONCLUSION",
+      "text": "Although our transcript-free approach enables cross-lingual voice cloning, it shows reduced capability in transferring subtle speaker characteristics such as accents and emotions compared to the original F5-TTS.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 101,
+      "source_hash": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "grouped": false,
+      "location": "body",
+      "end_page": 4
+    },
+    "S21": {
+      "evidence_id": "S-916aff99b9d8e8b0b04b",
+      "document_id": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "page": 4,
+      "section": "5. CONCLUSION",
+      "text": "Although our transcript-free approach enables cross-lingual voice cloning, it shows reduced capability in transferring subtle speaker characteristics such as accents and emotions compared to the original F5-TTS. In future work, we plan to explore methods to compensate for the missing linguistic information from audio prompt transcripts, enabling Cross-Lingual F5-TTS to generate more expressive speech while maintaining its cross-lingual capabilities.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 101,
+      "source_hash": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "grouped": false,
+      "location": "body",
+      "end_page": 4,
+      "context_of": "S-7dbe559b577a",
+      "same_block": true
+    },
+    "S22": {
+      "evidence_id": "S-687754f4faa87831670a",
+      "document_id": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "page": 2,
+      "section": "2.3. Speaking Rate Predictor",
+      "paragraph_id": 27,
+      "offset": 0,
+      "text": "The elimination of audio prompt transcripts in our transcript-free training approach introduces a critical challenge for duration prediction in speech synthesis.",
+      "anchor": "",
+      "source_hash": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e"
+    },
+    "S23": {
+      "evidence_id": "S-79c67530cf0e2ae09f2d",
+      "document_id": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "page": 2,
+      "section": "2.3. Speaking Rate Predictor",
+      "paragraph_id": 27,
+      "offset": 162,
+      "text": "In the original F5-TTS framework, duration is estimated using a simple length-ratio method where duration equals audio prompt duration multiplied by the ratio of target text length to reference text length.",
+      "anchor": "",
+      "source_hash": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e"
+    },
+    "S24": {
+      "evidence_id": "S-611273b850bca7205aa4",
+      "document_id": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "page": 2,
+      "section": "2.3. Speaking Rate Predictor",
+      "paragraph_id": 27,
+      "offset": 369,
+      "text": "However, this mechanism becomes infeasible when audio prompt transcripts are unavailable.",
+      "anchor": "",
+      "source_hash": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e"
+    },
+    "S25": {
+      "evidence_id": "S-224ec49e3e06c8eeae04",
+      "document_id": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "page": 2,
+      "section": "2.3. Speaking Rate Predictor",
+      "paragraph_id": 27,
+      "offset": 459,
+      "text": "To address this challenge, we introduce a dedicated speaking rate predictor that estimates duration directly from the acoustic characteristics of the audio prompt.",
+      "anchor": "",
+      "source_hash": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e"
+    },
+    "S26": {
+      "evidence_id": "S-0cbc5ad7b885829bf2c3",
+      "document_id": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "page": 2,
+      "section": "2.3. Speaking Rate Predictor",
+      "paragraph_id": 28,
+      "offset": 0,
+      "text": "We formulate speaking rate prediction as a discrete classification task and train three separate models for different linguistic granularities: phonemes per second, syllables per second, and words per second.",
+      "anchor": "",
+      "source_hash": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e"
+    },
+    "S27": {
+      "evidence_id": "S-fcc6d8e5861b4e9cd679",
+      "document_id": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "page": 2,
+      "section": "2.3. Speaking Rate Predictor",
+      "paragraph_id": 28,
+      "offset": 209,
+      "text": "We define a category set C with uniform intervals of ∆= 0.25.",
+      "anchor": "",
+      "source_hash": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e"
+    },
+    "S28": {
+      "evidence_id": "S-f17eceda1630ddeea989",
+      "document_id": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e",
+      "page": 2,
+      "section": "2.3. Speaking Rate Predictor",
+      "paragraph_id": 28,
+      "offset": 271,
+      "text": "Specifically, the phoneme-level model uses C = {0.25, 0.5, . . . , 17.75, 18.0} with N = 72 classes, while both syllable-level and word-level models use C = {0.25, 0.5, . . . , 7.75, 8.0} with N = 32 classes.",
+      "anchor": "",
+      "source_hash": "924b766a41b73e343fb1fc3e673600d710208ddf8385074676618f4db90dae7e"
+    }
+  },
+  "assessment": {
+    "facts": [
+      "BENCHMARK_COMPARISON"
+    ],
+    "stage": "classified",
+    "state": "classified"
+  },
+  "seconds": 222.41,
+  "cost": {
+    "model": 6
+  }
+}

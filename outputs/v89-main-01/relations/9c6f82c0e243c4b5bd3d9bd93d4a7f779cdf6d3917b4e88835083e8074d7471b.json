@@ -1,0 +1,1099 @@
+{
+  "key": "META-GUI",
+  "id": "C58",
+  "fp": "9c6f82c0e243c4b5bd3d9bd93d4a7f779cdf6d3917b4e88835083e8074d7471b",
+  "title": "OS-Kairos: Adaptive Interaction for MLLM-Powered GUI Agents",
+  "eid": "E-02b74c7c79bd",
+  "origin": "initial",
+  "stage": "classified",
+  "stop": "PARTIAL",
+  "claims": [
+    {
+      "kind": "ACTUAL_USE",
+      "evidence": [
+        "S2"
+      ],
+      "statement": "The OS-Kairos authors jointly evaluate OS-Kairos on Meta-GUI and AITZ and report that the results confirm its effectiveness on both benchmarks.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "Also, we confirm OS-Kairos’s effectiveness on two well-established GUI benchmarks: Meta-GUI (Sun et al., 2022) and AITZ (Zhang et al., 2024b).",
+      "joint": true,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-11f96bfcb5512ac242f8",
+      "anchor_id": "S-8898536c5d9c",
+      "proof": "Also, we confirm OS-Kairos’s effectiveness on two well-established GUI benchmarks: Meta-GUI (Sun et al., 2022) and AITZ (Zhang et al., 2024b).",
+      "page": 2,
+      "supporting_evidence_ids": [
+        "S-8898536c5d9c"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-8898536c5d9c",
+          "document_id": "368106ee63ef2f28394398edbc9d459c4762e56934eb2ede1e7dc147328e5d02",
+          "page": 2,
+          "section": "1 Introduction",
+          "text": "Also, we confirm OS-Kairos’s effectiveness on two well-established GUI benchmarks: Meta-GUI (Sun et al., 2022) and AITZ (Zhang et al., 2024b).",
+          "anchor": "Sun et al., 2022)",
+          "paragraph_id": 39,
+          "source_hash": "368106ee63ef2f28394398edbc9d459c4762e56934eb2ede1e7dc147328e5d02",
+          "grouped": true,
+          "location": "body",
+          "end_page": 2
+        }
+      ],
+      "attribution_scope": "joint",
+      "reason": "The OS-Kairos authors jointly evaluate OS-Kairos on Meta-GUI and AITZ and report that the results confirm its effectiveness on both benchmarks.",
+      "action": "The OS-Kairos authors jointly evaluate OS-Kairos on Meta-GUI and AITZ and report that the results confirm its effectiveness on both benchmarks.",
+      "contribution": "The OS-Kairos authors jointly evaluate OS-Kairos on Meta-GUI and AITZ and report that the results confirm its effectiveness on both benchmarks.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2022.emnlp-main.449",
+      "citing_work_id": "2503.16465",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S2",
+            "id": "S2",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S2",
+        "behavior": "S2",
+        "qualifier": null,
+        "original_grouped": true,
+        "text": "Also, we confirm OS-Kairos’s effectiveness on two well-established GUI benchmarks: Meta-GUI (Sun et al., 2022) and AITZ (Zhang et al., 2024b).",
+        "page": 2,
+        "normalizations": [],
+        "per_anchor": {
+          "S2": {
+            "page": 2,
+            "issues": []
+          }
+        },
+        "fields": {
+          "shared_predicate": {
+            "id": "S2",
+            "quote": "Also, we confirm OS-Kairos’s effectiveness on two well-established GUI benchmarks: Meta-GUI (Sun et al., 2022) and AITZ (Zhang et al., 2024b)."
+          },
+          "clause": {
+            "id": "S2",
+            "offset": 0,
+            "length": 142
+          }
+        },
+        "attribution": "The first-person 'we confirm' attributes this shared benchmark use and assessment to the citing work, OS-Kairos.",
+        "source": "S2"
+      }
+    },
+    {
+      "kind": "BACKGROUND_MENTION",
+      "evidence": [
+        "S3"
+      ],
+      "statement": "Meta-GUI is listed alongside PixelHelp and AndroidWorld as an example trajectory dataset relevant to identifying action-prediction challenges in terms of effectiveness.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "Besides, large-scale, diverse, and high-quality trajectory datasets can identify challenges of action prediction in terms of effectiveness (e.g., PixelHelp (Li et al., 2020), Meta-GUI (Sun et al., 2022), and AndroidWorld (Rawles et al., 2024)), task complexity (e.g., Mobile-Bench (Deng et al., 2024) and GUI Odyssey (Lu et al., 2024)), and data-scaling (e.g., AITW (Rawles et al., 2024) and AndroidControl (Li et al., 2024)).",
+      "joint": true,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-38afe0e15d41cce62bd1",
+      "anchor_id": "S-2039c2679f78",
+      "proof": "Besides, large-scale, diverse, and high-quality trajectory datasets can identify challenges of action prediction in terms of effectiveness (e.g., PixelHelp (Li et al., 2020), Meta-GUI (Sun et al., 2022), and AndroidWorld (Rawles et al., 2024)), task complexity (e.g., Mobile-Bench (Deng et al., 2024) and GUI Odyssey (Lu et al., 2024)), and data-scaling (e.g., AITW (Rawles et al., 2024) and AndroidControl (Li et al., 2024)).",
+      "page": 3,
+      "supporting_evidence_ids": [
+        "S-2039c2679f78"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-2039c2679f78",
+          "document_id": "368106ee63ef2f28394398edbc9d459c4762e56934eb2ede1e7dc147328e5d02",
+          "page": 3,
+          "section": "2.2 Capability Probing for GUI Agent",
+          "text": "Besides, large-scale, diverse, and high-quality trajectory datasets can identify challenges of action prediction in terms of effectiveness (e.g., PixelHelp (Li et al., 2020), Meta-GUI (Sun et al., 2022), and AndroidWorld (Rawles et al., 2024)), task complexity (e.g., Mobile-Bench (Deng et al., 2024) and GUI Odyssey (Lu et al., 2024)), and data-scaling (e.g., AITW (Rawles et al., 2024) and AndroidControl (Li et al., 2024)).",
+          "anchor": "Sun et al., 2022)",
+          "paragraph_id": 49,
+          "source_hash": "368106ee63ef2f28394398edbc9d459c4762e56934eb2ede1e7dc147328e5d02",
+          "grouped": true,
+          "location": "body",
+          "end_page": 3
+        }
+      ],
+      "attribution_scope": "joint",
+      "reason": "Meta-GUI is listed alongside PixelHelp and AndroidWorld as an example trajectory dataset relevant to identifying action-prediction challenges in terms of effectiveness.",
+      "action": "Meta-GUI is listed alongside PixelHelp and AndroidWorld as an example trajectory dataset relevant to identifying action-prediction challenges in terms of effectiveness.",
+      "contribution": "Meta-GUI is listed alongside PixelHelp and AndroidWorld as an example trajectory dataset relevant to identifying action-prediction challenges in terms of effectiveness.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2022.emnlp-main.449",
+      "citing_work_id": "2503.16465",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S3",
+            "id": "S3",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S3",
+        "behavior": "S3",
+        "qualifier": null,
+        "original_grouped": true,
+        "text": "Besides, large-scale, diverse, and high-quality trajectory datasets can identify challenges of action prediction in terms of effectiveness (e.g., PixelHelp (Li et al., 2020), Meta-GUI (Sun et al., 2022), and AndroidWorld (Rawles et al., 2024)), task complexity (e.g., Mobile-Bench (Deng et al., 2024) and GUI Odyssey (Lu et al., 2024)), and data-scaling (e.g., AITW (Rawles et al., 2024) and AndroidControl (Li et al., 2024)).",
+        "page": 3,
+        "normalizations": [],
+        "per_anchor": {
+          "S3": {
+            "page": 3,
+            "issues": []
+          }
+        },
+        "fields": {
+          "clause": {
+            "id": "S3",
+            "offset": 0,
+            "length": 426
+          }
+        },
+        "attribution": "The grouped list is background framing, not evidence that OS-Kairos trained on or reused Meta-GUI.",
+        "source": "S3"
+      },
+      "finding_id": "F-eba433e83591"
+    },
+    {
+      "kind": "BACKGROUND_MENTION",
+      "evidence": [
+        "S4"
+      ],
+      "statement": "OS-Kairos reports that both benchmarks it employed, Meta-GUI and AITZ, implemented safeguards to protect privacy.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "The two benchmarks employed also implemented safeguards to protect privacy (Zhang et al., 2024b; Sun et al., 2022).",
+      "joint": true,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-d9a243ce26f9c842955d",
+      "anchor_id": "S-c33940998a47",
+      "proof": "The two benchmarks employed also implemented safeguards to protect privacy (Zhang et al., 2024b; Sun et al., 2022).",
+      "page": 10,
+      "supporting_evidence_ids": [
+        "S-c33940998a47"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-c33940998a47",
+          "document_id": "368106ee63ef2f28394398edbc9d459c4762e56934eb2ede1e7dc147328e5d02",
+          "page": 10,
+          "section": "Limitations",
+          "text": "The two benchmarks employed also implemented safeguards to protect privacy (Zhang et al., 2024b; Sun et al., 2022).",
+          "anchor": "Sun et al., 2022)",
+          "paragraph_id": 229,
+          "source_hash": "368106ee63ef2f28394398edbc9d459c4762e56934eb2ede1e7dc147328e5d02",
+          "grouped": true,
+          "location": "body",
+          "end_page": 10
+        }
+      ],
+      "attribution_scope": "joint",
+      "reason": "OS-Kairos reports that both benchmarks it employed, Meta-GUI and AITZ, implemented safeguards to protect privacy.",
+      "action": "OS-Kairos reports that both benchmarks it employed, Meta-GUI and AITZ, implemented safeguards to protect privacy.",
+      "contribution": "OS-Kairos reports that both benchmarks it employed, Meta-GUI and AITZ, implemented safeguards to protect privacy.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2022.emnlp-main.449",
+      "citing_work_id": "2503.16465",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S4",
+            "id": "S4",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S4",
+        "behavior": "S4",
+        "qualifier": null,
+        "original_grouped": true,
+        "text": "The two benchmarks employed also implemented safeguards to protect privacy (Zhang et al., 2024b; Sun et al., 2022).",
+        "page": 10,
+        "normalizations": [],
+        "per_anchor": {
+          "S4": {
+            "page": 10,
+            "issues": []
+          }
+        },
+        "fields": {
+          "clause": {
+            "id": "S4",
+            "offset": 0,
+            "length": 115
+          }
+        },
+        "attribution": "The source jointly attributes privacy safeguards to both named benchmarks without singling out Meta-GUI.",
+        "source": "S4"
+      },
+      "finding_id": "F-d518fd77e2f5"
+    }
+  ],
+  "shown": [
+    "S-4bc3b9d2699a",
+    "S-8898536c5d9c",
+    "S-2039c2679f78",
+    "S-c33940998a47",
+    "S-e72d31e9adc3be2e5868"
+  ],
+  "B": false,
+  "A": false,
+  "independent": false,
+  "snippets": [
+    {
+      "span_id": "S-4bc3b9d2699a",
+      "text": "Sun et al. (2022) proposed Meta-GUI that leverages precise guidance through task-oriented dialogue.",
+      "page": 3,
+      "section": "2.1 MLLM-powered GUI Agents",
+      "marker": "Sun et al. (2022)",
+      "grouped": false,
+      "version": "368106ee63ef2f28394398edbc9d459c4762e56934eb2ede1e7dc147328e5d02",
+      "location": "body",
+      "next_sentence": "However, the guidance is given by manually identifying complex steps, thus severely limiting the scalability of GUI agents.",
+      "other_anchors": 3
+    },
+    {
+      "span_id": "S-8898536c5d9c",
+      "text": "Also, we confirm OS-Kairos’s effectiveness on two well-established GUI benchmarks: Meta-GUI (Sun et al., 2022) and AITZ (Zhang et al., 2024b).",
+      "page": 2,
+      "section": "1 Introduction",
+      "marker": "Sun et al., 2022)",
+      "grouped": true,
+      "version": "368106ee63ef2f28394398edbc9d459c4762e56934eb2ede1e7dc147328e5d02",
+      "location": "body",
+      "next_sentence": "",
+      "other_anchors": 3
+    },
+    {
+      "span_id": "S-2039c2679f78",
+      "text": "Besides, large-scale, diverse, and high-quality trajectory datasets can identify challenges of action prediction in terms of effectiveness (e.g., PixelHelp (Li et al., 2020), Meta-GUI (Sun et al., 2022), and AndroidWorld (Rawles et al., 2024)), task complexity (e.g., Mobile-Bench (Deng et al., 2024) and GUI Odyssey (Lu et al., 2024)), and data-scaling (e.g., AITW (Rawles et al., 2024) and AndroidControl (Li et al., 2024)).",
+      "page": 3,
+      "section": "2.2 Capability Probing for GUI Agent",
+      "marker": "Sun et al., 2022)",
+      "grouped": true,
+      "version": "368106ee63ef2f28394398edbc9d459c4762e56934eb2ede1e7dc147328e5d02",
+      "location": "body",
+      "next_sentence": "After identifying the capacity bottleneck of GUI agents, the introduction of specific strategies (e.g., planning lists (Zhang et al., 2024c), action chains (Zhang and Zhang, 2024; Zhang et al., 2024b), and supplementary data) further enhance the environment perception.",
+      "other_anchors": 3
+    }
+  ],
+  "cases": [],
+  "status": "UNKNOWN",
+  "issues": [
+    "no_criticism",
+    "no_criticism",
+    "open_claims",
+    "No material gap remains for the citation-level claims: the visible anchors support joint benchmark evaluation, grouped background mention, privacy safeguards, and the scalability limitation. Exact Meta-GUI scores are not reported in the visible text and would not change the supported conclusion."
+  ],
+  "steps": [
+    {
+      "visible": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "before": [],
+      "errors": [
+        "no_criticism"
+      ],
+      "added": [],
+      "reviews": [
+        [],
+        [],
+        [],
+        [
+          "no_criticism"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "ACTUAL_USE",
+          "source": {
+            "id": "S2",
+            "clause": "Also, we confirm OS-Kairos’s effectiveness on two well-established GUI benchmarks: Meta-GUI (Sun et al., 2022) and AITZ (Zhang et al., 2024b)."
+          },
+          "joint": true,
+          "statement": "The OS-Kairos authors jointly evaluate OS-Kairos on Meta-GUI and AITZ and report that the results confirm its effectiveness on both benchmarks.",
+          "reason": "The first-person 'we confirm' attributes this shared benchmark use and assessment to the citing work, OS-Kairos."
+        },
+        {
+          "kind": "BACKGROUND_MENTION",
+          "source": {
+            "id": "S3",
+            "clause": "Besides, large-scale, diverse, and high-quality trajectory datasets can identify challenges of action prediction in terms of effectiveness (e.g., PixelHelp (Li et al., 2020), Meta-GUI (Sun et al., 2022), and AndroidWorld (Rawles et al., 2024)), task complexity (e.g., Mobile-Bench (Deng et al., 2024) and GUI Odyssey (Lu et al., 2024)), and data-scaling (e.g., AITW (Rawles et al., 2024) and AndroidControl (Li et al., 2024))."
+          },
+          "joint": true,
+          "statement": "Meta-GUI is listed alongside PixelHelp and AndroidWorld as an example trajectory dataset relevant to identifying action-prediction challenges in terms of effectiveness.",
+          "reason": "The grouped list is background framing, not evidence that OS-Kairos trained on or reused Meta-GUI."
+        },
+        {
+          "kind": "BACKGROUND_MENTION",
+          "source": {
+            "id": "S4",
+            "clause": "The two benchmarks employed also implemented safeguards to protect privacy (Zhang et al., 2024b; Sun et al., 2022)."
+          },
+          "joint": true,
+          "statement": "OS-Kairos reports that both benchmarks it employed, Meta-GUI and AITZ, implemented safeguards to protect privacy.",
+          "reason": "The source jointly attributes privacy safeguards to both named benchmarks without singling out Meta-GUI."
+        },
+        {
+          "kind": "NEGATIVE_EVALUATION",
+          "source": {
+            "id": "S1"
+          },
+          "outcome": {
+            "id": "S5",
+            "quote": "However, the guidance is given by manually identifying complex steps, thus severely limiting the scalability of GUI agents."
+          },
+          "statement": "Although Meta-GUI leverages precise guidance through task-oriented dialogue, OS-Kairos notes that this guidance requires manually identifying complex steps, which it says severely limits GUI agent scalability."
+        }
+      ],
+      "executed": true,
+      "action": "review",
+      "field_moves": [],
+      "optional": [],
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S2",
+              "id": "S2",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S2",
+          "behavior": "S2",
+          "qualifier": null,
+          "original_grouped": true,
+          "text": "Also, we confirm OS-Kairos’s effectiveness on two well-established GUI benchmarks: Meta-GUI (Sun et al., 2022) and AITZ (Zhang et al., 2024b).",
+          "page": 2,
+          "normalizations": [],
+          "per_anchor": {
+            "S2": {
+              "page": 2,
+              "issues": []
+            }
+          },
+          "fields": {
+            "shared_predicate": {
+              "id": "S2",
+              "quote": "Also, we confirm OS-Kairos’s effectiveness on two well-established GUI benchmarks: Meta-GUI (Sun et al., 2022) and AITZ (Zhang et al., 2024b)."
+            },
+            "clause": {
+              "id": "S2",
+              "offset": 0,
+              "length": 142
+            }
+          },
+          "attribution": "The first-person 'we confirm' attributes this shared benchmark use and assessment to the citing work, OS-Kairos.",
+          "source": "S2",
+          "accepted_id": "C-11f96bfcb5512ac242f8"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S3",
+              "id": "S3",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S3",
+          "behavior": "S3",
+          "qualifier": null,
+          "original_grouped": true,
+          "text": "Besides, large-scale, diverse, and high-quality trajectory datasets can identify challenges of action prediction in terms of effectiveness (e.g., PixelHelp (Li et al., 2020), Meta-GUI (Sun et al., 2022), and AndroidWorld (Rawles et al., 2024)), task complexity (e.g., Mobile-Bench (Deng et al., 2024) and GUI Odyssey (Lu et al., 2024)), and data-scaling (e.g., AITW (Rawles et al., 2024) and AndroidControl (Li et al., 2024)).",
+          "page": 3,
+          "normalizations": [],
+          "per_anchor": {
+            "S3": {
+              "page": 3,
+              "issues": []
+            }
+          },
+          "fields": {
+            "clause": {
+              "id": "S3",
+              "offset": 0,
+              "length": 426
+            }
+          },
+          "attribution": "The grouped list is background framing, not evidence that OS-Kairos trained on or reused Meta-GUI.",
+          "source": "S3",
+          "accepted_id": "C-38afe0e15d41cce62bd1"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S4",
+              "id": "S4",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S4",
+          "behavior": "S4",
+          "qualifier": null,
+          "original_grouped": true,
+          "text": "The two benchmarks employed also implemented safeguards to protect privacy (Zhang et al., 2024b; Sun et al., 2022).",
+          "page": 10,
+          "normalizations": [],
+          "per_anchor": {
+            "S4": {
+              "page": 10,
+              "issues": []
+            }
+          },
+          "fields": {
+            "clause": {
+              "id": "S4",
+              "offset": 0,
+              "length": 115
+            }
+          },
+          "attribution": "The source jointly attributes privacy safeguards to both named benchmarks without singling out Meta-GUI.",
+          "source": "S4",
+          "accepted_id": "C-d9a243ce26f9c842955d"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S1",
+              "id": "S1",
+              "offset": 0,
+              "method": "exact"
+            },
+            {
+              "raw": "S5",
+              "id": "S5",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S1": {
+              "page": 3,
+              "issues": [
+                "no_criticism"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S1": 3,
+            "S5": 3
+          },
+          "source": "S1"
+        }
+      ],
+      "seen_saved": 0,
+      "question": "No material gap remains for the citation-level claims: the visible anchors support joint benchmark evaluation, grouped background mention, privacy safeguards, and the scalability limitation. Exact Meta-GUI scores are absent but are not needed to change the supported conclusion.",
+      "where": "",
+      "review_close": true,
+      "pending": {
+        "P1.3": {
+          "kind": "NEGATIVE_EVALUATION",
+          "source": {
+            "id": "S1"
+          },
+          "statement": "Although Meta-GUI leverages precise guidance through task-oriented dialogue, OS-Kairos notes that this guidance requires manually identifying complex steps, which it says severely limits GUI agent scalability.",
+          "error": "no_criticism"
+        }
+      },
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "ACTUAL_USE",
+          "source": "S2",
+          "status": "saved",
+          "id": "C-11f96bfcb5512ac242f8",
+          "issues": []
+        },
+        {
+          "index": 1,
+          "kind": "BACKGROUND_MENTION",
+          "source": "S3",
+          "status": "saved",
+          "id": "C-38afe0e15d41cce62bd1",
+          "issues": []
+        },
+        {
+          "index": 2,
+          "kind": "BACKGROUND_MENTION",
+          "source": "S4",
+          "status": "saved",
+          "id": "C-d9a243ce26f9c842955d",
+          "issues": []
+        },
+        {
+          "index": 3,
+          "kind": "NEGATIVE_EVALUATION",
+          "source": "S1",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "no_criticism"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-11f96bfcb5512ac242f8",
+        "C-38afe0e15d41cce62bd1",
+        "C-d9a243ce26f9c842955d"
+      ],
+      "after": [
+        "C-11f96bfcb5512ac242f8",
+        "C-38afe0e15d41cce62bd1",
+        "C-d9a243ce26f9c842955d"
+      ],
+      "new": [
+        "C-11f96bfcb5512ac242f8",
+        "C-38afe0e15d41cce62bd1",
+        "C-d9a243ce26f9c842955d"
+      ],
+      "revised": [],
+      "related": [],
+      "progress": "FACT",
+      "unresolved": [
+        "no_criticism"
+      ]
+    },
+    {
+      "visible": [
+        "S1",
+        "S5",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "before": [
+        "C-11f96bfcb5512ac242f8",
+        "C-38afe0e15d41cce62bd1",
+        "C-d9a243ce26f9c842955d"
+      ],
+      "errors": [
+        "no_criticism",
+        "open_claims"
+      ],
+      "added": [],
+      "reviews": [
+        [
+          "no_criticism"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "NEGATIVE_EVALUATION",
+          "source": {
+            "id": "S1"
+          },
+          "outcome": {
+            "id": "S5",
+            "quote": "However, the guidance is given by manually identifying complex steps, thus severely limiting the scalability of GUI agents."
+          },
+          "statement": "OS-Kairos notes that although Meta-GUI leverages precise guidance through task-oriented dialogue, the guidance is given by manually identifying complex steps, which severely limits the scalability of GUI agents.",
+          "reason": "S1 is the anchor naming Meta-GUI's guidance mechanism; the immediately following linked sentence S5 explicitly criticizes its manual complexity and scalability."
+        }
+      ],
+      "executed": true,
+      "action": "finish",
+      "field_moves": [],
+      "optional": [],
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S1",
+              "id": "S1",
+              "offset": 0,
+              "method": "exact"
+            },
+            {
+              "raw": "S5",
+              "id": "S5",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S1": {
+              "page": 3,
+              "issues": [
+                "no_criticism"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S1": 3,
+            "S5": 3
+          },
+          "source": "S1"
+        }
+      ],
+      "seen_saved": 3,
+      "question": "No material gap remains for the citation-level claims: the visible anchors support joint benchmark evaluation, grouped background mention, privacy safeguards, and the scalability limitation. Exact Meta-GUI scores are not reported in the visible text and would not change the supported conclusion.",
+      "where": "",
+      "legacy_errors": [
+        "no_criticism",
+        "unresolved_at_close"
+      ],
+      "resolved": {},
+      "open_gaps": null,
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "NEGATIVE_EVALUATION",
+          "source": "S1",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "no_criticism"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-11f96bfcb5512ac242f8",
+        "C-38afe0e15d41cce62bd1",
+        "C-d9a243ce26f9c842955d"
+      ],
+      "after": [
+        "C-11f96bfcb5512ac242f8",
+        "C-38afe0e15d41cce62bd1",
+        "C-d9a243ce26f9c842955d"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "NONE",
+      "unresolved": [
+        "no_criticism",
+        "no_criticism",
+        "open_claims",
+        "No material gap remains for the citation-level claims: the visible anchors support joint benchmark evaluation, grouped background mention, privacy safeguards, and the scalability limitation. Exact Meta-GUI scores are not reported in the visible text and would not change the supported conclusion."
+      ]
+    }
+  ],
+  "visible": true,
+  "profiles": [],
+  "basis": {
+    "status": "UNKNOWN",
+    "limitation": "Incomplete author identifiers or affiliations"
+  },
+  "evidence": {
+    "evidence_id": "E-02b74c7c79bd",
+    "target": {
+      "title": "META-GUI: Towards Multi-modal Conversational Agents on Mobile GUI",
+      "year": 2022,
+      "published": "2022-01-01",
+      "doi": "10.18653/v1/2022.emnlp-main.449",
+      "openalex_id": "https://openalex.org/W4385574370",
+      "semantic_id": "",
+      "arxiv_id": "2205.11029",
+      "authors": [
+        {
+          "name": "Liangtai Sun",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5111220718",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xingyu Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-6729-2277",
+          "openalex_id": "https://openalex.org/A5100387346",
+          "semantic_id": ""
+        },
+        {
+          "name": "Lu Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-5685-7017",
+          "openalex_id": "https://openalex.org/A5100432093",
+          "semantic_id": ""
+        },
+        {
+          "name": "Tianle Dai",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zichen Zhu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-9321-5662",
+          "openalex_id": "https://openalex.org/A5067207088",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "openalex_id": "https://openalex.org/A5043098653",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 130,
+      "count_source": "OpenAlex",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "landing": [
+        "https://doi.org/10.18653/v1/2022.emnlp-main.449",
+        "http://arxiv.org/abs/2205.11029"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://aclanthology.org/2022.emnlp-main.449.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2205.11029",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4385574370"
+      ],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2026": 40,
+        "2025": 56,
+        "2024": 30,
+        "2023": 3,
+        "2022": 1
+      },
+      "citation_percentile": 0.96998877,
+      "fwci": 5.1337,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "Task-oriented dialogue (TOD) systems have been widely used by mobile phone intelligent assistants to accomplish tasks such as calendar scheduling or hotel reservation. Current TOD systems usually focus on multi-turn text/speech interaction, then they would call back-end APIs designed for TODs to perform the task. However, this API-based architecture greatly limits the information-searching capability of intelligent assistants and may even lead to task failure if TOD-specific APIs are not available or the task is too complicated to be executed by the provided APIs. In this paper, we propose a new TOD architecture: GUI-based task-oriented dialogue system (GUI-TOD). A GUI-TOD system can directly perform GUI operations on real APPs and execute tasks without invoking TOD-specific backend APIs. Furthermore, we release META-GUI, a dataset for training a Multi-modal convErsaTional Agent on mobile GUI. We also propose a multi-model action prediction and response model, which show promising results on META-GUI. The dataset, codes and leaderboard are publicly available."
+    },
+    "citing": {
+      "title": "OS-Kairos: Adaptive Interaction for MLLM-Powered GUI Agents",
+      "year": 2025,
+      "published": "2025-02-26",
+      "doi": "",
+      "openalex_id": "",
+      "semantic_id": "",
+      "arxiv_id": "2503.16465",
+      "authors": [
+        {
+          "name": "Pengzhou Cheng",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zheng Wu",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zongru Wu",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Aston Zhang",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zhuosheng Zhang",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Gongshen Liu",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": null,
+      "count_source": "",
+      "venue": "",
+      "landing": [
+        "http://arxiv.org/abs/2503.16465v3"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://arxiv.org/pdf/2503.16465",
+          "source": "arXiv"
+        }
+      ],
+      "sources": [
+        "https://export.arxiv.org/api/query?search_query=all%3A%22META-GUI%22&max_results=10"
+      ],
+      "topic": "",
+      "citation_history": {},
+      "citation_percentile": null,
+      "fwci": null,
+      "work_type": "",
+      "metrics_retrieved_at": "",
+      "abstract": "Autonomous graphical user interface (GUI) agents powered by multimodal large language models have shown great promise. However, a critical yet underexplored issue persists: over-execution, where the agent executes tasks in a fully autonomous way, without adequate assessment of its action confidence to compromise an adaptive human-agent collaboration. This poses substantial risks in complex scenarios, such as those involving ambiguous user instructions, unexpected interruptions, and environmental hijacks. To address the issue, we introduce OS-Kairos, an adaptive GUI agent capable of predicting confidence levels at each interaction step and efficiently deciding whether to act autonomously or seek human intervention. OS-Kairos is developed through two key mechanisms: (i) collaborative probing that annotates confidence scores at each interaction step; (ii) confidence-driven interaction that leverages these confidence scores to elicit the ability of adaptive interaction. Experimental results show that OS-Kairos substantially outperforms existing models on our curated dataset featuring complex scenarios, as well as on established benchmarks such as AITZ and Meta-GUI, with 24.59\\%$\\sim$87.29\\% improvements in task success rate. OS-Kairos facilitates an adaptive human-agent collaboration, prioritizing effectiveness, generality, scalability, and efficiency for real-world GUI interaction. The dataset and codes are available at https://github.com/Wuzheng02/OS-Kairos."
+    },
+    "relations": [
+      "arxiv search lead",
+      "cached graph W4385574370",
+      "arXiv recent lead"
+    ],
+    "document": {
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/2503.16465",
+      "sha256": "368106ee63ef2f28394398edbc9d459c4762e56934eb2ede1e7dc147328e5d02",
+      "file": "blobs/36/368106ee63ef2f28394398edbc9d459c4762e56934eb2ede1e7dc147328e5d02"
+    },
+    "excerpts": [
+      {
+        "quote": "Also, we confirm OS-Kairos’s effectiveness on two well-established GUI benchmarks: Meta-GUI (Sun et al., 2022) and AITZ (Zhang et al., 2024b).",
+        "context": "Experimental results in complex scenarios show that OS-Kairos achieves state-of-the-art performance with action type success rate of 99.88%, action success rate of 95.90%, and task success rate of 88.20%. Also, we confirm OS-Kairos’s effectiveness on two well-established GUI benchmarks: Meta-GUI (Sun et al., 2022) and AITZ (Zhang et al., 2024b). Comprehensive analysis reveals that OS-Kairos prioritizes effectiveness, generality, scalability, and efficiency, making it a competitive agent for real-world GUI interactions. Our work makes the following key contributions:",
+        "page": 2,
+        "section": "1 Introduction",
+        "anchor": "Sun et al., 2022)",
+        "span_id": "S-8898536c5d9c",
+        "block": 39,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          39
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-275d2c20daf9",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "Sun et al. (2022) proposed Meta-GUI that leverages precise guidance through task-oriented dialogue.",
+        "context": "costs associated with API requests and the delays in inference on mobile devices. Recent studies have focused on fine-tuning to optimize foundation models. On the one hand, they work on performing fine-grained visual understanding (Bai et al., 2023), model scaling laws (Chen et al., 2024b), multimodal information integration (Hong et al., 2024), and GUI grounding enhancements (Wu et al., 2024b; Qin et al., 2025) in the pre-training phase. On the other hand, researchers fine-tune the foundation model on GUI-specific datasets to enhance action orientation (Wu et al., 2024a), planning decision (Zhang et al., 2024c), perception enhancement (Ma et al., 2024b), and reasoning (Zhang and Zhang, 2024; Zhang et al., 2024b). Moreover, a framework based on reinforcement learning (RL) designed specifically for the GUI agents can further enhance robustness (Zhou et al., 2024; Liu et al., 2024; Wang et al., 2024b). Despite the progress, existing GUI agents encounter performance bottlenecks in complex scenarios (Figure 2), such as those involving ambiguous user instructions, unexpected interruptions, and environmental hijacks. Sun et al. (2022) proposed Meta-GUI that leverages precise guidance through task-oriented dialogue. However, the guidance is given by manually identifying complex steps, thus severely limiting the scalability of GUI agents.",
+        "page": 3,
+        "section": "2.1 MLLM-powered GUI Agents",
+        "anchor": "Sun et al. (2022)",
+        "span_id": "S-4bc3b9d2699a",
+        "block": 48,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          48
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-275d2c20daf9",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "Besides, large-scale, diverse, and high-quality trajectory datasets can identify challenges of action prediction in terms of effectiveness (e.g., PixelHelp (Li et al., 2020), Meta-GUI (Sun et al., 2022), and AndroidWorld (Rawles et al., 2024)), task complexity (e.g., Mobile-Bench (Deng et al., 2024) and GUI Odyssey (Lu et al., 2024)), and data-scaling (e.g., AITW (Rawles et al., 2024) and AndroidControl (Li et al., 2024)).",
+        "context": "GUI agent-oriented capability probing is critical for real-world applications (Deka et al., 2017). Generally, the capability of GUI agents can be probed by releasing benchmark datasets. Examples like UIBert (Bai et al., 2021), SeeClick (Cheng et al., 2024), and OS-Copilot (Wu et al., 2024b), which investigate the problem of grounding understanding to UI elements on a screen. Besides, large-scale, diverse, and high-quality trajectory datasets can identify challenges of action prediction in terms of effectiveness (e.g., PixelHelp (Li et al., 2020), Meta-GUI (Sun et al., 2022), and AndroidWorld (Rawles et al., 2024)), task complexity (e.g., Mobile-Bench (Deng et al., 2024) and GUI Odyssey (Lu et al., 2024)), and data-scaling (e.g., AITW (Rawles et al., 2024) and AndroidControl (Li et al., 2024)). After identifying the capacity bottleneck of GUI agents, the introduction of specific strategies (e.g., planning lists (Zhang et al., 2024c), action chains (Zhang and Zhang, 2024; Zhang et al., 2024b), and supplementary data) further enhance the environment perception. However,",
+        "page": 3,
+        "section": "2.2 Capability Probing for GUI Agent",
+        "anchor": "Sun et al., 2022)",
+        "span_id": "S-2039c2679f78",
+        "block": 49,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          49
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-275d2c20daf9",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "The two benchmarks employed also implemented safeguards to protect privacy (Zhang et al., 2024b; Sun et al., 2022).",
+        "context": "This section presents the ethics statements in the following aspects: (i) Privacy. The probing instructions are sourced from publicly available datasets, human designers, and GPT-4o, covering 12 apps and 12 topics. Temporary accounts were used to register these apps, and the trajectories generated by our collaborative probing framework are available, ensuring that no personal data or personally identifiable information was collected. The two benchmarks employed also implemented safeguards to protect privacy (Zhang et al., 2024b; Sun et al., 2022). Moreover, OS-Kairos, as an opensource GUI agent that does not rely on any external information and supports local deployment. (ii) System security. OS-Kairos follows the first principles thinking (Zhang and Zhang, 2024), manipulates the GUI like a human being, and can initiate human intervention in scenarios involving system security to ensure safety. (iii) Potential social impacts. OS-Kairos can improve the effectiveness of GUI execution instructions. Unlike fully autonomous GUI agents, OS-Kairos will proactively request authorization and acquire personal information, thus reducing malicious abuse.",
+        "page": 10,
+        "section": "Limitations",
+        "anchor": "Sun et al., 2022)",
+        "span_id": "S-c33940998a47",
+        "block": 229,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 10,
+        "blocks": [
+          229
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-275d2c20daf9",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      }
+    ],
+    "kind": "背景引用",
+    "status": "VERIFIED",
+    "reason": "Meta-GUI is listed alongside PixelHelp and AndroidWorld as an example trajectory dataset relevant to identifying action-prediction challenges in terms of effectiveness. OS-Kairos reports that both benchmarks it employed, Meta-GUI and AITZ, implemented safeguards to protect privacy.",
+    "confidence": 0.9,
+    "classifier": "llm",
+    "labels": [
+      "背景引用"
+    ],
+    "support": {
+      "背景引用": [
+        "S-2039c2679f78",
+        "S-c33940998a47"
+      ]
+    },
+    "findings": [
+      {
+        "label": "背景引用",
+        "span_id": "S-2039c2679f78",
+        "quote": "Besides, large-scale, diverse, and high-quality trajectory datasets can identify challenges of action prediction in terms of effectiveness (e.g., PixelHelp (Li et al., 2020), Meta-GUI (Sun et al., 2022), and AndroidWorld (Rawles et al., 2024)), task complexity (e.g., Mobile-Bench (Deng et al., 2024) and GUI Odyssey (Lu et al., 2024)), and data-scaling (e.g., AITW (Rawles et al., 2024) and AndroidControl (Li et al., 2024)).",
+        "reason": "Meta-GUI is listed alongside PixelHelp and AndroidWorld as an example trajectory dataset relevant to identifying action-prediction challenges in terms of effectiveness.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "Meta-GUI is listed alongside PixelHelp and AndroidWorld as an example trajectory dataset relevant to identifying action-prediction challenges in terms of effectiveness.",
+        "citing_action": "Meta-GUI is listed alongside PixelHelp and AndroidWorld as an example trajectory dataset relevant to identifying action-prediction challenges in terms of effectiveness.",
+        "limitations": ""
+      },
+      {
+        "label": "背景引用",
+        "span_id": "S-c33940998a47",
+        "quote": "The two benchmarks employed also implemented safeguards to protect privacy (Zhang et al., 2024b; Sun et al., 2022).",
+        "reason": "OS-Kairos reports that both benchmarks it employed, Meta-GUI and AITZ, implemented safeguards to protect privacy.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "OS-Kairos reports that both benchmarks it employed, Meta-GUI and AITZ, implemented safeguards to protect privacy.",
+        "citing_action": "OS-Kairos reports that both benchmarks it employed, Meta-GUI and AITZ, implemented safeguards to protect privacy.",
+        "limitations": ""
+      }
+    ],
+    "reference": {
+      "reference_id": "R-275d2c20daf9",
+      "method": "title_author",
+      "text": "Liangtai Sun, Xingyu Chen, Lu Chen, Tianle Dai, Zichen Zhu, and Kai Yu. 2022. Meta-gui: Towards multi-modal conversational agents on mobile gui. In Proceedings of the 2022 Conference on Empirical Methods in Natural Language Processing, pages 6699–6712.",
+      "page": 11,
+      "number": null,
+      "author_key": "sun",
+      "year_key": "2022"
+    },
+    "stage": "classified",
+    "author_overlap": "未发现作者重合线索"
+  },
+  "map": {
+    "S1": {
+      "evidence_id": "S-4bc3b9d2699a",
+      "document_id": "368106ee63ef2f28394398edbc9d459c4762e56934eb2ede1e7dc147328e5d02",
+      "page": 3,
+      "section": "2.1 MLLM-powered GUI Agents",
+      "text": "Sun et al. (2022) proposed Meta-GUI that leverages precise guidance through task-oriented dialogue.",
+      "anchor": "Sun et al. (2022)",
+      "paragraph_id": 48,
+      "source_hash": "368106ee63ef2f28394398edbc9d459c4762e56934eb2ede1e7dc147328e5d02",
+      "grouped": false,
+      "location": "body",
+      "end_page": 3
+    },
+    "S2": {
+      "evidence_id": "S-8898536c5d9c",
+      "document_id": "368106ee63ef2f28394398edbc9d459c4762e56934eb2ede1e7dc147328e5d02",
+      "page": 2,
+      "section": "1 Introduction",
+      "text": "Also, we confirm OS-Kairos’s effectiveness on two well-established GUI benchmarks: Meta-GUI (Sun et al., 2022) and AITZ (Zhang et al., 2024b).",
+      "anchor": "Sun et al., 2022)",
+      "paragraph_id": 39,
+      "source_hash": "368106ee63ef2f28394398edbc9d459c4762e56934eb2ede1e7dc147328e5d02",
+      "grouped": true,
+      "location": "body",
+      "end_page": 2
+    },
+    "S3": {
+      "evidence_id": "S-2039c2679f78",
+      "document_id": "368106ee63ef2f28394398edbc9d459c4762e56934eb2ede1e7dc147328e5d02",
+      "page": 3,
+      "section": "2.2 Capability Probing for GUI Agent",
+      "text": "Besides, large-scale, diverse, and high-quality trajectory datasets can identify challenges of action prediction in terms of effectiveness (e.g., PixelHelp (Li et al., 2020), Meta-GUI (Sun et al., 2022), and AndroidWorld (Rawles et al., 2024)), task complexity (e.g., Mobile-Bench (Deng et al., 2024) and GUI Odyssey (Lu et al., 2024)), and data-scaling (e.g., AITW (Rawles et al., 2024) and AndroidControl (Li et al., 2024)).",
+      "anchor": "Sun et al., 2022)",
+      "paragraph_id": 49,
+      "source_hash": "368106ee63ef2f28394398edbc9d459c4762e56934eb2ede1e7dc147328e5d02",
+      "grouped": true,
+      "location": "body",
+      "end_page": 3
+    },
+    "S4": {
+      "evidence_id": "S-c33940998a47",
+      "document_id": "368106ee63ef2f28394398edbc9d459c4762e56934eb2ede1e7dc147328e5d02",
+      "page": 10,
+      "section": "Limitations",
+      "text": "The two benchmarks employed also implemented safeguards to protect privacy (Zhang et al., 2024b; Sun et al., 2022).",
+      "anchor": "Sun et al., 2022)",
+      "paragraph_id": 229,
+      "source_hash": "368106ee63ef2f28394398edbc9d459c4762e56934eb2ede1e7dc147328e5d02",
+      "grouped": true,
+      "location": "body",
+      "end_page": 10
+    },
+    "S5": {
+      "evidence_id": "S-e72d31e9adc3be2e5868",
+      "document_id": "368106ee63ef2f28394398edbc9d459c4762e56934eb2ede1e7dc147328e5d02",
+      "page": 3,
+      "section": "2.1 MLLM-powered GUI Agents",
+      "text": "Sun et al. (2022) proposed Meta-GUI that leverages precise guidance through task-oriented dialogue. However, the guidance is given by manually identifying complex steps, thus severely limiting the scalability of GUI agents.",
+      "anchor": "Sun et al. (2022)",
+      "paragraph_id": 48,
+      "source_hash": "368106ee63ef2f28394398edbc9d459c4762e56934eb2ede1e7dc147328e5d02",
+      "grouped": false,
+      "location": "body",
+      "end_page": 3,
+      "context_of": "S-4bc3b9d2699a",
+      "same_block": true
+    }
+  },
+  "assessment": {
+    "facts": [
+      "ACTUAL_USE"
+    ],
+    "stage": "classified",
+    "state": "classified"
+  },
+  "seconds": 56.92,
+  "cost": {
+    "model": 2
+  }
+}

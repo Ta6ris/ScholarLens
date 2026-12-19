@@ -1,0 +1,1847 @@
+{
+  "key": "F5-TTS",
+  "id": "C479",
+  "fp": "9c18f30c5728009f592b99faec0a5a4edbe3401af517ec005a0772eed873620a",
+  "title": "DEFINE: Exemplar-Guided Accent Control for Zero-Shot TTS",
+  "eid": "E-d12241379e78",
+  "origin": "external",
+  "stage": "classified",
+  "stop": "PARTIAL",
+  "claims": [
+    {
+      "kind": "METHOD_ADOPTION",
+      "evidence": [
+        "S1"
+      ],
+      "statement": "DEFINE builds on F5-TTS with parameter-efficient LoRA adaptation.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": false,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-ea7f011354d9e23e7060",
+      "anchor_id": "S-83b3397652cb",
+      "proof": "Built on F5-TTS with parameter-efficient LoRA adaptation, DEFINE maps short accent exemplars into a conditioning space using an exemplar encoder supervised through learned accent prototypes, requiring neither accent labels at inference time nor post-synthesis waveform conversion.",
+      "page": 1,
+      "supporting_evidence_ids": [
+        "S-83b3397652cb"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-83b3397652cb",
+          "document_id": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+          "page": 1,
+          "section": "ABSTRACT",
+          "text": "Built on F5-TTS with parameter-efficient LoRA adaptation, DEFINE maps short accent exemplars into a conditioning space using an exemplar encoder supervised through learned accent prototypes, requiring neither accent labels at inference time nor post-synthesis waveform conversion.",
+          "anchor": "F5-TTS",
+          "paragraph_id": 3,
+          "source_hash": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+          "grouped": false,
+          "location": "body",
+          "end_page": 1
+        }
+      ],
+      "attribution_scope": "unique",
+      "reason": "DEFINE builds on F5-TTS with parameter-efficient LoRA adaptation.",
+      "action": "DEFINE builds on F5-TTS with parameter-efficient LoRA adaptation.",
+      "contribution": "DEFINE builds on F5-TTS with parameter-efficient LoRA adaptation.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2025.acl-long.313",
+      "citing_work_id": "2609.32777",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S1",
+            "id": "S1",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S1",
+        "behavior": "S1",
+        "qualifier": null,
+        "original_grouped": false,
+        "text": "Built on F5-TTS with parameter-efficient LoRA adaptation, DEFINE maps short accent exemplars into a conditioning space using an exemplar encoder supervised through learned accent prototypes, requiring neither accent labels at inference time nor post-synthesis waveform conversion.",
+        "page": 1,
+        "normalizations": [],
+        "per_anchor": {
+          "S1": {
+            "page": 1,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "attribution": "",
+        "source": "S1"
+      },
+      "finding_id": "F-9dab7636ee9f"
+    }
+  ],
+  "shown": [
+    "S-42431c1b904b",
+    "S-5ff3e0b8c327",
+    "S-791c67a8de8e",
+    "S-95dd82c4c5a6",
+    "S-761e1969411bd8716f33",
+    "S-e0401ca57f8eee698a35",
+    "S-32755ed4ed2e2815533c",
+    "S-83b3397652cb"
+  ],
+  "B": true,
+  "A": false,
+  "independent": false,
+  "snippets": [
+    {
+      "span_id": "S-83b3397652cb",
+      "text": "Built on F5-TTS with parameter-efficient LoRA adaptation, DEFINE maps short accent exemplars into a conditioning space using an exemplar encoder supervised through learned accent prototypes, requiring neither accent labels at inference time nor post-synthesis waveform conversion.",
+      "page": 1,
+      "section": "ABSTRACT",
+      "marker": "F5-TTS",
+      "grouped": false,
+      "version": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "location": "body",
+      "next_sentence": "On seen accents, increasing accent guidance improves accent-probe accuracy from 6.5% to 19.6%.",
+      "other_anchors": 14
+    },
+    {
+      "span_id": "S-42431c1b904b",
+      "text": "The resulting representation is injected alongside the timestep and text conditioning of an F5-TTS [1] backbone.",
+      "page": 1,
+      "section": "1. INTRODUCTION",
+      "marker": "[1]",
+      "grouped": false,
+      "version": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "location": "body",
+      "next_sentence": "We keep the pretrained backbone frozen and perform parameter-efficient adaptation using LoRA [7].",
+      "other_anchors": 14
+    },
+    {
+      "span_id": "S-5ff3e0b8c327",
+      "text": "On accents absent from all training data DEFINE is statistically indistinguishable from the cascade (0.087 vs. 0.083) and improves over the same model with the accent disabled by +0.040 ACC (95% CI [+0.004, +0.079], paired over items) and over F5-TTS by +0.064 ([+0.032, +0.099]), though the cascade remains stronger on held-out accents (0.175 vs. 0.127).",
+      "page": 3,
+      "section": "4.1. Results",
+      "marker": "F5-TTS",
+      "grouped": false,
+      "version": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "location": "body",
+      "next_sentence": "",
+      "other_anchors": 14
+    }
+  ],
+  "cases": [
+    {
+      "author_overlap": "未发现作者重合线索",
+      "case_id": "B-E-d12241379e78-F-9dab7636ee9f",
+      "evidence_id": "E-d12241379e78",
+      "target_paper_id": "10.18653/v1/2025.acl-long.313",
+      "citing_paper_id": "2609.32777",
+      "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+      "impact_types": [
+        "METHOD_ADOPTION"
+      ],
+      "important_person_ids": [],
+      "important_team_ids": [],
+      "identity_evidence_ids": [],
+      "supporting_finding_ids": [
+        "F-9dab7636ee9f"
+      ],
+      "span_id": "S-83b3397652cb",
+      "evidence_span": "Built on F5-TTS with parameter-efficient LoRA adaptation, DEFINE maps short accent exemplars into a conditioning space using an exemplar encoder supervised through learned accent prototypes, requiring neither accent labels at inference time nor post-synthesis waveform conversion.",
+      "context": "Zero-shot text-to-speech (TTS) can reproduce an unseen speaker from a short reference recording, but typically entangles speaker identity and accent within the same reference. We introduce DEFINE, an end-to-end framework that decouples these factors by conditioning speaker identity and target accent on separate audio exemplars. A single inference-time guidance weight continuously controls accent strength without retraining. Built on F5-TTS with parameter-efficient LoRA adaptation, DEFINE maps short accent exemplars into a conditioning space using an exemplar encoder supervised through learned accent prototypes, requiring neither accent labels at inference time nor post-synthesis waveform conversion. On seen accents, increasing accent guidance improves accent-probe accuracy from 6.5% to 19.6%. More importantly, a single DEFINE model generalizes accent control beyond its training accent set: on seen and out-of-domain accents, though not on held-out accents, it matches the accent transfer performance of a two-model TTS–voice-conversion cascade while achieving higher speaker similarity and comparable predicted speech quality. These results demonstrate that speaker identity and accent can be independently controlled from audio exemplars within a single zero-shot TTS model, including for accents unseen during training. 1 arXiv:2609.32777v2 [cs.SD] 30 Sep 2026",
+      "page": 1,
+      "section": "ABSTRACT",
+      "pdf_sha256": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "source_url": "https://arxiv.org/pdf/2609.32777",
+      "citation_marker": "F5-TTS",
+      "attribution_scope": "PAPER_AUTHORSHIP",
+      "target_contribution": "DEFINE builds on F5-TTS with parameter-efficient LoRA adaptation.",
+      "citing_action": "DEFINE builds on F5-TTS with parameter-efficient LoRA adaptation.",
+      "attribution_reason": "DEFINE builds on F5-TTS with parameter-efficient LoRA adaptation.",
+      "confidence": 0.9,
+      "verification_status": "VERIFIED",
+      "limitations": []
+    }
+  ],
+  "status": "UNKNOWN",
+  "issues": [
+    "The visible evidence covers the backbone adoption/extension and a direct joint listening-test comparison; no material unread lead remains. The only residual uncertainty is whether the passive accent-injection sentence (S2) is accepted as a METHOD_EXTENSION, since its antecedent is in the preceding paragraph; an explicit authors' comparison-protocol sentence could sharpen attribution but would not change the core conclusion.",
+    "current_actor_required",
+    "current_actor_required",
+    "open_claims",
+    "material_gap",
+    "Stopping because the remaining submit_ids are already saved, prose-less tables (S5), or declined for missing actor attribution, and the already-read sections produced no self-contained sentence crediting DEFINE with the accent-injection change. The only material gap is that attribution: no direct span explicitly makes DEFINE the actor that shifts/injects the accent representation into the F5-TTS backbone (S2 is passive, S4's subject is 'the accent vector', and the antecedent sits only in context S20); a sentence explicitly attributing that modification to DEFINE would change the extension conclusion."
+  ],
+  "steps": [
+    {
+      "visible": [
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S1"
+      ],
+      "before": [],
+      "errors": [
+        "modification_missing",
+        "current_actor_required",
+        "current_actor_required"
+      ],
+      "added": [
+        "S9",
+        "S10"
+      ],
+      "reviews": [
+        [
+          "modification_missing"
+        ],
+        [
+          "current_actor_required"
+        ],
+        [
+          "current_actor_required"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "METHOD_EXTENSION",
+          "source": {
+            "id": "S1",
+            "modification": "maps short accent exemplars into a conditioning space using an exemplar encoder supervised through learned accent prototypes"
+          },
+          "statement": "DEFINE builds on F5-TTS with parameter-efficient LoRA adaptation and maps short accent exemplars into a conditioning space using an exemplar encoder supervised through learned accent prototypes, requiring neither accent labels at inference time nor post-synthesis waveform conversion."
+        },
+        {
+          "kind": "ACTUAL_USE",
+          "source": {
+            "id": "S4"
+          },
+          "statement": "DEFINE uses a frozen F5-TTS backbone adapted with LoRA, with its accent vector shifting the backbone's timestep and text embeddings."
+        },
+        {
+          "kind": "BENCHMARK_COMPARISON",
+          "source": {
+            "id": "S3"
+          },
+          "statement": "On accents absent from all training data, DEFINE is statistically indistinguishable from the F5-TTS→Seed-VC cascade (0.087 vs. 0.083) and improves over F5-TTS by +0.064 ACC (95% CI [+0.032, +0.099]), though the cascade remains stronger on held-out accents (0.175 vs. 0.127)."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "field_moves": [],
+      "optional": [],
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S1",
+              "id": "S1",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S1": {
+              "page": 1,
+              "issues": [
+                "modification_missing"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S1": 1
+          },
+          "source": "S1"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S4",
+              "id": "S4",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S4": {
+              "page": 2,
+              "issues": [
+                "current_actor_required"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S4": 2
+          },
+          "source": "S4"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S3",
+              "id": "S3",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S3": {
+              "page": 3,
+              "issues": [
+                "current_actor_required"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S3": 3
+          },
+          "source": "S3"
+        }
+      ],
+      "seen_saved": 0,
+      "menu_key": "anchor:11",
+      "question": "Need the exact per-step inference-cost comparison with F5-TTS to preserve the efficiency tradeoff; it could add a distinct limitation.",
+      "where": "anchor:11",
+      "actual": [
+        "anchor",
+        "S-ef06c6d314a9"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "METHOD_EXTENSION",
+          "source": "S1",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "modification_missing"
+          ]
+        },
+        {
+          "index": 1,
+          "kind": "ACTUAL_USE",
+          "source": "S4",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "current_actor_required"
+          ]
+        },
+        {
+          "index": 2,
+          "kind": "BENCHMARK_COMPARISON",
+          "source": "S3",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "current_actor_required"
+          ]
+        }
+      ],
+      "saved_after": [],
+      "after": [],
+      "new": [],
+      "revised": [],
+      "related": [
+        "S9"
+      ],
+      "progress": "ANCHOR",
+      "unresolved": [
+        "modification_missing",
+        "current_actor_required",
+        "current_actor_required",
+        "Need the exact per-step inference-cost comparison with F5-TTS to preserve the efficiency tradeoff; it could add a distinct limitation."
+      ]
+    },
+    {
+      "visible": [
+        "S1",
+        "S4",
+        "S3",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S2"
+      ],
+      "before": [],
+      "errors": [
+        "current_actor_required"
+      ],
+      "added": [
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17"
+      ],
+      "reviews": [
+        [],
+        [
+          "current_actor_required"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "METHOD_ADOPTION",
+          "source": {
+            "id": "S1"
+          },
+          "statement": "DEFINE builds on F5-TTS with parameter-efficient LoRA adaptation."
+        },
+        {
+          "kind": "METHOD_EXTENSION",
+          "source": {
+            "id": "S4",
+            "modification": "shifts the timestep and text embeddings of a frozen F5-TTS backbone adapted with LoRA"
+          },
+          "statement": "DEFINE's accent vector shifts the timestep and text embeddings of a frozen F5-TTS backbone adapted with LoRA."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "field_moves": [],
+      "optional": [],
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S1",
+              "id": "S1",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S1",
+          "behavior": "S1",
+          "qualifier": null,
+          "original_grouped": false,
+          "text": "Built on F5-TTS with parameter-efficient LoRA adaptation, DEFINE maps short accent exemplars into a conditioning space using an exemplar encoder supervised through learned accent prototypes, requiring neither accent labels at inference time nor post-synthesis waveform conversion.",
+          "page": 1,
+          "normalizations": [],
+          "per_anchor": {
+            "S1": {
+              "page": 1,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "attribution": "",
+          "source": "S1",
+          "accepted_id": "C-ea7f011354d9e23e7060"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S4",
+              "id": "S4",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S4": {
+              "page": 2,
+              "issues": [
+                "current_actor_required"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S4": 2
+          },
+          "source": "S4"
+        }
+      ],
+      "seen_saved": 0,
+      "menu_key": "read_section:3.1. Backbone and accent injection",
+      "question": "Need a direct self-contained sentence naming DEFINE's F5-TTS modification and any linked result or qualification for the accent injection.",
+      "where": "read_section:3.1. Backbone and accent injection",
+      "actual": [
+        "read_section",
+        "3.1. Backbone and accent injection"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "METHOD_ADOPTION",
+          "source": "S1",
+          "status": "saved",
+          "id": "C-ea7f011354d9e23e7060",
+          "issues": []
+        },
+        {
+          "index": 1,
+          "kind": "METHOD_EXTENSION",
+          "source": "S4",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "current_actor_required"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-ea7f011354d9e23e7060"
+      ],
+      "after": [
+        "C-ea7f011354d9e23e7060"
+      ],
+      "new": [
+        "C-ea7f011354d9e23e7060"
+      ],
+      "revised": [],
+      "related": [],
+      "progress": "FACT",
+      "unresolved": [
+        "modification_missing",
+        "current_actor_required",
+        "current_actor_required",
+        "Need the exact per-step inference-cost comparison with F5-TTS to preserve the efficiency tradeoff; it could add a distinct limitation.",
+        "current_actor_required"
+      ]
+    },
+    {
+      "visible": [
+        "S1",
+        "S4",
+        "S3",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S2",
+        "S5",
+        "S9"
+      ],
+      "before": [
+        "C-ea7f011354d9e23e7060"
+      ],
+      "errors": [],
+      "added": [
+        "S18",
+        "S19"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "field_moves": [],
+      "optional": [],
+      "details": [],
+      "seen_saved": 1,
+      "menu_key": "anchor:15",
+      "question": "Need the complete listening-test result sentence with DEFINE, F5-TTS, and cascade vote counts/confidence interval to preserve a distinct human-evaluation comparison.",
+      "where": "anchor:15",
+      "actual": [
+        "anchor",
+        "S-dc1ae99b2a54"
+      ],
+      "receipt": [],
+      "saved_after": [
+        "C-ea7f011354d9e23e7060"
+      ],
+      "after": [
+        "C-ea7f011354d9e23e7060"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [
+        "S18"
+      ],
+      "progress": "ANCHOR",
+      "unresolved": [
+        "modification_missing",
+        "current_actor_required",
+        "current_actor_required",
+        "Need the exact per-step inference-cost comparison with F5-TTS to preserve the efficiency tradeoff; it could add a distinct limitation.",
+        "current_actor_required",
+        "Need the complete listening-test result sentence with DEFINE, F5-TTS, and cascade vote counts/confidence interval to preserve a distinct human-evaluation comparison."
+      ]
+    },
+    {
+      "visible": [
+        "S1",
+        "S4",
+        "S3",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S2",
+        "S5",
+        "S9"
+      ],
+      "before": [
+        "C-ea7f011354d9e23e7060"
+      ],
+      "errors": [],
+      "added": [
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S25",
+        "S26"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "field_moves": [],
+      "optional": [],
+      "details": [],
+      "seen_saved": 1,
+      "menu_key": "read_context:S2",
+      "question": "Need the antecedent of 'The resulting representation' to confirm that S2 describes DEFINE's accent-conditioning modification of the F5-TTS backbone, not another representation.",
+      "where": "read_context:S2",
+      "actual": [
+        "read_context",
+        "S-42431c1b904b"
+      ],
+      "receipt": [],
+      "saved_after": [
+        "C-ea7f011354d9e23e7060"
+      ],
+      "after": [
+        "C-ea7f011354d9e23e7060"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "current_actor_required",
+        "current_actor_required",
+        "Need the exact per-step inference-cost comparison with F5-TTS to preserve the efficiency tradeoff; it could add a distinct limitation.",
+        "current_actor_required",
+        "Need the complete listening-test result sentence with DEFINE, F5-TTS, and cascade vote counts/confidence interval to preserve a distinct human-evaluation comparison.",
+        "Need the antecedent of 'The resulting representation' to confirm that S2 describes DEFINE's accent-conditioning modification of the F5-TTS backbone, not another representation."
+      ]
+    },
+    {
+      "visible": [
+        "S1",
+        "S4",
+        "S3",
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S25",
+        "S26",
+        "S2",
+        "S5",
+        "S9",
+        "S18"
+      ],
+      "before": [
+        "C-ea7f011354d9e23e7060"
+      ],
+      "errors": [
+        "current_actor_required",
+        "current_actor_required"
+      ],
+      "added": [],
+      "reviews": [
+        [
+          "current_actor_required"
+        ],
+        [
+          "current_actor_required"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "METHOD_EXTENSION",
+          "source": {
+            "id": "S2",
+            "modification": "injected alongside the timestep and text conditioning of an F5-TTS [1] backbone"
+          },
+          "statement": "DEFINE injects its accent representation alongside the timestep and text conditioning of an F5-TTS backbone, a concrete architectural extension of the target backbone.",
+          "reason": "S20 establishes that 'The resulting representation' is the accent representation from the exemplar encoder and that the F5-TTS backbone is frozen with LoRA; S2 specifies the architectural change of injecting that representation into F5-TTS conditioning."
+        },
+        {
+          "kind": "BENCHMARK_COMPARISON",
+          "source": {
+            "id": "S18",
+            "clause": "DEFINE took 77 of the 110 votes (0.70, 95% CI [0.61, 0.78]), the cascade 23 (0.21) and F5-TTS 10 (0.09), DEFINE was the most-picked system for 9 of 11 listeners (binomial test against chance, p = 0.0014)."
+          },
+          "joint": true,
+          "statement": "In the listening test at w=11, DEFINE received 77 of 110 votes, the F5-TTS→Seed-VC cascade 23, and stock F5-TTS 10; DEFINE was most-picked by 9 of 11 listeners (p=0.0014).",
+          "reason": "The sentence reports a single joint human-evaluation ranking over three systems, with stock F5-TTS as an explicit named comparator and its vote count given in the same inseparable list."
+        }
+      ],
+      "executed": true,
+      "action": "review",
+      "field_moves": [],
+      "optional": [],
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S2",
+              "id": "S2",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S2": {
+              "page": 1,
+              "issues": [
+                "current_actor_required"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S2": 1
+          },
+          "source": "S2"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S18",
+              "id": "S18",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S18": {
+              "page": 4,
+              "issues": [
+                "current_actor_required"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S18": 4
+          },
+          "source": "S18"
+        }
+      ],
+      "seen_saved": 1,
+      "question": "The visible evidence covers the backbone adoption/extension and a direct joint listening-test comparison; no material unread lead remains. The only residual uncertainty is whether the passive accent-injection sentence (S2) is accepted as a METHOD_EXTENSION, since its antecedent is in the preceding paragraph; an explicit authors' comparison-protocol sentence could sharpen attribution but would not change the core conclusion.",
+      "where": "",
+      "review_close": true,
+      "pending": {
+        "P5.0": {
+          "kind": "METHOD_EXTENSION",
+          "source": {
+            "id": "S2",
+            "modification": "injected alongside the timestep and text conditioning of an F5-TTS [1] backbone"
+          },
+          "statement": "DEFINE injects its accent representation alongside the timestep and text conditioning of an F5-TTS backbone, a concrete architectural extension of the target backbone.",
+          "error": "current_actor_required"
+        },
+        "P5.1": {
+          "kind": "BENCHMARK_COMPARISON",
+          "source": {
+            "id": "S18",
+            "clause": "DEFINE took 77 of the 110 votes (0.70, 95% CI [0.61, 0.78]), the cascade 23 (0.21) and F5-TTS 10 (0.09), DEFINE was the most-picked system for 9 of 11 listeners (binomial test against chance, p = 0.0014)."
+          },
+          "statement": "In the listening test at w=11, DEFINE received 77 of 110 votes, the F5-TTS→Seed-VC cascade 23, and stock F5-TTS 10; DEFINE was most-picked by 9 of 11 listeners (p=0.0014).",
+          "error": "current_actor_required"
+        }
+      },
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "METHOD_EXTENSION",
+          "source": "S2",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "current_actor_required"
+          ]
+        },
+        {
+          "index": 1,
+          "kind": "BENCHMARK_COMPARISON",
+          "source": "S18",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "current_actor_required"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-ea7f011354d9e23e7060"
+      ],
+      "after": [
+        "C-ea7f011354d9e23e7060"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "NONE",
+      "unresolved": [
+        "current_actor_required",
+        "Need the complete listening-test result sentence with DEFINE, F5-TTS, and cascade vote counts/confidence interval to preserve a distinct human-evaluation comparison.",
+        "Need the antecedent of 'The resulting representation' to confirm that S2 describes DEFINE's accent-conditioning modification of the F5-TTS backbone, not another representation.",
+        "current_actor_required",
+        "current_actor_required",
+        "The visible evidence covers the backbone adoption/extension and a direct joint listening-test comparison; no material unread lead remains. The only residual uncertainty is whether the passive accent-injection sentence (S2) is accepted as a METHOD_EXTENSION, since its antecedent is in the preceding paragraph; an explicit authors' comparison-protocol sentence could sharpen attribution but would not change the core conclusion."
+      ]
+    },
+    {
+      "visible": [
+        "S3",
+        "S4",
+        "S2",
+        "S18",
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S25",
+        "S26",
+        "S1",
+        "S5",
+        "S9"
+      ],
+      "before": [
+        "C-ea7f011354d9e23e7060"
+      ],
+      "errors": [
+        "current_actor_required",
+        "current_actor_required",
+        "open_claims",
+        "material_gap"
+      ],
+      "added": [],
+      "reviews": [
+        [
+          "current_actor_required"
+        ],
+        [
+          "current_actor_required"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "BENCHMARK_COMPARISON",
+          "source": {
+            "id": "S18",
+            "clause": "DEFINE took 77 of the 110 votes (0.70, 95% CI [0.61, 0.78]), the cascade 23 (0.21) and F5-TTS 10 (0.09), DEFINE was the most-picked system for 9 of 11 listeners (binomial test against chance, p = 0.0014)."
+          },
+          "statement": "In the w=11 listening test, DEFINE received 77 of 110 votes versus 23 for the F5-TTS→Seed-VC cascade and 10 for stock F5-TTS, and DEFINE was the most-picked system for 9 of 11 listeners (p=0.0014).",
+          "reason": "Actor: DEFINE, the citing paper's own system; action: was most-picked, taking 77/110 votes; comparison objects: stock F5-TTS (10 votes) and the F5-TTS→Seed-VC cascade (23 votes); beneficiary: DEFINE wins the three-way comparison. The sentence names and counts each system separately, so F5-TTS's own result is stated, not inferred from a list."
+        },
+        {
+          "kind": "BENCHMARK_COMPARISON",
+          "source": {
+            "id": "S9"
+          },
+          "statement": "Each DEFINE solver step uses three sequence evaluations versus two for stock F5-TTS, while the F5-TTS→Seed-VC cascade instead adds a full waveform conversion pass, an explicit inference-cost tradeoff relative to the target backbone.",
+          "reason": "Actor: DEFINE's flow-matching solver; action: one fused classifier-free call plus one accent-conditioned call, i.e. three sequence evaluations per step; comparison object: stock F5-TTS with two evaluations per step; the sentence itself contrasts the two systems' per-step cost and notes the cascade's extra conversion pass, so the tradeoff is reported, not inferred."
+        }
+      ],
+      "executed": true,
+      "action": "finish",
+      "field_moves": [],
+      "optional": [],
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S18",
+              "id": "S18",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S18": {
+              "page": 4,
+              "issues": [
+                "current_actor_required"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S18": 4
+          },
+          "source": "S18"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S9",
+              "id": "S9",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S9": {
+              "page": 3,
+              "issues": [
+                "current_actor_required"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S9": 3
+          },
+          "source": "S9"
+        }
+      ],
+      "seen_saved": 1,
+      "question": "Stopping because the remaining submit_ids are already saved, prose-less tables (S5), or declined for missing actor attribution, and the already-read sections produced no self-contained sentence crediting DEFINE with the accent-injection change. The only material gap is that attribution: no direct span explicitly makes DEFINE the actor that shifts/injects the accent representation into the F5-TTS backbone (S2 is passive, S4's subject is 'the accent vector', and the antecedent sits only in context S20); a sentence explicitly attributing that modification to DEFINE would change the extension conclusion.",
+      "where": "",
+      "legacy_errors": [
+        "current_actor_required",
+        "current_actor_required",
+        "unresolved_at_close"
+      ],
+      "resolved": {
+        "P5.0": {
+          "decision": "withdraw",
+          "reason": "S2 is a passive clause ('The resulting representation is injected...') whose antecedent exists only in the non-primary context S20, and S4 makes 'the accent vector' the subject, so neither submit_id span explicitly names DEFINE as the actor performing the injection/shift; declined with current_actor_required and no alternative primary span supports the concrete change."
+        }
+      },
+      "open_gaps": [
+        "No direct submit_id sentence explicitly attributes the accent-representation injection/timestep-and-text-embedding shift to DEFINE as actor; the F5-TTS architectural extension therefore rests on the saved adoption fact plus context-only antecedent evidence."
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "BENCHMARK_COMPARISON",
+          "source": "S18",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "current_actor_required"
+          ]
+        },
+        {
+          "index": 1,
+          "kind": "BENCHMARK_COMPARISON",
+          "source": "S9",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "current_actor_required"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-ea7f011354d9e23e7060"
+      ],
+      "after": [
+        "C-ea7f011354d9e23e7060"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "NONE",
+      "unresolved": [
+        "The visible evidence covers the backbone adoption/extension and a direct joint listening-test comparison; no material unread lead remains. The only residual uncertainty is whether the passive accent-injection sentence (S2) is accepted as a METHOD_EXTENSION, since its antecedent is in the preceding paragraph; an explicit authors' comparison-protocol sentence could sharpen attribution but would not change the core conclusion.",
+        "current_actor_required",
+        "current_actor_required",
+        "open_claims",
+        "material_gap",
+        "Stopping because the remaining submit_ids are already saved, prose-less tables (S5), or declined for missing actor attribution, and the already-read sections produced no self-contained sentence crediting DEFINE with the accent-injection change. The only material gap is that attribution: no direct span explicitly makes DEFINE the actor that shifts/injects the accent representation into the F5-TTS backbone (S2 is passive, S4's subject is 'the accent vector', and the antecedent sits only in context S20); a sentence explicitly attributing that modification to DEFINE would change the extension conclusion."
+      ]
+    }
+  ],
+  "visible": true,
+  "profiles": [],
+  "basis": {
+    "status": "UNKNOWN",
+    "limitation": "Incomplete author identifiers or affiliations"
+  },
+  "evidence": {
+    "evidence_id": "E-d12241379e78",
+    "target": {
+      "title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+      "year": 2025,
+      "published": "2025-01-01",
+      "doi": "10.18653/v1/2025.acl-long.313",
+      "openalex_id": "https://openalex.org/W4412945617",
+      "semantic_id": "",
+      "arxiv_id": "2410.06885",
+      "authors": [
+        {
+          "name": "Yushen Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5079946802",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zhikang Niu",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "https://orcid.org/0009-0007-1880-7434",
+          "openalex_id": "https://openalex.org/A5108896784",
+          "semantic_id": ""
+        },
+        {
+          "name": "Ziyang Ma",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-8195-3262",
+          "openalex_id": "https://openalex.org/A5100438492",
+          "semantic_id": ""
+        },
+        {
+          "name": "Keqi Deng",
+          "affiliations": [
+            "University of Cambridge"
+          ],
+          "orcid": "https://orcid.org/0000-0003-1490-963X",
+          "openalex_id": "https://openalex.org/A5068367173",
+          "semantic_id": ""
+        },
+        {
+          "name": "Chunhui Wang",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0009-0009-7178-5742",
+          "openalex_id": "https://openalex.org/A5115695439",
+          "semantic_id": ""
+        },
+        {
+          "name": "JianZhao JianZhao",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5119204549",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "openalex_id": "https://openalex.org/A5043098653",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xie Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "https://orcid.org/0000-0001-7423-617X",
+          "openalex_id": "https://openalex.org/A5100329117",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 774,
+      "count_source": "OpenAlex",
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "landing": [
+        "https://doi.org/10.18653/v1/2025.acl-long.313",
+        "http://arxiv.org/abs/2410.06885"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://aclanthology.org/2025.acl-long.313.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2410.06885",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4412945617"
+      ],
+      "topic": "Speech Recognition and Synthesis",
+      "citation_history": {
+        "2026": 571,
+        "2025": 192,
+        "2024": 11
+      },
+      "citation_percentile": 0.99954396,
+      "fwci": 99.0009,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "This paper introduces F5-TTS, a fully non-autoregressive text-to-speech system based on flow matching with Diffusion Transformer (DiT). Without requiring complex designs such as duration model, text encoder, and phoneme alignment, the text input is simply padded with filler tokens to the same length as input speech, and then the denoising is performed for speech generation, which was originally proved feasible by E2 TTS. However, the original design of E2 TTS makes it hard to follow due to its slow convergence and low robustness. To address these issues, we first model the input with ConvNeXt to refine the text representation, making it easy to align with the speech. We further propose an inference-time Sway Sampling strategy, which significantly improves our model’s performance and efficiency. This sampling strategy for flow step can be easily applied to existing flow matching based models without retraining. Our design allows faster training and achieves an inference RTF of 0.15, which is greatly improved compared to state-of-the-art diffusion-based TTS models. Trained on a public 100K hours multilingual dataset, our F5-TTS exhibits highly natural and expressive zero-shot ability, seamless code-switching capability, and speed control efficiency. We have released all codes and checkpoints to promote community development, at https://SWivid.github.io/F5-TTS/ ."
+    },
+    "citing": {
+      "title": "DEFINE: Exemplar-Guided Accent Control for Zero-Shot TTS",
+      "year": 2026,
+      "published": "2026-09-26",
+      "doi": "",
+      "openalex_id": "",
+      "semantic_id": "",
+      "arxiv_id": "2609.32777",
+      "authors": [
+        {
+          "name": "Ambuj Mehrish",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Abhinaba Roy",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Alex Ivanov",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Tawsif Ahmed",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Dorien Herremans",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": null,
+      "count_source": "",
+      "venue": "",
+      "landing": [
+        "http://arxiv.org/abs/2609.32777v2"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://arxiv.org/pdf/2609.32777",
+          "source": "arXiv"
+        }
+      ],
+      "sources": [
+        "https://export.arxiv.org/api/query?search_query=all%3A%22F5-TTS%22&max_results=100&sortBy=submittedDate&sortOrder=descending"
+      ],
+      "topic": "",
+      "citation_history": {},
+      "citation_percentile": null,
+      "fwci": null,
+      "work_type": "",
+      "metrics_retrieved_at": "",
+      "abstract": "Zero-shot text-to-speech (TTS) can reproduce an unseen speaker from a short reference recording, but typically entangles speaker identity and accent within the same reference. We introduce DEFINE, an end-to-end framework that decouples these factors by conditioning speaker identity and target accent on separate audio exemplars. A single inference-time guidance weight continuously controls accent strength without retraining. Built on F5-TTS with parameter-efficient LoRA adaptation, DEFINE maps short accent exemplars into a conditioning space using an exemplar encoder supervised through learned accent prototypes, requiring neither accent labels at inference time nor post-synthesis waveform conversion. On seen accents, increasing accent guidance improves accent-probe accuracy from 6.5% to 19.6%. More importantly, a single DEFINE model generalizes accent control beyond its training accent set: on seen and out-of-domain accents, though not on held-out accents, it matches the accent transfer performance of a two-model TTS-voice-conversion cascade while achieving higher speaker similarity and comparable predicted speech quality. These results demonstrate that speaker identity and accent can be independently controlled from audio exemplars within a single zero-shot TTS model, including for accents unseen during training."
+    },
+    "relations": [
+      "arXiv recent lead"
+    ],
+    "document": {
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/2609.32777",
+      "sha256": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "file": "blobs/3a/3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06"
+    },
+    "excerpts": [
+      {
+        "quote": "Built on F5-TTS with parameter-efficient LoRA adaptation, DEFINE maps short accent exemplars into a conditioning space using an exemplar encoder supervised through learned accent prototypes, requiring neither accent labels at inference time nor post-synthesis waveform conversion.",
+        "context": "Zero-shot text-to-speech (TTS) can reproduce an unseen speaker from a short reference recording, but typically entangles speaker identity and accent within the same reference. We introduce DEFINE, an end-to-end framework that decouples these factors by conditioning speaker identity and target accent on separate audio exemplars. A single inference-time guidance weight continuously controls accent strength without retraining. Built on F5-TTS with parameter-efficient LoRA adaptation, DEFINE maps short accent exemplars into a conditioning space using an exemplar encoder supervised through learned accent prototypes, requiring neither accent labels at inference time nor post-synthesis waveform conversion. On seen accents, increasing accent guidance improves accent-probe accuracy from 6.5% to 19.6%. More importantly, a single DEFINE model generalizes accent control beyond its training accent set: on seen and out-of-domain accents, though not on held-out accents, it matches the accent transfer performance of a two-model TTS–voice-conversion cascade while achieving higher speaker similarity and comparable predicted speech quality. These results demonstrate that speaker identity and accent can be independently controlled from audio exemplars within a single zero-shot TTS model, including for accents unseen during training. 1 arXiv:2609.32777v2 [cs.SD] 30 Sep 2026",
+        "page": 1,
+        "section": "ABSTRACT",
+        "anchor": "F5-TTS",
+        "span_id": "S-83b3397652cb",
+        "block": 3,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          3
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-a4a717c31e96",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Recent zero-shot TTS models can reproduce the voice of an unseen speaker from only a few seconds of reference speech [1, 2, 3].",
+        "context": "Recent zero-shot TTS models can reproduce the voice of an unseen speaker from only a few seconds of reference speech [1, 2, 3]. However, the reference carries more than speaker identity: it also carries the speaker’s accent. There is no independent mechanism for requesting, for example, the reference speaker’s voice with a Scottish accent. This coupling is reinforced by training data in which each speaker is observed with a single native accent. The training objective therefore provides little incentive to represent them as independently controllable factors.",
+        "page": 1,
+        "section": "1. INTRODUCTION",
+        "anchor": "[1, 2, 3]",
+        "span_id": "S-147fa3964bda",
+        "block": 6,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          6
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-a4a717c31e96",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "The resulting representation is injected alongside the timestep and text conditioning of an F5-TTS [1] backbone.",
+        "context": "However, learning a useful global accent representation from the flow-matching objective alone provides only indirect supervision to the accent encoder. We address this with prototype anchoring. An exemplar encoder maps the accent clip to a conditioning vector, while a small learned table maintains one prototype for each training accent. During training, these prototypes provide stable targets that organize the accent representation space and supervise the exemplar encoder. The resulting representation is injected alongside the timestep and text conditioning of an F5-TTS [1] backbone. We keep the pretrained backbone frozen and perform parameter-efficient adaptation using LoRA [7]. Our main contributions are:",
+        "page": 1,
+        "section": "1. INTRODUCTION",
+        "anchor": "[1]",
+        "span_id": "S-42431c1b904b",
+        "block": 11,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          11
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-a4a717c31e96",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "Recent approaches use discrete speech representations [8] or flow matching over masked acoustic features [9, 3, 1], while earlier systems rely on explicit speaker encoders [10].",
+        "context": "Our work relates to three lines of research: zero-shot text-to-speech, explicit accent conditioning, and post-hoc accent conversion. Zeroshot TTS synthesizes speech in the voice of an unseen speaker from a short reference utterance. Recent approaches use discrete speech representations [8] or flow matching over masked acoustic features [9, 3, 1], while earlier systems rely on explicit speaker encoders [10]. In these formulations, the reference jointly specifies speaker identity and speaking characteristics, implicitly coupling accent with voice. Other work introduces accent as an explicit conditioning variable through labels or learned representations [5, 4, 11], with some methods additionally controlling accent strength [12]. These approaches provide direct control but are generally restricted to accents represented during training, requiring labelled data and model adaptation for new accents. Alternatively, accent conversion modifies",
+        "page": 1,
+        "section": "2. RELATED WORK",
+        "anchor": "[9, 3, 1]",
+        "span_id": "S-38bae0c84759",
+        "block": 13,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          13
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-a4a717c31e96",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "The accent vector shifts the timestep and text embeddings of a frozen F5-TTS backbone adapted with LoRA.",
+        "context": "Fig. 1: DEFINE overview. (a) Accent exemplars are encoded by a frozen XLS-R and pooled into one accent vector; (b) a learned per-accent prototype table supervises the encoder during training. The accent vector shifts the timestep and text embeddings of a frozen F5-TTS backbone adapted with LoRA. At inference the prototypes are discarded and a single weight w sets accent strength. Snowflake: frozen, flame: trained.",
+        "page": 2,
+        "section": "2. RELATED WORK",
+        "anchor": "F5-TTS",
+        "span_id": "S-791c67a8de8e",
+        "block": 14,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          14
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-a4a717c31e96",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "We build on F5-TTS [1] (Figure 1), a non-autoregressive text-tospeech model trained with conditional flow matching [17] on mel spectrograms.",
+        "context": "We build on F5-TTS [1] (Figure 1), a non-autoregressive text-tospeech model trained with conditional flow matching [17] on mel spectrograms. Let x1 ∈RT ×F denote the target mel spectrogram, x0 ∼N(0, I), and t ∼U(0, 1). Given xt = (1 −t)x0 + tx1, the network vθ learns the conditional vector field by minimizing:",
+        "page": 2,
+        "section": "3.1. Backbone and accent injection",
+        "anchor": "[1]",
+        "span_id": "S-aa571490c4cc",
+        "block": 16,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          16
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-a4a717c31e96",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "Real speech (reference) 0.436 [0.406, 0.464] -- -- 3.08 F5-TTS (stock) 0.079 [0.063, 0.096] 0.732 0.071 3.99 Cascade F5-TTS →Seed-VC 0.188 [0.166, 0.211] 0.600 0.056 3.92 DEFINE, accent off 0.065 [0.051, 0.079] 0.694 0.063 4.06 DEFINE (exemplar) 0.196 [0.173, 0.219] 0.624 0.067 3.93 – prototype lookup†, w=11 0.326 [0.300, 0.354] 0.592 0.075 3.88 – prototype lookup†, w=15 0.354 [0.327, 0.381] 0.562 0.089 3.77",
+        "context": "Real speech (reference) 0.436 [0.406, 0.464] -- -- 3.08 F5-TTS (stock) 0.079 [0.063, 0.096] 0.732 0.071 3.99 Cascade F5-TTS →Seed-VC 0.188 [0.166, 0.211] 0.600 0.056 3.92 DEFINE, accent off 0.065 [0.051, 0.079] 0.694 0.063 4.06 DEFINE (exemplar) 0.196 [0.173, 0.219] 0.624 0.067 3.93 – prototype lookup†, w=11 0.326 [0.300, 0.354] 0.592 0.075 3.88 – prototype lookup†, w=15 0.354 [0.327, 0.381] 0.562 0.089 3.77",
+        "page": 3,
+        "section": "3.2. Exemplar encoder and prototype anchoring",
+        "anchor": "F5-TTS",
+        "span_id": "S-95dd82c4c5a6",
+        "block": 58,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          58
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-a4a717c31e96",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Real speech (reference) 0.455 [0.402, 0.505] -- -- 3.18 F5-TTS (stock) 0.061 [0.037, 0.087] 0.737 0.073 3.99 Cascade F5-TTS →Seed-VC 0.175 [0.138, 0.212] 0.603 0.076 3.89 DEFINE, accent off 0.066 [0.042, 0.093] 0.698 0.057 4.05 DEFINE (exemplar) 0.127 [0.095, 0.161] 0.654 0.062 4.01",
+        "context": "Real speech (reference) 0.455 [0.402, 0.505] -- -- 3.18 F5-TTS (stock) 0.061 [0.037, 0.087] 0.737 0.073 3.99 Cascade F5-TTS →Seed-VC 0.175 [0.138, 0.212] 0.603 0.076 3.89 DEFINE, accent off 0.066 [0.042, 0.093] 0.698 0.057 4.05 DEFINE (exemplar) 0.127 [0.095, 0.161] 0.654 0.062 4.01",
+        "page": 3,
+        "section": "3.2. Exemplar encoder and prototype anchoring",
+        "anchor": "F5-TTS",
+        "span_id": "S-8118348db8da",
+        "block": 60,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          60
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-a4a717c31e96",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Real speech (reference) 0.333 [0.278, 0.389] -- -- 3.06 F5-TTS (stock) 0.024 [0.008, 0.044] 0.728 0.080 3.99 Cascade F5-TTS →Seed-VC 0.083 [0.052, 0.119] 0.601 0.047 3.94 DEFINE, accent off 0.048 [0.024, 0.075] 0.692 0.076 4.06 DEFINE (exemplar) 0.087 [0.056, 0.123] 0.640 0.074 3.97 objective is",
+        "context": "Real speech (reference) 0.333 [0.278, 0.389] -- -- 3.06 F5-TTS (stock) 0.024 [0.008, 0.044] 0.728 0.080 3.99 Cascade F5-TTS →Seed-VC 0.083 [0.052, 0.119] 0.601 0.047 3.94 DEFINE, accent off 0.048 [0.024, 0.075] 0.692 0.076 4.06 DEFINE (exemplar) 0.087 [0.056, 0.123] 0.640 0.074 3.97 objective is",
+        "page": 3,
+        "section": "3.2. Exemplar encoder and prototype anchoring",
+        "anchor": "F5-TTS",
+        "span_id": "S-f76c9930a0b0",
+        "block": 62,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          62,
+          63
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-a4a717c31e96",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Baselines include F5-TTS [1], DEFINE with accent guidance disabled",
+        "context": "Table 2: Guidance sweep. w=0 disables the accent term; the LoRA adapters remain active, so this is not identical to F5-TTS; larger w pushes further toward the accent. ACCex and SPK are exemplardriven; ACClk is the prototype-lookup bound and exists for seen accents only.\nBaselines include F5-TTS [1], DEFINE with accent guidance disabled",
+        "page": 3,
+        "section": "4. EXPERIMENTAL SETUP AND RESULTS",
+        "anchor": "[1]",
+        "span_id": "S-9ffee6872c76",
+        "block": 74,
+        "table_comparison": false,
+        "location": "table",
+        "end_page": 3,
+        "blocks": [
+          74
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-a4a717c31e96",
+        "table_caption": "Table 2: Guidance sweep. w=0 disables the accent term; the LoRA adapters remain active, so this is not identical to F5-TTS; larger w pushes further toward the accent. ACCex and SPK are exemplardriven; ACClk is the prototype-lookup bound and exists for seen accents only.",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "Each solver step uses one fused classifier-free call and one accent-conditioned call: three sequence evaluations against two for F5-TTS, whereas the cascade adds a full conversion pass over the waveform.",
+        "context": "Accent control and guidance. For seen accents, DEFINE raises ACC from 0.065 with guidance disabled to 0.196 at w=15, matching the Seed-VC cascade (0.188) with 0.024 higher SPK and equivalent predicted quality (Table 1). Unlike waveform conversion, DEFINE modulates accent within the synthesizer instead of re-rendering the generated voice through a separate converter, so identity is better preserved. Each solver step uses one fused classifier-free call and one accent-conditioned call: three sequence evaluations against two for F5-TTS, whereas the cascade adds a full conversion pass over the waveform. On accents absent from all training data DEFINE is statistically indistinguishable from the cascade (0.087 vs. 0.083) and improves over the same model with the accent disabled by +0.040 ACC (95% CI [+0.004, +0.079], paired over items) and over F5-TTS by +0.064 ([+0.032, +0.099]), though the cascade remains stronger on held-out accents (0.175 vs. 0.127). The sweep in Table 2 reveals",
+        "page": 3,
+        "section": "4.1. Results",
+        "anchor": "F5-TTS",
+        "span_id": "S-ef06c6d314a9",
+        "block": 75,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          75
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-a4a717c31e96",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "On accents absent from all training data DEFINE is statistically indistinguishable from the cascade (0.087 vs. 0.083) and improves over the same model with the accent disabled by +0.040 ACC (95% CI [+0.004, +0.079], paired over items) and over F5-TTS by +0.064 ([+0.032, +0.099]), though the cascade remains stronger on held-out accents (0.175 vs. 0.127).",
+        "context": "Accent control and guidance. For seen accents, DEFINE raises ACC from 0.065 with guidance disabled to 0.196 at w=15, matching the Seed-VC cascade (0.188) with 0.024 higher SPK and equivalent predicted quality (Table 1). Unlike waveform conversion, DEFINE modulates accent within the synthesizer instead of re-rendering the generated voice through a separate converter, so identity is better preserved. Each solver step uses one fused classifier-free call and one accent-conditioned call: three sequence evaluations against two for F5-TTS, whereas the cascade adds a full conversion pass over the waveform. On accents absent from all training data DEFINE is statistically indistinguishable from the cascade (0.087 vs. 0.083) and improves over the same model with the accent disabled by +0.040 ACC (95% CI [+0.004, +0.079], paired over items) and over F5-TTS by +0.064 ([+0.032, +0.099]), though the cascade remains stronger on held-out accents (0.175 vs. 0.127). The sweep in Table 2 reveals",
+        "page": 3,
+        "section": "4.1. Results",
+        "anchor": "F5-TTS",
+        "span_id": "S-5ff3e0b8c327",
+        "block": 75,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          75
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-a4a717c31e96",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "(a) DEFINE against F5-TTS and the cascade; (b) the same model at three guidance weights. 11 listeners, 10 trials per part, giving 110 votes per part.",
+        "context": "Fig. 2: Listening test on seen accents. All DEFINE samples use prototype-lookup, i.e. accents given as a label, at w=11, where the accent change is clearly perceptible. (a) DEFINE against F5-TTS and the cascade; (b) the same model at three guidance weights. 11 listeners, 10 trials per part, giving 110 votes per part. Bars show the share of votes each option received, with 95% Wilson intervals.",
+        "page": 4,
+        "section": "4.1. Results",
+        "anchor": "F5-TTS",
+        "span_id": "S-0dc0b41de93f",
+        "block": 93,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          93
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-a4a717c31e96",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "The first part puts DEFINE at w=11 against F5-TTS and the F5-TTS–Seed-VC cascade.",
+        "context": "To determine how the accent changes are perceived by the human ear, we ran a listening test on the seen-accent set. Samples use the prototype-lookup configuration, which fixes the conditioning path so the test isolates accent control from encoder quality: decoder, injection and guidance are identical to the exemplar system. 11 listeners completed two parts of ten trials each (four England targets, three India, three US). Each trial gave a reference clip of the target accent, a clip of the reference voice, and three synthesised samples in random order, and the listener picked the sample closest to the target accent. Each part therefore gives 110 votes against a chance rate of 0.333. Fig. 2 summarises both parts. Systems. The first part puts DEFINE at w=11 against F5-TTS and the F5-TTS–Seed-VC cascade. DEFINE took 77 of the 110 votes (0.70, 95% CI [0.61, 0.78]), the cascade 23 (0.21) and F5-TTS 10 (0.09), DEFINE was the most-picked system for 9 of 11 listeners (binomial test against chance, p = 0.0014). Listeners thus favour the single-pass output over the two-model cascade by a wide margin. Guidance weight. The second part compares w=0, w=11 and w=23 from the same model, with 11, 52 and 47 votes respectively. Guidance off falls far below chance (p < 10−7), so the accent listeners hear comes from the guidance term and not from the LoRA adaptation on its own. The two active settings are not separable (p=0.69). Since speaker similarity keeps falling as w grows (Table 2), a moderate w is the better operating point.",
+        "page": 4,
+        "section": "4.2. Listening test",
+        "anchor": "F5-TTS",
+        "span_id": "S-c5c0875178f2",
+        "block": 95,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          95
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-a4a717c31e96",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "DEFINE took 77 of the 110 votes (0.70, 95% CI [0.61, 0.78]), the cascade 23 (0.21) and F5-TTS 10 (0.09), DEFINE was the most-picked system for 9 of 11 listeners (binomial test against chance, p = 0.0014).",
+        "context": "To determine how the accent changes are perceived by the human ear, we ran a listening test on the seen-accent set. Samples use the prototype-lookup configuration, which fixes the conditioning path so the test isolates accent control from encoder quality: decoder, injection and guidance are identical to the exemplar system. 11 listeners completed two parts of ten trials each (four England targets, three India, three US). Each trial gave a reference clip of the target accent, a clip of the reference voice, and three synthesised samples in random order, and the listener picked the sample closest to the target accent. Each part therefore gives 110 votes against a chance rate of 0.333. Fig. 2 summarises both parts. Systems. The first part puts DEFINE at w=11 against F5-TTS and the F5-TTS–Seed-VC cascade. DEFINE took 77 of the 110 votes (0.70, 95% CI [0.61, 0.78]), the cascade 23 (0.21) and F5-TTS 10 (0.09), DEFINE was the most-picked system for 9 of 11 listeners (binomial test against chance, p = 0.0014). Listeners thus favour the single-pass output over the two-model cascade by a wide margin. Guidance weight. The second part compares w=0, w=11 and w=23 from the same model, with 11, 52 and 47 votes respectively. Guidance off falls far below chance (p < 10−7), so the accent listeners hear comes from the guidance term and not from the LoRA adaptation on its own. The two active settings are not separable (p=0.69). Since speaker similarity keeps falling as w grows (Table 2), a moderate w is the better operating point.",
+        "page": 4,
+        "section": "4.2. Listening test",
+        "anchor": "F5-TTS",
+        "span_id": "S-dc1ae99b2a54",
+        "block": 95,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          95
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-a4a717c31e96",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      }
+    ],
+    "kind": "方法采用",
+    "status": "VERIFIED",
+    "reason": "DEFINE builds on F5-TTS with parameter-efficient LoRA adaptation.",
+    "confidence": 0.9,
+    "classifier": "llm",
+    "labels": [
+      "方法采用"
+    ],
+    "support": {
+      "方法采用": [
+        "S-83b3397652cb"
+      ]
+    },
+    "findings": [
+      {
+        "label": "方法采用",
+        "span_id": "S-83b3397652cb",
+        "quote": "Built on F5-TTS with parameter-efficient LoRA adaptation, DEFINE maps short accent exemplars into a conditioning space using an exemplar encoder supervised through learned accent prototypes, requiring neither accent labels at inference time nor post-synthesis waveform conversion.",
+        "reason": "DEFINE builds on F5-TTS with parameter-efficient LoRA adaptation.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "DEFINE builds on F5-TTS with parameter-efficient LoRA adaptation.",
+        "citing_action": "DEFINE builds on F5-TTS with parameter-efficient LoRA adaptation.",
+        "limitations": ""
+      }
+    ],
+    "reference": {
+      "reference_id": "R-a4a717c31e96",
+      "method": "title_author",
+      "text": "Yushen Chen, Zhikang Niu, Ziyang Ma, Keqi Deng, Chunhui Wang, JianZhao JianZhao, Kai Yu, and Xie Chen, “F5-tts: A fairytaler that fakes fluent and faithful speech with flow matching,” in Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), 2025, pp. 6255–6271.",
+      "page": 5,
+      "number": 1,
+      "author_key": "chen",
+      "year_key": "2025"
+    },
+    "stage": "classified",
+    "author_overlap": "未发现作者重合线索"
+  },
+  "map": {
+    "S1": {
+      "evidence_id": "S-83b3397652cb",
+      "document_id": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "page": 1,
+      "section": "ABSTRACT",
+      "text": "Built on F5-TTS with parameter-efficient LoRA adaptation, DEFINE maps short accent exemplars into a conditioning space using an exemplar encoder supervised through learned accent prototypes, requiring neither accent labels at inference time nor post-synthesis waveform conversion.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 3,
+      "source_hash": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "grouped": false,
+      "location": "body",
+      "end_page": 1
+    },
+    "S2": {
+      "evidence_id": "S-42431c1b904b",
+      "document_id": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "page": 1,
+      "section": "1. INTRODUCTION",
+      "text": "The resulting representation is injected alongside the timestep and text conditioning of an F5-TTS [1] backbone.",
+      "anchor": "[1]",
+      "paragraph_id": 11,
+      "source_hash": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "grouped": false,
+      "location": "body",
+      "end_page": 1
+    },
+    "S3": {
+      "evidence_id": "S-5ff3e0b8c327",
+      "document_id": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "page": 3,
+      "section": "4.1. Results",
+      "text": "On accents absent from all training data DEFINE is statistically indistinguishable from the cascade (0.087 vs. 0.083) and improves over the same model with the accent disabled by +0.040 ACC (95% CI [+0.004, +0.079], paired over items) and over F5-TTS by +0.064 ([+0.032, +0.099]), though the cascade remains stronger on held-out accents (0.175 vs. 0.127).",
+      "anchor": "F5-TTS",
+      "paragraph_id": 75,
+      "source_hash": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "grouped": false,
+      "location": "body",
+      "end_page": 3
+    },
+    "S4": {
+      "evidence_id": "S-791c67a8de8e",
+      "document_id": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "page": 2,
+      "section": "2. RELATED WORK",
+      "text": "The accent vector shifts the timestep and text embeddings of a frozen F5-TTS backbone adapted with LoRA.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 14,
+      "source_hash": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "grouped": false,
+      "location": "body",
+      "end_page": 2
+    },
+    "S5": {
+      "evidence_id": "S-95dd82c4c5a6",
+      "document_id": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "page": 3,
+      "section": "3.2. Exemplar encoder and prototype anchoring",
+      "text": "Real speech (reference) 0.436 [0.406, 0.464] -- -- 3.08 F5-TTS (stock) 0.079 [0.063, 0.096] 0.732 0.071 3.99 Cascade F5-TTS →Seed-VC 0.188 [0.166, 0.211] 0.600 0.056 3.92 DEFINE, accent off 0.065 [0.051, 0.079] 0.694 0.063 4.06 DEFINE (exemplar) 0.196 [0.173, 0.219] 0.624 0.067 3.93 – prototype lookup†, w=11 0.326 [0.300, 0.354] 0.592 0.075 3.88 – prototype lookup†, w=15 0.354 [0.327, 0.381] 0.562 0.089 3.77",
+      "anchor": "F5-TTS",
+      "paragraph_id": 58,
+      "source_hash": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "grouped": false,
+      "location": "body",
+      "end_page": 3
+    },
+    "S6": {
+      "evidence_id": "S-761e1969411bd8716f33",
+      "document_id": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "page": 1,
+      "section": "ABSTRACT",
+      "text": "Built on F5-TTS with parameter-efficient LoRA adaptation, DEFINE maps short accent exemplars into a conditioning space using an exemplar encoder supervised through learned accent prototypes, requiring neither accent labels at inference time nor post-synthesis waveform conversion. On seen accents, increasing accent guidance improves accent-probe accuracy from 6.5% to 19.6%.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 3,
+      "source_hash": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "grouped": false,
+      "location": "body",
+      "end_page": 1,
+      "context_of": "S-83b3397652cb",
+      "same_block": true
+    },
+    "S7": {
+      "evidence_id": "S-e0401ca57f8eee698a35",
+      "document_id": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "page": 1,
+      "section": "1. INTRODUCTION",
+      "text": "The resulting representation is injected alongside the timestep and text conditioning of an F5-TTS [1] backbone. We keep the pretrained backbone frozen and perform parameter-efficient adaptation using LoRA [7].",
+      "anchor": "[1]",
+      "paragraph_id": 11,
+      "source_hash": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "grouped": false,
+      "location": "body",
+      "end_page": 1,
+      "context_of": "S-42431c1b904b",
+      "same_block": true
+    },
+    "S8": {
+      "evidence_id": "S-32755ed4ed2e2815533c",
+      "document_id": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "page": 2,
+      "section": "2. RELATED WORK",
+      "text": "The accent vector shifts the timestep and text embeddings of a frozen F5-TTS backbone adapted with LoRA. At inference the prototypes are discarded and a single weight w sets accent strength.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 14,
+      "source_hash": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "grouped": false,
+      "location": "body",
+      "end_page": 2,
+      "context_of": "S-791c67a8de8e",
+      "same_block": true
+    },
+    "S9": {
+      "evidence_id": "S-ef06c6d314a9",
+      "document_id": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "page": 3,
+      "section": "4.1. Results",
+      "text": "Each solver step uses one fused classifier-free call and one accent-conditioned call: three sequence evaluations against two for F5-TTS, whereas the cascade adds a full conversion pass over the waveform.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 75,
+      "source_hash": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "grouped": false,
+      "location": "body",
+      "end_page": 3
+    },
+    "S10": {
+      "evidence_id": "S-c5d946762f1dc4788eb6",
+      "document_id": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "page": 3,
+      "section": "4.1. Results",
+      "text": "Each solver step uses one fused classifier-free call and one accent-conditioned call: three sequence evaluations against two for F5-TTS, whereas the cascade adds a full conversion pass over the waveform. On accents absent from all training data DEFINE is statistically indistinguishable from the cascade (0.087 vs.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 75,
+      "source_hash": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "grouped": false,
+      "location": "body",
+      "end_page": 3,
+      "context_of": "S-ef06c6d314a9",
+      "same_block": true
+    },
+    "S11": {
+      "evidence_id": "S-17cd7d6bd0c038aaa512",
+      "document_id": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "page": 2,
+      "section": "3.1. Backbone and accent injection",
+      "paragraph_id": 16,
+      "offset": 0,
+      "text": "We build on F5-TTS [1] (Figure 1), a non-autoregressive text-tospeech model trained with conditional flow matching [17] on mel spectrograms.",
+      "anchor": "",
+      "source_hash": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06"
+    },
+    "S12": {
+      "evidence_id": "S-30c934cb18fee2a6d37d",
+      "document_id": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "page": 2,
+      "section": "3.1. Backbone and accent injection",
+      "paragraph_id": 16,
+      "offset": 141,
+      "text": "Let x1 ∈RT ×F denote the target mel spectrogram, x0 ∼N(0, I), and t ∼U(0, 1).",
+      "anchor": "",
+      "source_hash": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06"
+    },
+    "S13": {
+      "evidence_id": "S-36d8da87ca56e741d805",
+      "document_id": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "page": 2,
+      "section": "3.1. Backbone and accent injection",
+      "paragraph_id": 16,
+      "offset": 219,
+      "text": "Given xt = (1 −t)x0 + tx1, the network vθ learns the conditional vector field by minimizing:",
+      "anchor": "",
+      "source_hash": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06"
+    },
+    "S14": {
+      "evidence_id": "S-c00bde831d9acfd4eeb5",
+      "document_id": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "page": 2,
+      "section": "3.1. Backbone and accent injection",
+      "paragraph_id": 17,
+      "offset": 0,
+      "text": "∥m ⊙∆vθ∥2",
+      "anchor": "",
+      "source_hash": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06"
+    },
+    "S15": {
+      "evidence_id": "S-64aea36782212f07ecde",
+      "document_id": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "page": 2,
+      "section": "3.1. Backbone and accent injection",
+      "paragraph_id": 18,
+      "offset": 0,
+      "text": "Lfm = Et,x0,x1",
+      "anchor": "",
+      "source_hash": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06"
+    },
+    "S16": {
+      "evidence_id": "S-1391c7890afba2be645c",
+      "document_id": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "page": 2,
+      "section": "3.1. Backbone and accent injection",
+      "paragraph_id": 19,
+      "offset": 0,
+      "text": "\u0002",
+      "anchor": "",
+      "source_hash": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06"
+    },
+    "S17": {
+      "evidence_id": "S-1f0ad80d2bfd4310f179",
+      "document_id": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "page": 2,
+      "section": "3.1. Backbone and accent injection",
+      "paragraph_id": 20,
+      "offset": 0,
+      "text": "2 \u0003",
+      "anchor": "",
+      "source_hash": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06"
+    },
+    "S18": {
+      "evidence_id": "S-dc1ae99b2a54",
+      "document_id": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "page": 4,
+      "section": "4.2. Listening test",
+      "text": "DEFINE took 77 of the 110 votes (0.70, 95% CI [0.61, 0.78]), the cascade 23 (0.21) and F5-TTS 10 (0.09), DEFINE was the most-picked system for 9 of 11 listeners (binomial test against chance, p = 0.0014).",
+      "anchor": "F5-TTS",
+      "paragraph_id": 95,
+      "source_hash": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "grouped": false,
+      "location": "body",
+      "end_page": 4
+    },
+    "S19": {
+      "evidence_id": "S-2053712cbcc30a956a80",
+      "document_id": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "page": 4,
+      "section": "4.2. Listening test",
+      "text": "DEFINE took 77 of the 110 votes (0.70, 95% CI [0.61, 0.78]), the cascade 23 (0.21) and F5-TTS 10 (0.09), DEFINE was the most-picked system for 9 of 11 listeners (binomial test against chance, p = 0.0014). Listeners thus favour the single-pass output over the two-model cascade by a wide margin.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 95,
+      "source_hash": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "grouped": false,
+      "location": "body",
+      "end_page": 4,
+      "context_of": "S-dc1ae99b2a54",
+      "same_block": true
+    },
+    "S20": {
+      "evidence_id": "S-55dc83b71d5d2c0af8a3",
+      "document_id": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "page": 1,
+      "section": "1. INTRODUCTION",
+      "text": "However, learning a useful global accent representation from the flow-matching objective alone provides only indirect supervision to the accent encoder. We address this with prototype anchoring. An exemplar encoder maps the accent clip to a conditioning vector, while a small learned table maintains one prototype for each training accent. During training, these prototypes provide stable targets that organize the accent representation space and supervise the exemplar encoder. The resulting representation is injected alongside the timestep and text conditioning of an F5-TTS [1] backbone. We keep the pretrained backbone frozen and perform parameter-efficient adaptation using LoRA [7]. Our main contributions are:",
+      "anchor": "[1]",
+      "paragraph_id": 11,
+      "source_hash": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "grouped": false,
+      "location": "body",
+      "end_page": 1,
+      "context_of": "S-42431c1b904b"
+    },
+    "S21": {
+      "evidence_id": "S-e382c8b0ae0b4a25236c",
+      "document_id": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "page": 1,
+      "section": "1. INTRODUCTION",
+      "paragraph_id": 9,
+      "offset": 0,
+      "text": "1https://github.com/AMAAI-Lab/define",
+      "anchor": "",
+      "source_hash": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06"
+    },
+    "S22": {
+      "evidence_id": "S-6c794d4716b24144cb18",
+      "document_id": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "page": 1,
+      "section": "1. INTRODUCTION",
+      "paragraph_id": 10,
+      "offset": 0,
+      "text": "reference audio specifies who should speak, while a separate short accent exemplar specifies how the generated speech should be accented.",
+      "anchor": "",
+      "source_hash": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06"
+    },
+    "S23": {
+      "evidence_id": "S-5fe4aa5588f99087ff52",
+      "document_id": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "page": 1,
+      "section": "1. INTRODUCTION",
+      "paragraph_id": 10,
+      "offset": 138,
+      "text": "The accent exemplar is encoded directly into a conditioning representation and injected into the TTS model, avoiding a separate waveform-conversion stage.",
+      "anchor": "",
+      "source_hash": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06"
+    },
+    "S24": {
+      "evidence_id": "S-47f445933de7ed06fb36",
+      "document_id": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "page": 1,
+      "section": "1. INTRODUCTION",
+      "paragraph_id": 10,
+      "offset": 293,
+      "text": "A key feature of DEFINE is that at inference time, a single guidance weight w controls the contribution of accent conditioning.",
+      "anchor": "",
+      "source_hash": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06"
+    },
+    "S25": {
+      "evidence_id": "S-58b5480b42e68a05ee5f",
+      "document_id": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "page": 1,
+      "section": "1. INTRODUCTION",
+      "paragraph_id": 10,
+      "offset": 421,
+      "text": "Setting w=0 removes the contribution of accent-conditioning, while increasing w progressively strengthens the influence of the target accent.",
+      "anchor": "",
+      "source_hash": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06"
+    },
+    "S26": {
+      "evidence_id": "S-ccab7fa24cd1b197516f",
+      "document_id": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06",
+      "page": 1,
+      "section": "1. INTRODUCTION",
+      "paragraph_id": 11,
+      "offset": 0,
+      "text": "However, learning a useful global accent representation from the flow-matching objective alone provides only indirect supervision to the accent encoder.",
+      "anchor": "",
+      "source_hash": "3a49476e36df082dc724bc18f0ce41090bdb77733eba6594c9fdfe185a224b06"
+    }
+  },
+  "assessment": {
+    "facts": [
+      "METHOD_ADOPTION"
+    ],
+    "stage": "classified",
+    "state": "classified"
+  },
+  "seconds": 347.81,
+  "cost": {
+    "model": 6
+  }
+}

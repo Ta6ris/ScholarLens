@@ -71,6 +71,9 @@ def review(raw,st,visible,idx,ref,edge):
     if not isinstance(raw,dict):
         return ["fact:object_required"],{}
     item=raw.copy()
+    if st.get("v88") or st.get("v89"):
+        from .v88 import narrow
+        item,visible=narrow(item,visible,idx)
     src=item.get("source")
     k=src.get("id") if isinstance(src,dict) else src
     if not isinstance(k,str) or k not in visible:

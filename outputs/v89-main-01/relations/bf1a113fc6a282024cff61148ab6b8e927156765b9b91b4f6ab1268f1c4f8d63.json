@@ -1,0 +1,2218 @@
+{
+  "key": "F5-TTS",
+  "id": "C298",
+  "fp": "bf1a113fc6a282024cff61148ab6b8e927156765b9b91b4f6ab1268f1c4f8d63",
+  "title": "Towards Flow-Matching-based TTS without Classifier-Free Guidance",
+  "eid": "E-c0b8b575b8fc",
+  "origin": "external",
+  "stage": "classified",
+  "stop": "PARTIAL",
+  "claims": [
+    {
+      "kind": "POSITIVE_EVALUATION",
+      "evidence": [
+        "S5"
+      ],
+      "statement": "F5-TTS is reported to demonstrate highly natural, smooth speech synthesis and seamless code-switching in zero-shot generation, a significant improvement over other diffusion-model TTS systems.",
+      "beneficiary": "target",
+      "advantage": "highly natural, smooth speech synthesis and seamless code-switch in zero-shot generation tasks, a significant improvement over other diffusion model TTS models",
+      "modification": "",
+      "clause": "",
+      "joint": false,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-06549c9719868bc155fc",
+      "anchor_id": "S-800165ca7af3",
+      "proof": "While maintaining a concise text-to-speech generation process, F5-TTS demonstrates highly natural, smooth speech synthesis and seamless code-switch in zero-shot generation tasks, a significant improvement over other diffusion model TTS models.",
+      "page": 2,
+      "supporting_evidence_ids": [
+        "S-800165ca7af3"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-800165ca7af3",
+          "document_id": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+          "page": 2,
+          "section": "C. F5-TTS",
+          "text": "While maintaining a concise text-to-speech generation process, F5-TTS demonstrates highly natural, smooth speech synthesis and seamless code-switch in zero-shot generation tasks, a significant improvement over other diffusion model TTS models.",
+          "anchor": "F5-TTS",
+          "paragraph_id": 28,
+          "source_hash": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+          "grouped": false,
+          "location": "body",
+          "end_page": 2
+        }
+      ],
+      "attribution_scope": "unique",
+      "reason": "F5-TTS is reported to demonstrate highly natural, smooth speech synthesis and seamless code-switching in zero-shot generation, a significant improvement over other diffusion-model TTS systems.",
+      "action": "F5-TTS is reported to demonstrate highly natural, smooth speech synthesis and seamless code-switching in zero-shot generation, a significant improvement over other diffusion-model TTS systems.",
+      "contribution": "F5-TTS is reported to demonstrate highly natural, smooth speech synthesis and seamless code-switching in zero-shot generation, a significant improvement over other diffusion-model TTS systems.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2025.acl-long.313",
+      "citing_work_id": "10.48550/arxiv.2504.20334",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S5",
+            "id": "S5",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S5",
+        "behavior": "S5",
+        "qualifier": "S5",
+        "original_grouped": false,
+        "text": "While maintaining a concise text-to-speech generation process, F5-TTS demonstrates highly natural, smooth speech synthesis and seamless code-switch in zero-shot generation tasks, a significant improvement over other diffusion model TTS models.",
+        "page": 2,
+        "normalizations": [],
+        "per_anchor": {
+          "S5": {
+            "page": 2,
+            "issues": []
+          }
+        },
+        "fields": {
+          "advantage": {
+            "id": "S5",
+            "offset": 83,
+            "length": 159
+          }
+        },
+        "attribution": "",
+        "source": "S5"
+      },
+      "finding_id": "F-f3adcdf6a980"
+    },
+    {
+      "kind": "BENCHMARK_COMPARISON",
+      "evidence": [
+        "S3"
+      ],
+      "statement": "Compared with the baseline F5-TTS, the proposed method achieves a 9× inference speed-up while preserving comparable speech quality.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": false,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-654be7661ec82a1c05af",
+      "anchor_id": "S-6ea3d7cefad7",
+      "proof": "Experimental results show that our method achieves a 9× inference speed-up compared to the baseline F5-TTS, while preserving comparable speech quality.",
+      "page": 1,
+      "supporting_evidence_ids": [
+        "S-6ea3d7cefad7"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-6ea3d7cefad7",
+          "document_id": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+          "page": 1,
+          "section": "章节未辨识",
+          "text": "Experimental results show that our method achieves a 9× inference speed-up compared to the baseline F5-TTS, while preserving comparable speech quality.",
+          "anchor": "F5-TTS",
+          "paragraph_id": 5,
+          "source_hash": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+          "grouped": false,
+          "location": "body",
+          "end_page": 1
+        }
+      ],
+      "attribution_scope": "unique",
+      "reason": "Compared with the baseline F5-TTS, the proposed method achieves a 9× inference speed-up while preserving comparable speech quality.",
+      "action": "Compared with the baseline F5-TTS, the proposed method achieves a 9× inference speed-up while preserving comparable speech quality.",
+      "contribution": "Compared with the baseline F5-TTS, the proposed method achieves a 9× inference speed-up while preserving comparable speech quality.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2025.acl-long.313",
+      "citing_work_id": "10.48550/arxiv.2504.20334",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S3",
+            "id": "S3",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S3",
+        "behavior": "S3",
+        "qualifier": null,
+        "original_grouped": false,
+        "text": "Experimental results show that our method achieves a 9× inference speed-up compared to the baseline F5-TTS, while preserving comparable speech quality.",
+        "page": 1,
+        "normalizations": [],
+        "per_anchor": {
+          "S3": {
+            "page": 1,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "attribution": "",
+        "source": "S3"
+      },
+      "finding_id": "F-a1357f02e7ca"
+    },
+    {
+      "kind": "BACKGROUND_MENTION",
+      "evidence": [
+        "S4"
+      ],
+      "statement": "F5-TTS is described as a flow-matching TTS model with a Diffusion Transformer that avoids duration models, text encoders, and phoneme alignment by filling character sequences and training on text-guided speech filling.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": false,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-55f41ee50e94613b6c20",
+      "anchor_id": "S-b761ada8b533",
+      "proof": "The F5-TTS [6] model is based on flow matching with Diffusion Transformer (DiT), which effectively avoids complex designs such as duration models, text encoders, and phoneme alignment by directly populating the character sequences and employing a simple textguided speech filling task for training.",
+      "page": 2,
+      "supporting_evidence_ids": [
+        "S-b761ada8b533"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-b761ada8b533",
+          "document_id": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+          "page": 2,
+          "section": "C. F5-TTS",
+          "text": "The F5-TTS [6] model is based on flow matching with Diffusion Transformer (DiT), which effectively avoids complex designs such as duration models, text encoders, and phoneme alignment by directly populating the character sequences and employing a simple textguided speech filling task for training.",
+          "anchor": "[6]",
+          "paragraph_id": 28,
+          "source_hash": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+          "grouped": false,
+          "location": "body",
+          "end_page": 2
+        }
+      ],
+      "attribution_scope": "unique",
+      "reason": "F5-TTS is described as a flow-matching TTS model with a Diffusion Transformer that avoids duration models, text encoders, and phoneme alignment by filling character sequences and training on text-guided speech filling.",
+      "action": "F5-TTS is described as a flow-matching TTS model with a Diffusion Transformer that avoids duration models, text encoders, and phoneme alignment by filling character sequences and training on text-guided speech filling.",
+      "contribution": "F5-TTS is described as a flow-matching TTS model with a Diffusion Transformer that avoids duration models, text encoders, and phoneme alignment by filling character sequences and training on text-guided speech filling.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2025.acl-long.313",
+      "citing_work_id": "10.48550/arxiv.2504.20334",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S4",
+            "id": "S4",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S4",
+        "behavior": "S4",
+        "qualifier": null,
+        "original_grouped": false,
+        "text": "The F5-TTS [6] model is based on flow matching with Diffusion Transformer (DiT), which effectively avoids complex designs such as duration models, text encoders, and phoneme alignment by directly populating the character sequences and employing a simple textguided speech filling task for training.",
+        "page": 2,
+        "normalizations": [],
+        "per_anchor": {
+          "S4": {
+            "page": 2,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "attribution": "",
+        "source": "S4"
+      },
+      "finding_id": "F-3f9510faa37f"
+    },
+    {
+      "kind": "ACTUAL_USE",
+      "evidence": [
+        "S12",
+        "S13"
+      ],
+      "statement": "The authors adopted F5-TTS as a representative flow-matching TTS model for their case study; they report that their method halves the computational cost per sampling step without degrading generated speech quality relative to the CFG-based F5-TTS baseline.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": false,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-8bac5411ceedc5ea0ba8",
+      "anchor_id": "S-e1bdcc29e0c9",
+      "proof": "To validate the feasibility of this approach, we adopt F5-TTS, a representative flow-matching-based TTS model, as a case study.",
+      "page": 1,
+      "supporting_evidence_ids": [
+        "S-e1bdcc29e0c9",
+        "S-f0a767f11561eb47e8bc"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-e1bdcc29e0c9",
+          "document_id": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+          "page": 1,
+          "section": "I. INTRODUCTION",
+          "text": "To validate the feasibility of this approach, we adopt F5-TTS, a representative flow-matching-based TTS model, as a case study.",
+          "anchor": "F5-TTS",
+          "paragraph_id": 11,
+          "source_hash": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+          "grouped": false,
+          "location": "body",
+          "end_page": 1,
+          "following": "Experimental results show that our method can effectively halve the computational cost per sampling step without degrading the generated speech quality compared to the baseline F5-TTS with CFG."
+        },
+        {
+          "evidence_id": "S-f0a767f11561eb47e8bc",
+          "document_id": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+          "page": 1,
+          "section": "I. INTRODUCTION",
+          "text": "To validate the feasibility of this approach, we adopt F5-TTS, a representative flow-matching-based TTS model, as a case study. Experimental results show that our method can effectively halve the computational cost per sampling step without degrading the generated speech quality compared to the baseline F5-TTS with CFG.",
+          "anchor": "F5-TTS",
+          "paragraph_id": 11,
+          "source_hash": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+          "grouped": false,
+          "location": "body",
+          "end_page": 1,
+          "context_of": "S-e1bdcc29e0c9",
+          "same_block": true
+        }
+      ],
+      "attribution_scope": "unique",
+      "reason": "The authors adopted F5-TTS as a representative flow-matching TTS model for their case study; they report that their method halves the computational cost per sampling step without degrading generated speech quality relative to the CFG-based F5-TTS baseline.",
+      "action": "The authors adopted F5-TTS as a representative flow-matching TTS model for their case study; they report that their method halves the computational cost per sampling step without degrading generated speech quality relative to the CFG-based F5-TTS baseline.",
+      "contribution": "The authors adopted F5-TTS as a representative flow-matching TTS model for their case study; they report that their method halves the computational cost per sampling step without degrading generated speech quality relative to the CFG-based F5-TTS baseline.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2025.acl-long.313",
+      "citing_work_id": "10.48550/arxiv.2504.20334",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S12",
+            "id": "S12",
+            "offset": 0,
+            "method": "exact"
+          },
+          {
+            "raw": "S13",
+            "id": "S13",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S12",
+        "behavior": "S12",
+        "qualifier": null,
+        "original_grouped": false,
+        "text": "To validate the feasibility of this approach, we adopt F5-TTS, a representative flow-matching-based TTS model, as a case study.",
+        "page": 1,
+        "normalizations": [],
+        "per_anchor": {
+          "S12": {
+            "page": 1,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "attribution": "S12 explicitly says 'we adopt F5-TTS ... as a case study,' identifying the citing authors' use of F5-TTS; S13 immediately reports the linked result for that case study.",
+        "source": "S12",
+        "outcome": {
+          "id": "S13",
+          "parent": "S12",
+          "page": 1,
+          "offset": 128,
+          "length": 193,
+          "quote": "Experimental results show that our method can effectively halve the computational cost per sampling step without degrading the generated speech quality compared to the baseline F5-TTS with CFG.",
+          "evidence_id": "S-f0a767f11561eb47e8bc"
+        }
+      }
+    },
+    {
+      "kind": "BACKGROUND_MENTION",
+      "evidence": [
+        "S2"
+      ],
+      "statement": "The F5-TTS base model used as the baseline is described as having a 22-layer, 16-head, 1024-dimensional DiT block and a 4-layer, 512-dimensional ConvNeXt V2 module, totaling 335.8M parameters.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": false,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-994de93972ada4b2d6d0",
+      "anchor_id": "S-ddc49b3f3ccb",
+      "proof": "We follow the F5-TTS setup and use the base model as our baseline, which consists of 22 layers, 16 attention heads, and a 1024-dimensional embedding for the DiT block; and 4 layers with a 512-dimensional embedding for the ConvNeXt V2 module, totaling 335.8M parameters.",
+      "page": 3,
+      "supporting_evidence_ids": [
+        "S-ddc49b3f3ccb"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-ddc49b3f3ccb",
+          "document_id": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+          "page": 3,
+          "section": "B. Model and training configurations",
+          "text": "We follow the F5-TTS setup and use the base model as our baseline, which consists of 22 layers, 16 attention heads, and a 1024-dimensional embedding for the DiT block; and 4 layers with a 512-dimensional embedding for the ConvNeXt V2 module, totaling 335.8M parameters.",
+          "anchor": "F5-TTS",
+          "paragraph_id": 62,
+          "source_hash": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+          "grouped": false,
+          "location": "body",
+          "end_page": 3
+        }
+      ],
+      "attribution_scope": "unique",
+      "reason": "The F5-TTS base model used as the baseline is described as having a 22-layer, 16-head, 1024-dimensional DiT block and a 4-layer, 512-dimensional ConvNeXt V2 module, totaling 335.8M parameters.",
+      "action": "The F5-TTS base model used as the baseline is described as having a 22-layer, 16-head, 1024-dimensional DiT block and a 4-layer, 512-dimensional ConvNeXt V2 module, totaling 335.8M parameters.",
+      "contribution": "The F5-TTS base model used as the baseline is described as having a 22-layer, 16-head, 1024-dimensional DiT block and a 4-layer, 512-dimensional ConvNeXt V2 module, totaling 335.8M parameters.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2025.acl-long.313",
+      "citing_work_id": "10.48550/arxiv.2504.20334",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S2",
+            "id": "S2",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S2",
+        "behavior": "S2",
+        "qualifier": null,
+        "original_grouped": false,
+        "text": "We follow the F5-TTS setup and use the base model as our baseline, which consists of 22 layers, 16 attention heads, and a 1024-dimensional embedding for the DiT block; and 4 layers with a 512-dimensional embedding for the ConvNeXt V2 module, totaling 335.8M parameters.",
+        "page": 3,
+        "normalizations": [],
+        "per_anchor": {
+          "S2": {
+            "page": 3,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "attribution": "S2 explicitly describes the F5-TTS base model configuration used as the baseline.",
+        "source": "S2"
+      },
+      "finding_id": "F-39cb302a53de"
+    }
+  ],
+  "shown": [
+    "S-800165ca7af3",
+    "S-14020277eff8ff49",
+    "S-2566e476b01d879f",
+    "S-a1f8e65ec8891aab54c3",
+    "S-e3c1fc6a96674882b1b1",
+    "S-a427ce7c617f70f5b1a2",
+    "S-9e66d8ac0ea01485b215",
+    "S-5b575c69c10e",
+    "S-ddc49b3f3ccb",
+    "S-6ea3d7cefad7",
+    "S-b761ada8b533"
+  ],
+  "B": true,
+  "A": false,
+  "independent": false,
+  "snippets": [
+    {
+      "span_id": "S-5b575c69c10e",
+      "text": "• We validate our approach on F5-TTS, effectively halving the inference cost without compromising the quality of the generated speech.",
+      "page": 1,
+      "section": "I. INTRODUCTION",
+      "marker": "F5-TTS",
+      "grouped": false,
+      "version": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+      "location": "body",
+      "next_sentence": "Moreover, the proposed method can be seamlessly integrated with existing optimized sampling strategies, resulting in further speedup.",
+      "other_anchors": 23
+    },
+    {
+      "span_id": "S-ddc49b3f3ccb",
+      "text": "We follow the F5-TTS setup and use the base model as our baseline, which consists of 22 layers, 16 attention heads, and a 1024-dimensional embedding for the DiT block; and 4 layers with a 512-dimensional embedding for the ConvNeXt V2 module, totaling 335.8M parameters.",
+      "page": 3,
+      "section": "B. Model and training configurations",
+      "marker": "F5-TTS",
+      "grouped": false,
+      "version": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+      "location": "body",
+      "next_sentence": "All models are trained for 500K updates with a frame-level batch size of 307,200 audio frames (approximately 0.91 hours of audio data) using 8 NVIDIA A800 80G GPUs.",
+      "other_anchors": 23
+    },
+    {
+      "span_id": "S-6ea3d7cefad7",
+      "text": "Experimental results show that our method achieves a 9× inference speed-up compared to the baseline F5-TTS, while preserving comparable speech quality.",
+      "page": 1,
+      "section": "章节未辨识",
+      "marker": "F5-TTS",
+      "grouped": false,
+      "version": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+      "location": "body",
+      "next_sentence": "We will release the code and models to support reproducibility and foster further research in this area.",
+      "other_anchors": 23
+    }
+  ],
+  "cases": [
+    {
+      "author_overlap": "标识符确认作者重合",
+      "case_id": "B-E-c0b8b575b8fc-F-f3adcdf6a980",
+      "evidence_id": "E-c0b8b575b8fc",
+      "target_paper_id": "10.18653/v1/2025.acl-long.313",
+      "citing_paper_id": "10.48550/arxiv.2504.20334",
+      "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+      "impact_types": [
+        "POSITIVE_EVALUATION"
+      ],
+      "important_person_ids": [],
+      "important_team_ids": [],
+      "identity_evidence_ids": [],
+      "supporting_finding_ids": [
+        "F-f3adcdf6a980"
+      ],
+      "span_id": "S-800165ca7af3",
+      "evidence_span": "While maintaining a concise text-to-speech generation process, F5-TTS demonstrates highly natural, smooth speech synthesis and seamless code-switch in zero-shot generation tasks, a significant improvement over other diffusion model TTS models.",
+      "context": "The F5-TTS [6] model is based on flow matching with Diffusion Transformer (DiT), which effectively avoids complex designs such as duration models, text encoders, and phoneme alignment by directly populating the character sequences and employing a simple textguided speech filling task for training. In addition, F5-TTS introduces a Sway Sampling strategy for inference, which significantly improves model performance and efficiency, and can be easily applied to other flow-matching-based models without retraining. While maintaining a concise text-to-speech generation process, F5-TTS demonstrates highly natural, smooth speech synthesis and seamless code-switch in zero-shot generation tasks, a significant improvement over other diffusion model TTS models.",
+      "page": 2,
+      "section": "C. F5-TTS",
+      "pdf_sha256": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+      "source_url": "https://arxiv.org/pdf/2504.20334",
+      "citation_marker": "F5-TTS",
+      "attribution_scope": "PAPER_AUTHORSHIP",
+      "target_contribution": "F5-TTS is reported to demonstrate highly natural, smooth speech synthesis and seamless code-switching in zero-shot generation, a significant improvement over other diffusion-model TTS systems.",
+      "citing_action": "F5-TTS is reported to demonstrate highly natural, smooth speech synthesis and seamless code-switching in zero-shot generation, a significant improvement over other diffusion-model TTS systems.",
+      "attribution_reason": "F5-TTS is reported to demonstrate highly natural, smooth speech synthesis and seamless code-switching in zero-shot generation, a significant improvement over other diffusion-model TTS systems.",
+      "confidence": 0.9,
+      "verification_status": "VERIFIED",
+      "limitations": [
+        "标识符确认作者重合"
+      ]
+    }
+  ],
+  "status": "COAUTHOR",
+  "issues": [
+    "specific_resource_missing",
+    "negated_or_hypothetical",
+    "current_actor_required",
+    "specific_resource_missing",
+    "Does the paper explicitly adopt F5-TTS as its case-study model in a directly attributable source, resolving the rejected actual-use claim?",
+    "open_claims"
+  ],
+  "steps": [
+    {
+      "visible": [
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "before": [],
+      "errors": [
+        "specific_resource_missing",
+        "negated_or_hypothetical",
+        "current_actor_required",
+        "specific_resource_missing"
+      ],
+      "added": [],
+      "reviews": [
+        [],
+        [
+          "specific_resource_missing"
+        ],
+        [
+          "negated_or_hypothetical"
+        ],
+        [],
+        [
+          "current_actor_required"
+        ],
+        [
+          "specific_resource_missing"
+        ],
+        []
+      ],
+      "proposals": [
+        {
+          "kind": "POSITIVE_EVALUATION",
+          "source": {
+            "id": "S5",
+            "advantage": "highly natural, smooth speech synthesis and seamless code-switch in zero-shot generation tasks, a significant improvement over other diffusion model TTS models"
+          },
+          "beneficiary": "target",
+          "statement": "F5-TTS is reported to demonstrate highly natural, smooth speech synthesis and seamless code-switching in zero-shot generation, a significant improvement over other diffusion-model TTS systems."
+        },
+        {
+          "kind": "PROTOCOL_REUSE",
+          "source": {
+            "id": "S6"
+          },
+          "statement": "The authors followed the F5-TTS evaluation setup and used the LibriSpeech-PC subset as the English test set."
+        },
+        {
+          "kind": "ACTUAL_USE",
+          "source": {
+            "id": "S1"
+          },
+          "statement": "The authors validate their approach on F5-TTS as the case-study model, using it to show that their method halves inference cost without compromising generated speech quality."
+        },
+        {
+          "kind": "BENCHMARK_COMPARISON",
+          "source": {
+            "id": "S3"
+          },
+          "statement": "Compared with the baseline F5-TTS, the proposed method achieves a 9× inference speed-up while preserving comparable speech quality."
+        },
+        {
+          "kind": "BENCHMARK_COMPARISON",
+          "source": {
+            "id": "S7"
+          },
+          "statement": "In the comparison of proposed F5-TTS trained with model guidance against baseline F5-TTS, training flow-matching models without CFG is reported to give more stable training and faster convergence."
+        },
+        {
+          "kind": "PROTOCOL_REUSE",
+          "source": {
+            "id": "S2"
+          },
+          "statement": "The authors follow the F5-TTS setup and use its base model as the baseline, adopting the specified 22-layer DiT and 4-layer ConvNeXt V2 configuration totaling 335.8M parameters."
+        },
+        {
+          "kind": "BACKGROUND_MENTION",
+          "source": {
+            "id": "S4"
+          },
+          "statement": "F5-TTS is described as a flow-matching TTS model with a Diffusion Transformer that avoids duration models, text encoders, and phoneme alignment by filling character sequences and training on text-guided speech filling."
+        }
+      ],
+      "executed": true,
+      "action": "review",
+      "field_moves": [],
+      "optional": [],
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S5",
+              "id": "S5",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S5",
+          "behavior": "S5",
+          "qualifier": "S5",
+          "original_grouped": false,
+          "text": "While maintaining a concise text-to-speech generation process, F5-TTS demonstrates highly natural, smooth speech synthesis and seamless code-switch in zero-shot generation tasks, a significant improvement over other diffusion model TTS models.",
+          "page": 2,
+          "normalizations": [],
+          "per_anchor": {
+            "S5": {
+              "page": 2,
+              "issues": []
+            }
+          },
+          "fields": {
+            "advantage": {
+              "id": "S5",
+              "offset": 83,
+              "length": 159
+            }
+          },
+          "attribution": "",
+          "source": "S5",
+          "accepted_id": "C-06549c9719868bc155fc"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S6",
+              "id": "S6",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S6": {
+              "page": 3,
+              "issues": [
+                "specific_resource_missing"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S6": 3
+          },
+          "source": "S6"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S1",
+              "id": "S1",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S1": {
+              "page": 1,
+              "issues": [
+                "negated_or_hypothetical"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S1": 1
+          },
+          "source": "S1"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S3",
+              "id": "S3",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S3",
+          "behavior": "S3",
+          "qualifier": null,
+          "original_grouped": false,
+          "text": "Experimental results show that our method achieves a 9× inference speed-up compared to the baseline F5-TTS, while preserving comparable speech quality.",
+          "page": 1,
+          "normalizations": [],
+          "per_anchor": {
+            "S3": {
+              "page": 1,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "attribution": "",
+          "source": "S3",
+          "accepted_id": "C-654be7661ec82a1c05af"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S7",
+              "id": "S7",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S7": {
+              "page": 4,
+              "issues": [
+                "current_actor_required"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S7": 4
+          },
+          "source": "S7"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S2",
+              "id": "S2",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S2": {
+              "page": 3,
+              "issues": [
+                "specific_resource_missing"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S2": 3
+          },
+          "source": "S2"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S4",
+              "id": "S4",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S4",
+          "behavior": "S4",
+          "qualifier": null,
+          "original_grouped": false,
+          "text": "The F5-TTS [6] model is based on flow matching with Diffusion Transformer (DiT), which effectively avoids complex designs such as duration models, text encoders, and phoneme alignment by directly populating the character sequences and employing a simple textguided speech filling task for training.",
+          "page": 2,
+          "normalizations": [],
+          "per_anchor": {
+            "S4": {
+              "page": 2,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "attribution": "",
+          "source": "S4",
+          "accepted_id": "C-55f41ee50e94613b6c20"
+        }
+      ],
+      "seen_saved": 0,
+      "question": "No material gap remains: the visible evidence covers actual use, setup reuse, positive assessment, and speed/quality/training comparisons. A different conclusion would require evidence that F5-TTS was not the model tested or that the stated baseline comparison was misattributed.",
+      "where": "",
+      "review_close": true,
+      "pending": {
+        "P1.1": {
+          "kind": "PROTOCOL_REUSE",
+          "source": {
+            "id": "S6"
+          },
+          "statement": "The authors followed the F5-TTS evaluation setup and used the LibriSpeech-PC subset as the English test set.",
+          "error": "specific_resource_missing"
+        },
+        "P1.2": {
+          "kind": "ACTUAL_USE",
+          "source": {
+            "id": "S1"
+          },
+          "statement": "The authors validate their approach on F5-TTS as the case-study model, using it to show that their method halves inference cost without compromising generated speech quality.",
+          "error": "negated_or_hypothetical"
+        },
+        "P1.4": {
+          "kind": "BENCHMARK_COMPARISON",
+          "source": {
+            "id": "S7"
+          },
+          "statement": "In the comparison of proposed F5-TTS trained with model guidance against baseline F5-TTS, training flow-matching models without CFG is reported to give more stable training and faster convergence.",
+          "error": "current_actor_required"
+        },
+        "P1.5": {
+          "kind": "PROTOCOL_REUSE",
+          "source": {
+            "id": "S2"
+          },
+          "statement": "The authors follow the F5-TTS setup and use its base model as the baseline, adopting the specified 22-layer DiT and 4-layer ConvNeXt V2 configuration totaling 335.8M parameters.",
+          "error": "specific_resource_missing"
+        }
+      },
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "POSITIVE_EVALUATION",
+          "source": "S5",
+          "status": "saved",
+          "id": "C-06549c9719868bc155fc",
+          "issues": []
+        },
+        {
+          "index": 1,
+          "kind": "PROTOCOL_REUSE",
+          "source": "S6",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "specific_resource_missing"
+          ]
+        },
+        {
+          "index": 2,
+          "kind": "ACTUAL_USE",
+          "source": "S1",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "negated_or_hypothetical"
+          ]
+        },
+        {
+          "index": 3,
+          "kind": "BENCHMARK_COMPARISON",
+          "source": "S3",
+          "status": "saved",
+          "id": "C-654be7661ec82a1c05af",
+          "issues": []
+        },
+        {
+          "index": 4,
+          "kind": "BENCHMARK_COMPARISON",
+          "source": "S7",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "current_actor_required"
+          ]
+        },
+        {
+          "index": 5,
+          "kind": "PROTOCOL_REUSE",
+          "source": "S2",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "specific_resource_missing"
+          ]
+        },
+        {
+          "index": 6,
+          "kind": "BACKGROUND_MENTION",
+          "source": "S4",
+          "status": "saved",
+          "id": "C-55f41ee50e94613b6c20",
+          "issues": []
+        }
+      ],
+      "saved_after": [
+        "C-06549c9719868bc155fc",
+        "C-654be7661ec82a1c05af",
+        "C-55f41ee50e94613b6c20"
+      ],
+      "after": [
+        "C-06549c9719868bc155fc",
+        "C-654be7661ec82a1c05af",
+        "C-55f41ee50e94613b6c20"
+      ],
+      "new": [
+        "C-06549c9719868bc155fc",
+        "C-55f41ee50e94613b6c20",
+        "C-654be7661ec82a1c05af"
+      ],
+      "revised": [],
+      "related": [],
+      "progress": "FACT",
+      "unresolved": [
+        "specific_resource_missing",
+        "negated_or_hypothetical",
+        "current_actor_required",
+        "specific_resource_missing"
+      ]
+    },
+    {
+      "visible": [
+        "S6",
+        "S1",
+        "S7",
+        "S2",
+        "S5",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S3",
+        "S4"
+      ],
+      "before": [
+        "C-06549c9719868bc155fc",
+        "C-654be7661ec82a1c05af",
+        "C-55f41ee50e94613b6c20"
+      ],
+      "errors": [],
+      "added": [
+        "S12",
+        "S13"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "field_moves": [],
+      "optional": [],
+      "details": [],
+      "seen_saved": 3,
+      "menu_key": "anchor:3",
+      "question": "Does the paper explicitly adopt F5-TTS as its case-study model in a directly attributable source, resolving the rejected actual-use claim?",
+      "where": "anchor:3",
+      "actual": [
+        "anchor",
+        "S-e1bdcc29e0c9"
+      ],
+      "receipt": [],
+      "saved_after": [
+        "C-06549c9719868bc155fc",
+        "C-654be7661ec82a1c05af",
+        "C-55f41ee50e94613b6c20"
+      ],
+      "after": [
+        "C-06549c9719868bc155fc",
+        "C-654be7661ec82a1c05af",
+        "C-55f41ee50e94613b6c20"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [
+        "S12"
+      ],
+      "progress": "ANCHOR",
+      "unresolved": [
+        "specific_resource_missing",
+        "negated_or_hypothetical",
+        "current_actor_required",
+        "specific_resource_missing",
+        "Does the paper explicitly adopt F5-TTS as its case-study model in a directly attributable source, resolving the rejected actual-use claim?"
+      ]
+    },
+    {
+      "visible": [
+        "S6",
+        "S1",
+        "S7",
+        "S2",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "before": [
+        "C-06549c9719868bc155fc",
+        "C-654be7661ec82a1c05af",
+        "C-55f41ee50e94613b6c20"
+      ],
+      "errors": [
+        "open_claims"
+      ],
+      "added": [],
+      "reviews": [
+        [],
+        []
+      ],
+      "proposals": [
+        {
+          "kind": "ACTUAL_USE",
+          "source": {
+            "id": "S12"
+          },
+          "statement": "The authors adopted F5-TTS as a representative flow-matching TTS model for their case study; they report that their method halves the computational cost per sampling step without degrading generated speech quality relative to the CFG-based F5-TTS baseline.",
+          "outcome": {
+            "id": "S13",
+            "quote": "Experimental results show that our method can effectively halve the computational cost per sampling step without degrading the generated speech quality compared to the baseline F5-TTS with CFG."
+          },
+          "reason": "S12 explicitly says 'we adopt F5-TTS ... as a case study,' identifying the citing authors' use of F5-TTS; S13 immediately reports the linked result for that case study."
+        },
+        {
+          "kind": "BACKGROUND_MENTION",
+          "source": {
+            "id": "S2"
+          },
+          "statement": "The F5-TTS base model used as the baseline is described as having a 22-layer, 16-head, 1024-dimensional DiT block and a 4-layer, 512-dimensional ConvNeXt V2 module, totaling 335.8M parameters.",
+          "reason": "S2 explicitly describes the F5-TTS base model configuration used as the baseline."
+        }
+      ],
+      "executed": true,
+      "action": "finish",
+      "field_moves": [],
+      "optional": [],
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S12",
+              "id": "S12",
+              "offset": 0,
+              "method": "exact"
+            },
+            {
+              "raw": "S13",
+              "id": "S13",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S12",
+          "behavior": "S12",
+          "qualifier": null,
+          "original_grouped": false,
+          "text": "To validate the feasibility of this approach, we adopt F5-TTS, a representative flow-matching-based TTS model, as a case study.",
+          "page": 1,
+          "normalizations": [],
+          "per_anchor": {
+            "S12": {
+              "page": 1,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "attribution": "S12 explicitly says 'we adopt F5-TTS ... as a case study,' identifying the citing authors' use of F5-TTS; S13 immediately reports the linked result for that case study.",
+          "source": "S12",
+          "outcome": {
+            "id": "S13",
+            "parent": "S12",
+            "page": 1,
+            "offset": 128,
+            "length": 193,
+            "quote": "Experimental results show that our method can effectively halve the computational cost per sampling step without degrading the generated speech quality compared to the baseline F5-TTS with CFG.",
+            "evidence_id": "S-f0a767f11561eb47e8bc"
+          },
+          "accepted_id": "C-8bac5411ceedc5ea0ba8"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S2",
+              "id": "S2",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S2",
+          "behavior": "S2",
+          "qualifier": null,
+          "original_grouped": false,
+          "text": "We follow the F5-TTS setup and use the base model as our baseline, which consists of 22 layers, 16 attention heads, and a 1024-dimensional embedding for the DiT block; and 4 layers with a 512-dimensional embedding for the ConvNeXt V2 module, totaling 335.8M parameters.",
+          "page": 3,
+          "normalizations": [],
+          "per_anchor": {
+            "S2": {
+              "page": 3,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "attribution": "S2 explicitly describes the F5-TTS base model configuration used as the baseline.",
+          "source": "S2",
+          "accepted_id": "C-994de93972ada4b2d6d0"
+        }
+      ],
+      "seen_saved": 3,
+      "question": "Stopping after the case-study use and linked halving result are captured; a source showing the result was not attributable to the authors' method or that F5-TTS was not actually used would change the conclusion.",
+      "where": "",
+      "legacy_errors": [
+        "unresolved_at_close"
+      ],
+      "resolved": {
+        "P1.1": {
+          "decision": "withdraw",
+          "reason": "S6 names an evaluation dataset and a general F5-TTS setup, but does not specify enough reusable protocol details to support PROTOCOL_REUSE as framed."
+        },
+        "P1.4": {
+          "decision": "withdraw",
+          "reason": "S7's 'proposed F5-TTS' wording does not unambiguously establish the citing authors as the actor in the comparison, so the stronger stability/convergence claim is not safe."
+        },
+        "P1.5": {
+          "decision": "withdraw",
+          "reason": "S2 supports a background description of the F5-TTS base architecture, not a sufficiently specific PROTOCOL_REUSE of F5-TTS."
+        }
+      },
+      "open_gaps": [],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "ACTUAL_USE",
+          "source": "S12",
+          "status": "saved",
+          "id": "C-8bac5411ceedc5ea0ba8",
+          "issues": []
+        },
+        {
+          "index": 1,
+          "kind": "BACKGROUND_MENTION",
+          "source": "S2",
+          "status": "saved",
+          "id": "C-994de93972ada4b2d6d0",
+          "issues": []
+        }
+      ],
+      "saved_after": [
+        "C-06549c9719868bc155fc",
+        "C-654be7661ec82a1c05af",
+        "C-55f41ee50e94613b6c20",
+        "C-8bac5411ceedc5ea0ba8",
+        "C-994de93972ada4b2d6d0"
+      ],
+      "after": [
+        "C-06549c9719868bc155fc",
+        "C-654be7661ec82a1c05af",
+        "C-55f41ee50e94613b6c20",
+        "C-8bac5411ceedc5ea0ba8",
+        "C-994de93972ada4b2d6d0"
+      ],
+      "new": [
+        "C-8bac5411ceedc5ea0ba8",
+        "C-994de93972ada4b2d6d0"
+      ],
+      "revised": [],
+      "related": [],
+      "progress": "FACT",
+      "unresolved": [
+        "specific_resource_missing",
+        "negated_or_hypothetical",
+        "current_actor_required",
+        "specific_resource_missing",
+        "Does the paper explicitly adopt F5-TTS as its case-study model in a directly attributable source, resolving the rejected actual-use claim?",
+        "open_claims"
+      ]
+    }
+  ],
+  "visible": true,
+  "profiles": [],
+  "basis": {
+    "status": "COAUTHOR",
+    "author_position": 4,
+    "matching_ids": {
+      "orcid": "0009-0007-1880-7434",
+      "openalex_id": "a5108896784"
+    }
+  },
+  "evidence": {
+    "evidence_id": "E-c0b8b575b8fc",
+    "target": {
+      "title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+      "year": 2025,
+      "published": "2025-01-01",
+      "doi": "10.18653/v1/2025.acl-long.313",
+      "openalex_id": "https://openalex.org/W4412945617",
+      "semantic_id": "",
+      "arxiv_id": "2410.06885",
+      "authors": [
+        {
+          "name": "Yushen Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5079946802",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zhikang Niu",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "https://orcid.org/0009-0007-1880-7434",
+          "openalex_id": "https://openalex.org/A5108896784",
+          "semantic_id": ""
+        },
+        {
+          "name": "Ziyang Ma",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-8195-3262",
+          "openalex_id": "https://openalex.org/A5100438492",
+          "semantic_id": ""
+        },
+        {
+          "name": "Keqi Deng",
+          "affiliations": [
+            "University of Cambridge"
+          ],
+          "orcid": "https://orcid.org/0000-0003-1490-963X",
+          "openalex_id": "https://openalex.org/A5068367173",
+          "semantic_id": ""
+        },
+        {
+          "name": "Chunhui Wang",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0009-0009-7178-5742",
+          "openalex_id": "https://openalex.org/A5115695439",
+          "semantic_id": ""
+        },
+        {
+          "name": "JianZhao JianZhao",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5119204549",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "openalex_id": "https://openalex.org/A5043098653",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xie Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "https://orcid.org/0000-0001-7423-617X",
+          "openalex_id": "https://openalex.org/A5100329117",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 774,
+      "count_source": "OpenAlex",
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "landing": [
+        "https://doi.org/10.18653/v1/2025.acl-long.313",
+        "http://arxiv.org/abs/2410.06885"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://aclanthology.org/2025.acl-long.313.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2410.06885",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4412945617"
+      ],
+      "topic": "Speech Recognition and Synthesis",
+      "citation_history": {
+        "2026": 571,
+        "2025": 192,
+        "2024": 11
+      },
+      "citation_percentile": 0.99954396,
+      "fwci": 99.0009,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "This paper introduces F5-TTS, a fully non-autoregressive text-to-speech system based on flow matching with Diffusion Transformer (DiT). Without requiring complex designs such as duration model, text encoder, and phoneme alignment, the text input is simply padded with filler tokens to the same length as input speech, and then the denoising is performed for speech generation, which was originally proved feasible by E2 TTS. However, the original design of E2 TTS makes it hard to follow due to its slow convergence and low robustness. To address these issues, we first model the input with ConvNeXt to refine the text representation, making it easy to align with the speech. We further propose an inference-time Sway Sampling strategy, which significantly improves our model’s performance and efficiency. This sampling strategy for flow step can be easily applied to existing flow matching based models without retraining. Our design allows faster training and achieves an inference RTF of 0.15, which is greatly improved compared to state-of-the-art diffusion-based TTS models. Trained on a public 100K hours multilingual dataset, our F5-TTS exhibits highly natural and expressive zero-shot ability, seamless code-switching capability, and speed control efficiency. We have released all codes and checkpoints to promote community development, at https://SWivid.github.io/F5-TTS/ ."
+    },
+    "citing": {
+      "title": "Towards Flow-Matching-based TTS without Classifier-Free Guidance",
+      "year": 2025,
+      "published": "2025-04-29",
+      "doi": "10.48550/arxiv.2504.20334",
+      "openalex_id": "https://openalex.org/W4417168574",
+      "semantic_id": "",
+      "arxiv_id": "2504.20334",
+      "authors": [
+        {
+          "name": "Yuzhe Liang",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5114117046",
+          "semantic_id": ""
+        },
+        {
+          "name": "Wenzhe Liu",
+          "affiliations": [
+            "Kuaishou (China)"
+          ],
+          "orcid": "https://orcid.org/0000-0001-7509-8557",
+          "openalex_id": "https://openalex.org/A5100679521",
+          "semantic_id": ""
+        },
+        {
+          "name": "Chunyu Qiang",
+          "affiliations": [
+            "Kuaishou (China)"
+          ],
+          "orcid": "https://orcid.org/0009-0007-2290-3074",
+          "openalex_id": "https://openalex.org/A5028353824",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zhikang Niu",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "https://orcid.org/0009-0007-1880-7434",
+          "openalex_id": "https://openalex.org/A5108896784",
+          "semantic_id": ""
+        },
+        {
+          "name": "Yushen Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5079946802",
+          "semantic_id": ""
+        },
+        {
+          "name": "Ziyang Ma",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-8195-3262",
+          "openalex_id": "https://openalex.org/A5100438492",
+          "semantic_id": ""
+        },
+        {
+          "name": "Wenxi Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7938-9033",
+          "openalex_id": "https://openalex.org/A5090739497",
+          "semantic_id": ""
+        },
+        {
+          "name": "Nan Li",
+          "affiliations": [
+            "Kuaishou (China)"
+          ],
+          "orcid": "https://orcid.org/0000-0001-8951-2747",
+          "openalex_id": "https://openalex.org/A5100685861",
+          "semantic_id": ""
+        },
+        {
+          "name": "Chen Zhang",
+          "affiliations": [
+            "Kuaishou (China)"
+          ],
+          "orcid": "https://orcid.org/0000-0002-8878-0560",
+          "openalex_id": "https://openalex.org/A5100374147",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xie Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "https://orcid.org/0000-0001-7423-617X",
+          "openalex_id": "https://openalex.org/A5100329117",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 5,
+      "count_source": "OpenAlex",
+      "venue": "arXiv",
+      "landing": [
+        "http://arxiv.org/abs/2504.20334"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://arxiv.org/pdf/2504.20334",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4417168574"
+      ],
+      "topic": "Speech Recognition and Synthesis",
+      "citation_history": {
+        "2026": 4,
+        "2025": 1
+      },
+      "citation_percentile": null,
+      "fwci": null,
+      "work_type": "preprint",
+      "metrics_retrieved_at": "",
+      "abstract": "Flow matching has demonstrated strong generative capabilities and has become a core component in modern Text-to-Speech (TTS) systems. To ensure high-quality speech synthesis, Classifier-Free Guidance (CFG) is widely used during the inference of flow-matching-based TTS models. However, CFG incurs substantial computational cost as it requires two forward passes, which hinders its applicability in real-time scenarios. In this paper, we explore removing CFG from flow-matching-based TTS models to improve inference efficiency, while maintaining performance. Specifically, we reformulated the flow matching training target to directly approximate the CFG optimization trajectory. This training method eliminates the need for unconditional model evaluation and guided tuning during inference, effectively cutting the computational overhead in half. Furthermore, It can be seamlessly integrated with existing optimized sampling strategies. We validate our approach using the F5-TTS model on the LibriTTS dataset. Experimental results show that our method achieves a 9$\\times$ inference speed-up compared to the baseline F5-TTS, while preserving comparable speech quality. We will release the code and models to support reproducibility and foster further research in this area."
+    },
+    "relations": [
+      "OpenAlex publication_date:asc",
+      "arXiv recent lead"
+    ],
+    "document": {
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/2504.20334",
+      "sha256": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+      "file": "blobs/0e/0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0"
+    },
+    "excerpts": [
+      {
+        "quote": "We validate our approach using the F5-TTS model on the LibriTTS dataset.",
+        "context": "Abstract—Flow matching has demonstrated strong generative capabilities and has become a core component in modern Text-to-Speech (TTS) systems. To ensure high-quality speech synthesis, Classifier-Free Guidance (CFG) is widely used during the inference of flow-matchingbased TTS models. However, CFG incurs substantial computational cost as it requires two forward passes, which hinders its applicability in real-time scenarios. In this paper, we explore removing CFG from flow-matching-based TTS models to improve inference efficiency, while maintaining performance. Specifically, we reformulated the flow matching training target to directly approximate the CFG optimization trajectory. This training method eliminates the need for unconditional model evaluation and guided tuning during inference, effectively cutting the computational overhead in half. Furthermore, It can be seamlessly integrated with existing optimized sampling strategies. We validate our approach using the F5-TTS model on the LibriTTS dataset. Experimental results show that our method achieves a 9× inference speed-up compared to the baseline F5-TTS, while preserving comparable speech quality. We will release the code and models to support reproducibility and foster further research in this area.",
+        "page": 1,
+        "section": "章节未辨识",
+        "anchor": "F5-TTS",
+        "span_id": "S-2f1bf919242b",
+        "block": 5,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          5
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-84d2d29e9a10",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Experimental results show that our method achieves a 9× inference speed-up compared to the baseline F5-TTS, while preserving comparable speech quality.",
+        "context": "Abstract—Flow matching has demonstrated strong generative capabilities and has become a core component in modern Text-to-Speech (TTS) systems. To ensure high-quality speech synthesis, Classifier-Free Guidance (CFG) is widely used during the inference of flow-matchingbased TTS models. However, CFG incurs substantial computational cost as it requires two forward passes, which hinders its applicability in real-time scenarios. In this paper, we explore removing CFG from flow-matching-based TTS models to improve inference efficiency, while maintaining performance. Specifically, we reformulated the flow matching training target to directly approximate the CFG optimization trajectory. This training method eliminates the need for unconditional model evaluation and guided tuning during inference, effectively cutting the computational overhead in half. Furthermore, It can be seamlessly integrated with existing optimized sampling strategies. We validate our approach using the F5-TTS model on the LibriTTS dataset. Experimental results show that our method achieves a 9× inference speed-up compared to the baseline F5-TTS, while preserving comparable speech quality. We will release the code and models to support reproducibility and foster further research in this area.",
+        "page": 1,
+        "section": "章节未辨识",
+        "anchor": "F5-TTS",
+        "span_id": "S-6ea3d7cefad7",
+        "block": 5,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          5
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-84d2d29e9a10",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "To validate the feasibility of this approach, we adopt F5-TTS, a representative flow-matching-based TTS model, as a case study.",
+        "context": "Most prior work on optimizing diffusion-based TTS models has focused on reducing the number of sampling steps. However, another core factor affecting inference efficiency is the widespread use of classifier-free guidance (CFG), which requires performing both conditional and unconditional inference for each sampling step, effectively doubling the computational overhead during inference. In the field of image generation, Tang et al. [20] proposed a model-guidance training approach that enables diffusion models to remove the need for CFG at inference time. It is important to note that this method was primarily designed for class-conditional tasks, where the model is trained to generate images based on fixed categories; its application to text-to-speech remains underexplored. Inspired by this pioneering work, in this paper, we explore enhancing speech generation by modifying the flow matching training target, specifically for textconditioned and audio-conditioned tasks, such as TTS. Our goal is to enable the model to perform only conditional predictions during inference, eliminating the need for unconditional predictions required by traditional CFG. To validate the feasibility of this approach, we adopt F5-TTS, a representative flow-matching-based TTS model, as a case study. Experimental results show that our method can effectively halve the computational cost per sampling step without degrading the generated speech quality compared to the baseline F5-TTS with CFG. Furthermore, our method can be seamlessly combined with advanced sampling strategies to achieve additional speedup, highlighting its potential for real-time applications.",
+        "page": 1,
+        "section": "I. INTRODUCTION",
+        "anchor": "F5-TTS",
+        "span_id": "S-e1bdcc29e0c9",
+        "block": 11,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          11
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-84d2d29e9a10",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Experimental results show that our method can effectively halve the computational cost per sampling step without degrading the generated speech quality compared to the baseline F5-TTS with CFG.",
+        "context": "Most prior work on optimizing diffusion-based TTS models has focused on reducing the number of sampling steps. However, another core factor affecting inference efficiency is the widespread use of classifier-free guidance (CFG), which requires performing both conditional and unconditional inference for each sampling step, effectively doubling the computational overhead during inference. In the field of image generation, Tang et al. [20] proposed a model-guidance training approach that enables diffusion models to remove the need for CFG at inference time. It is important to note that this method was primarily designed for class-conditional tasks, where the model is trained to generate images based on fixed categories; its application to text-to-speech remains underexplored. Inspired by this pioneering work, in this paper, we explore enhancing speech generation by modifying the flow matching training target, specifically for textconditioned and audio-conditioned tasks, such as TTS. Our goal is to enable the model to perform only conditional predictions during inference, eliminating the need for unconditional predictions required by traditional CFG. To validate the feasibility of this approach, we adopt F5-TTS, a representative flow-matching-based TTS model, as a case study. Experimental results show that our method can effectively halve the computational cost per sampling step without degrading the generated speech quality compared to the baseline F5-TTS with CFG. Furthermore, our method can be seamlessly combined with advanced sampling strategies to achieve additional speedup, highlighting its potential for real-time applications.",
+        "page": 1,
+        "section": "I. INTRODUCTION",
+        "anchor": "F5-TTS",
+        "span_id": "S-fbdfdd421c35",
+        "block": 11,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          11
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-84d2d29e9a10",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "• We validate our approach on F5-TTS, effectively halving the inference cost without compromising the quality of the generated speech.",
+        "context": "• We validate our approach on F5-TTS, effectively halving the inference cost without compromising the quality of the generated speech. Moreover, the proposed method can be seamlessly integrated with existing optimized sampling strategies, resulting in further speedup.",
+        "page": 1,
+        "section": "I. INTRODUCTION",
+        "anchor": "F5-TTS",
+        "span_id": "S-5b575c69c10e",
+        "block": 14,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          14
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-84d2d29e9a10",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "In this section, we provide a brief overview of flow matching [13], classifier-free guidance [21], along with our study case F5-TTS [6].",
+        "context": "In this section, we provide a brief overview of flow matching [13], classifier-free guidance [21], along with our study case F5-TTS [6].",
+        "page": 1,
+        "section": "II. RELATED WORK",
+        "anchor": "[6]",
+        "span_id": "S-08bae08f7af0",
+        "block": 15,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          15
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-84d2d29e9a10",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "In NAR models like Voicebox [24], E2 TTS [5], and F5-TTS [6], flow matching is employed to predict the mel spectrogram based on text conditions.",
+        "context": "In NAR models like Voicebox [24], E2 TTS [5], and F5-TTS [6], flow matching is employed to predict the mel spectrogram based on text conditions. In the field of AR models like CosyVoice [2], Seed-TTS [25], and FireredTTS [26], semantic tokens generated by a language model (LM) and auxiliary information like speaker embeddings are used as conditions for the second-stage mel spectrogram prediction. Unlike CosyVoice, which first generates discrete tokens using a LM, ARDiT [27] and DiTAR [28] directly receive latents, and autoregressively generate continuous tokens.",
+        "page": 2,
+        "section": "A. Flow Matching",
+        "anchor": "[6]",
+        "span_id": "S-2764075f4f65",
+        "block": 23,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          23
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-84d2d29e9a10",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "F5-TTS [6], flow matching is employed to predict the mel spectrogram based on text conditions.",
+        "context": "In NAR models like Voicebox [24], E2 TTS [5], and F5-TTS [6], flow matching is employed to predict the mel spectrogram based on text conditions. In the field of AR models like CosyVoice [2], Seed-TTS [25], and FireredTTS [26], semantic tokens generated by a language model (LM) and auxiliary information like speaker embeddings are used as conditions for the second-stage mel spectrogram prediction. Unlike CosyVoice, which first generates discrete tokens using a LM, ARDiT [27] and DiTAR [28] directly receive latents, and autoregressively generate continuous tokens.",
+        "page": 2,
+        "section": "A. Flow Matching",
+        "anchor": "[6]",
+        "span_id": "S-4e880e2d2b98",
+        "block": 23,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          23
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-84d2d29e9a10",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "The F5-TTS [6] model is based on flow matching with Diffusion Transformer (DiT), which effectively avoids complex designs such as duration models, text encoders, and phoneme alignment by directly populating the character sequences and employing a simple textguided speech filling task for training.",
+        "context": "The F5-TTS [6] model is based on flow matching with Diffusion Transformer (DiT), which effectively avoids complex designs such as duration models, text encoders, and phoneme alignment by directly populating the character sequences and employing a simple textguided speech filling task for training. In addition, F5-TTS introduces a Sway Sampling strategy for inference, which significantly improves model performance and efficiency, and can be easily applied to other flow-matching-based models without retraining. While maintaining a concise text-to-speech generation process, F5-TTS demonstrates highly natural, smooth speech synthesis and seamless code-switch in zero-shot generation tasks, a significant improvement over other diffusion model TTS models.",
+        "page": 2,
+        "section": "C. F5-TTS",
+        "anchor": "[6]",
+        "span_id": "S-b761ada8b533",
+        "block": 28,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          28
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-84d2d29e9a10",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "In addition, F5-TTS introduces a Sway Sampling strategy for inference, which significantly improves model performance and efficiency, and can be easily applied to other flow-matching-based models without retraining.",
+        "context": "The F5-TTS [6] model is based on flow matching with Diffusion Transformer (DiT), which effectively avoids complex designs such as duration models, text encoders, and phoneme alignment by directly populating the character sequences and employing a simple textguided speech filling task for training. In addition, F5-TTS introduces a Sway Sampling strategy for inference, which significantly improves model performance and efficiency, and can be easily applied to other flow-matching-based models without retraining. While maintaining a concise text-to-speech generation process, F5-TTS demonstrates highly natural, smooth speech synthesis and seamless code-switch in zero-shot generation tasks, a significant improvement over other diffusion model TTS models.",
+        "page": 2,
+        "section": "C. F5-TTS",
+        "anchor": "F5-TTS",
+        "span_id": "S-f7434a3059c9",
+        "block": 28,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          28
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-84d2d29e9a10",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "While maintaining a concise text-to-speech generation process, F5-TTS demonstrates highly natural, smooth speech synthesis and seamless code-switch in zero-shot generation tasks, a significant improvement over other diffusion model TTS models.",
+        "context": "The F5-TTS [6] model is based on flow matching with Diffusion Transformer (DiT), which effectively avoids complex designs such as duration models, text encoders, and phoneme alignment by directly populating the character sequences and employing a simple textguided speech filling task for training. In addition, F5-TTS introduces a Sway Sampling strategy for inference, which significantly improves model performance and efficiency, and can be easily applied to other flow-matching-based models without retraining. While maintaining a concise text-to-speech generation process, F5-TTS demonstrates highly natural, smooth speech synthesis and seamless code-switch in zero-shot generation tasks, a significant improvement over other diffusion model TTS models.",
+        "page": 2,
+        "section": "C. F5-TTS",
+        "anchor": "F5-TTS",
+        "span_id": "S-800165ca7af3",
+        "block": 28,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          28
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-84d2d29e9a10",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "For evaluation, we followed the F5-TTS [6] evaluation setup and utilized the LibriSpeech-PC subset as the test set to comprehensively assess the model’s performance in English.",
+        "context": "For evaluation, we followed the F5-TTS [6] evaluation setup and utilized the LibriSpeech-PC subset as the test set to comprehensively assess the model’s performance in English. This subset comprises 1,127 samples and contains 2.2 hours of speech from the LibriSpeech test-clean set.",
+        "page": 3,
+        "section": "A. Datasets",
+        "anchor": "[6]",
+        "span_id": "S-aa5d744cece7",
+        "block": 61,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          61
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-84d2d29e9a10",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "We follow the F5-TTS setup and use the base model as our baseline, which consists of 22 layers, 16 attention heads, and a 1024-dimensional embedding for the DiT block; and 4 layers with a 512-dimensional embedding for the ConvNeXt V2 module, totaling 335.8M parameters.",
+        "context": "We follow the F5-TTS setup and use the base model as our baseline, which consists of 22 layers, 16 attention heads, and a 1024-dimensional embedding for the DiT block; and 4 layers with a 512-dimensional embedding for the ConvNeXt V2 module, totaling 335.8M parameters. All models are trained for 500K updates with a frame-level batch size of 307,200 audio frames (approximately 0.91 hours of audio data) using 8 NVIDIA A800 80G GPUs.",
+        "page": 3,
+        "section": "B. Model and training configurations",
+        "anchor": "F5-TTS",
+        "span_id": "S-ddc49b3f3ccb",
+        "block": 62,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          62
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-84d2d29e9a10",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "allows the model to achieve slightly better than F5-TTS in terms of speaker similarity and significantly better than F5-TTS in terms of WER and MOS.",
+        "context": "allows the model to achieve slightly better than F5-TTS in terms of speaker similarity and significantly better than F5-TTS in terms of WER and MOS. Notably, this is accomplished with only half of the inference overhead required by previous methods.",
+        "page": 3,
+        "section": "2. Based on the results, we know that flow matching without CFG",
+        "anchor": "F5-TTS",
+        "span_id": "S-8574d1c8b5a8",
+        "block": 68,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          68
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-84d2d29e9a10",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Meanwhile, we observe that our proposed training target significantly accelerates convergence, achieving comparable results with approximately half the training steps needed by F5-TTS.",
+        "context": "Meanwhile, we observe that our proposed training target significantly accelerates convergence, achieving comparable results with approximately half the training steps needed by F5-TTS. As shown in Fig. 2, the result for F5-TTS in the figure uses CFG inference, doubling the sample steps. Our method converges very quickly, especially in terms of WER. When F5-TTS has not yet converged at 100k and 200k steps, our method has already reached a lower value. To summarize, this method does not increase training overall overhead and is even better than the previous method in terms of training time.",
+        "page": 3,
+        "section": "2. Based on the results, we know that flow matching without CFG",
+        "anchor": "F5-TTS",
+        "span_id": "S-fa89914ab9b6",
+        "block": 71,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          71
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-84d2d29e9a10",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "As shown in Fig. 2, the result for F5-TTS in the figure uses CFG inference, doubling the sample steps.",
+        "context": "Meanwhile, we observe that our proposed training target significantly accelerates convergence, achieving comparable results with approximately half the training steps needed by F5-TTS. As shown in Fig. 2, the result for F5-TTS in the figure uses CFG inference, doubling the sample steps. Our method converges very quickly, especially in terms of WER. When F5-TTS has not yet converged at 100k and 200k steps, our method has already reached a lower value. To summarize, this method does not increase training overall overhead and is even better than the previous method in terms of training time.",
+        "page": 3,
+        "section": "2. Based on the results, we know that flow matching without CFG",
+        "anchor": "F5-TTS",
+        "span_id": "S-eb626b0799ac",
+        "block": 71,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          71
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-84d2d29e9a10",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "When F5-TTS has not yet converged at 100k and 200k steps, our method has already reached a lower value.",
+        "context": "Meanwhile, we observe that our proposed training target significantly accelerates convergence, achieving comparable results with approximately half the training steps needed by F5-TTS. As shown in Fig. 2, the result for F5-TTS in the figure uses CFG inference, doubling the sample steps. Our method converges very quickly, especially in terms of WER. When F5-TTS has not yet converged at 100k and 200k steps, our method has already reached a lower value. To summarize, this method does not increase training overall overhead and is even better than the previous method in terms of training time.",
+        "page": 3,
+        "section": "2. Based on the results, we know that flow matching without CFG",
+        "anchor": "F5-TTS",
+        "span_id": "S-357e071cff42",
+        "block": 71,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          71
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-84d2d29e9a10",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Based on empirical values from Classifier-Free Guidance (CFG) reasoning, we aimed to set w close to the target value of 2, which is used in the F5-TTS inference process.",
+        "context": "• Effect of different w parameters: During the experimental process, we discovered that the model is highly sensitive to the value of w. When w is slightly increased, model training tends to collapse. Based on empirical values from Classifier-Free Guidance (CFG) reasoning, we aimed to set w close to the target value of 2, which is used in the F5-TTS inference process. However, during actual training, we found that setting w ≥1",
+        "page": 3,
+        "section": "2. Based on the results, we know that flow matching without CFG",
+        "anchor": "F5-TTS",
+        "span_id": "S-a4080dc14dca",
+        "block": 73,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          73
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-84d2d29e9a10",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "The orange dotted line and blue dotted line represent the SIM-O and WER of the baseline F5-TTS inference, respectively.",
+        "context": "Fig. 1. Effect of the hyperparameter w (as defined in Equation (8)) during training. The orange dotted line and blue dotted line represent the SIM-O and WER of the baseline F5-TTS inference, respectively. We observe that at w = 0.5, the proposed approach outperforms the baseline F5-TTS in terms of WER, and at w = 0.7, it achieves improvements in both WER and SIM-O compared to baseline F5-TTS.",
+        "page": 4,
+        "section": "2. Based on the results, we know that flow matching without CFG",
+        "anchor": "F5-TTS",
+        "span_id": "S-b105fd3ed37b",
+        "block": 74,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          74
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-84d2d29e9a10",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "We observe that at w = 0.5, the proposed approach outperforms the baseline F5-TTS in terms of WER, and at w = 0.7, it achieves improvements in both WER and SIM-O compared to baseline F5-TTS.",
+        "context": "Fig. 1. Effect of the hyperparameter w (as defined in Equation (8)) during training. The orange dotted line and blue dotted line represent the SIM-O and WER of the baseline F5-TTS inference, respectively. We observe that at w = 0.5, the proposed approach outperforms the baseline F5-TTS in terms of WER, and at w = 0.7, it achieves improvements in both WER and SIM-O compared to baseline F5-TTS.",
+        "page": 4,
+        "section": "2. Based on the results, we know that flow matching without CFG",
+        "anchor": "F5-TTS",
+        "span_id": "S-fdd6f9ad2d1f",
+        "block": 74,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          74
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-84d2d29e9a10",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Comparison between the baseline F5-TTS and our proposed approach at different training steps.",
+        "context": "Fig. 2. Comparison between the baseline F5-TTS and our proposed approach at different training steps. Solid lines represent the WER and SIM-O metrics across training steps for the proposed F5-TTS trained with the model-guidance method, while dotted lines correspond to the baseline F5-TTS results. The results show that training flow-matching models without CFG leads to more stable training and faster convergence.",
+        "page": 4,
+        "section": "2. Based on the results, we know that flow matching without CFG",
+        "anchor": "F5-TTS",
+        "span_id": "S-f9f5f7756b44",
+        "block": 75,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          75
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-84d2d29e9a10",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Solid lines represent the WER and SIM-O metrics across training steps for the proposed F5-TTS trained with the model-guidance method, while dotted lines correspond to the baseline F5-TTS results.",
+        "context": "Fig. 2. Comparison between the baseline F5-TTS and our proposed approach at different training steps. Solid lines represent the WER and SIM-O metrics across training steps for the proposed F5-TTS trained with the model-guidance method, while dotted lines correspond to the baseline F5-TTS results. The results show that training flow-matching models without CFG leads to more stable training and faster convergence.",
+        "page": 4,
+        "section": "2. Based on the results, we know that flow matching without CFG",
+        "anchor": "F5-TTS",
+        "span_id": "S-322a3eb053e9",
+        "block": 75,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          75
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-84d2d29e9a10",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "GRAY BACKGROUND INDICATES THE VANILLA F5-TTS INFERENCE",
+        "context": "GRAY BACKGROUND INDICATES THE VANILLA F5-TTS INFERENCE",
+        "page": 4,
+        "section": "2. Based on the results, we know that flow matching without CFG",
+        "anchor": "F5-TTS",
+        "span_id": "S-ef8045413d63",
+        "block": 81,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          81
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-84d2d29e9a10",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Using F5-TTS as a case study, we demonstrate that inference cost can be effectively halved without sacrificing speech quality.",
+        "context": "Given the rising adoption of flow matching in modern text-tospeech (TTS) models, optimizing the inference efficiency of these models has become increasingly important, as they typically require multiple sampling steps to achieve satisfactory performance. While most prior work has focused on reducing the number of sampling steps, another critical issue lies in the use of Classifier-Free Guidance (CFG), which requires two forward passes and introduces additional computational overhead. In this paper, we address this issue by exploring how to remove CFG from flow-matching-based TTS models, enabling a single forward pass per sampling step. By reformulating the flow-matching training objective to directly approximate the output of CFG inference, we eliminate the need for unconditional predictions and guidance scale adjustments during inference. This approach significantly reduces computational cost and simplifies the inference procedure. Using F5-TTS as a case study, we demonstrate that inference cost can be effectively halved without sacrificing speech quality. In future work, we plan to extend this method to other flow-matching-based TTS models and evaluate its effectiveness on larger datasets.",
+        "page": 4,
+        "section": "V. CONCLUSION",
+        "anchor": "F5-TTS",
+        "span_id": "S-a73a03d50909",
+        "block": 90,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          90
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-84d2d29e9a10",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "For evaluation, we followed the F5-TTS [6] evaluation setup and utilized the LibriSpeech-PC subset as the test set to comprehensively assess the model’s performance in English. This subset comprises 1,127 samples and contains 2.2 hours of speech from the LibriSpeech test-clean set.",
+        "context": "For evaluation, we followed the F5-TTS [6] evaluation setup and utilized the LibriSpeech-PC subset as the test set to comprehensively assess the model’s performance in English. This subset comprises 1,127 samples and contains 2.2 hours of speech from the LibriSpeech test-clean set.",
+        "page": 3,
+        "section": "A. Datasets",
+        "anchor": "[6]",
+        "span_id": "S-14020277eff8ff49",
+        "block": 61,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          61
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-84d2d29e9a10",
+        "table_caption": "",
+        "probe_source": "continuation:S-aa5d744cece7"
+      },
+      {
+        "quote": "Solid lines represent the WER and SIM-O metrics across training steps for the proposed F5-TTS trained with the model-guidance method, while dotted lines correspond to the baseline F5-TTS results. The results show that training flow-matching models without CFG leads to more stable training and faster convergence.",
+        "context": "Solid lines represent the WER and SIM-O metrics across training steps for the proposed F5-TTS trained with the model-guidance method, while dotted lines correspond to the baseline F5-TTS results. The results show that training flow-matching models without CFG leads to more stable training and faster convergence.",
+        "page": 4,
+        "section": "2. Based on the results, we know that flow matching without CFG",
+        "anchor": "F5-TTS",
+        "span_id": "S-2566e476b01d879f",
+        "block": 75,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          75
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-84d2d29e9a10",
+        "table_caption": "",
+        "probe_source": "continuation:S-322a3eb053e9"
+      }
+    ],
+    "kind": "明确正面评价",
+    "status": "VERIFIED",
+    "reason": "F5-TTS is reported to demonstrate highly natural, smooth speech synthesis and seamless code-switching in zero-shot generation, a significant improvement over other diffusion-model TTS systems. Compared with the baseline F5-TTS, the proposed method achieves a 9× inference speed-up while preserving comparable speech quality. F5-TTS is described as a flow-matching TTS model with a Diffusion Transformer that avoids duration models, text encoders, and phoneme alignment by filling character sequences and training on text-guided speech filling. The F5-TTS base model used as the baseline is described as having a 22-layer, 16-head, 1024-dimensional DiT block and a 4-layer, 512-dimensional ConvNeXt V2 module, totaling 335.8M parameters.",
+    "confidence": 0.9,
+    "classifier": "llm",
+    "labels": [
+      "明确正面评价",
+      "基线比较",
+      "背景引用"
+    ],
+    "support": {
+      "明确正面评价": [
+        "S-800165ca7af3"
+      ],
+      "基线比较": [
+        "S-6ea3d7cefad7"
+      ],
+      "背景引用": [
+        "S-b761ada8b533",
+        "S-ddc49b3f3ccb"
+      ]
+    },
+    "findings": [
+      {
+        "label": "明确正面评价",
+        "span_id": "S-800165ca7af3",
+        "quote": "While maintaining a concise text-to-speech generation process, F5-TTS demonstrates highly natural, smooth speech synthesis and seamless code-switch in zero-shot generation tasks, a significant improvement over other diffusion model TTS models.",
+        "reason": "F5-TTS is reported to demonstrate highly natural, smooth speech synthesis and seamless code-switching in zero-shot generation, a significant improvement over other diffusion-model TTS systems.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "F5-TTS is reported to demonstrate highly natural, smooth speech synthesis and seamless code-switching in zero-shot generation, a significant improvement over other diffusion-model TTS systems.",
+        "citing_action": "F5-TTS is reported to demonstrate highly natural, smooth speech synthesis and seamless code-switching in zero-shot generation, a significant improvement over other diffusion-model TTS systems.",
+        "limitations": ""
+      },
+      {
+        "label": "基线比较",
+        "span_id": "S-6ea3d7cefad7",
+        "quote": "Experimental results show that our method achieves a 9× inference speed-up compared to the baseline F5-TTS, while preserving comparable speech quality.",
+        "reason": "Compared with the baseline F5-TTS, the proposed method achieves a 9× inference speed-up while preserving comparable speech quality.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "Compared with the baseline F5-TTS, the proposed method achieves a 9× inference speed-up while preserving comparable speech quality.",
+        "citing_action": "Compared with the baseline F5-TTS, the proposed method achieves a 9× inference speed-up while preserving comparable speech quality.",
+        "limitations": ""
+      },
+      {
+        "label": "背景引用",
+        "span_id": "S-b761ada8b533",
+        "quote": "The F5-TTS [6] model is based on flow matching with Diffusion Transformer (DiT), which effectively avoids complex designs such as duration models, text encoders, and phoneme alignment by directly populating the character sequences and employing a simple textguided speech filling task for training.",
+        "reason": "F5-TTS is described as a flow-matching TTS model with a Diffusion Transformer that avoids duration models, text encoders, and phoneme alignment by filling character sequences and training on text-guided speech filling.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "F5-TTS is described as a flow-matching TTS model with a Diffusion Transformer that avoids duration models, text encoders, and phoneme alignment by filling character sequences and training on text-guided speech filling.",
+        "citing_action": "F5-TTS is described as a flow-matching TTS model with a Diffusion Transformer that avoids duration models, text encoders, and phoneme alignment by filling character sequences and training on text-guided speech filling.",
+        "limitations": ""
+      },
+      {
+        "label": "背景引用",
+        "span_id": "S-ddc49b3f3ccb",
+        "quote": "We follow the F5-TTS setup and use the base model as our baseline, which consists of 22 layers, 16 attention heads, and a 1024-dimensional embedding for the DiT block; and 4 layers with a 512-dimensional embedding for the ConvNeXt V2 module, totaling 335.8M parameters.",
+        "reason": "The F5-TTS base model used as the baseline is described as having a 22-layer, 16-head, 1024-dimensional DiT block and a 4-layer, 512-dimensional ConvNeXt V2 module, totaling 335.8M parameters.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "The F5-TTS base model used as the baseline is described as having a 22-layer, 16-head, 1024-dimensional DiT block and a 4-layer, 512-dimensional ConvNeXt V2 module, totaling 335.8M parameters.",
+        "citing_action": "The F5-TTS base model used as the baseline is described as having a 22-layer, 16-head, 1024-dimensional DiT block and a 4-layer, 512-dimensional ConvNeXt V2 module, totaling 335.8M parameters.",
+        "limitations": ""
+      }
+    ],
+    "reference": {
+      "reference_id": "R-84d2d29e9a10",
+      "method": "arxiv_id",
+      "text": "Y. Chen, Z. Niu, Z. Ma, K. Deng, C. Wang, J. Zhao, K. Yu, and X. Chen, “F5-TTS: A fairytaler that fakes fluent and faithful speech with flow matching,” arXiv preprint arXiv:2410.06885, 2024.",
+      "page": 4,
+      "number": 6,
+      "author_key": "chen",
+      "year_key": "2024"
+    },
+    "stage": "classified",
+    "author_overlap": "标识符确认作者重合"
+  },
+  "map": {
+    "S1": {
+      "evidence_id": "S-5b575c69c10e",
+      "document_id": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+      "page": 1,
+      "section": "I. INTRODUCTION",
+      "text": "• We validate our approach on F5-TTS, effectively halving the inference cost without compromising the quality of the generated speech.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 14,
+      "source_hash": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+      "grouped": false,
+      "location": "body",
+      "end_page": 1
+    },
+    "S2": {
+      "evidence_id": "S-ddc49b3f3ccb",
+      "document_id": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+      "page": 3,
+      "section": "B. Model and training configurations",
+      "text": "We follow the F5-TTS setup and use the base model as our baseline, which consists of 22 layers, 16 attention heads, and a 1024-dimensional embedding for the DiT block; and 4 layers with a 512-dimensional embedding for the ConvNeXt V2 module, totaling 335.8M parameters.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 62,
+      "source_hash": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+      "grouped": false,
+      "location": "body",
+      "end_page": 3
+    },
+    "S3": {
+      "evidence_id": "S-6ea3d7cefad7",
+      "document_id": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+      "page": 1,
+      "section": "章节未辨识",
+      "text": "Experimental results show that our method achieves a 9× inference speed-up compared to the baseline F5-TTS, while preserving comparable speech quality.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 5,
+      "source_hash": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+      "grouped": false,
+      "location": "body",
+      "end_page": 1
+    },
+    "S4": {
+      "evidence_id": "S-b761ada8b533",
+      "document_id": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+      "page": 2,
+      "section": "C. F5-TTS",
+      "text": "The F5-TTS [6] model is based on flow matching with Diffusion Transformer (DiT), which effectively avoids complex designs such as duration models, text encoders, and phoneme alignment by directly populating the character sequences and employing a simple textguided speech filling task for training.",
+      "anchor": "[6]",
+      "paragraph_id": 28,
+      "source_hash": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+      "grouped": false,
+      "location": "body",
+      "end_page": 2
+    },
+    "S5": {
+      "evidence_id": "S-800165ca7af3",
+      "document_id": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+      "page": 2,
+      "section": "C. F5-TTS",
+      "text": "While maintaining a concise text-to-speech generation process, F5-TTS demonstrates highly natural, smooth speech synthesis and seamless code-switch in zero-shot generation tasks, a significant improvement over other diffusion model TTS models.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 28,
+      "source_hash": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+      "grouped": false,
+      "location": "body",
+      "end_page": 2
+    },
+    "S6": {
+      "evidence_id": "S-14020277eff8ff49",
+      "document_id": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+      "page": 3,
+      "section": "A. Datasets",
+      "text": "For evaluation, we followed the F5-TTS [6] evaluation setup and utilized the LibriSpeech-PC subset as the test set to comprehensively assess the model’s performance in English. This subset comprises 1,127 samples and contains 2.2 hours of speech from the LibriSpeech test-clean set.",
+      "anchor": "[6]",
+      "paragraph_id": 61,
+      "source_hash": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+      "grouped": false,
+      "location": "body",
+      "end_page": 3,
+      "link": "continuation:S-aa5d744cece7"
+    },
+    "S7": {
+      "evidence_id": "S-2566e476b01d879f",
+      "document_id": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+      "page": 4,
+      "section": "2. Based on the results, we know that flow matching without CFG",
+      "text": "Solid lines represent the WER and SIM-O metrics across training steps for the proposed F5-TTS trained with the model-guidance method, while dotted lines correspond to the baseline F5-TTS results. The results show that training flow-matching models without CFG leads to more stable training and faster convergence.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 75,
+      "source_hash": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+      "grouped": false,
+      "location": "body",
+      "end_page": 4,
+      "link": "continuation:S-322a3eb053e9"
+    },
+    "S8": {
+      "evidence_id": "S-a1f8e65ec8891aab54c3",
+      "document_id": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+      "page": 1,
+      "section": "I. INTRODUCTION",
+      "text": "• We validate our approach on F5-TTS, effectively halving the inference cost without compromising the quality of the generated speech. Moreover, the proposed method can be seamlessly integrated with existing optimized sampling strategies, resulting in further speedup.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 14,
+      "source_hash": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+      "grouped": false,
+      "location": "body",
+      "end_page": 1,
+      "context_of": "S-5b575c69c10e",
+      "same_block": true
+    },
+    "S9": {
+      "evidence_id": "S-e3c1fc6a96674882b1b1",
+      "document_id": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+      "page": 3,
+      "section": "B. Model and training configurations",
+      "text": "We follow the F5-TTS setup and use the base model as our baseline, which consists of 22 layers, 16 attention heads, and a 1024-dimensional embedding for the DiT block; and 4 layers with a 512-dimensional embedding for the ConvNeXt V2 module, totaling 335.8M parameters. All models are trained for 500K updates with a frame-level batch size of 307,200 audio frames (approximately 0.91 hours of audio data) using 8 NVIDIA A800 80G GPUs.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 62,
+      "source_hash": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+      "grouped": false,
+      "location": "body",
+      "end_page": 3,
+      "context_of": "S-ddc49b3f3ccb",
+      "same_block": true
+    },
+    "S10": {
+      "evidence_id": "S-a427ce7c617f70f5b1a2",
+      "document_id": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+      "page": 1,
+      "section": "章节未辨识",
+      "text": "Experimental results show that our method achieves a 9× inference speed-up compared to the baseline F5-TTS, while preserving comparable speech quality. We will release the code and models to support reproducibility and foster further research in this area.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 5,
+      "source_hash": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+      "grouped": false,
+      "location": "body",
+      "end_page": 1,
+      "context_of": "S-6ea3d7cefad7",
+      "same_block": true
+    },
+    "S11": {
+      "evidence_id": "S-9e66d8ac0ea01485b215",
+      "document_id": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+      "page": 2,
+      "section": "C. F5-TTS",
+      "text": "The F5-TTS [6] model is based on flow matching with Diffusion Transformer (DiT), which effectively avoids complex designs such as duration models, text encoders, and phoneme alignment by directly populating the character sequences and employing a simple textguided speech filling task for training. In addition, F5-TTS introduces a Sway Sampling strategy for inference, which significantly improves model performance and efficiency, and can be easily applied to other flow-matching-based models without retraining.",
+      "anchor": "[6]",
+      "paragraph_id": 28,
+      "source_hash": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+      "grouped": false,
+      "location": "body",
+      "end_page": 2,
+      "context_of": "S-b761ada8b533",
+      "same_block": true
+    },
+    "S12": {
+      "evidence_id": "S-e1bdcc29e0c9",
+      "document_id": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+      "page": 1,
+      "section": "I. INTRODUCTION",
+      "text": "To validate the feasibility of this approach, we adopt F5-TTS, a representative flow-matching-based TTS model, as a case study.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 11,
+      "source_hash": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+      "grouped": false,
+      "location": "body",
+      "end_page": 1
+    },
+    "S13": {
+      "evidence_id": "S-f0a767f11561eb47e8bc",
+      "document_id": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+      "page": 1,
+      "section": "I. INTRODUCTION",
+      "text": "To validate the feasibility of this approach, we adopt F5-TTS, a representative flow-matching-based TTS model, as a case study. Experimental results show that our method can effectively halve the computational cost per sampling step without degrading the generated speech quality compared to the baseline F5-TTS with CFG.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 11,
+      "source_hash": "0e3f2848c2ee791f5705b02acd445c94927cf0d42552f0fa0089daf5ecd28cb0",
+      "grouped": false,
+      "location": "body",
+      "end_page": 1,
+      "context_of": "S-e1bdcc29e0c9",
+      "same_block": true
+    }
+  },
+  "assessment": {
+    "facts": [
+      "ACTUAL_USE",
+      "BENCHMARK_COMPARISON",
+      "POSITIVE_EVALUATION"
+    ],
+    "stage": "classified",
+    "state": "classified"
+  },
+  "seconds": 130.29,
+  "cost": {
+    "model": 3
+  }
+}

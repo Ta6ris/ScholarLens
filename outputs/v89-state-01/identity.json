@@ -1,0 +1,223 @@
+{
+  "E-579d1dd025ea": {
+    "pdf": "c58c20575bf9ad416cf2f4ee741e09a170214f6bbe3649f52fd147f37a062687",
+    "people": [
+      {
+        "author_position": 5,
+        "name": "Isabelle Augenstein",
+        "status": "VERIFIED",
+        "person_id": "P-eabeb9fd407d",
+        "evidence_id": "E-579d1dd025ea",
+        "identifiers": [
+          "https://openalex.org/A5018976680",
+          "https://orcid.org/0000-0003-1562-7909"
+        ],
+        "affiliations": [
+          "University of Copenhagen"
+        ],
+        "byline_page": 1,
+        "byline_hash": "c58c20575bf9ad416cf2f4ee741e09a170214f6bbe3649f52fd147f37a062687",
+        "distinctions": [
+          {
+            "name": "Isabelle Augenstein",
+            "affiliation": "University of Copenhagen (UCPH)",
+            "title": "ELLIS Fellow",
+            "year": "",
+            "raw": "Isabelle Augenstein, Fellow at University of Copenhagen (UCPH).",
+            "time_basis": "current directory only",
+            "source": "https://ellis.eu/person/isabelle-augenstein",
+            "snapshot": "blobs/f7/f7523fe063ffc572f686fb81def34aef6f30cb6c2d6cf9a436a43c99fa8b3497",
+            "retrieved_at": "2026-12-19T09:54:30+00:00",
+            "after_publication": null
+          }
+        ],
+        "identity_evidence_id": "I-7dd4fa3b8e1b"
+      }
+    ]
+  },
+  "E-b3e1b5948879": {
+    "pdf": "315dfbb56839d898a958d239f73acde9c7aba38ae3bac915240b2c99c5cccc7d",
+    "people": [
+      {
+        "author_position": 1,
+        "name": "Jianfeng Gao",
+        "status": "VERIFIED",
+        "person_id": "P-04794f849609",
+        "evidence_id": "E-b3e1b5948879",
+        "identifiers": [
+          "https://openalex.org/A5114910293",
+          "https://orcid.org/0000-0002-5702-6143"
+        ],
+        "affiliations": [
+          "Microsoft (United States)"
+        ],
+        "byline_page": 1,
+        "byline_hash": "315dfbb56839d898a958d239f73acde9c7aba38ae3bac915240b2c99c5cccc7d",
+        "distinctions": [
+          {
+            "name": "Jianfeng Gao",
+            "year": "2024",
+            "affiliation": "Microsoft",
+            "title": "ACL Fellow",
+            "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+            "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+            "raw": "Jianfeng Gao Microsoft For significant contributions to machine learning for web search, natural language processing and conversational systems.",
+            "retrieved_at": "2026-12-19T09:00:55+00:00",
+            "time_basis": "election year",
+            "after_publication": true
+          }
+        ],
+        "identity_evidence_id": "I-7291e5f198c7"
+      }
+    ]
+  },
+  "E-f3e1eefb4522": {
+    "pdf": "81ae445c458fa15891c096971034ab01366176be0f7858c3edf970a5ad376f70",
+    "people": []
+  },
+  "E-8893792ade98": {
+    "pdf": "c915d1bb8d3fa738f1249166a8a2ccf7d6a1f50d1efcb7fcccd418af2d628558",
+    "people": []
+  },
+  "E-c7d0e98feee0": {
+    "pdf": "21b71041f5b7c43e9ada5ca8a36351fab2911fecfba114cf216876011a0ed3f4",
+    "people": [
+      {
+        "author_position": 3,
+        "name": "Hang Li",
+        "status": "VERIFIED",
+        "person_id": "P-85f894543272",
+        "evidence_id": "E-c7d0e98feee0",
+        "identifiers": [
+          "https://openalex.org/A5100455112",
+          "https://orcid.org/0000-0001-5096-0155"
+        ],
+        "affiliations": [
+          "ByteDance (China)"
+        ],
+        "byline_page": 1,
+        "byline_hash": "21b71041f5b7c43e9ada5ca8a36351fab2911fecfba114cf216876011a0ed3f4",
+        "binding": "affiliation marker ‡",
+        "bibliographic_link": null,
+        "distinctions": [
+          {
+            "source": "https://www.aclweb.org/portal/node/4322",
+            "snapshot": "blobs/81/8161378c70fa89d01d5768838dd96dd1fdd7cdb3564469cff22f5bee78535987",
+            "retrieved_at": "2026-12-19T12:22:19+00:00",
+            "name": "Hang Li",
+            "affiliation": "Bytedance",
+            "title": "ACL Fellow",
+            "raw": "Hang Li Bytedance",
+            "year": "2019",
+            "time_basis": "election year",
+            "roster": {
+              "name": "Hang Li",
+              "year": "2019",
+              "affiliation": "",
+              "title": "ACL Fellow",
+              "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+              "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+              "raw": "Hang Li For foundational contributions in information retrieval, notably learning to rank, for strong contributions on deep learning and generation in dialogue, and for enabling the growth and commercialization of NLP in China.",
+              "retrieved_at": "2026-12-19T09:00:55+00:00",
+              "time_basis": "election year"
+            },
+            "after_publication": false
+          }
+        ],
+        "identity_evidence_id": "I-44a0eb610e59"
+      }
+    ]
+  },
+  "E-4e06b008d57a": {
+    "pdf": "9a337a371bd914e110a98da9e6810899044f7543504c7eef9f00380c96b9e743",
+    "people": []
+  },
+  "E-4838f22a4841": {
+    "pdf": "f270980fae86faa903aab51fbb812ac7c3fdbd3c34b4dca5efa77b99644e1280",
+    "people": []
+  },
+  "E-d0142596e077": {
+    "pdf": "5b38fba00c6bec83fcdf39c9fded4cd588905fa4de5040f98821bfa6e638184f",
+    "people": []
+  },
+  "E-15152ade8049": {
+    "pdf": "b3611e91ba81c14412b34017e9387ba7e08a560bc60d98241d6a0c0aecbad0fe",
+    "people": [
+      {
+        "author_position": 6,
+        "name": "Pascale Fung",
+        "status": "VERIFIED",
+        "person_id": "P-a229419540cc",
+        "evidence_id": "E-15152ade8049",
+        "identifiers": [
+          "https://openalex.org/A5065856469",
+          "https://orcid.org/0000-0002-0628-7132"
+        ],
+        "affiliations": [
+          "Hong Kong University of Science and Technology"
+        ],
+        "byline_page": 1,
+        "byline_hash": "b3611e91ba81c14412b34017e9387ba7e08a560bc60d98241d6a0c0aecbad0fe",
+        "distinctions": [
+          {
+            "name": "Pascale Fung",
+            "year": "2020",
+            "affiliation": "Hong Kong University of Science and Technology",
+            "title": "ACL Fellow",
+            "source": "https://www.aclweb.org/aclwiki/ACL_Fellows",
+            "snapshot": "blobs/1b/1bc8b80163402d5ad91ca4fc0136a9f6409f762887cb2b81c9b69657b8f34fe7",
+            "raw": "Pascale Fung (Hong Kong University of Science and Technology) For significant contributions toward statistical NLP, comparable corpora, and building intelligent systems that can understand and empathize with humans.",
+            "retrieved_at": "2026-12-19T09:00:55+00:00",
+            "time_basis": "election year",
+            "after_publication": true
+          }
+        ],
+        "identity_evidence_id": "I-ec7c22ad1a52"
+      }
+    ]
+  },
+  "E-5d2145d86208": {
+    "pdf": "f0f7034a3622775638d40a41839b6c71490edb8ffebae5abe87dd0adec8e725b",
+    "people": []
+  },
+  "E-94a07d7c817b": {
+    "pdf": "8b93f21595391cc50fe861bec9e186652409ffbbc8ae70622718889a8b334f59",
+    "people": []
+  },
+  "E-cef5b6cafd3d": {
+    "pdf": "89c7317a179b1db225d2d8f58743264249f925916d91f3203d574f647d0334f4",
+    "people": []
+  },
+  "E-4c5538d45703": {
+    "pdf": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0",
+    "people": []
+  },
+  "E-2697a818ad02": {
+    "pdf": "c36ea80e30f6032a96d7006a56505c231795e913c48932c7af75dcb49eb29e42",
+    "people": []
+  },
+  "E-19d664cd4147": {
+    "pdf": "7a6f1b7573af328a491acf0e184352cb066384ba335ea04b18a56583a85545af",
+    "people": []
+  },
+  "E-297239ffbce8": {
+    "pdf": "6034e0ac8b4fa81f0fb5a85b7c0ca4bf9b0489771797969740ebd0bb159aa495",
+    "people": []
+  },
+  "E-77f21ee4189c": {
+    "pdf": "e3a39db37ef412457cfb7b6776d30f9127cfe0a891373bc2db20c68fe75096ed",
+    "people": []
+  },
+  "E-c1ccbfc50a05": {
+    "pdf": "e0809b15a13297df9b48bba28b84d6d1827c92bec225cd6fbbca02a9869d2931",
+    "people": []
+  },
+  "E-0191dccb8cf5": {
+    "pdf": "6e0d5be132223f50a8173988ef44bc9c9af68b1d492576382555dffd362ebe76",
+    "people": []
+  },
+  "E-88168be360cc": {
+    "pdf": "86cfbff453ed6360f8d2ec10f50793f58c0153e82e009861bccea1a3ba4cf317",
+    "people": []
+  }
+}

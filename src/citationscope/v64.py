@@ -90,7 +90,10 @@ def review(raw,st,visible,idx,ref,edge):
             from .v68 import semantic
             problem=semantic(f,row,edge,problem)
         if st.get("v87"):
-            from .v87 import check as grounded
+            if st.get("v88") or st.get("v89"):
+                from .v88 import check as grounded
+            else:
+                from .v87 import check as grounded
             problem=grounded(f,row,edge,problem,reason)
         if problem:
             errors.append(problem)

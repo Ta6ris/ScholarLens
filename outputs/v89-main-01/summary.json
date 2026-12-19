@@ -1,0 +1,182 @@
+{
+  "F5-TTS": {
+    "previous": {
+      "stops": {
+        "PARTIAL": 15,
+        "FINISHED": 3,
+        "REJECTED": 2
+      },
+      "legacy": {
+        "PARTIAL": 15,
+        "FINISHED": 3,
+        "REJECTED": 2
+      },
+      "A": 1,
+      "B": 11,
+      "independent": {
+        "UNKNOWN": 8,
+        "POSSIBLE_OVERLAP": 1,
+        "COAUTHOR": 2
+      },
+      "classified": 15,
+      "substantive": 16,
+      "steps": 116,
+      "no_gain": 31,
+      "errors": {
+        "current_actor_required": 30,
+        "outcome:one_complete_sentence_without_other_citations": 3,
+        "need_independent_anchor_or_joint": 3,
+        "unresolved_at_close": 15,
+        "use_action_missing": 11,
+        "no_criticism": 1,
+        "source:need_visible_anchor": 2,
+        "specific_resource_missing": 8,
+        "negated_or_hypothetical": 9,
+        "object:need_exact_target_name_in_code_sentence": 1,
+        "comparison_object_missing": 3,
+        "training_action_missing": 2,
+        "inheritance_missing": 6,
+        "modification_missing": 2,
+        "purpose_missing": 1,
+        "advantage_unresolved": 2,
+        "joint_behavior_unresolved": 8,
+        "facts:list_required": 1,
+        "beneficiary:Input should be 'target', 'citing' or 'other'": 3,
+        "outcome:need_id_and_quote": 1,
+        "unchanged_rejection": 6,
+        "validation_missing": 1,
+        "conflicting:check_subject_F5-TTS-Base": 1
+      },
+      "resolved": {}
+    },
+    "current": {
+      "stops": {
+        "PARTIAL": 13,
+        "FINISHED": 6,
+        "REJECTED": 1
+      },
+      "legacy": {
+        "PARTIAL": 15,
+        "FINISHED": 4,
+        "REJECTED": 1
+      },
+      "A": 1,
+      "B": 11,
+      "independent": {
+        "UNKNOWN": 8,
+        "COAUTHOR": 2,
+        "POSSIBLE_OVERLAP": 1
+      },
+      "classified": 17,
+      "substantive": 18,
+      "steps": 107,
+      "no_gain": 23,
+      "errors": {
+        "modification_missing": 4,
+        "current_actor_required": 49,
+        "open_claims": 10,
+        "material_gap": 6,
+        "use_action_missing": 8,
+        "no_criticism": 4,
+        "outcome:one_complete_sentence_without_other_citations": 3,
+        "source:need_visible_anchor": 5,
+        "training_action_missing": 2,
+        "comparison_object_missing": 3,
+        "facts:list_required": 2,
+        "outcome:copy_immediately_following_sentence": 2,
+        "inheritance_missing": 6,
+        "test_missing": 2,
+        "specific_resource_missing": 8,
+        "joint_use_only:quote_complete_clause": 1,
+        "negated_or_hypothetical": 6,
+        "beneficiary:Input should be 'target', 'citing' or 'other'": 2,
+        "need_independent_anchor_or_joint": 1,
+        "joint_behavior_unresolved": 12,
+        "source:unexpected_field": 1,
+        "advantage_unresolved": 3,
+        "duplicate_fact": 1,
+        "validation_missing": 1
+      },
+      "resolved": {
+        "withdraw": 22,
+        "correct": 1
+      }
+    }
+  },
+  "META-GUI": {
+    "previous": {
+      "stops": {
+        "PARTIAL": 7,
+        "FINISHED": 13
+      },
+      "legacy": {
+        "PARTIAL": 7,
+        "FINISHED": 13
+      },
+      "A": 0,
+      "B": 0,
+      "independent": {},
+      "classified": 20,
+      "substantive": 3,
+      "steps": 61,
+      "no_gain": 24,
+      "errors": {
+        "no_criticism": 2,
+        "unresolved_at_close": 7,
+        "outcome:copy_immediately_following_sentence": 1,
+        "joint_behavior_unresolved": 3,
+        "beneficiary:Input should be 'target', 'citing' or 'other'": 1,
+        "advantage_unresolved": 1,
+        "validation_missing": 1,
+        "conflicting:check_subject_m-BASH": 1,
+        "current_actor_required": 1
+      },
+      "resolved": {}
+    },
+    "current": {
+      "stops": {
+        "PARTIAL": 7,
+        "FINISHED": 13
+      },
+      "legacy": {
+        "PARTIAL": 6,
+        "FINISHED": 14
+      },
+      "A": 0,
+      "B": 1,
+      "independent": {
+        "UNKNOWN": 1
+      },
+      "classified": 20,
+      "substantive": 6,
+      "steps": 63,
+      "no_gain": 29,
+      "errors": {
+        "no_criticism": 3,
+        "open_claims": 7,
+        "material_gap": 2,
+        "beneficiary:Input should be 'target', 'citing' or 'other'": 1,
+        "joint_behavior_unresolved": 4,
+        "need_independent_anchor_or_joint": 1,
+        "facts:list_required": 1,
+        "specific_resource_missing": 2,
+        "comparison_object_missing": 1,
+        "validation_missing": 1,
+        "joint_use_only:quote_complete_clause": 8,
+        "conflicting:check_subject_m-BASH": 3,
+        "unchanged_rejection": 1,
+        "source:need_visible_anchor": 1,
+        "current_actor_required": 2
+      },
+      "resolved": {
+        "withdraw": 5,
+        "correct": 1
+      }
+    }
+  },
+  "usage": {
+    "calls": 174,
+    "responses": 172,
+    "tokens": 1632537
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "contributions": [
+    "method",
+    "model",
+    "tool"
+  ],
+  "ids": [
+    "C479",
+    "C226",
+    "C50",
+    "C49",
+    "C200",
+    "C437",
+    "C492",
+    "C37",
+    "C298",
+    "C54",
+    "C387",
+    "C338",
+    "C63",
+    "C490",
+    "C303",
+    "C474",
+    "C493",
+    "C487",
+    "C172",
+    "C53"
+  ],
+  "reasons": [
+    "Built on F5-TTS with LoRA; F5-TTS backbone kept frozen.",
+    "Extends F5-TTS as RTFree-F5 by replacing text-based reference conditioning.",
+    "Cross-Lingual F5-TTS 2 initialized from pretrained F5-TTS, retaining same architecture.",
+    "Extends F5-TTS with lightweight Romanian input adapter while freezing original weights.",
+    "Built upon F5-TTS, adding dialect-aware Mixture-of-Experts text encoder.",
+    "Architecturally extends F5-TTS with dual-level language identifier injection.",
+    "Integrates Semantic-VAE into F5-TTS, reporting improved WER and speaker similarity.",
+    "F5R-TTS follows F5-TTS configuration, modifying only final output layer.",
+    "Validated on F5-TTS; halves inference cost without quality loss.",
+    "Fast F5-TTS accelerates original F5-TTS fourfold with pruned sampling.",
+    "DiTReducio evaluated on F5-TTS, reducing FLOPs and improving RTF.",
+    "Integrates SmoothCache into F5-TTS to accelerate DiT inference.",
+    "BED retains F5-TTS flow-matching backbone for three-step synthesis.",
+    "PFluxTTS follows F5-TTS decoder, filler-token and CFM design.",
+    "UmbraTTS follows F5-TTS framework for environmental-aware generation.",
+    "DAIEN-TTS built upon F5-TTS, outperforming it under environmental prompts.",
+    "EmoSteer-TTS training-free steering integrated into F5-TTS and others.",
+    "PoDAR uses F5-TTS generator, modifying projections and improving speaker similarity/UTMOS.",
+    "Selected F5-TTS for final implementation due to superior zero-shot cloning.",
+    "Cross-Lingual F5-TTS uses F5-TTS-Base and follows its evaluation/inference settings."
+  ]
+}

@@ -43,6 +43,8 @@ def runs():
                    key=lambda p: (not (p / "report.html").exists(), -p.stat().st_mtime))
     if (root / "v87-main-01" / "freeze.json").is_file():
         names.insert(0, root / "v87-main-01")
+    if all((root / name / "freeze.json").is_file() for name in ("v89-main-01","v89-state-01")):
+        names.insert(0, root / "v89-full")
     return {"runs": [p.name for p in names], "model": settings.openai_model,
             "enabled": settings.llm_enabled, "rpm": settings.openai_requests_per_minute,
             "profiles": {n: json.loads(Path(f"configs/{n}.json").read_text(encoding="utf8"))
@@ -52,6 +54,11 @@ def runs():
 @app.get("/api/result/{run}")
 def result(run: str):
     path = folder(run)
+    if run == "v89-full":
+        from .console_archive import combined
+        if not (root / "v89-state-01" / "freeze.json").exists():
+            raise HTTPException(404)
+        return combined(root)
     if run == "v87-main-01" and (path / "freeze.json").is_file():
         from .console_archive import result as archive
         return archive(path)

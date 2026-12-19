@@ -1,0 +1,804 @@
+{
+  "key": "StateNet",
+  "id": "C73",
+  "fp": "ea8f9b5be7e5e6512e98ab0afd8b38cb5726c4ed7a9e2de6dedb1fecf0304f3b",
+  "title": "STN4DST: A Scalable Dialogue State Tracking Based on Slot Tagging Navigation",
+  "eid": "E-297239ffbce8",
+  "origin": "external",
+  "stage": "classified",
+  "stop": "FINISHED",
+  "claims": [
+    {
+      "kind": "BACKGROUND_MENTION",
+      "evidence": [
+        "S1"
+      ],
+      "statement": "The citing paper describes StateNet (Ren et al., 2018) as applying an LSTM to track inner dialogue states across dialogue turns.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": false,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-1b8213230995def074d5",
+      "anchor_id": "S-dd690cf7a7d2",
+      "proof": "StateNet (Ren et al., 2018) applies LSTM to track the inner dialogue states among the dialogue turns.",
+      "page": 6,
+      "supporting_evidence_ids": [
+        "S-dd690cf7a7d2"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-dd690cf7a7d2",
+          "document_id": "6034e0ac8b4fa81f0fb5a85b7c0ca4bf9b0489771797969740ebd0bb159aa495",
+          "page": 6,
+          "section": "4.2 Baselines",
+          "text": "StateNet (Ren et al., 2018) applies LSTM to track the inner dialogue states among the dialogue turns.",
+          "anchor": "Ren et al., 2018)",
+          "paragraph_id": 180,
+          "source_hash": "6034e0ac8b4fa81f0fb5a85b7c0ca4bf9b0489771797969740ebd0bb159aa495",
+          "grouped": false,
+          "location": "body",
+          "end_page": 6
+        }
+      ],
+      "attribution_scope": "unique",
+      "reason": "The citing paper describes StateNet (Ren et al., 2018) as applying an LSTM to track inner dialogue states across dialogue turns.",
+      "action": "The citing paper describes StateNet (Ren et al., 2018) as applying an LSTM to track inner dialogue states across dialogue turns.",
+      "contribution": "The citing paper describes StateNet (Ren et al., 2018) as applying an LSTM to track inner dialogue states across dialogue turns.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/d18-1299",
+      "citing_work_id": "10.1109/taslp.2024.3393733",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S1",
+            "id": "S1",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S1",
+        "behavior": "S1",
+        "qualifier": null,
+        "original_grouped": false,
+        "text": "StateNet (Ren et al., 2018) applies LSTM to track the inner dialogue states among the dialogue turns.",
+        "page": 6,
+        "normalizations": [],
+        "per_anchor": {
+          "S1": {
+            "page": 6,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "attribution": "",
+        "source": "S1"
+      },
+      "finding_id": "F-9b5785c1ba4f"
+    },
+    {
+      "kind": "BACKGROUND_MENTION",
+      "evidence": [
+        "S2"
+      ],
+      "statement": "The citing paper groups StateNet with traditional DST approaches that assume all candidate slot-value pairs are available in advance and select a slot-value pair by scoring all candidate pairs or classifying over all slot values.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": true,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-210b4a0e439aa7cac4d4",
+      "anchor_id": "S-20a3f86e75e6",
+      "proof": "Traditionally, DST approaches typically assumes that all candidate slot-value pairs are available in advance, and then a slot-value pair is selected as the predicted one by scoring all slot-value pairs or performing classification over the set of all slot values (Mrkˇsi ́c et al., 2017; Ren et al., 2018; Zhong et al., 2018;",
+      "page": 1,
+      "supporting_evidence_ids": [
+        "S-20a3f86e75e6"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-20a3f86e75e6",
+          "document_id": "6034e0ac8b4fa81f0fb5a85b7c0ca4bf9b0489771797969740ebd0bb159aa495",
+          "page": 1,
+          "section": "1 Introduction",
+          "text": "Traditionally, DST approaches typically assumes that all candidate slot-value pairs are available in advance, and then a slot-value pair is selected as the predicted one by scoring all slot-value pairs or performing classification over the set of all slot values (Mrkˇsi ́c et al., 2017; Ren et al., 2018; Zhong et al., 2018;",
+          "anchor": "Ren et al., 2018",
+          "paragraph_id": 6,
+          "source_hash": "6034e0ac8b4fa81f0fb5a85b7c0ca4bf9b0489771797969740ebd0bb159aa495",
+          "grouped": true,
+          "location": "body",
+          "end_page": 1
+        }
+      ],
+      "attribution_scope": "joint",
+      "reason": "The citing paper groups StateNet with traditional DST approaches that assume all candidate slot-value pairs are available in advance and select a slot-value pair by scoring all candidate pairs or classifying over all slot values.",
+      "action": "The citing paper groups StateNet with traditional DST approaches that assume all candidate slot-value pairs are available in advance and select a slot-value pair by scoring all candidate pairs or classifying over all slot values.",
+      "contribution": "The citing paper groups StateNet with traditional DST approaches that assume all candidate slot-value pairs are available in advance and select a slot-value pair by scoring all candidate pairs or classifying over all slot values.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/d18-1299",
+      "citing_work_id": "10.1109/taslp.2024.3393733",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S2",
+            "id": "S2",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S2",
+        "behavior": "S2",
+        "qualifier": null,
+        "original_grouped": true,
+        "text": "Traditionally, DST approaches typically assumes that all candidate slot-value pairs are available in advance, and then a slot-value pair is selected as the predicted one by scoring all slot-value pairs or performing classification over the set of all slot values (Mrkˇsi ́c et al., 2017; Ren et al., 2018; Zhong et al., 2018;",
+        "page": 1,
+        "normalizations": [],
+        "per_anchor": {
+          "S2": {
+            "page": 1,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "attribution": "",
+        "source": "S2"
+      },
+      "finding_id": "F-d2e2225c8d3e"
+    }
+  ],
+  "shown": [
+    "S-dd690cf7a7d2",
+    "S-20a3f86e75e6",
+    "S-9b8498503fec71fe1d06"
+  ],
+  "B": false,
+  "A": false,
+  "independent": true,
+  "snippets": [
+    {
+      "span_id": "S-dd690cf7a7d2",
+      "text": "StateNet (Ren et al., 2018) applies LSTM to track the inner dialogue states among the dialogue turns.",
+      "page": 6,
+      "section": "4.2 Baselines",
+      "marker": "Ren et al., 2018)",
+      "grouped": false,
+      "version": "6034e0ac8b4fa81f0fb5a85b7c0ca4bf9b0489771797969740ebd0bb159aa495",
+      "location": "body",
+      "next_sentence": "And for each slot, it outputs a corresponding probability distribution over the set of possible values at each of the dialogue turn.",
+      "other_anchors": 1
+    },
+    {
+      "span_id": "S-20a3f86e75e6",
+      "text": "Traditionally, DST approaches typically assumes that all candidate slot-value pairs are available in advance, and then a slot-value pair is selected as the predicted one by scoring all slot-value pairs or performing classification over the set of all slot values (Mrkˇsi ́c et al., 2017; Ren et al., 2018; Zhong et al., 2018;",
+      "page": 1,
+      "section": "1 Introduction",
+      "marker": "Ren et al., 2018",
+      "grouped": true,
+      "version": "6034e0ac8b4fa81f0fb5a85b7c0ca4bf9b0489771797969740ebd0bb159aa495",
+      "location": "body",
+      "next_sentence": "",
+      "other_anchors": 1
+    }
+  ],
+  "cases": [],
+  "status": "INDEPENDENT",
+  "issues": [
+    "Does the baselines section explicitly state that StateNet was used for comparison or report its results, rather than only describing its architecture?",
+    "Does the paper explicitly compare against StateNet or report StateNet results, rather than only describe it as a baseline?"
+  ],
+  "steps": [
+    {
+      "visible": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "before": [],
+      "errors": [],
+      "added": [
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "field_moves": [],
+      "optional": [],
+      "details": [],
+      "seen_saved": 0,
+      "menu_key": "read_context:S1",
+      "question": "Does the baselines section explicitly state that StateNet was used for comparison or report its results, rather than only describing its architecture?",
+      "where": "read_context:S1",
+      "actual": [
+        "read_context",
+        "S-dd690cf7a7d2"
+      ],
+      "receipt": [],
+      "saved_after": [],
+      "after": [],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "Does the baselines section explicitly state that StateNet was used for comparison or report its results, rather than only describing its architecture?"
+      ]
+    },
+    {
+      "visible": [
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S1"
+      ],
+      "before": [],
+      "errors": [],
+      "added": [
+        "S9"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "field_moves": [],
+      "optional": [],
+      "details": [],
+      "seen_saved": 0,
+      "menu_key": "search_document",
+      "question": "Does the paper explicitly compare against StateNet or report StateNet results, rather than only describe it as a baseline?",
+      "where": "search_document",
+      "actual": [
+        "search_document",
+        "StateNet"
+      ],
+      "receipt": [],
+      "saved_after": [],
+      "after": [],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "Does the baselines section explicitly state that StateNet was used for comparison or report its results, rather than only describing its architecture?",
+        "Does the paper explicitly compare against StateNet or report StateNet results, rather than only describe it as a baseline?"
+      ]
+    },
+    {
+      "visible": [
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S1",
+        "S2"
+      ],
+      "before": [],
+      "errors": [],
+      "added": [],
+      "reviews": [
+        [],
+        []
+      ],
+      "proposals": [
+        {
+          "kind": "BACKGROUND_MENTION",
+          "source": {
+            "id": "S1"
+          },
+          "statement": "The citing paper describes StateNet (Ren et al., 2018) as applying an LSTM to track inner dialogue states across dialogue turns."
+        },
+        {
+          "kind": "BACKGROUND_MENTION",
+          "source": {
+            "id": "S2"
+          },
+          "joint": true,
+          "statement": "The citing paper groups StateNet with traditional DST approaches that assume all candidate slot-value pairs are available in advance and select a slot-value pair by scoring all candidate pairs or classifying over all slot values."
+        }
+      ],
+      "executed": true,
+      "action": "finish",
+      "field_moves": [],
+      "optional": [],
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S1",
+              "id": "S1",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S1",
+          "behavior": "S1",
+          "qualifier": null,
+          "original_grouped": false,
+          "text": "StateNet (Ren et al., 2018) applies LSTM to track the inner dialogue states among the dialogue turns.",
+          "page": 6,
+          "normalizations": [],
+          "per_anchor": {
+            "S1": {
+              "page": 6,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "attribution": "",
+          "source": "S1",
+          "accepted_id": "C-1b8213230995def074d5"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S2",
+              "id": "S2",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S2",
+          "behavior": "S2",
+          "qualifier": null,
+          "original_grouped": true,
+          "text": "Traditionally, DST approaches typically assumes that all candidate slot-value pairs are available in advance, and then a slot-value pair is selected as the predicted one by scoring all slot-value pairs or performing classification over the set of all slot values (Mrkˇsi ́c et al., 2017; Ren et al., 2018; Zhong et al., 2018;",
+          "page": 1,
+          "normalizations": [],
+          "per_anchor": {
+            "S2": {
+              "page": 1,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "attribution": "",
+          "source": "S2",
+          "accepted_id": "C-210b4a0e439aa7cac4d4"
+        }
+      ],
+      "seen_saved": 0,
+      "question": "No authorized direct source shows the citing authors actually using StateNet, retraining it, or reporting an attributed benchmark comparison; the available anchors support only background characterization of StateNet.",
+      "where": "",
+      "legacy_errors": [],
+      "resolved": {},
+      "open_gaps": null,
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "BACKGROUND_MENTION",
+          "source": "S1",
+          "status": "saved",
+          "id": "C-1b8213230995def074d5",
+          "issues": []
+        },
+        {
+          "index": 1,
+          "kind": "BACKGROUND_MENTION",
+          "source": "S2",
+          "status": "saved",
+          "id": "C-210b4a0e439aa7cac4d4",
+          "issues": []
+        }
+      ],
+      "saved_after": [
+        "C-1b8213230995def074d5",
+        "C-210b4a0e439aa7cac4d4"
+      ],
+      "after": [
+        "C-1b8213230995def074d5",
+        "C-210b4a0e439aa7cac4d4"
+      ],
+      "new": [
+        "C-1b8213230995def074d5",
+        "C-210b4a0e439aa7cac4d4"
+      ],
+      "revised": [],
+      "related": [],
+      "progress": "FACT",
+      "unresolved": [
+        "Does the baselines section explicitly state that StateNet was used for comparison or report its results, rather than only describing its architecture?",
+        "Does the paper explicitly compare against StateNet or report StateNet results, rather than only describe it as a baseline?"
+      ]
+    }
+  ],
+  "visible": true,
+  "profiles": [],
+  "basis": {
+    "status": "INDEPENDENT",
+    "basis": "Disjoint stable author identifiers and publication affiliations"
+  },
+  "evidence": {
+    "evidence_id": "E-297239ffbce8",
+    "target": {
+      "title": "Towards Universal Dialogue State Tracking",
+      "year": 2018,
+      "published": "2018-01-01",
+      "doi": "10.18653/v1/d18-1299",
+      "openalex_id": "https://openalex.org/W2963641152",
+      "semantic_id": "",
+      "arxiv_id": "1810.09587",
+      "authors": [
+        {
+          "name": "Liliang Ren",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5055976235",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kaige Xie",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5032594507",
+          "semantic_id": ""
+        },
+        {
+          "name": "Chen Lü",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0003-1927-2391",
+          "openalex_id": "https://openalex.org/A5100605099",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "openalex_id": "https://openalex.org/A5043098653",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 170,
+      "count_source": "OpenAlex",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "landing": [
+        "https://doi.org/10.18653/v1/d18-1299",
+        "http://arxiv.org/abs/1810.09587"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://www.aclweb.org/anthology/D18-1299.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1810.09587",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W2963641152"
+      ],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2026": 4,
+        "2025": 12,
+        "2024": 11,
+        "2023": 26,
+        "2022": 27,
+        "2021": 26,
+        "2020": 35,
+        "2019": 29
+      },
+      "citation_percentile": 0.97121787,
+      "fwci": 6.4019,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "Dialogue state tracker is the core part of a spoken dialogue system. It estimates the beliefs of possible user’s goals at every dialogue turn. However, for most current approaches, it’s difficult to scale to large dialogue domains. They have one or more of following limitations: (a) Some models don’t work in the situation where slot values in ontology changes dynamically; (b) The number of model parameters is proportional to the number of slots; (c) Some models extract features based on hand-crafted lexicons. To tackle these challenges, we propose StateNet, a universal dialogue state tracker. It is independent of the number of values, shares parameters across all slots, and uses pre-trained word vectors instead of explicit semantic dictionaries. Our experiments on two datasets show that our approach not only overcomes the limitations, but also significantly outperforms the performance of state-of-the-art approaches."
+    },
+    "citing": {
+      "title": "STN4DST: A Scalable Dialogue State Tracking Based on Slot Tagging Navigation",
+      "year": 2024,
+      "published": "2024-01-01",
+      "doi": "10.1109/taslp.2024.3393733",
+      "openalex_id": "https://openalex.org/W4395471009",
+      "semantic_id": "",
+      "arxiv_id": "2010.10811",
+      "authors": [
+        {
+          "name": "Puhai Yang",
+          "affiliations": [
+            "Beijing Institute of Technology"
+          ],
+          "orcid": "https://orcid.org/0000-0003-2941-6395",
+          "openalex_id": "https://openalex.org/A5028617227",
+          "semantic_id": ""
+        },
+        {
+          "name": "Heyan Huang",
+          "affiliations": [
+            "Beijing Institute of Technology"
+          ],
+          "orcid": "https://orcid.org/0000-0002-0320-7520",
+          "openalex_id": "https://openalex.org/A5087631670",
+          "semantic_id": ""
+        },
+        {
+          "name": "Shumin Shi",
+          "affiliations": [
+            "Beijing Institute of Technology"
+          ],
+          "orcid": "https://orcid.org/0000-0003-3436-7575",
+          "openalex_id": "https://openalex.org/A5037738790",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xian-Ling Mao",
+          "affiliations": [
+            "Beijing Institute of Technology"
+          ],
+          "orcid": "https://orcid.org/0000-0001-6795-2311",
+          "openalex_id": "https://openalex.org/A5017626590",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 2,
+      "count_source": "OpenAlex",
+      "venue": "IEEE/ACM Transactions on Audio Speech and Language Processing",
+      "landing": [
+        "https://doi.org/10.1109/taslp.2024.3393733",
+        "http://arxiv.org/abs/2010.10811"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://arxiv.org/pdf/2010.10811",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4395471009"
+      ],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2025": 2
+      },
+      "citation_percentile": 0.38143111,
+      "fwci": 0.1528,
+      "work_type": "article",
+      "metrics_retrieved_at": "",
+      "abstract": "Dialogue state tracking plays a key role in tracking user intentions in task-oriented dialogue systems. Traditional dialogue state tracking methods usually rely on selecting slot values from a fixed ontology to represent the dialogue state. In recent years, more flexible open vocabulary based approaches have become the mainstream focus which are mainly divided into two categories: generative methods and span extraction methods. Among them, the span extraction method is favored for its outstanding ability to predict unknown slot values. However, the span extraction method only focuses on the predicted slot values, but ignores other potential slot values in the utterance, which leads to insufficient semantic understanding of the utterance and difficulty in dealing with complex utterance scenarios, such as more or longer unknown slot values. To tackle the above drawbacks, in this paper, we propose a novel scalable dialogue state tracking method, which employs slot tagging to locate all potential slot values in the utterances and jointly learns slot pointers to select the predicted slot value from them. Specifically, our STN4DST (Slot Tagging Navigation for Dialogue State Tracking) model not only adopts the above joint learning strategy, which we call slot tagging navigation, to extract slot values from utterances, but also uses previous dialogue states as dialogue contexts to track the change of slot values, and introduces appendix slot values to predict special slot values that cannot be extracted. Extensive experiments show that in the open vocabulary setting, STN4DST achieves the state-of-the-art joint goal accuracy of 85.4% and 96.5% on Sim-M and Sim-R datasets with a large number of unknown slot values, and is also comparable to other state-of-the-art models in the absence of token-level slot annotations for all potential slot values."
+    },
+    "relations": [
+      "OpenAlex publication_date:desc",
+      "OpenAlex publication_date:asc",
+      "OpenAlex cited_by_count:desc"
+    ],
+    "document": {
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/2010.10811",
+      "sha256": "6034e0ac8b4fa81f0fb5a85b7c0ca4bf9b0489771797969740ebd0bb159aa495",
+      "file": "blobs/60/6034e0ac8b4fa81f0fb5a85b7c0ca4bf9b0489771797969740ebd0bb159aa495"
+    },
+    "excerpts": [
+      {
+        "quote": "Traditionally, DST approaches typically assumes that all candidate slot-value pairs are available in advance, and then a slot-value pair is selected as the predicted one by scoring all slot-value pairs or performing classification over the set of all slot values (Mrkˇsi ́c et al., 2017; Ren et al., 2018; Zhong et al., 2018;",
+        "context": "Dialogue state tracking (DST) plays a key role in task-oriented dialogue systems to track the user’s intentional state and convert it into a set of slotvalue pairs, i.e., dialogue state. As the basis for selecting the next system action, the accurate prediction of dialogue state is critical. Traditionally, DST approaches typically assumes that all candidate slot-value pairs are available in advance, and then a slot-value pair is selected as the predicted one by scoring all slot-value pairs or performing classification over the set of all slot values (Mrkˇsi ́c et al., 2017; Ren et al., 2018; Zhong et al., 2018;",
+        "page": 1,
+        "section": "1 Introduction",
+        "anchor": "Ren et al., 2018",
+        "span_id": "S-20a3f86e75e6",
+        "block": 6,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          6
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-9305708202a8",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "StateNet (Ren et al., 2018) applies LSTM to track the inner dialogue states among the dialogue turns.",
+        "context": "StateNet (Ren et al., 2018) applies LSTM to track the inner dialogue states among the dialogue turns. And for each slot, it outputs a corresponding probability distribution over the set of possible values at each of the dialogue turn.",
+        "page": 6,
+        "section": "4.2 Baselines",
+        "anchor": "Ren et al., 2018)",
+        "span_id": "S-dd690cf7a7d2",
+        "block": 180,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 6,
+        "blocks": [
+          180
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-9305708202a8",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      }
+    ],
+    "kind": "背景引用",
+    "status": "VERIFIED",
+    "reason": "The citing paper describes StateNet (Ren et al., 2018) as applying an LSTM to track inner dialogue states across dialogue turns. The citing paper groups StateNet with traditional DST approaches that assume all candidate slot-value pairs are available in advance and select a slot-value pair by scoring all candidate pairs or classifying over all slot values.",
+    "confidence": 0.9,
+    "classifier": "llm",
+    "labels": [
+      "背景引用"
+    ],
+    "support": {
+      "背景引用": [
+        "S-dd690cf7a7d2",
+        "S-20a3f86e75e6"
+      ]
+    },
+    "findings": [
+      {
+        "label": "背景引用",
+        "span_id": "S-dd690cf7a7d2",
+        "quote": "StateNet (Ren et al., 2018) applies LSTM to track the inner dialogue states among the dialogue turns.",
+        "reason": "The citing paper describes StateNet (Ren et al., 2018) as applying an LSTM to track inner dialogue states across dialogue turns.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "The citing paper describes StateNet (Ren et al., 2018) as applying an LSTM to track inner dialogue states across dialogue turns.",
+        "citing_action": "The citing paper describes StateNet (Ren et al., 2018) as applying an LSTM to track inner dialogue states across dialogue turns.",
+        "limitations": ""
+      },
+      {
+        "label": "背景引用",
+        "span_id": "S-20a3f86e75e6",
+        "quote": "Traditionally, DST approaches typically assumes that all candidate slot-value pairs are available in advance, and then a slot-value pair is selected as the predicted one by scoring all slot-value pairs or performing classification over the set of all slot values (Mrkˇsi ́c et al., 2017; Ren et al., 2018; Zhong et al., 2018;",
+        "reason": "The citing paper groups StateNet with traditional DST approaches that assume all candidate slot-value pairs are available in advance and select a slot-value pair by scoring all candidate pairs or classifying over all slot values.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "The citing paper groups StateNet with traditional DST approaches that assume all candidate slot-value pairs are available in advance and select a slot-value pair by scoring all candidate pairs or classifying over all slot values.",
+        "citing_action": "The citing paper groups StateNet with traditional DST approaches that assume all candidate slot-value pairs are available in advance and select a slot-value pair by scoring all candidate pairs or classifying over all slot values.",
+        "limitations": ""
+      }
+    ],
+    "reference": {
+      "reference_id": "R-9305708202a8",
+      "method": "title_author",
+      "text": "Liliang Ren, Kaige Xie, Lu Chen, and Kai Yu. 2018. Towards universal dialogue state tracking. In Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing, pages 2780– 2786.",
+      "page": 9,
+      "number": null,
+      "author_key": "ren",
+      "year_key": "2018"
+    },
+    "stage": "classified",
+    "author_overlap": "未发现作者重合线索"
+  },
+  "map": {
+    "S1": {
+      "evidence_id": "S-dd690cf7a7d2",
+      "document_id": "6034e0ac8b4fa81f0fb5a85b7c0ca4bf9b0489771797969740ebd0bb159aa495",
+      "page": 6,
+      "section": "4.2 Baselines",
+      "text": "StateNet (Ren et al., 2018) applies LSTM to track the inner dialogue states among the dialogue turns.",
+      "anchor": "Ren et al., 2018)",
+      "paragraph_id": 180,
+      "source_hash": "6034e0ac8b4fa81f0fb5a85b7c0ca4bf9b0489771797969740ebd0bb159aa495",
+      "grouped": false,
+      "location": "body",
+      "end_page": 6
+    },
+    "S2": {
+      "evidence_id": "S-20a3f86e75e6",
+      "document_id": "6034e0ac8b4fa81f0fb5a85b7c0ca4bf9b0489771797969740ebd0bb159aa495",
+      "page": 1,
+      "section": "1 Introduction",
+      "text": "Traditionally, DST approaches typically assumes that all candidate slot-value pairs are available in advance, and then a slot-value pair is selected as the predicted one by scoring all slot-value pairs or performing classification over the set of all slot values (Mrkˇsi ́c et al., 2017; Ren et al., 2018; Zhong et al., 2018;",
+      "anchor": "Ren et al., 2018",
+      "paragraph_id": 6,
+      "source_hash": "6034e0ac8b4fa81f0fb5a85b7c0ca4bf9b0489771797969740ebd0bb159aa495",
+      "grouped": true,
+      "location": "body",
+      "end_page": 1
+    },
+    "S3": {
+      "evidence_id": "S-9b8498503fec71fe1d06",
+      "document_id": "6034e0ac8b4fa81f0fb5a85b7c0ca4bf9b0489771797969740ebd0bb159aa495",
+      "page": 6,
+      "section": "4.2 Baselines",
+      "text": "StateNet (Ren et al., 2018) applies LSTM to track the inner dialogue states among the dialogue turns. And for each slot, it outputs a corresponding probability distribution over the set of possible values at each of the dialogue turn.",
+      "anchor": "Ren et al., 2018)",
+      "paragraph_id": 180,
+      "source_hash": "6034e0ac8b4fa81f0fb5a85b7c0ca4bf9b0489771797969740ebd0bb159aa495",
+      "grouped": false,
+      "location": "body",
+      "end_page": 6,
+      "context_of": "S-dd690cf7a7d2",
+      "same_block": true
+    },
+    "S4": {
+      "evidence_id": "S-cc49669ffdc6ab85ea73",
+      "document_id": "6034e0ac8b4fa81f0fb5a85b7c0ca4bf9b0489771797969740ebd0bb159aa495",
+      "page": 6,
+      "section": "4.2 Baselines",
+      "paragraph_id": 178,
+      "offset": 0,
+      "text": "TRADE (Wu et al., 2019)uses a slot gate to predict whether slot values need to be generated, and there is a PGN-based state generator in the model to generate slot values.",
+      "anchor": "",
+      "source_hash": "6034e0ac8b4fa81f0fb5a85b7c0ca4bf9b0489771797969740ebd0bb159aa495"
+    },
+    "S5": {
+      "evidence_id": "S-95afd977a3db1e646651",
+      "document_id": "6034e0ac8b4fa81f0fb5a85b7c0ca4bf9b0489771797969740ebd0bb159aa495",
+      "page": 6,
+      "section": "4.2 Baselines",
+      "paragraph_id": 179,
+      "offset": 0,
+      "text": "GLAD (Zhong et al., 2018) takes previous system action and current user utterance as the input of self-attentive RNNs, and then calculates the semantic similarity between the output of RNN and the items in the predefined ontology to select the predicted value.",
+      "anchor": "",
+      "source_hash": "6034e0ac8b4fa81f0fb5a85b7c0ca4bf9b0489771797969740ebd0bb159aa495"
+    },
+    "S6": {
+      "evidence_id": "S-c92bc30e170f77b2b280",
+      "document_id": "6034e0ac8b4fa81f0fb5a85b7c0ca4bf9b0489771797969740ebd0bb159aa495",
+      "page": 6,
+      "section": "4.2 Baselines",
+      "paragraph_id": 180,
+      "offset": 0,
+      "text": "StateNet (Ren et al., 2018) applies LSTM to track the inner dialogue states among the dialogue turns.",
+      "anchor": "",
+      "source_hash": "6034e0ac8b4fa81f0fb5a85b7c0ca4bf9b0489771797969740ebd0bb159aa495"
+    },
+    "S7": {
+      "evidence_id": "S-295df068c4f9f37a7cb5",
+      "document_id": "6034e0ac8b4fa81f0fb5a85b7c0ca4bf9b0489771797969740ebd0bb159aa495",
+      "page": 6,
+      "section": "4.2 Baselines",
+      "paragraph_id": 180,
+      "offset": 102,
+      "text": "And for each slot, it outputs a corresponding probability distribution over the set of possible values at each of the dialogue turn.",
+      "anchor": "",
+      "source_hash": "6034e0ac8b4fa81f0fb5a85b7c0ca4bf9b0489771797969740ebd0bb159aa495"
+    },
+    "S8": {
+      "evidence_id": "S-70f7b860169ca0cdd226",
+      "document_id": "6034e0ac8b4fa81f0fb5a85b7c0ca4bf9b0489771797969740ebd0bb159aa495",
+      "page": 6,
+      "section": "4.2 Baselines",
+      "paragraph_id": 181,
+      "offset": 0,
+      "text": "SUMBT (Lee et al., 2019) uses BERT to encode domain-slot pairs and dialogue contexts, and then relies on the distance measure to select slot values from the slot value ontology.",
+      "anchor": "",
+      "source_hash": "6034e0ac8b4fa81f0fb5a85b7c0ca4bf9b0489771797969740ebd0bb159aa495"
+    },
+    "S9": {
+      "evidence_id": "S-33add4395d084b6ffa4d",
+      "document_id": "6034e0ac8b4fa81f0fb5a85b7c0ca4bf9b0489771797969740ebd0bb159aa495",
+      "page": 7,
+      "section": "5 Experimental Results",
+      "paragraph_id": 195,
+      "offset": 0,
+      "text": "DST Model WOZ2.0 NBT-CNN 84.2% GLAD 88.1% StateNet 88.9% SUMBT 91.0% TripPy 92.7%∗",
+      "anchor": "",
+      "source_hash": "6034e0ac8b4fa81f0fb5a85b7c0ca4bf9b0489771797969740ebd0bb159aa495"
+    }
+  },
+  "assessment": {
+    "facts": [],
+    "stage": "classified",
+    "state": "classified"
+  },
+  "seconds": 64.4,
+  "cost": {
+    "model": 3
+  }
+}

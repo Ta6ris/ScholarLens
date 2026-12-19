@@ -11,7 +11,9 @@ CONFIG=Path("configs/v8.json")
 
 
 def configure(root,config):
-    core.V87=config.get("version")=="8.7"
+    core.V88=config.get("version")=="8.8"
+    core.V89=config.get("version")=="8.9"
+    core.V87=core.V89 or core.V88 or config.get("version")=="8.7"
     core.V86=core.V87 or config.get("version")=="8.6"
     core.IDENTITY_RPM=config.get("rpm",20)
     core.V85=core.V86 or config.get("version")=="8.5"
@@ -78,6 +80,8 @@ def worker(job):
                 if digest(result)!=read(core.ROOT/"selection.json")["targets"][d["key"]]["decision"]:
                     raise ValueError("changed contribution profile")
                 rt.model.contributions=result["contributions"]
+                rt.model.v89=getattr(core,"V89",False)
+                rt.model.v88=getattr(core,"V88",False)
                 rt.model.v87=getattr(core,"V87",False)
                 rt.model.evidence_chain=core.V85
                 rt.model.restored=core.V85 and bool(x.get("restored"))

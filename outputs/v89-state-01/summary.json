@@ -1,0 +1,85 @@
+{
+  "StateNet": {
+    "previous": {
+      "stops": {
+        "FINISHED": 13,
+        "PARTIAL": 5,
+        "REJECTED": 2
+      },
+      "legacy": {
+        "FINISHED": 13,
+        "PARTIAL": 5,
+        "REJECTED": 2
+      },
+      "A": 2,
+      "B": 3,
+      "independent": {
+        "INDEPENDENT": 2,
+        "UNKNOWN": 1
+      },
+      "classified": 18,
+      "substantive": 4,
+      "steps": 67,
+      "no_gain": 29,
+      "errors": {
+        "specific_resource_missing": 1,
+        "negated_or_hypothetical": 2,
+        "advantage_unresolved": 2,
+        "beneficiary:Input should be 'target', 'citing' or 'other'": 1,
+        "unresolved_at_close": 7,
+        "no_criticism": 2,
+        "need_independent_anchor_or_joint": 2,
+        "inheritance_missing": 1,
+        "joint_behavior_unresolved": 1,
+        "source:unexpected_field": 2,
+        "source:need_visible_anchor": 1,
+        "current_actor_required": 1
+      },
+      "resolved": {}
+    },
+    "current": {
+      "stops": {
+        "FINISHED": 16,
+        "PARTIAL": 3,
+        "LIMIT_REACHED": 1
+      },
+      "legacy": {
+        "PARTIAL": 5,
+        "FINISHED": 14,
+        "LIMIT_REACHED": 1
+      },
+      "A": 2,
+      "B": 3,
+      "independent": {
+        "INDEPENDENT": 2,
+        "UNKNOWN": 1
+      },
+      "classified": 20,
+      "substantive": 5,
+      "steps": 69,
+      "no_gain": 36,
+      "errors": {
+        "negated_or_hypothetical": 2,
+        "specific_resource_missing": 1,
+        "source:need_visible_anchor": 2,
+        "inheritance_missing": 2,
+        "advantage_unresolved": 2,
+        "duplicate_fact": 1,
+        "need_independent_anchor_or_joint": 3,
+        "no_criticism": 2,
+        "material_gap": 3,
+        "joint_behavior_unresolved": 1,
+        "facts:list_required": 1,
+        "current_actor_required": 1
+      },
+      "resolved": {
+        "withdraw": 6
+      }
+    }
+  },
+  "usage": {
+    "calls": 71,
+    "responses": 71,
+    "tokens": 475864
+  }
+}

@@ -19,7 +19,7 @@ def prepare(config,output):
     if read(src/'identity-freeze.json')!=dict(identity=digest(people),selection=digest(sel)):
         raise ValueError('identity snapshot')
     targets={k:sel['targets'][k] for k in c['inputs']}
-    assert len(targets)==2 and c['investigate']==20 and c['model']==sel['config']['model']
+    assert len(targets) in (1,2) and c['investigate']==20 and c['model']==sel['config']['model']
     output.mkdir(parents=True,exist_ok=False)
     subset={}
     for k,t in targets.items():
@@ -33,7 +33,7 @@ def prepare(config,output):
             subset[eid]=people[eid]
         for suffix in ['-snapshot.json','-ranked.json','-global.json']:
             copyfile(src/(k+suffix),output/(k+suffix))
-    assert len(subset)==40
+    assert len(subset)==20*len(targets)
     new=dict(config=c,targets=targets,works=sel['works'],parent=digest(sel))
     save(output/'selection.json',new)
     save(output/'identity.json',subset)

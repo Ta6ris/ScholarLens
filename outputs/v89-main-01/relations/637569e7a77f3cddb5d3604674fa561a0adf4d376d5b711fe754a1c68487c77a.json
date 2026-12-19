@@ -1,0 +1,2340 @@
+{
+  "key": "F5-TTS",
+  "id": "C492",
+  "fp": "637569e7a77f3cddb5d3604674fa561a0adf4d376d5b711fe754a1c68487c77a",
+  "title": "Semantic-VAE: Semantic-Alignment Latent Representation for Better Speech Synthesis",
+  "eid": "E-fb2ac797f8ea",
+  "origin": "external",
+  "stage": "located_unknown",
+  "stop": "PARTIAL",
+  "claims": [
+    {
+      "kind": "ACTUAL_USE",
+      "evidence": [
+        "S2"
+      ],
+      "statement": "The authors use F5-TTS as the baseline for their zero-shot TTS model and adopt its training setup.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": false,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-030ec45a435e85f89243",
+      "anchor_id": "S-56e8e88c07f6",
+      "proof": "We use the F5-TTS [9] as the baseline and adopt its training setup.",
+      "page": 3,
+      "supporting_evidence_ids": [
+        "S-56e8e88c07f6"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-56e8e88c07f6",
+          "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+          "page": 3,
+          "section": "3.2. Zero-shot TTS Model Setup",
+          "text": "We use the F5-TTS [9] as the baseline and adopt its training setup.",
+          "anchor": "[9]",
+          "paragraph_id": 71,
+          "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+          "grouped": false,
+          "location": "body",
+          "end_page": 3
+        }
+      ],
+      "attribution_scope": "unique",
+      "reason": "The authors use F5-TTS as the baseline for their zero-shot TTS model and adopt its training setup.",
+      "action": "The authors use F5-TTS as the baseline for their zero-shot TTS model and adopt its training setup.",
+      "contribution": "The authors use F5-TTS as the baseline for their zero-shot TTS model and adopt its training setup.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2025.acl-long.313",
+      "citing_work_id": "2509.22167",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S2",
+            "id": "S2",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S2",
+        "behavior": "S2",
+        "qualifier": null,
+        "original_grouped": false,
+        "text": "We use the F5-TTS [9] as the baseline and adopt its training setup.",
+        "page": 3,
+        "normalizations": [],
+        "per_anchor": {
+          "S2": {
+            "page": 3,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "attribution": "",
+        "source": "S2"
+      }
+    },
+    {
+      "kind": "PROTOCOL_REUSE",
+      "evidence": [
+        "S2"
+      ],
+      "statement": "The authors adopt F5-TTS's training setup for their Semantic-VAE zero-shot TTS experiments.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": false,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-dcb9e1e8c8f3a5b55c05",
+      "anchor_id": "S-56e8e88c07f6",
+      "proof": "We use the F5-TTS [9] as the baseline and adopt its training setup.",
+      "page": 3,
+      "supporting_evidence_ids": [
+        "S-56e8e88c07f6"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-56e8e88c07f6",
+          "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+          "page": 3,
+          "section": "3.2. Zero-shot TTS Model Setup",
+          "text": "We use the F5-TTS [9] as the baseline and adopt its training setup.",
+          "anchor": "[9]",
+          "paragraph_id": 71,
+          "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+          "grouped": false,
+          "location": "body",
+          "end_page": 3
+        }
+      ],
+      "attribution_scope": "unique",
+      "reason": "The authors adopt F5-TTS's training setup for their Semantic-VAE zero-shot TTS experiments.",
+      "action": "The authors adopt F5-TTS's training setup for their Semantic-VAE zero-shot TTS experiments.",
+      "contribution": "The authors adopt F5-TTS's training setup for their Semantic-VAE zero-shot TTS experiments.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2025.acl-long.313",
+      "citing_work_id": "2509.22167",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S2",
+            "id": "S2",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S2",
+        "behavior": "S2",
+        "qualifier": null,
+        "original_grouped": false,
+        "text": "We use the F5-TTS [9] as the baseline and adopt its training setup.",
+        "page": 3,
+        "normalizations": [],
+        "per_anchor": {
+          "S2": {
+            "page": 3,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "attribution": "",
+        "source": "S2"
+      }
+    }
+  ],
+  "shown": [
+    "S-56e8e88c07f6",
+    "S-86d7d0952c07",
+    "S-b2019c954d33",
+    "S-eb0157c3dcf0",
+    "S-9ffd23bb5e9ae839",
+    "S-7c1a28284122baebef38",
+    "S-8d00baae525818f2a890",
+    "S-1a81889506f2"
+  ],
+  "B": false,
+  "A": false,
+  "independent": false,
+  "snippets": [
+    {
+      "span_id": "S-1a81889506f2",
+      "text": "When integrated into F5-TTS, our method achieves 2.10% WER and 0.64 speaker similarity on LibriSpeech-PC, outperforming mel-based systems and vanilla acoustic VAE baselines with improved training efficiency.",
+      "page": 1,
+      "section": "4 School of Electrical Engineering, KAIST, South Korea; 5 Geely, China",
+      "marker": "F5-TTS",
+      "grouped": false,
+      "version": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "location": "body",
+      "next_sentence": "",
+      "other_anchors": 15
+    },
+    {
+      "span_id": "S-56e8e88c07f6",
+      "text": "We use the F5-TTS [9] as the baseline and adopt its training setup.",
+      "page": 3,
+      "section": "3.2. Zero-shot TTS Model Setup",
+      "marker": "[9]",
+      "grouped": false,
+      "version": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "location": "body",
+      "next_sentence": "In our approach, the mel-spectrograms are replaced with VAE latent representations.",
+      "other_anchors": 15
+    },
+    {
+      "span_id": "S-86d7d0952c07",
+      "text": "Specifically, the F5-TTS model with the proposed Semantic-VAE features achieves 2.10% WER and 0.64 speaker similarity on the LibriSpeech-PC test-clean dataset, outperforming the mel-based F5-TTS baseline (2.23%, 0.60) and the vanilla acoustic VAE baseline (2.65%, 0.59).",
+      "page": 2,
+      "section": "1. Introduction",
+      "marker": "F5-TTS",
+      "grouped": false,
+      "version": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "location": "body",
+      "next_sentence": "Additional reconstruction experiments show that Semantic-VAE achieves reconstruction quality comparable to vanilla VAE and substantially better than the vocoder [20] with mel-spectrograms.",
+      "other_anchors": 15
+    }
+  ],
+  "cases": [],
+  "status": "POSSIBLE_OVERLAP",
+  "issues": [
+    "Need an explicit sentence on page 4 confirming whether the authors retrained/reproduced the F5-TTS baseline under the same budget, rather than relying on table rows alone, and whether the integrated F5-TTS Base training on Emilia is explicitly described as a method extension.",
+    "joint_use_only:quote_complete_clause",
+    "What does anchor 13 explicitly state about training F5-TTS Base integrated with Semantic-VAE on Emilia under the same training budget, and does it support a distinct model-use or extension fact beyond the already-saved baseline adoption?",
+    "outcome:one_complete_sentence_without_other_citations",
+    "inheritance_missing",
+    "Material gap: the paper never states in prose that the F5-TTS baseline itself was retrained/reproduced—only table rows labeled 'F5-TTS(reproduce)' suggest it—so a BASELINE_RETRAINING claim remains unsupported; F5-TTS's sway-sampling/Euler inference setup is followed but cannot be reported as a distinct resource-specific protocol reuse."
+  ],
+  "steps": [
+    {
+      "visible": [
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S1"
+      ],
+      "before": [],
+      "errors": [
+        "current_actor_required",
+        "current_actor_required"
+      ],
+      "added": [
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15"
+      ],
+      "reviews": [
+        [],
+        [],
+        [
+          "current_actor_required"
+        ],
+        [
+          "current_actor_required"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "ACTUAL_USE",
+          "source": {
+            "id": "S2"
+          },
+          "statement": "The authors use F5-TTS as the baseline for their zero-shot TTS model and adopt its training setup."
+        },
+        {
+          "kind": "PROTOCOL_REUSE",
+          "source": {
+            "id": "S2"
+          },
+          "statement": "The authors adopt F5-TTS's training setup for their Semantic-VAE zero-shot TTS experiments."
+        },
+        {
+          "kind": "BENCHMARK_COMPARISON",
+          "source": {
+            "id": "S3"
+          },
+          "statement": "On LibriSpeech-PC test-clean, F5-TTS with Semantic-VAE features achieved 2.10% WER and 0.64 speaker similarity, outperforming the mel-based F5-TTS baseline (2.23% WER, 0.60 similarity) and a vanilla acoustic VAE baseline (2.65%, 0.59)."
+        },
+        {
+          "kind": "BENCHMARK_COMPARISON",
+          "source": {
+            "id": "S5"
+          },
+          "statement": "The authors report that Semantic-VAE improves final performance, especially speaker similarity, and accelerates convergence and reduces training costs compared with the baseline F5-TTS."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "field_moves": [],
+      "optional": [],
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S2",
+              "id": "S2",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S2",
+          "behavior": "S2",
+          "qualifier": null,
+          "original_grouped": false,
+          "text": "We use the F5-TTS [9] as the baseline and adopt its training setup.",
+          "page": 3,
+          "normalizations": [],
+          "per_anchor": {
+            "S2": {
+              "page": 3,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "attribution": "",
+          "source": "S2",
+          "accepted_id": "C-030ec45a435e85f89243"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S2",
+              "id": "S2",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S2",
+          "behavior": "S2",
+          "qualifier": null,
+          "original_grouped": false,
+          "text": "We use the F5-TTS [9] as the baseline and adopt its training setup.",
+          "page": 3,
+          "normalizations": [],
+          "per_anchor": {
+            "S2": {
+              "page": 3,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "attribution": "",
+          "source": "S2",
+          "accepted_id": "C-dcb9e1e8c8f3a5b55c05"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S3",
+              "id": "S3",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S3": {
+              "page": 2,
+              "issues": [
+                "current_actor_required"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S3": 2
+          },
+          "source": "S3"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S5",
+              "id": "S5",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S5": {
+              "page": 4,
+              "issues": [
+                "current_actor_required"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S5": 4
+          },
+          "source": "S5"
+        }
+      ],
+      "seen_saved": 0,
+      "menu_repair": [
+        "read_section:4.2",
+        "read_section:4.2. Scaling to a High-Resource TTS Results"
+      ],
+      "menu_key": "read_section:4.2. Scaling to a High-Resource TTS Results",
+      "question": "Need the high-resource scaling conditions and results: whether the authors retrained/reused F5-TTS Base on Emilia 100k and how it compared with the baseline across the reported test sets.",
+      "where": "read_section:4.2. Scaling to a High-Resource TTS Results",
+      "actual": [
+        "read_section",
+        "4.2. Scaling to a High-Resource TTS Results"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "ACTUAL_USE",
+          "source": "S2",
+          "status": "saved",
+          "id": "C-030ec45a435e85f89243",
+          "issues": []
+        },
+        {
+          "index": 1,
+          "kind": "PROTOCOL_REUSE",
+          "source": "S2",
+          "status": "saved",
+          "id": "C-dcb9e1e8c8f3a5b55c05",
+          "issues": []
+        },
+        {
+          "index": 2,
+          "kind": "BENCHMARK_COMPARISON",
+          "source": "S3",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "current_actor_required"
+          ]
+        },
+        {
+          "index": 3,
+          "kind": "BENCHMARK_COMPARISON",
+          "source": "S5",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "current_actor_required"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-030ec45a435e85f89243",
+        "C-dcb9e1e8c8f3a5b55c05"
+      ],
+      "after": [
+        "C-030ec45a435e85f89243",
+        "C-dcb9e1e8c8f3a5b55c05"
+      ],
+      "new": [
+        "C-030ec45a435e85f89243",
+        "C-dcb9e1e8c8f3a5b55c05"
+      ],
+      "revised": [],
+      "related": [],
+      "progress": "FACT",
+      "unresolved": [
+        "current_actor_required",
+        "current_actor_required"
+      ]
+    },
+    {
+      "visible": [
+        "S3",
+        "S5",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S1",
+        "S2",
+        "S4",
+        "S6"
+      ],
+      "before": [
+        "C-030ec45a435e85f89243",
+        "C-dcb9e1e8c8f3a5b55c05"
+      ],
+      "errors": [
+        "current_actor_required",
+        "current_actor_required"
+      ],
+      "added": [
+        "S16"
+      ],
+      "reviews": [
+        [
+          "current_actor_required"
+        ],
+        [
+          "current_actor_required"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "METHOD_EXTENSION",
+          "source": {
+            "id": "S3",
+            "modification": "with the proposed Semantic-VAE features"
+          },
+          "statement": "The authors extend the F5-TTS model by adding their proposed Semantic-VAE features, creating the evaluated F5-TTS+Semantic-VAE variant."
+        },
+        {
+          "kind": "COMPONENT_TEST",
+          "source": {
+            "id": "S3"
+          },
+          "statement": "On LibriSpeech-PC test-clean, F5-TTS with the proposed Semantic-VAE features achieves 2.10% WER and 0.64 speaker similarity, compared with 2.23% WER and 0.60 for the mel-based F5-TTS baseline and 2.65% WER and 0.59 for the vanilla acoustic VAE baseline."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "field_moves": [],
+      "optional": [],
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S3",
+              "id": "S3",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S3": {
+              "page": 2,
+              "issues": [
+                "current_actor_required"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S3": 2
+          },
+          "source": "S3"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S3",
+              "id": "S3",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S3": {
+              "page": 2,
+              "issues": [
+                "current_actor_required"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S3": 2
+          },
+          "source": "S3"
+        }
+      ],
+      "seen_saved": 2,
+      "menu_key": "anchor:7",
+      "question": "Need to verify whether the authors' inference setup explicitly reuses F5-TTS's sway sampling and Euler ODE solver.",
+      "where": "anchor:7",
+      "actual": [
+        "anchor",
+        "S-bb63c3a2a7f3"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "METHOD_EXTENSION",
+          "source": "S3",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "current_actor_required"
+          ]
+        },
+        {
+          "index": 1,
+          "kind": "COMPONENT_TEST",
+          "source": "S3",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "current_actor_required"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-030ec45a435e85f89243",
+        "C-dcb9e1e8c8f3a5b55c05"
+      ],
+      "after": [
+        "C-030ec45a435e85f89243",
+        "C-dcb9e1e8c8f3a5b55c05"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [
+        "S16"
+      ],
+      "progress": "ANCHOR",
+      "unresolved": [
+        "current_actor_required",
+        "current_actor_required",
+        "current_actor_required",
+        "current_actor_required",
+        "Need to verify whether the authors' inference setup explicitly reuses F5-TTS's sway sampling and Euler ODE solver."
+      ]
+    },
+    {
+      "visible": [
+        "S3",
+        "S5",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S1",
+        "S2",
+        "S4",
+        "S6"
+      ],
+      "before": [
+        "C-030ec45a435e85f89243",
+        "C-dcb9e1e8c8f3a5b55c05"
+      ],
+      "errors": [
+        "specific_resource_missing"
+      ],
+      "added": [],
+      "reviews": [
+        [
+          "specific_resource_missing"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "PROTOCOL_REUSE",
+          "source": {
+            "id": "S16"
+          },
+          "statement": "For zero-shot TTS inference, the authors follow F5-TTS's setup by applying the Sway Sampling strategy and the Euler ODE solver."
+        }
+      ],
+      "executed": true,
+      "action": "review",
+      "field_moves": [],
+      "optional": [],
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S16",
+              "id": "S16",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S16": {
+              "page": 3,
+              "issues": [
+                "specific_resource_missing"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S16": 3
+          },
+          "source": "S16"
+        }
+      ],
+      "seen_saved": 2,
+      "question": "No material gap remains: the available evidence shows baseline use and reuse of F5-TTS training and inference protocols, while the reported gains are attributed to the citing Semantic-VAE method rather than to F5-TTS.",
+      "where": "",
+      "review_close": true,
+      "pending": {
+        "P3.0": {
+          "kind": "PROTOCOL_REUSE",
+          "source": {
+            "id": "S16"
+          },
+          "statement": "For zero-shot TTS inference, the authors follow F5-TTS's setup by applying the Sway Sampling strategy and the Euler ODE solver.",
+          "error": "specific_resource_missing"
+        }
+      },
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "PROTOCOL_REUSE",
+          "source": "S16",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "specific_resource_missing"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-030ec45a435e85f89243",
+        "C-dcb9e1e8c8f3a5b55c05"
+      ],
+      "after": [
+        "C-030ec45a435e85f89243",
+        "C-dcb9e1e8c8f3a5b55c05"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "NONE",
+      "unresolved": [
+        "current_actor_required",
+        "current_actor_required",
+        "current_actor_required",
+        "Need to verify whether the authors' inference setup explicitly reuses F5-TTS's sway sampling and Euler ODE solver.",
+        "specific_resource_missing",
+        "No material gap remains: the available evidence shows baseline use and reuse of F5-TTS training and inference protocols, while the reported gains are attributed to the citing Semantic-VAE method rather than to F5-TTS."
+      ]
+    },
+    {
+      "visible": [
+        "S5",
+        "S3",
+        "S16",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S1",
+        "S2",
+        "S4",
+        "S6"
+      ],
+      "before": [
+        "C-030ec45a435e85f89243",
+        "C-dcb9e1e8c8f3a5b55c05"
+      ],
+      "errors": [],
+      "added": [
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S23"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "field_moves": [],
+      "optional": [],
+      "details": [],
+      "seen_saved": 2,
+      "menu_key": "read_context:S16",
+      "question": "Does the surrounding inference-setup passage explicitly establish that the authors reuse F5-TTS's own inference protocol, including Sway Sampling and Euler ODE, or only compare configurations?",
+      "where": "read_context:S16",
+      "actual": [
+        "read_context",
+        "S-bb63c3a2a7f3"
+      ],
+      "receipt": [],
+      "saved_after": [
+        "C-030ec45a435e85f89243",
+        "C-dcb9e1e8c8f3a5b55c05"
+      ],
+      "after": [
+        "C-030ec45a435e85f89243",
+        "C-dcb9e1e8c8f3a5b55c05"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "current_actor_required",
+        "current_actor_required",
+        "Need to verify whether the authors' inference setup explicitly reuses F5-TTS's sway sampling and Euler ODE solver.",
+        "specific_resource_missing",
+        "No material gap remains: the available evidence shows baseline use and reuse of F5-TTS training and inference protocols, while the reported gains are attributed to the citing Semantic-VAE method rather than to F5-TTS.",
+        "Does the surrounding inference-setup passage explicitly establish that the authors reuse F5-TTS's own inference protocol, including Sway Sampling and Euler ODE, or only compare configurations?"
+      ]
+    },
+    {
+      "visible": [
+        "S5",
+        "S3",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S1",
+        "S2",
+        "S4",
+        "S6"
+      ],
+      "before": [
+        "C-030ec45a435e85f89243",
+        "C-dcb9e1e8c8f3a5b55c05"
+      ],
+      "errors": [],
+      "added": [
+        "S24",
+        "S25",
+        "S26",
+        "S27",
+        "S28",
+        "S29",
+        "S30"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "field_moves": [],
+      "optional": [],
+      "details": [],
+      "seen_saved": 2,
+      "menu_key": "read_context:S6",
+      "question": "Need the immediate outcome of the convergence comparison in S6—whether Semantic-VAE converged faster or better than the F5-TTS baseline and any qualification—to decide if a distinct component-test fact is supported.",
+      "where": "read_context:S6",
+      "actual": [
+        "read_context",
+        "S-9ffd23bb5e9ae839"
+      ],
+      "receipt": [],
+      "saved_after": [
+        "C-030ec45a435e85f89243",
+        "C-dcb9e1e8c8f3a5b55c05"
+      ],
+      "after": [
+        "C-030ec45a435e85f89243",
+        "C-dcb9e1e8c8f3a5b55c05"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "current_actor_required",
+        "Need to verify whether the authors' inference setup explicitly reuses F5-TTS's sway sampling and Euler ODE solver.",
+        "specific_resource_missing",
+        "No material gap remains: the available evidence shows baseline use and reuse of F5-TTS training and inference protocols, while the reported gains are attributed to the citing Semantic-VAE method rather than to F5-TTS.",
+        "Does the surrounding inference-setup passage explicitly establish that the authors reuse F5-TTS's own inference protocol, including Sway Sampling and Euler ODE, or only compare configurations?",
+        "Need the immediate outcome of the convergence comparison in S6—whether Semantic-VAE converged faster or better than the F5-TTS baseline and any qualification—to decide if a distinct component-test fact is supported."
+      ]
+    },
+    {
+      "visible": [
+        "S5",
+        "S3",
+        "S16",
+        "S24",
+        "S25",
+        "S26",
+        "S27",
+        "S28",
+        "S29",
+        "S30",
+        "S1",
+        "S2",
+        "S4",
+        "S6"
+      ],
+      "before": [
+        "C-030ec45a435e85f89243",
+        "C-dcb9e1e8c8f3a5b55c05"
+      ],
+      "errors": [
+        "source:need_visible_anchor",
+        "inheritance_missing"
+      ],
+      "added": [
+        "S31",
+        "S32",
+        "S33",
+        "S34",
+        "S35",
+        "S36",
+        "S37"
+      ],
+      "reviews": [
+        [
+          "source:need_visible_anchor"
+        ],
+        [
+          "inheritance_missing"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "PROTOCOL_REUSE",
+          "source": {
+            "id": "S26"
+          },
+          "statement": "For zero-shot TTS evaluation, the authors follow F5-TTS's evaluation setup and evaluate on the LibriSpeech-PC test-clean dataset."
+        },
+        {
+          "kind": "METHOD_EXTENSION",
+          "source": {
+            "id": "S1",
+            "modification": "integrated into F5-TTS"
+          },
+          "statement": "The authors integrate their proposed method into F5-TTS for their zero-shot TTS system."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "field_moves": [],
+      "optional": [],
+      "details": [
+        {},
+        {
+          "ids": [
+            {
+              "raw": "S1",
+              "id": "S1",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S1": {
+              "page": 1,
+              "issues": [
+                "inheritance_missing"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S1": 1
+          },
+          "source": "S1"
+        }
+      ],
+      "seen_saved": 2,
+      "menu_key": "read_page:4",
+      "question": "Need an explicit sentence on page 4 confirming whether the authors retrained/reproduced the F5-TTS baseline under the same budget, rather than relying on table rows alone, and whether the integrated F5-TTS Base training on Emilia is explicitly described as a method extension.",
+      "where": "read_page:4",
+      "actual": [
+        "read_page",
+        "4"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "PROTOCOL_REUSE",
+          "source": null,
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "source:need_visible_anchor"
+          ]
+        },
+        {
+          "index": 1,
+          "kind": "METHOD_EXTENSION",
+          "source": "S1",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "inheritance_missing"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-030ec45a435e85f89243",
+        "C-dcb9e1e8c8f3a5b55c05"
+      ],
+      "after": [
+        "C-030ec45a435e85f89243",
+        "C-dcb9e1e8c8f3a5b55c05"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "No material gap remains: the available evidence shows baseline use and reuse of F5-TTS training and inference protocols, while the reported gains are attributed to the citing Semantic-VAE method rather than to F5-TTS.",
+        "Does the surrounding inference-setup passage explicitly establish that the authors reuse F5-TTS's own inference protocol, including Sway Sampling and Euler ODE, or only compare configurations?",
+        "Need the immediate outcome of the convergence comparison in S6—whether Semantic-VAE converged faster or better than the F5-TTS baseline and any qualification—to decide if a distinct component-test fact is supported.",
+        "source:need_visible_anchor",
+        "inheritance_missing",
+        "Need an explicit sentence on page 4 confirming whether the authors retrained/reproduced the F5-TTS baseline under the same budget, rather than relying on table rows alone, and whether the integrated F5-TTS Base training on Emilia is explicitly described as a method extension."
+      ]
+    },
+    {
+      "visible": [
+        "S3",
+        "S16",
+        "S1",
+        "S31",
+        "S32",
+        "S33",
+        "S34",
+        "S35",
+        "S36",
+        "S37",
+        "S2",
+        "S4",
+        "S5",
+        "S6"
+      ],
+      "before": [
+        "C-030ec45a435e85f89243",
+        "C-dcb9e1e8c8f3a5b55c05"
+      ],
+      "errors": [
+        "joint_use_only:quote_complete_clause"
+      ],
+      "added": [
+        "S38",
+        "S39"
+      ],
+      "reviews": [
+        [
+          "joint_use_only:quote_complete_clause"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "BENCHMARK_COMPARISON",
+          "source": {
+            "id": "S6"
+          },
+          "statement": "The authors compare Semantic-VAE against the vanilla VAE and the mel-based F5-TTS baseline across different training steps to assess convergence.",
+          "joint": true
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "field_moves": [],
+      "optional": [],
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S6",
+              "id": "S6",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S6": {
+              "page": 3,
+              "issues": [
+                "joint_use_only:quote_complete_clause"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S6": 3
+          },
+          "source": "S6"
+        }
+      ],
+      "seen_saved": 2,
+      "menu_key": "anchor:13",
+      "question": "What does anchor 13 explicitly state about training F5-TTS Base integrated with Semantic-VAE on Emilia under the same training budget, and does it support a distinct model-use or extension fact beyond the already-saved baseline adoption?",
+      "where": "anchor:13",
+      "actual": [
+        "anchor",
+        "S-41b4400bf4aa"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "BENCHMARK_COMPARISON",
+          "source": "S6",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "joint_use_only:quote_complete_clause"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-030ec45a435e85f89243",
+        "C-dcb9e1e8c8f3a5b55c05"
+      ],
+      "after": [
+        "C-030ec45a435e85f89243",
+        "C-dcb9e1e8c8f3a5b55c05"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [
+        "S38"
+      ],
+      "progress": "ANCHOR",
+      "unresolved": [
+        "Need the immediate outcome of the convergence comparison in S6—whether Semantic-VAE converged faster or better than the F5-TTS baseline and any qualification—to decide if a distinct component-test fact is supported.",
+        "source:need_visible_anchor",
+        "inheritance_missing",
+        "Need an explicit sentence on page 4 confirming whether the authors retrained/reproduced the F5-TTS baseline under the same budget, rather than relying on table rows alone, and whether the integrated F5-TTS Base training on Emilia is explicitly described as a method extension.",
+        "joint_use_only:quote_complete_clause",
+        "What does anchor 13 explicitly state about training F5-TTS Base integrated with Semantic-VAE on Emilia under the same training budget, and does it support a distinct model-use or extension fact beyond the already-saved baseline adoption?"
+      ]
+    },
+    {
+      "visible": [
+        "S3",
+        "S16",
+        "S1",
+        "S6",
+        "S33",
+        "S34",
+        "S35",
+        "S36",
+        "S37",
+        "S38",
+        "S39",
+        "S2",
+        "S4",
+        "S5"
+      ],
+      "before": [
+        "C-030ec45a435e85f89243",
+        "C-dcb9e1e8c8f3a5b55c05"
+      ],
+      "errors": [
+        "outcome:one_complete_sentence_without_other_citations",
+        "inheritance_missing"
+      ],
+      "added": [],
+      "reviews": [
+        [
+          "outcome:one_complete_sentence_without_other_citations"
+        ],
+        [
+          "inheritance_missing"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "ACTUAL_USE",
+          "source": {
+            "id": "S38"
+          },
+          "statement": "The authors trained an F5-TTS Base (336M parameters) integrated with their Semantic-VAE on Emilia (100k hours) and evaluated it on multiple test sets under the same 400k-update training budget, finding consistent improvements in WER, SIM and UTMOS on LibriSpeech-PC and SeedTTS-eval.",
+          "outcome": {
+            "id": "S39",
+            "quote": "The results show consistent improvements in WER, SIM and UTMOS on LibriSpeech-PC and SeedTTS-eval [2]."
+          },
+          "reason": "Explicit 'we trained' by the citing authors on the F5-TTS Base architecture, with the reported outcome in the immediately following sentence."
+        },
+        {
+          "kind": "METHOD_EXTENSION",
+          "source": {
+            "id": "S38",
+            "modification": "integrated with Semantic-VAE"
+          },
+          "statement": "The authors inherit the 336M-parameter F5-TTS Base and integrate it with their Semantic-VAE, a concrete change to the target architecture that they train on Emilia (100k hours) under a 400k-update budget.",
+          "reason": "Inheritance is explicit ('the F5-TTS Base (336M parameters)') and the concrete modification 'integrated with Semantic-VAE' is copied verbatim from the same self-contained sentence."
+        }
+      ],
+      "executed": true,
+      "action": "finish",
+      "field_moves": [],
+      "optional": [],
+      "details": [
+        {
+          "source": "S38"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S38",
+              "id": "S38",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S38": {
+              "page": 4,
+              "issues": [
+                "inheritance_missing"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S38": 4
+          },
+          "source": "S38"
+        }
+      ],
+      "seen_saved": 2,
+      "question": "Material gap: the paper never states in prose that the F5-TTS baseline itself was retrained/reproduced—only table rows labeled 'F5-TTS(reproduce)' suggest it—so a BASELINE_RETRAINING claim remains unsupported; F5-TTS's sway-sampling/Euler inference setup is followed but cannot be reported as a distinct resource-specific protocol reuse.",
+      "where": "",
+      "legacy_errors": [
+        "outcome:one_complete_sentence_without_other_citations",
+        "inheritance_missing",
+        "unresolved_at_close"
+      ],
+      "resolved": {
+        "P3.0": {
+          "decision": "withdraw",
+          "reason": "S16 only says the authors 'follow the same setup as F5-TTS', which specifies no distinct reusable resource beyond the general setup already captured by the saved PROTOCOL_REUSE of F5-TTS's training setup; it was already declined for specific_resource_missing, so the same evidence is not re-proposed."
+        }
+      },
+      "open_gaps": [],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "ACTUAL_USE",
+          "source": "S38",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "outcome:one_complete_sentence_without_other_citations"
+          ]
+        },
+        {
+          "index": 1,
+          "kind": "METHOD_EXTENSION",
+          "source": "S38",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "inheritance_missing"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-030ec45a435e85f89243",
+        "C-dcb9e1e8c8f3a5b55c05"
+      ],
+      "after": [
+        "C-030ec45a435e85f89243",
+        "C-dcb9e1e8c8f3a5b55c05"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "NONE",
+      "unresolved": [
+        "Need an explicit sentence on page 4 confirming whether the authors retrained/reproduced the F5-TTS baseline under the same budget, rather than relying on table rows alone, and whether the integrated F5-TTS Base training on Emilia is explicitly described as a method extension.",
+        "joint_use_only:quote_complete_clause",
+        "What does anchor 13 explicitly state about training F5-TTS Base integrated with Semantic-VAE on Emilia under the same training budget, and does it support a distinct model-use or extension fact beyond the already-saved baseline adoption?",
+        "outcome:one_complete_sentence_without_other_citations",
+        "inheritance_missing",
+        "Material gap: the paper never states in prose that the F5-TTS baseline itself was retrained/reproduced—only table rows labeled 'F5-TTS(reproduce)' suggest it—so a BASELINE_RETRAINING claim remains unsupported; F5-TTS's sway-sampling/Euler inference setup is followed but cannot be reported as a distinct resource-specific protocol reuse."
+      ]
+    }
+  ],
+  "visible": true,
+  "profiles": [],
+  "basis": {
+    "status": "POSSIBLE_OVERLAP",
+    "name_matches": [
+      "chunhui wang",
+      "xie chen",
+      "yushen chen",
+      "zhikang niu"
+    ],
+    "first_page_matches": []
+  },
+  "evidence": {
+    "evidence_id": "E-fb2ac797f8ea",
+    "target": {
+      "title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+      "year": 2025,
+      "published": "2025-01-01",
+      "doi": "10.18653/v1/2025.acl-long.313",
+      "openalex_id": "https://openalex.org/W4412945617",
+      "semantic_id": "",
+      "arxiv_id": "2410.06885",
+      "authors": [
+        {
+          "name": "Yushen Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5079946802",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zhikang Niu",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "https://orcid.org/0009-0007-1880-7434",
+          "openalex_id": "https://openalex.org/A5108896784",
+          "semantic_id": ""
+        },
+        {
+          "name": "Ziyang Ma",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-8195-3262",
+          "openalex_id": "https://openalex.org/A5100438492",
+          "semantic_id": ""
+        },
+        {
+          "name": "Keqi Deng",
+          "affiliations": [
+            "University of Cambridge"
+          ],
+          "orcid": "https://orcid.org/0000-0003-1490-963X",
+          "openalex_id": "https://openalex.org/A5068367173",
+          "semantic_id": ""
+        },
+        {
+          "name": "Chunhui Wang",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0009-0009-7178-5742",
+          "openalex_id": "https://openalex.org/A5115695439",
+          "semantic_id": ""
+        },
+        {
+          "name": "JianZhao JianZhao",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5119204549",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "openalex_id": "https://openalex.org/A5043098653",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xie Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "https://orcid.org/0000-0001-7423-617X",
+          "openalex_id": "https://openalex.org/A5100329117",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 774,
+      "count_source": "OpenAlex",
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "landing": [
+        "https://doi.org/10.18653/v1/2025.acl-long.313",
+        "http://arxiv.org/abs/2410.06885"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://aclanthology.org/2025.acl-long.313.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2410.06885",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4412945617"
+      ],
+      "topic": "Speech Recognition and Synthesis",
+      "citation_history": {
+        "2026": 571,
+        "2025": 192,
+        "2024": 11
+      },
+      "citation_percentile": 0.99954396,
+      "fwci": 99.0009,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "This paper introduces F5-TTS, a fully non-autoregressive text-to-speech system based on flow matching with Diffusion Transformer (DiT). Without requiring complex designs such as duration model, text encoder, and phoneme alignment, the text input is simply padded with filler tokens to the same length as input speech, and then the denoising is performed for speech generation, which was originally proved feasible by E2 TTS. However, the original design of E2 TTS makes it hard to follow due to its slow convergence and low robustness. To address these issues, we first model the input with ConvNeXt to refine the text representation, making it easy to align with the speech. We further propose an inference-time Sway Sampling strategy, which significantly improves our model’s performance and efficiency. This sampling strategy for flow step can be easily applied to existing flow matching based models without retraining. Our design allows faster training and achieves an inference RTF of 0.15, which is greatly improved compared to state-of-the-art diffusion-based TTS models. Trained on a public 100K hours multilingual dataset, our F5-TTS exhibits highly natural and expressive zero-shot ability, seamless code-switching capability, and speed control efficiency. We have released all codes and checkpoints to promote community development, at https://SWivid.github.io/F5-TTS/ ."
+    },
+    "citing": {
+      "title": "Semantic-VAE: Semantic-Alignment Latent Representation for Better Speech Synthesis",
+      "year": 2025,
+      "published": "2025-09-26",
+      "doi": "",
+      "openalex_id": "",
+      "semantic_id": "",
+      "arxiv_id": "2509.22167",
+      "authors": [
+        {
+          "name": "Zhikang Niu",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Shujie Hu",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Jeongsoo Choi",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Yushen Chen",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Peining Chen",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Pengcheng Zhu",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Yunting Yang",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Bowen Zhang",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Jian Zhao",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Chunhui Wang",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xie Chen",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": null,
+      "count_source": "",
+      "venue": "",
+      "landing": [
+        "http://arxiv.org/abs/2509.22167v3"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://arxiv.org/pdf/2509.22167",
+          "source": "arXiv"
+        }
+      ],
+      "sources": [
+        "https://export.arxiv.org/api/query?search_query=all%3A%22F5-TTS%22&max_results=100&sortBy=submittedDate&sortOrder=descending"
+      ],
+      "topic": "",
+      "citation_history": {},
+      "citation_percentile": null,
+      "fwci": null,
+      "work_type": "",
+      "metrics_retrieved_at": "",
+      "abstract": "Mel-spectrograms have been widely used in zero-shot text-to-speech (TTS); their inherent redundancy leads to inefficiency in text-speech alignment. Compact VAE-based latent representations have emerged as a stronger alternative but exhibit an optimization dilemma: higher-dimensional latents improve reconstruction quality and speaker similarity but degrade intelligibility, while lower-dimensional latents improve intelligibility at the cost of reconstruction fidelity. To overcome this dilemma, we propose Semantic-VAE, which uses semantic alignment regularization in the latent space. This design alleviates the reconstruction-generation trade-off by capturing semantic structure in high-dimensional latent representations. When integrated into F5-TTS, our method achieves 2.10% WER and 0.64 speaker similarity on LibriSpeech-PC, outperforming mel-based systems and vanilla acoustic VAE baselines with improved training efficiency. Demo and codes: https://zhikangniu.github.io/semantic-vae/"
+    },
+    "relations": [
+      "arXiv recent lead"
+    ],
+    "document": {
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/2509.22167",
+      "sha256": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "file": "blobs/fe/fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa"
+    },
+    "excerpts": [
+      {
+        "quote": "When integrated into F5-TTS, our method achieves 2.10% WER and 0.64 speaker similarity on LibriSpeech-PC, outperforming mel-based systems and vanilla acoustic VAE baselines with improved training efficiency.",
+        "context": "Abstract Mel-spectrograms have been widely used in zero-shot text-tospeech (TTS); their inherent redundancy leads to inefficiency in text-speech alignment. Compact VAE-based latent representations have emerged as a stronger alternative but exhibit an optimization dilemma: higher-dimensional latents improve reconstruction quality and speaker similarity but degrade intelligibility, while lower-dimensional latents improve intelligibility at the cost of reconstruction fidelity. To overcome this dilemma, we propose Semantic-VAE, which uses semantic alignment regularization in the latent space. This design alleviates the reconstruction-generation trade-off by capturing semantic structure in high-dimensional latent representations. When integrated into F5-TTS, our method achieves 2.10% WER and 0.64 speaker similarity on LibriSpeech-PC, outperforming mel-based systems and vanilla acoustic VAE baselines with improved training efficiency. Demo and codes: https://zhikangniu.github.io/semantic-vae/ Index Terms: text-to-speech, latent diffusion model, semantic alignment, variational autoencoder arXiv:2509.22167v3 [eess.AS] 14 Jun 2026",
+        "page": 1,
+        "section": "4 School of Electrical Engineering, KAIST, South Korea; 5 Geely, China",
+        "anchor": "F5-TTS",
+        "span_id": "S-1a81889506f2",
+        "block": 5,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          5
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-74650cac2384",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Existing methods for zero-shot TTS can be broadly categorized into two approaches: Autoregressive (AR) [1, 2, 3, 4, 5] and Non-Autoregressive (NAR) [6, 7, 8, 9, 10, 11] models.",
+        "context": "Zero-shot Text-to-Speech (TTS) aims to synthesize natural human speech from text inputs, conditioned on a reference speech prompt to closely mimic the speaker’s timbre. In recent years, zero-shot TTS models have achieved remarkable progress by scaling up both data and model size. Existing methods for zero-shot TTS can be broadly categorized into two approaches: Autoregressive (AR) [1, 2, 3, 4, 5] and Non-Autoregressive (NAR) [6, 7, 8, 9, 10, 11] models.",
+        "page": 1,
+        "section": "1. Introduction",
+        "anchor": "[6, 7, 8, 9, 10, 11]",
+        "span_id": "S-f4b8d563e0c8",
+        "block": 7,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          7
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-74650cac2384",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "Representative examples include VoiceBox [6], E2 TTS [15], and F5-TTS [9].",
+        "context": "mel-spectrogram. Representative examples include VoiceBox [6], E2 TTS [15], and F5-TTS [9]. Despite the strong performance of mel-based systems, they still suffer from several inherent limitations [16, 17, 18], including loss of phase information, high dimensionality with substantial redundancy, and the absence of fine-grained high-frequency details, which limit high-fidelity speech synthesis. 2) Models conditioned on latent representations produced by a Variational Autoencoder (VAE) and synthesize waveforms directly using the corresponding decoder. VAE-based systems mitigate the drawbacks mentioned above by learning compact latent representations that preserve essential acoustic information while eliminating redundancy. These compact representations not only accelerate training convergence but also yield improved synthesis quality [11]. For instance, SeedTTSDiT [2] is a large-scale state-of-the-art industrial TTS model that leverages VAE latent representations, highlighting the effectiveness of compact representation for high-fidelity speech synthesis. Building on this idea, MegaTTS-3 [11] further introduces a novel sparse alignment strategy to guide a latent diffusion transformer over the VAE latent space, achieving performance gains.",
+        "page": 1,
+        "section": "1. Introduction",
+        "anchor": "[9]",
+        "span_id": "S-b739c459cd4d",
+        "block": 21,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          21
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-74650cac2384",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "F5-TTS [9].",
+        "context": "mel-spectrogram. Representative examples include VoiceBox [6], E2 TTS [15], and F5-TTS [9]. Despite the strong performance of mel-based systems, they still suffer from several inherent limitations [16, 17, 18], including loss of phase information, high dimensionality with substantial redundancy, and the absence of fine-grained high-frequency details, which limit high-fidelity speech synthesis. 2) Models conditioned on latent representations produced by a Variational Autoencoder (VAE) and synthesize waveforms directly using the corresponding decoder. VAE-based systems mitigate the drawbacks mentioned above by learning compact latent representations that preserve essential acoustic information while eliminating redundancy. These compact representations not only accelerate training convergence but also yield improved synthesis quality [11]. For instance, SeedTTSDiT [2] is a large-scale state-of-the-art industrial TTS model that leverages VAE latent representations, highlighting the effectiveness of compact representation for high-fidelity speech synthesis. Building on this idea, MegaTTS-3 [11] further introduces a novel sparse alignment strategy to guide a latent diffusion transformer over the VAE latent space, achieving performance gains.",
+        "page": 1,
+        "section": "1. Introduction",
+        "anchor": "[9]",
+        "span_id": "S-260ae677c391",
+        "block": 21,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          21
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-74650cac2384",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "Specifically, the F5-TTS model with the proposed Semantic-VAE features achieves 2.10% WER and 0.64 speaker similarity on the LibriSpeech-PC test-clean dataset, outperforming the mel-based F5-TTS baseline (2.23%, 0.60) and the vanilla acoustic VAE baseline (2.65%, 0.59).",
+        "context": "To address this challenge, we introduce Semantic-VAE, a novel VAE with semantic alignment regularization in the latent space to mitigate the difficulty of semantic modeling in zero-shot TTS tasks with unconstrained high-dimensional latent representations. Extensive experiments demonstrate that Semantic-VAE mitigates the generation–reconstruction dilemma in high-dimensional latent spaces, accelerates training convergence, and achieves state-of-the-art performance in zeroshot TTS tasks. Specifically, the F5-TTS model with the proposed Semantic-VAE features achieves 2.10% WER and 0.64 speaker similarity on the LibriSpeech-PC test-clean dataset, outperforming the mel-based F5-TTS baseline (2.23%, 0.60) and the vanilla acoustic VAE baseline (2.65%, 0.59). Additional reconstruction experiments show that Semantic-VAE achieves reconstruction quality comparable to vanilla VAE and substantially better than the vocoder [20] with mel-spectrograms. This demonstrates that our proposed semantic alignment regularization enables more effective generative modeling without compromising the representational capacity of the latent features.",
+        "page": 2,
+        "section": "1. Introduction",
+        "anchor": "F5-TTS",
+        "span_id": "S-86d7d0952c07",
+        "block": 24,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          24
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-74650cac2384",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "We use the F5-TTS [9] as the baseline and adopt its training setup.",
+        "context": "We use the F5-TTS [9] as the baseline and adopt its training setup. In our approach, the mel-spectrograms are replaced with VAE latent representations. The model is optimized using the AdamW optimizer with 7.5 × 10−5, following a warm-up schedule for the first 20,000 updates and linear decay thereafter. For inference, we follow the same setup as F5-TTS, applying the sway sampling strategy and using the Euler ODE solver.",
+        "page": 3,
+        "section": "3.2. Zero-shot TTS Model Setup",
+        "anchor": "[9]",
+        "span_id": "S-56e8e88c07f6",
+        "block": 71,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          71
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-74650cac2384",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "For inference, we follow the same setup as F5-TTS, applying the sway sampling strategy and using the Euler ODE solver.",
+        "context": "We use the F5-TTS [9] as the baseline and adopt its training setup. In our approach, the mel-spectrograms are replaced with VAE latent representations. The model is optimized using the AdamW optimizer with 7.5 × 10−5, following a warm-up schedule for the first 20,000 updates and linear decay thereafter. For inference, we follow the same setup as F5-TTS, applying the sway sampling strategy and using the Euler ODE solver.",
+        "page": 3,
+        "section": "3.2. Zero-shot TTS Model Setup",
+        "anchor": "F5-TTS",
+        "span_id": "S-bb63c3a2a7f3",
+        "block": 71,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          71
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-74650cac2384",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "F5-TTS [9] 336M 100kh 2.42 0.66 -",
+        "context": "F5-TTS [9] 336M 100kh 2.42 0.66 -",
+        "page": 3,
+        "section": "3.4. Evaluation",
+        "anchor": "[9]",
+        "span_id": "S-d5c948cf811e",
+        "block": 81,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          81
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-74650cac2384",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "F5-TTS [9] 159M 0.6kh 2.23 0.60 3.99 ± 0.10",
+        "context": "F5-TTS [9] 159M 0.6kh 2.23 0.60 3.99 ± 0.10",
+        "page": 3,
+        "section": "3.4. Evaluation",
+        "anchor": "[9]",
+        "span_id": "S-9180ff56c517",
+        "block": 86,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          86
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-74650cac2384",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "Figure 3: Comparison of WER and SIM on the LibriSpeech-PC test-clean dataset between the F5-TTS baseline, Vallina VAE, and Semantic-VAE across different training steps.",
+        "context": "Figure 3: Comparison of WER and SIM on the LibriSpeech-PC test-clean dataset between the F5-TTS baseline, Vallina VAE, and Semantic-VAE across different training steps.",
+        "page": 3,
+        "section": "4.1. Downstream Zero-shot TTS Results",
+        "anchor": "F5-TTS",
+        "span_id": "S-3363cf08ac6b",
+        "block": 90,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          90
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-74650cac2384",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "1https://github.com/SWivid/F5-TTS/tree/main/src/f5 tts/eval verges faster and achieves better performance than both the vanilla VAE and the mel-based baseline at the same step.",
+        "context": "1https://github.com/SWivid/F5-TTS/tree/main/src/f5 tts/eval verges faster and achieves better performance than both the vanilla VAE and the mel-based baseline at the same step. These results demonstrate that Semantic-VAE not only improves the final performance, especially speaker similarity, but also accelerates convergence and reduces training costs compared with the baseline F5-TTS.",
+        "page": 3,
+        "section": "4.1. Downstream Zero-shot TTS Results",
+        "anchor": "F5-TTS",
+        "span_id": "S-b2019c954d33",
+        "block": 92,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          92,
+          93
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-74650cac2384",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "These results demonstrate that Semantic-VAE not only improves the final performance, especially speaker similarity, but also accelerates convergence and reduces training costs compared with the baseline F5-TTS.",
+        "context": "verges faster and achieves better performance than both the vanilla VAE and the mel-based baseline at the same step. These results demonstrate that Semantic-VAE not only improves the final performance, especially speaker similarity, but also accelerates convergence and reduces training costs compared with the baseline F5-TTS.",
+        "page": 4,
+        "section": "4.1. Downstream Zero-shot TTS Results",
+        "anchor": "F5-TTS",
+        "span_id": "S-eb0157c3dcf0",
+        "block": 93,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          93
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-74650cac2384",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Specifically, we trained the F5-TTS Base (336M parameters) integrated with Semantic-VAE on Emilia [39](100k hours) and evaluated it on multiple test sets under the same training budget (400k updates).",
+        "context": "To further validate the effectiveness of Semantic-VAE, we conduct additional experiments using larger-scale downstream TTS models and training data. Specifically, we trained the F5-TTS Base (336M parameters) integrated with Semantic-VAE on Emilia [39](100k hours) and evaluated it on multiple test sets under the same training budget (400k updates). The results show consistent improvements in WER, SIM and UTMOS on LibriSpeech-PC and SeedTTS-eval [2]. Notably, although Semantic-VAE is trained only on English data, it also produce improvements over the baseline on the Chinese test set, suggesting robust cross-lingual generalization.",
+        "page": 4,
+        "section": "4.2. Scaling to a High-Resource TTS Results",
+        "anchor": "F5-TTS",
+        "span_id": "S-41b4400bf4aa",
+        "block": 94,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          94
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-74650cac2384",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "F5-TTS† 2.42 0.66 3.89 F5-TTS(reproduce) 2.34 0.63 3.92 + Semantic-VAE 2.04 0.71 4.38",
+        "context": "F5-TTS† 2.42 0.66 3.89 F5-TTS(reproduce) 2.34 0.63 3.92 + Semantic-VAE 2.04 0.71 4.38",
+        "page": 4,
+        "section": "4.2. Scaling to a High-Resource TTS Results",
+        "anchor": "F5-TTS",
+        "span_id": "S-99eeac8e2bac",
+        "block": 97,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          97
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-74650cac2384",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "F5-TTS† 1.83 0.67 3.76 F5-TTS(reproduce) 1.70 0.63 3.76 + Semantic-VAE 1.61 0.72 4.11",
+        "context": "F5-TTS† 1.83 0.67 3.76 F5-TTS(reproduce) 1.70 0.63 3.76 + Semantic-VAE 1.61 0.72 4.11",
+        "page": 4,
+        "section": "4.2. Scaling to a High-Resource TTS Results",
+        "anchor": "F5-TTS",
+        "span_id": "S-9da1ca1ce16d",
+        "block": 99,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          99
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-74650cac2384",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "F5-TTS† 1.56 0.76 2.95 F5-TTS(reproduce) 1.60 0.74 3.04 + Semantic-VAE 1.48 0.77 3.25",
+        "context": "F5-TTS† 1.56 0.76 2.95 F5-TTS(reproduce) 1.60 0.74 3.04 + Semantic-VAE 1.48 0.77 3.25",
+        "page": 4,
+        "section": "4.2. Scaling to a High-Resource TTS Results",
+        "anchor": "F5-TTS",
+        "span_id": "S-eaa0a41e8b57",
+        "block": 101,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          101
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-74650cac2384",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "To further assess convergence, we compare the proposed Semantic-VAE against the vanilla VAE and the mel-based F5-TTS baseline across different training steps.",
+        "context": "To further assess convergence, we compare the proposed Semantic-VAE against the vanilla VAE and the mel-based F5-TTS baseline across different training steps.",
+        "page": 3,
+        "section": "1. Introduction",
+        "anchor": "F5-TTS",
+        "span_id": "S-9ffd23bb5e9ae839",
+        "block": 91,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          91
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-74650cac2384",
+        "table_caption": "",
+        "probe_source": "named_use:S-b739c459cd4d"
+      }
+    ],
+    "kind": "无法判断",
+    "status": "NEEDS_REVIEW",
+    "reason": "PARTIAL",
+    "confidence": 0.0,
+    "classifier": "llm",
+    "labels": [],
+    "support": {},
+    "findings": [],
+    "reference": {
+      "reference_id": "R-74650cac2384",
+      "method": "title_author",
+      "text": "Y. Chen, Z. Niu, Z. Ma, K. Deng, C. Wang et al., “F5-tts: A fairytaler that fakes fluent and faithful speech with flow matching,” Proc. ACL, 2025.",
+      "page": 5,
+      "number": 9,
+      "author_key": "chen",
+      "year_key": "2025"
+    },
+    "stage": "located_unknown",
+    "author_overlap": "存在同名作者，待核验"
+  },
+  "map": {
+    "S1": {
+      "evidence_id": "S-1a81889506f2",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 1,
+      "section": "4 School of Electrical Engineering, KAIST, South Korea; 5 Geely, China",
+      "text": "When integrated into F5-TTS, our method achieves 2.10% WER and 0.64 speaker similarity on LibriSpeech-PC, outperforming mel-based systems and vanilla acoustic VAE baselines with improved training efficiency.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 5,
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "grouped": false,
+      "location": "body",
+      "end_page": 1
+    },
+    "S2": {
+      "evidence_id": "S-56e8e88c07f6",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 3,
+      "section": "3.2. Zero-shot TTS Model Setup",
+      "text": "We use the F5-TTS [9] as the baseline and adopt its training setup.",
+      "anchor": "[9]",
+      "paragraph_id": 71,
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "grouped": false,
+      "location": "body",
+      "end_page": 3
+    },
+    "S3": {
+      "evidence_id": "S-86d7d0952c07",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 2,
+      "section": "1. Introduction",
+      "text": "Specifically, the F5-TTS model with the proposed Semantic-VAE features achieves 2.10% WER and 0.64 speaker similarity on the LibriSpeech-PC test-clean dataset, outperforming the mel-based F5-TTS baseline (2.23%, 0.60) and the vanilla acoustic VAE baseline (2.65%, 0.59).",
+      "anchor": "F5-TTS",
+      "paragraph_id": 24,
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "grouped": false,
+      "location": "body",
+      "end_page": 2
+    },
+    "S4": {
+      "evidence_id": "S-b2019c954d33",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 3,
+      "section": "4.1. Downstream Zero-shot TTS Results",
+      "text": "1https://github.com/SWivid/F5-TTS/tree/main/src/f5 tts/eval verges faster and achieves better performance than both the vanilla VAE and the mel-based baseline at the same step.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 92,
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "grouped": false,
+      "location": "body",
+      "end_page": 4
+    },
+    "S5": {
+      "evidence_id": "S-eb0157c3dcf0",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 4,
+      "section": "4.1. Downstream Zero-shot TTS Results",
+      "text": "These results demonstrate that Semantic-VAE not only improves the final performance, especially speaker similarity, but also accelerates convergence and reduces training costs compared with the baseline F5-TTS.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 93,
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "grouped": false,
+      "location": "body",
+      "end_page": 4
+    },
+    "S6": {
+      "evidence_id": "S-9ffd23bb5e9ae839",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 3,
+      "section": "1. Introduction",
+      "text": "To further assess convergence, we compare the proposed Semantic-VAE against the vanilla VAE and the mel-based F5-TTS baseline across different training steps.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 91,
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "grouped": true,
+      "location": "body",
+      "end_page": 3,
+      "link": "named_use:S-b739c459cd4d"
+    },
+    "S7": {
+      "evidence_id": "S-7c1a28284122baebef38",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 3,
+      "section": "3.2. Zero-shot TTS Model Setup",
+      "text": "We use the F5-TTS [9] as the baseline and adopt its training setup. In our approach, the mel-spectrograms are replaced with VAE latent representations.",
+      "anchor": "[9]",
+      "paragraph_id": 71,
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "grouped": false,
+      "location": "body",
+      "end_page": 3,
+      "context_of": "S-56e8e88c07f6",
+      "same_block": true
+    },
+    "S8": {
+      "evidence_id": "S-8d00baae525818f2a890",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 2,
+      "section": "1. Introduction",
+      "text": "Specifically, the F5-TTS model with the proposed Semantic-VAE features achieves 2.10% WER and 0.64 speaker similarity on the LibriSpeech-PC test-clean dataset, outperforming the mel-based F5-TTS baseline (2.23%, 0.60) and the vanilla acoustic VAE baseline (2.65%, 0.59). Additional reconstruction experiments show that Semantic-VAE achieves reconstruction quality comparable to vanilla VAE and substantially better than the vocoder [20] with mel-spectrograms.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 24,
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "grouped": false,
+      "location": "body",
+      "end_page": 2,
+      "context_of": "S-86d7d0952c07",
+      "same_block": true
+    },
+    "S9": {
+      "evidence_id": "S-536c41188a5c77a95cf9",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 4,
+      "section": "4.2. Scaling to a High-Resource TTS Results",
+      "paragraph_id": 94,
+      "offset": 0,
+      "text": "To further validate the effectiveness of Semantic-VAE, we conduct additional experiments using larger-scale downstream TTS models and training data.",
+      "anchor": "",
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa"
+    },
+    "S10": {
+      "evidence_id": "S-d58a007340c547f5c7c9",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 4,
+      "section": "4.2. Scaling to a High-Resource TTS Results",
+      "paragraph_id": 94,
+      "offset": 149,
+      "text": "Specifically, we trained the F5-TTS Base (336M parameters) integrated with Semantic-VAE on Emilia [39](100k hours) and evaluated it on multiple test sets under the same training budget (400k updates).",
+      "anchor": "",
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa"
+    },
+    "S11": {
+      "evidence_id": "S-7d5d90478a9108df5e6b",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 4,
+      "section": "4.2. Scaling to a High-Resource TTS Results",
+      "paragraph_id": 94,
+      "offset": 350,
+      "text": "The results show consistent improvements in WER, SIM and UTMOS on LibriSpeech-PC and SeedTTS-eval [2].",
+      "anchor": "",
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa"
+    },
+    "S12": {
+      "evidence_id": "S-01f0b19ba253a1555316",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 4,
+      "section": "4.2. Scaling to a High-Resource TTS Results",
+      "paragraph_id": 94,
+      "offset": 453,
+      "text": "Notably, although Semantic-VAE is trained only on English data, it also produce improvements over the baseline on the Chinese test set, suggesting robust cross-lingual generalization.",
+      "anchor": "",
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa"
+    },
+    "S13": {
+      "evidence_id": "S-332ae994efa46987afbe",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 4,
+      "section": "4.2. Scaling to a High-Resource TTS Results",
+      "paragraph_id": 95,
+      "offset": 0,
+      "text": "Table 2: Scaling model and training data results under the same training budget (400k updates) for fair comparison. † denotes results reported in the F5-TTS paper (1250k updates).",
+      "anchor": "",
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa"
+    },
+    "S14": {
+      "evidence_id": "S-1de368b81824a88983e3",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 4,
+      "section": "4.2. Scaling to a High-Resource TTS Results",
+      "paragraph_id": 96,
+      "offset": 0,
+      "text": "Dataset Method WER↓ SIM↑ UTMOS↑",
+      "anchor": "",
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa"
+    },
+    "S15": {
+      "evidence_id": "S-3711420aa2355db63ae9",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 4,
+      "section": "4.2. Scaling to a High-Resource TTS Results",
+      "paragraph_id": 97,
+      "offset": 0,
+      "text": "F5-TTS† 2.42 0.66 3.89 F5-TTS(reproduce) 2.34 0.63 3.92 + Semantic-VAE 2.04 0.71 4.38",
+      "anchor": "",
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa"
+    },
+    "S16": {
+      "evidence_id": "S-bb63c3a2a7f3",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 3,
+      "section": "3.2. Zero-shot TTS Model Setup",
+      "text": "For inference, we follow the same setup as F5-TTS, applying the sway sampling strategy and using the Euler ODE solver.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 71,
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "grouped": false,
+      "location": "body",
+      "end_page": 3
+    },
+    "S17": {
+      "evidence_id": "S-eda527d1f74de766c516",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 3,
+      "section": "3.2. Zero-shot TTS Model Setup",
+      "text": "We use the F5-TTS [9] as the baseline and adopt its training setup. In our approach, the mel-spectrograms are replaced with VAE latent representations. The model is optimized using the AdamW optimizer with 7.5 × 10−5, following a warm-up schedule for the first 20,000 updates and linear decay thereafter. For inference, we follow the same setup as F5-TTS, applying the sway sampling strategy and using the Euler ODE solver.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 71,
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "grouped": false,
+      "location": "body",
+      "end_page": 3,
+      "context_of": "S-bb63c3a2a7f3"
+    },
+    "S18": {
+      "evidence_id": "S-08541bfbd4ccc5fa4507",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 3,
+      "section": "3.1. Semantic-VAE Model Setup",
+      "paragraph_id": 69,
+      "offset": 0,
+      "text": "Semantic-VAE is trained for 600k iterations with a global batch size of 64.",
+      "anchor": "",
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa"
+    },
+    "S19": {
+      "evidence_id": "S-5c23be132e8677326cad",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 3,
+      "section": "3.1. Semantic-VAE Model Setup",
+      "paragraph_id": 69,
+      "offset": 76,
+      "text": "Each sample is a 3-second segment and resampled to 16 kHz, totaling approximately 192 seconds per batch.",
+      "anchor": "",
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa"
+    },
+    "S20": {
+      "evidence_id": "S-037b199a0465e54aa18b",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 3,
+      "section": "3.1. Semantic-VAE Model Setup",
+      "paragraph_id": 69,
+      "offset": 181,
+      "text": "We employ the Adam optimizer with a learning rate of 1×10−4",
+      "anchor": "",
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa"
+    },
+    "S21": {
+      "evidence_id": "S-2c09b3960d857da7e111",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 3,
+      "section": "3.1. Semantic-VAE Model Setup",
+      "paragraph_id": 70,
+      "offset": 0,
+      "text": "and apply exponential decay with a factor of γ = 0.9996.",
+      "anchor": "",
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa"
+    },
+    "S22": {
+      "evidence_id": "S-ab8fd808c8ef250faa5d",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 3,
+      "section": "3.1. Semantic-VAE Model Setup",
+      "paragraph_id": 70,
+      "offset": 57,
+      "text": "In our experiment, we set λAlign = 1, λKL = 0.01, λadv = 1, λfeat = 2, and λrecon = 15.",
+      "anchor": "",
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa"
+    },
+    "S23": {
+      "evidence_id": "S-2a5bb4bb5843ef93e165",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 3,
+      "section": "3.2. Zero-shot TTS Model Setup",
+      "paragraph_id": 71,
+      "offset": 0,
+      "text": "We use the F5-TTS [9] as the baseline and adopt its training setup.",
+      "anchor": "",
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa"
+    },
+    "S24": {
+      "evidence_id": "S-8f424a052ca2dd78c511",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 3,
+      "section": "3.4. Evaluation",
+      "paragraph_id": 89,
+      "offset": 0,
+      "text": "zero-shot TTS.",
+      "anchor": "",
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa"
+    },
+    "S25": {
+      "evidence_id": "S-c7f3f687a45ae61faa6f",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 3,
+      "section": "3.4. Evaluation",
+      "paragraph_id": 89,
+      "offset": 15,
+      "text": "For the reconstruction task, we use the LibriTTS test-other as the test set, and employ UTMOS [34], PESQ [35], and STOI as the evaluation metrics to quantify perceptual quality and intelligibility.",
+      "anchor": "",
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa"
+    },
+    "S26": {
+      "evidence_id": "S-604c586748b4b0c7fe08",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 3,
+      "section": "3.4. Evaluation",
+      "paragraph_id": 89,
+      "offset": 213,
+      "text": "For the zero-shot TTS evaluation, we follow the setup in F5-TTS1 and evaluate on the LibriSpeech-PC [36] test-clean.",
+      "anchor": "",
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa"
+    },
+    "S27": {
+      "evidence_id": "S-d7eefb9680af95e63f82",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 3,
+      "section": "3.4. Evaluation",
+      "paragraph_id": 89,
+      "offset": 330,
+      "text": "We perform the cross-sentence generation and evaluate the performance using the Word Error Rate (WER), Speaker Similarity (SIM-o), and UTMOS, which respectively measure intelligibility, speaker consistency, and naturalness.",
+      "anchor": "",
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa"
+    },
+    "S28": {
+      "evidence_id": "S-0f5b822eb8a7c1ad0564",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 3,
+      "section": "3.4. Evaluation",
+      "paragraph_id": 89,
+      "offset": 554,
+      "text": "We further conduct 5-point MOS listening tests with 25 listeners (250 ratings per system).",
+      "anchor": "",
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa"
+    },
+    "S29": {
+      "evidence_id": "S-e83a7eb392d77b787a07",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 3,
+      "section": "4.1. Downstream Zero-shot TTS Results",
+      "paragraph_id": 90,
+      "offset": 0,
+      "text": "Figure 3: Comparison of WER and SIM on the LibriSpeech-PC test-clean dataset between the F5-TTS baseline, Vallina VAE, and Semantic-VAE across different training steps.",
+      "anchor": "",
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa"
+    },
+    "S30": {
+      "evidence_id": "S-d10459bcc89bca3fb609",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 3,
+      "section": "4.1. Downstream Zero-shot TTS Results",
+      "paragraph_id": 91,
+      "offset": 0,
+      "text": "Table 1 reports zero-shot TTS results on LibriSpeech-PC test-clean.",
+      "anchor": "",
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa"
+    },
+    "S31": {
+      "evidence_id": "S-e0619951864703e062f7",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 4,
+      "section": "4.1. Downstream Zero-shot TTS Results",
+      "paragraph_id": 93,
+      "offset": 0,
+      "text": "verges faster and achieves better performance than both the vanilla VAE and the mel-based baseline at the same step.",
+      "anchor": "",
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa"
+    },
+    "S32": {
+      "evidence_id": "S-a5a0d0e5ddb6061277e4",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 4,
+      "section": "4.1. Downstream Zero-shot TTS Results",
+      "paragraph_id": 93,
+      "offset": 117,
+      "text": "These results demonstrate that Semantic-VAE not only improves the final performance, especially speaker similarity, but also accelerates convergence and reduces training costs compared with the baseline F5-TTS.",
+      "anchor": "",
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa"
+    },
+    "S33": {
+      "evidence_id": "S-cec62c02abb951ab2ffd",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 4,
+      "section": "4.2. Scaling to a High-Resource TTS Results",
+      "paragraph_id": 98,
+      "offset": 0,
+      "text": "LibriSpeech-PC",
+      "anchor": "",
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa"
+    },
+    "S34": {
+      "evidence_id": "S-0c95fbdd8ab71c5c8f84",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 4,
+      "section": "4.2. Scaling to a High-Resource TTS Results",
+      "paragraph_id": 99,
+      "offset": 0,
+      "text": "F5-TTS† 1.83 0.67 3.76 F5-TTS(reproduce) 1.70 0.63 3.76 + Semantic-VAE 1.61 0.72 4.11",
+      "anchor": "",
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa"
+    },
+    "S35": {
+      "evidence_id": "S-01c9a9623a26db48abbd",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 4,
+      "section": "4.2. Scaling to a High-Resource TTS Results",
+      "paragraph_id": 100,
+      "offset": 0,
+      "text": "SeedTTS-en",
+      "anchor": "",
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa"
+    },
+    "S36": {
+      "evidence_id": "S-f8698454083eccbfdbef",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 4,
+      "section": "4.2. Scaling to a High-Resource TTS Results",
+      "paragraph_id": 101,
+      "offset": 0,
+      "text": "F5-TTS† 1.56 0.76 2.95 F5-TTS(reproduce) 1.60 0.74 3.04 + Semantic-VAE 1.48 0.77 3.25",
+      "anchor": "",
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa"
+    },
+    "S37": {
+      "evidence_id": "S-069b9c4f273461b72e01",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 4,
+      "section": "4.2. Scaling to a High-Resource TTS Results",
+      "paragraph_id": 102,
+      "offset": 0,
+      "text": "SeedTTS-zh",
+      "anchor": "",
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa"
+    },
+    "S38": {
+      "evidence_id": "S-41b4400bf4aa",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 4,
+      "section": "4.2. Scaling to a High-Resource TTS Results",
+      "text": "Specifically, we trained the F5-TTS Base (336M parameters) integrated with Semantic-VAE on Emilia [39](100k hours) and evaluated it on multiple test sets under the same training budget (400k updates).",
+      "anchor": "F5-TTS",
+      "paragraph_id": 94,
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "grouped": false,
+      "location": "body",
+      "end_page": 4
+    },
+    "S39": {
+      "evidence_id": "S-4ab9fa343ccb42000fb5",
+      "document_id": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "page": 4,
+      "section": "4.2. Scaling to a High-Resource TTS Results",
+      "text": "Specifically, we trained the F5-TTS Base (336M parameters) integrated with Semantic-VAE on Emilia [39](100k hours) and evaluated it on multiple test sets under the same training budget (400k updates). The results show consistent improvements in WER, SIM and UTMOS on LibriSpeech-PC and SeedTTS-eval [2].",
+      "anchor": "F5-TTS",
+      "paragraph_id": 94,
+      "source_hash": "fe0d45063bd5e0bb1561801733c069488ae4606c3dee39f672436027607a69aa",
+      "grouped": false,
+      "location": "body",
+      "end_page": 4,
+      "context_of": "S-41b4400bf4aa",
+      "same_block": true
+    }
+  },
+  "assessment": {
+    "facts": [
+      "ACTUAL_USE",
+      "PROTOCOL_REUSE"
+    ],
+    "stage": "located_unknown",
+    "state": "documented_use"
+  },
+  "seconds": 330.15,
+  "cost": {
+    "model": 9
+  }
+}

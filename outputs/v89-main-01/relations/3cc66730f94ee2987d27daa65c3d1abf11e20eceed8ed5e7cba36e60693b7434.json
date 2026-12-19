@@ -1,0 +1,2065 @@
+{
+  "key": "F5-TTS",
+  "id": "C338",
+  "fp": "3cc66730f94ee2987d27daa65c3d1abf11e20eceed8ed5e7cba36e60693b7434",
+  "title": "Accelerating Diffusion Transformer-Based Text-to-Speech with Transformer Layer Caching",
+  "eid": "E-082ae0cf1eb2",
+  "origin": "external",
+  "stage": "classified",
+  "stop": "PARTIAL",
+  "claims": [
+    {
+      "kind": "POSITIVE_EVALUATION",
+      "evidence": [
+        "S1"
+      ],
+      "statement": "The citing paper characterizes F5-TTS as a streamlined yet effective approach.",
+      "beneficiary": "target",
+      "advantage": "streamlined yet effective approach.",
+      "modification": "",
+      "clause": "",
+      "joint": false,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-3a06f94020d2bcf34587",
+      "anchor_id": "S-a9232b4cadc0",
+      "proof": "Building upon these, F5-TTS [15] offers a streamlined yet effective approach.",
+      "page": 2,
+      "supporting_evidence_ids": [
+        "S-a9232b4cadc0"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-a9232b4cadc0",
+          "document_id": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+          "page": 2,
+          "section": "1 Introduction",
+          "text": "Building upon these, F5-TTS [15] offers a streamlined yet effective approach.",
+          "anchor": "[15]",
+          "paragraph_id": 11,
+          "source_hash": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+          "grouped": false,
+          "location": "body",
+          "end_page": 2
+        }
+      ],
+      "attribution_scope": "unique",
+      "reason": "The citing paper characterizes F5-TTS as a streamlined yet effective approach.",
+      "action": "The citing paper characterizes F5-TTS as a streamlined yet effective approach.",
+      "contribution": "The citing paper characterizes F5-TTS as a streamlined yet effective approach.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/2025.acl-long.313",
+      "citing_work_id": "10.48550/arxiv.2509.08696",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S1",
+            "id": "S1",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S1",
+        "behavior": "S1",
+        "qualifier": "S1",
+        "original_grouped": false,
+        "text": "Building upon these, F5-TTS [15] offers a streamlined yet effective approach.",
+        "page": 2,
+        "normalizations": [],
+        "per_anchor": {
+          "S1": {
+            "page": 2,
+            "issues": []
+          }
+        },
+        "fields": {
+          "advantage": {
+            "id": "S1",
+            "offset": 42,
+            "length": 35
+          }
+        },
+        "attribution": "",
+        "source": "S1"
+      },
+      "finding_id": "F-0df79be5651e"
+    }
+  ],
+  "shown": [
+    "S-a19dbafa776c",
+    "S-fd90a4eb7f06",
+    "S-0cc740ba0623",
+    "S-79e0aba671becb26b5bc",
+    "S-f456ac3d6d4518ec707e",
+    "S-f597f9de9e13a65824e8",
+    "S-5a5594f512d82215877e",
+    "S-a9232b4cadc0",
+    "S-30fa14999dc4"
+  ],
+  "B": true,
+  "A": false,
+  "independent": false,
+  "snippets": [
+    {
+      "span_id": "S-a9232b4cadc0",
+      "text": "Building upon these, F5-TTS [15] offers a streamlined yet effective approach.",
+      "page": 2,
+      "section": "1 Introduction",
+      "marker": "[15]",
+      "grouped": false,
+      "version": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "location": "body",
+      "next_sentence": "It discards explicit alignment modules and phoneme modeling by directly embedding padded character sequences via ConvNeXt V2 [16] and conditioning a DiT model with Flow Matching [17].",
+      "other_anchors": 17
+    },
+    {
+      "span_id": "S-30fa14999dc4",
+      "text": "Specifically, I integrate SmoothCache into the F5-TTS architecture, focusing on caching outputs of self-attention and feed-forward network layers to reduce redundant computations during the denoising process.",
+      "page": 1,
+      "section": "章节未辨识",
+      "marker": "F5-TTS",
+      "grouped": false,
+      "version": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "location": "body",
+      "next_sentence": "A calibration phase is introduced to analyze L1 relative errors between timesteps, guiding the selection of cache schedules that minimize quality degradation.",
+      "other_anchors": 17
+    },
+    {
+      "span_id": "S-a19dbafa776c",
+      "text": "Overview of F5-TTS training (left) and inference (right).",
+      "page": 2,
+      "section": "1 Introduction",
+      "marker": "F5-TTS",
+      "grouped": false,
+      "version": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "location": "body",
+      "next_sentence": "The model is trained via text-guided speech infilling with Flow Matching loss.",
+      "other_anchors": 17
+    }
+  ],
+  "cases": [
+    {
+      "author_overlap": "未发现作者重合线索",
+      "case_id": "B-E-082ae0cf1eb2-F-0df79be5651e",
+      "evidence_id": "E-082ae0cf1eb2",
+      "target_paper_id": "10.18653/v1/2025.acl-long.313",
+      "citing_paper_id": "10.48550/arxiv.2509.08696",
+      "evidence_type": "SUBSTANTIVE_POSITIVE_IMPACT",
+      "impact_types": [
+        "POSITIVE_EVALUATION"
+      ],
+      "important_person_ids": [],
+      "important_team_ids": [],
+      "identity_evidence_ids": [],
+      "supporting_finding_ids": [
+        "F-0df79be5651e"
+      ],
+      "span_id": "S-a9232b4cadc0",
+      "evidence_span": "Building upon these, F5-TTS [15] offers a streamlined yet effective approach.",
+      "context": "Building upon these, F5-TTS [15] offers a streamlined yet effective approach. It discards explicit alignment modules and phoneme modeling by directly embedding padded character sequences via ConvNeXt V2 [16] and conditioning a DiT model with Flow Matching [17]. Its Sway Sampling inference strategy dynamically adjusts the sampling process for faster generation. F5-TTS achieves a real-time factor (RTF) of approximately 0.15 while maintaining high naturalness, speaker similarity, and intelligibility. An overview of the F5-TTS architecture is illustrated in Fig.1.",
+      "page": 2,
+      "section": "1 Introduction",
+      "pdf_sha256": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "source_url": "https://arxiv.org/pdf/2509.08696",
+      "citation_marker": "[15]",
+      "attribution_scope": "PAPER_AUTHORSHIP",
+      "target_contribution": "The citing paper characterizes F5-TTS as a streamlined yet effective approach.",
+      "citing_action": "The citing paper characterizes F5-TTS as a streamlined yet effective approach.",
+      "attribution_reason": "The citing paper characterizes F5-TTS as a streamlined yet effective approach.",
+      "confidence": 0.9,
+      "verification_status": "VERIFIED",
+      "limitations": []
+    }
+  ],
+  "status": "UNKNOWN",
+  "issues": [
+    "joint_behavior_unresolved",
+    "Need the explicit limitation that F5-TTS remains constrained by iterative denoising, to determine whether the citing paper reports a computational-burden weakness in the target.",
+    "no_criticism",
+    "Need the exact current-actor sentence showing use of the standard F5-TTS denoising loop during calibration, to establish actual use rather than only background discussion.",
+    "current_actor_required",
+    "No material evidence gap remains: the only accepted fact is the positive characterization of F5-TTS, and all other visible anchors (integration, caching, dataset reuse, limitations) were already declined for lacking current-actor attribution or because they describe the citing work rather than an action on/assessment of F5-TTS; the newly submitted ACTUAL_USE covers the calibration use of the standard F5-TTS denoising loop with its linked outcome, so further reading is unlikely to change the report."
+  ],
+  "steps": [
+    {
+      "visible": [
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S1",
+        "S2"
+      ],
+      "before": [],
+      "errors": [
+        "current_actor_required",
+        "current_actor_required",
+        "negated_or_hypothetical"
+      ],
+      "added": [
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16"
+      ],
+      "reviews": [
+        [
+          "current_actor_required"
+        ],
+        [
+          "current_actor_required"
+        ],
+        [],
+        [
+          "negated_or_hypothetical"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "METHOD_EXTENSION",
+          "source": {
+            "id": "S4",
+            "modification": "integrate SmoothCache into the F5-TTS inference pipeline in two stages: a Calibration Phase to discover a robust cache schedule, and an Inference Phase to apply that schedule and accelerate synthesis"
+          },
+          "statement": "The citing work extends the F5-TTS inference pipeline by adding SmoothCache in a calibration phase to discover a cache schedule and an inference phase to apply that schedule for faster synthesis."
+        },
+        {
+          "kind": "ACTUAL_USE",
+          "source": {
+            "id": "S2"
+          },
+          "statement": "The author uses the F5-TTS architecture and integrates SmoothCache into its self-attention and feed-forward layers to reduce redundant computation during denoising."
+        },
+        {
+          "kind": "POSITIVE_EVALUATION",
+          "source": {
+            "id": "S1",
+            "advantage": "streamlined yet effective approach."
+          },
+          "beneficiary": "target",
+          "statement": "The citing paper characterizes F5-TTS as a streamlined yet effective approach."
+        },
+        {
+          "kind": "COMPONENT_TEST",
+          "source": {
+            "id": "S5"
+          },
+          "statement": "The author investigates whether caching steps genuinely preserve synthesis performance by comparing them with simply skipping those steps entirely."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "field_moves": [],
+      "optional": [],
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S4",
+              "id": "S4",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S4": {
+              "page": 4,
+              "issues": [
+                "current_actor_required"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S4": 4
+          },
+          "source": "S4"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S2",
+              "id": "S2",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S2": {
+              "page": 1,
+              "issues": [
+                "current_actor_required"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S2": 1
+          },
+          "source": "S2"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S1",
+              "id": "S1",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S1",
+          "behavior": "S1",
+          "qualifier": "S1",
+          "original_grouped": false,
+          "text": "Building upon these, F5-TTS [15] offers a streamlined yet effective approach.",
+          "page": 2,
+          "normalizations": [],
+          "per_anchor": {
+            "S1": {
+              "page": 2,
+              "issues": []
+            }
+          },
+          "fields": {
+            "advantage": {
+              "id": "S1",
+              "offset": 42,
+              "length": 35
+            }
+          },
+          "attribution": "",
+          "source": "S1",
+          "accepted_id": "C-3a06f94020d2bcf34587"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S5",
+              "id": "S5",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S5": {
+              "page": 7,
+              "issues": [
+                "negated_or_hypothetical"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S5": 7
+          },
+          "source": "S5"
+        }
+      ],
+      "seen_saved": 0,
+      "menu_key": "read_section:4.1 Ablation of Caching Steps",
+      "question": "What was the measured quality outcome of the caching-versus-skipping ablation, and does it change the claim that caching preserves synthesis performance?",
+      "where": "read_section:4.1 Ablation of Caching Steps",
+      "actual": [
+        "read_section",
+        "4.1 Ablation of Caching Steps"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "METHOD_EXTENSION",
+          "source": "S4",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "current_actor_required"
+          ]
+        },
+        {
+          "index": 1,
+          "kind": "ACTUAL_USE",
+          "source": "S2",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "current_actor_required"
+          ]
+        },
+        {
+          "index": 2,
+          "kind": "POSITIVE_EVALUATION",
+          "source": "S1",
+          "status": "saved",
+          "id": "C-3a06f94020d2bcf34587",
+          "issues": []
+        },
+        {
+          "index": 3,
+          "kind": "COMPONENT_TEST",
+          "source": "S5",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "negated_or_hypothetical"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-3a06f94020d2bcf34587"
+      ],
+      "after": [
+        "C-3a06f94020d2bcf34587"
+      ],
+      "new": [
+        "C-3a06f94020d2bcf34587"
+      ],
+      "revised": [],
+      "related": [],
+      "progress": "FACT",
+      "unresolved": [
+        "current_actor_required",
+        "current_actor_required",
+        "negated_or_hypothetical"
+      ]
+    },
+    {
+      "visible": [
+        "S4",
+        "S2",
+        "S5",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S1",
+        "S3"
+      ],
+      "before": [
+        "C-3a06f94020d2bcf34587"
+      ],
+      "errors": [],
+      "added": [
+        "S17",
+        "S18"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "field_moves": [],
+      "optional": [],
+      "details": [],
+      "seen_saved": 1,
+      "menu_key": "anchor:14",
+      "question": "Need the exact citing-paper sentence establishing which F5-TTS checkpoint they actually instantiate, and whether hyperparameter/solver matching to the F5-TTS protocol is explicitly stated, before claiming model or protocol reuse.",
+      "where": "anchor:14",
+      "actual": [
+        "anchor",
+        "S-0246584ef046"
+      ],
+      "receipt": [],
+      "saved_after": [
+        "C-3a06f94020d2bcf34587"
+      ],
+      "after": [
+        "C-3a06f94020d2bcf34587"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [
+        "S17"
+      ],
+      "progress": "ANCHOR",
+      "unresolved": [
+        "current_actor_required",
+        "current_actor_required",
+        "negated_or_hypothetical",
+        "Need the exact citing-paper sentence establishing which F5-TTS checkpoint they actually instantiate, and whether hyperparameter/solver matching to the F5-TTS protocol is explicitly stated, before claiming model or protocol reuse."
+      ]
+    },
+    {
+      "visible": [
+        "S4",
+        "S2",
+        "S5",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S1",
+        "S3"
+      ],
+      "before": [
+        "C-3a06f94020d2bcf34587"
+      ],
+      "errors": [
+        "outcome:one_complete_sentence_without_other_citations"
+      ],
+      "added": [
+        "S19"
+      ],
+      "reviews": [
+        [
+          "outcome:one_complete_sentence_without_other_citations"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "MODEL_REUSE",
+          "source": {
+            "id": "S17"
+          },
+          "outcome": {
+            "id": "S18",
+            "quote": "Inference is performed with the Euler ODE solver, a CFG [29] strength of 2, and a Sway Sampling coefficient of −1."
+          },
+          "statement": "The citing paper instantiates the publicly available F5-TTS v1 base model with exponential moving averaged (EMA) weights as the system being accelerated, and runs it with the Euler ODE solver, CFG strength 2, and a Sway Sampling coefficient of −1.",
+          "reason": "First-person 'I use the publicly available F5-TTS v1 base model' identifies the citing authors as the actors taking the F5-TTS checkpoint, with the immediately following sentence giving their exact inference configuration."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "field_moves": [],
+      "optional": [],
+      "details": [
+        {
+          "source": "S17"
+        }
+      ],
+      "seen_saved": 1,
+      "menu_key": "anchor:15",
+      "question": "Need the explicit sentence on whether all hyperparameters and solvers were matched to the original F5-TTS paper (protocol reuse for a controlled baseline).",
+      "where": "anchor:15",
+      "actual": [
+        "anchor",
+        "S-227552c6c79d"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "MODEL_REUSE",
+          "source": "S17",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "outcome:one_complete_sentence_without_other_citations"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-3a06f94020d2bcf34587"
+      ],
+      "after": [
+        "C-3a06f94020d2bcf34587"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [
+        "S19"
+      ],
+      "progress": "ANCHOR",
+      "unresolved": [
+        "current_actor_required",
+        "current_actor_required",
+        "negated_or_hypothetical",
+        "Need the exact citing-paper sentence establishing which F5-TTS checkpoint they actually instantiate, and whether hyperparameter/solver matching to the F5-TTS protocol is explicitly stated, before claiming model or protocol reuse.",
+        "outcome:one_complete_sentence_without_other_citations",
+        "Need the explicit sentence on whether all hyperparameters and solvers were matched to the original F5-TTS paper (protocol reuse for a controlled baseline)."
+      ]
+    },
+    {
+      "visible": [
+        "S4",
+        "S2",
+        "S5",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S1",
+        "S3"
+      ],
+      "before": [
+        "C-3a06f94020d2bcf34587"
+      ],
+      "errors": [
+        "current_actor_required"
+      ],
+      "added": [
+        "S20",
+        "S21"
+      ],
+      "reviews": [
+        [
+          "current_actor_required"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "PROTOCOL_REUSE",
+          "source": {
+            "id": "S19"
+          },
+          "statement": "The citing study matches all hyperparameters and solvers to those in the original F5-TTS paper to ensure a controlled baseline."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "field_moves": [],
+      "optional": [],
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S19",
+              "id": "S19",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S19": {
+              "page": 5,
+              "issues": [
+                "current_actor_required"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S19": 5
+          },
+          "source": "S19"
+        }
+      ],
+      "seen_saved": 1,
+      "menu_key": "anchor:18",
+      "question": "Need the conclusion's own statement of how SmoothCache is applied to F5-TTS without retraining, to resolve actual-use attribution.",
+      "where": "anchor:18",
+      "actual": [
+        "anchor",
+        "S-fe7fdfd090be"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "PROTOCOL_REUSE",
+          "source": "S19",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "current_actor_required"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-3a06f94020d2bcf34587"
+      ],
+      "after": [
+        "C-3a06f94020d2bcf34587"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [
+        "S20"
+      ],
+      "progress": "ANCHOR",
+      "unresolved": [
+        "negated_or_hypothetical",
+        "Need the exact citing-paper sentence establishing which F5-TTS checkpoint they actually instantiate, and whether hyperparameter/solver matching to the F5-TTS protocol is explicitly stated, before claiming model or protocol reuse.",
+        "outcome:one_complete_sentence_without_other_citations",
+        "Need the explicit sentence on whether all hyperparameters and solvers were matched to the original F5-TTS paper (protocol reuse for a controlled baseline).",
+        "current_actor_required",
+        "Need the conclusion's own statement of how SmoothCache is applied to F5-TTS without retraining, to resolve actual-use attribution."
+      ]
+    },
+    {
+      "visible": [
+        "S4",
+        "S2",
+        "S5",
+        "S19",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S20",
+        "S21",
+        "S1",
+        "S3"
+      ],
+      "before": [
+        "C-3a06f94020d2bcf34587"
+      ],
+      "errors": [],
+      "added": [
+        "S22"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "field_moves": [],
+      "optional": [],
+      "details": [],
+      "seen_saved": 1,
+      "menu_key": "anchor:8",
+      "question": "Need the exact sentence for joint dataset reuse with the F5-TTS paper's evaluation benchmarks, and to check anchors 12/13 for actual-use of the F5-TTS denoising loop and the limitation anchor 6.",
+      "where": "anchor:8",
+      "actual": [
+        "anchor",
+        "S-b5cf90f80e4c"
+      ],
+      "receipt": [],
+      "saved_after": [
+        "C-3a06f94020d2bcf34587"
+      ],
+      "after": [
+        "C-3a06f94020d2bcf34587"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [
+        "S22"
+      ],
+      "progress": "ANCHOR",
+      "unresolved": [
+        "Need the exact citing-paper sentence establishing which F5-TTS checkpoint they actually instantiate, and whether hyperparameter/solver matching to the F5-TTS protocol is explicitly stated, before claiming model or protocol reuse.",
+        "outcome:one_complete_sentence_without_other_citations",
+        "Need the explicit sentence on whether all hyperparameters and solvers were matched to the original F5-TTS paper (protocol reuse for a controlled baseline).",
+        "current_actor_required",
+        "Need the conclusion's own statement of how SmoothCache is applied to F5-TTS without retraining, to resolve actual-use attribution.",
+        "Need the exact sentence for joint dataset reuse with the F5-TTS paper's evaluation benchmarks, and to check anchors 12/13 for actual-use of the F5-TTS denoising loop and the limitation anchor 6."
+      ]
+    },
+    {
+      "visible": [
+        "S4",
+        "S2",
+        "S5",
+        "S19",
+        "S16",
+        "S17",
+        "S18",
+        "S20",
+        "S21",
+        "S22",
+        "S1",
+        "S3"
+      ],
+      "before": [
+        "C-3a06f94020d2bcf34587"
+      ],
+      "errors": [
+        "negated_or_hypothetical",
+        "joint_behavior_unresolved"
+      ],
+      "added": [
+        "S23",
+        "S24"
+      ],
+      "reviews": [
+        [
+          "negated_or_hypothetical"
+        ],
+        [
+          "joint_behavior_unresolved"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "ACTUAL_USE",
+          "source": {
+            "id": "S20"
+          },
+          "statement": "The citing study applies SmoothCache to accelerate F5-TTS inference by selectively caching transformer layer outputs without modifying or retraining the F5-TTS base model; the linked result reports significant inference-time reductions while maintaining synthesis quality.",
+          "outcome": {
+            "id": "S21",
+            "quote": "Through a calibration process based on L1 relative error analysis and a unified caching strategy to address inter-layer dependencies, SmoothCache achieved significant reductions in inference time while maintaining synthesis quality."
+          }
+        },
+        {
+          "kind": "DATASET_REUSE",
+          "source": {
+            "id": "S22",
+            "clause": "This project uses the same evaluation datasets as the F5-TTS paper: 1) LibriSpeech-PC test-clean [25], and 2) Seed-TTS test-en [26]."
+          },
+          "joint": true,
+          "statement": "The citing project uses the same two evaluation datasets as the F5-TTS paper: LibriSpeech-PC test-clean and Seed-TTS test-en."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "field_moves": [],
+      "optional": [],
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S20",
+              "id": "S20",
+              "offset": 0,
+              "method": "exact"
+            },
+            {
+              "raw": "S21",
+              "id": "S21",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S20": {
+              "page": 7,
+              "issues": [
+                "negated_or_hypothetical"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S20": 7,
+            "S21": 7
+          },
+          "source": "S20"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S22",
+              "id": "S22",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S22": {
+              "page": 2,
+              "issues": [
+                "joint_behavior_unresolved"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S22": 2
+          },
+          "source": "S22"
+        }
+      ],
+      "seen_saved": 1,
+      "menu_key": "anchor:6",
+      "question": "Need the explicit limitation that F5-TTS remains constrained by iterative denoising, to determine whether the citing paper reports a computational-burden weakness in the target.",
+      "where": "anchor:6",
+      "actual": [
+        "anchor",
+        "S-22746e72db33"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "ACTUAL_USE",
+          "source": "S20",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "negated_or_hypothetical"
+          ]
+        },
+        {
+          "index": 1,
+          "kind": "DATASET_REUSE",
+          "source": "S22",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "joint_behavior_unresolved"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-3a06f94020d2bcf34587"
+      ],
+      "after": [
+        "C-3a06f94020d2bcf34587"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [
+        "S23"
+      ],
+      "progress": "ANCHOR",
+      "unresolved": [
+        "current_actor_required",
+        "Need the conclusion's own statement of how SmoothCache is applied to F5-TTS without retraining, to resolve actual-use attribution.",
+        "Need the exact sentence for joint dataset reuse with the F5-TTS paper's evaluation benchmarks, and to check anchors 12/13 for actual-use of the F5-TTS denoising loop and the limitation anchor 6.",
+        "negated_or_hypothetical",
+        "joint_behavior_unresolved",
+        "Need the explicit limitation that F5-TTS remains constrained by iterative denoising, to determine whether the citing paper reports a computational-burden weakness in the target."
+      ]
+    },
+    {
+      "visible": [
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S18",
+        "S23",
+        "S24",
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S17"
+      ],
+      "before": [
+        "C-3a06f94020d2bcf34587"
+      ],
+      "errors": [
+        "no_criticism"
+      ],
+      "added": [
+        "S25",
+        "S26"
+      ],
+      "reviews": [
+        [
+          "no_criticism"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "NEGATIVE_EVALUATION",
+          "source": {
+            "id": "S23"
+          },
+          "statement": "The citing paper states that F5-TTS, like other DiT-based models, remains constrained by the computational burden of iterative denoising."
+        }
+      ],
+      "executed": true,
+      "action": "read",
+      "field_moves": [],
+      "optional": [],
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S23",
+              "id": "S23",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S23": {
+              "page": 2,
+              "issues": [
+                "no_criticism"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S23": 2
+          },
+          "source": "S23"
+        }
+      ],
+      "seen_saved": 1,
+      "menu_key": "anchor:12",
+      "question": "Need the exact current-actor sentence showing use of the standard F5-TTS denoising loop during calibration, to establish actual use rather than only background discussion.",
+      "where": "anchor:12",
+      "actual": [
+        "anchor",
+        "S-de2334667368"
+      ],
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "NEGATIVE_EVALUATION",
+          "source": "S23",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "no_criticism"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-3a06f94020d2bcf34587"
+      ],
+      "after": [
+        "C-3a06f94020d2bcf34587"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [
+        "S25"
+      ],
+      "progress": "ANCHOR",
+      "unresolved": [
+        "Need the exact sentence for joint dataset reuse with the F5-TTS paper's evaluation benchmarks, and to check anchors 12/13 for actual-use of the F5-TTS denoising loop and the limitation anchor 6.",
+        "negated_or_hypothetical",
+        "joint_behavior_unresolved",
+        "Need the explicit limitation that F5-TTS remains constrained by iterative denoising, to determine whether the citing paper reports a computational-burden weakness in the target.",
+        "no_criticism",
+        "Need the exact current-actor sentence showing use of the standard F5-TTS denoising loop during calibration, to establish actual use rather than only background discussion."
+      ]
+    },
+    {
+      "visible": [
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S25",
+        "S26",
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S17",
+        "S19"
+      ],
+      "before": [
+        "C-3a06f94020d2bcf34587"
+      ],
+      "errors": [
+        "current_actor_required"
+      ],
+      "added": [],
+      "reviews": [
+        [
+          "current_actor_required"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "ACTUAL_USE",
+          "source": {
+            "id": "S25"
+          },
+          "outcome": {
+            "id": "S26",
+            "quote": "The resulting error curves, shown in Fig.3, highlight three trends: large errors at the beginning and end of the diffusion trajectory, consistently higher errors in Attn than in FFN, and an elevated baseline error when the number of steps is reduced."
+          },
+          "statement": "During calibration the authors run a few audio samples through the standard F5-TTS denoising loop and record the L1 relative error between consecutive timesteps for each layer; the resulting error curves show large errors at the beginning and end of the diffusion trajectory, consistently higher errors in Attn than in FFN, and an elevated baseline error when the number of steps is reduced."
+        }
+      ],
+      "executed": true,
+      "action": "finish",
+      "field_moves": [],
+      "optional": [],
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S25",
+              "id": "S25",
+              "offset": 0,
+              "method": "exact"
+            },
+            {
+              "raw": "S26",
+              "id": "S26",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S25": {
+              "page": 4,
+              "issues": [
+                "current_actor_required"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S25": 4,
+            "S26": 4
+          },
+          "source": "S25"
+        }
+      ],
+      "seen_saved": 1,
+      "question": "No material evidence gap remains: the only accepted fact is the positive characterization of F5-TTS, and all other visible anchors (integration, caching, dataset reuse, limitations) were already declined for lacking current-actor attribution or because they describe the citing work rather than an action on/assessment of F5-TTS; the newly submitted ACTUAL_USE covers the calibration use of the standard F5-TTS denoising loop with its linked outcome, so further reading is unlikely to change the report.",
+      "where": "",
+      "legacy_errors": [
+        "current_actor_required"
+      ],
+      "resolved": {},
+      "open_gaps": null,
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "ACTUAL_USE",
+          "source": "S25",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "current_actor_required"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-3a06f94020d2bcf34587"
+      ],
+      "after": [
+        "C-3a06f94020d2bcf34587"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "NONE",
+      "unresolved": [
+        "joint_behavior_unresolved",
+        "Need the explicit limitation that F5-TTS remains constrained by iterative denoising, to determine whether the citing paper reports a computational-burden weakness in the target.",
+        "no_criticism",
+        "Need the exact current-actor sentence showing use of the standard F5-TTS denoising loop during calibration, to establish actual use rather than only background discussion.",
+        "current_actor_required",
+        "No material evidence gap remains: the only accepted fact is the positive characterization of F5-TTS, and all other visible anchors (integration, caching, dataset reuse, limitations) were already declined for lacking current-actor attribution or because they describe the citing work rather than an action on/assessment of F5-TTS; the newly submitted ACTUAL_USE covers the calibration use of the standard F5-TTS denoising loop with its linked outcome, so further reading is unlikely to change the report."
+      ]
+    }
+  ],
+  "visible": true,
+  "profiles": [],
+  "basis": {
+    "status": "UNKNOWN",
+    "limitation": "Incomplete author identifiers or affiliations"
+  },
+  "evidence": {
+    "evidence_id": "E-082ae0cf1eb2",
+    "target": {
+      "title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+      "year": 2025,
+      "published": "2025-01-01",
+      "doi": "10.18653/v1/2025.acl-long.313",
+      "openalex_id": "https://openalex.org/W4412945617",
+      "semantic_id": "",
+      "arxiv_id": "2410.06885",
+      "authors": [
+        {
+          "name": "Yushen Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5079946802",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zhikang Niu",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "https://orcid.org/0009-0007-1880-7434",
+          "openalex_id": "https://openalex.org/A5108896784",
+          "semantic_id": ""
+        },
+        {
+          "name": "Ziyang Ma",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-8195-3262",
+          "openalex_id": "https://openalex.org/A5100438492",
+          "semantic_id": ""
+        },
+        {
+          "name": "Keqi Deng",
+          "affiliations": [
+            "University of Cambridge"
+          ],
+          "orcid": "https://orcid.org/0000-0003-1490-963X",
+          "openalex_id": "https://openalex.org/A5068367173",
+          "semantic_id": ""
+        },
+        {
+          "name": "Chunhui Wang",
+          "affiliations": [],
+          "orcid": "https://orcid.org/0009-0009-7178-5742",
+          "openalex_id": "https://openalex.org/A5115695439",
+          "semantic_id": ""
+        },
+        {
+          "name": "JianZhao JianZhao",
+          "affiliations": [],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5119204549",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "openalex_id": "https://openalex.org/A5043098653",
+          "semantic_id": ""
+        },
+        {
+          "name": "Xie Chen",
+          "affiliations": [
+            "Shanghai Jiao Tong University",
+            "Shanghai Innovation Institute"
+          ],
+          "orcid": "https://orcid.org/0000-0001-7423-617X",
+          "openalex_id": "https://openalex.org/A5100329117",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 774,
+      "count_source": "OpenAlex",
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "landing": [
+        "https://doi.org/10.18653/v1/2025.acl-long.313",
+        "http://arxiv.org/abs/2410.06885"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://aclanthology.org/2025.acl-long.313.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2410.06885",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4412945617"
+      ],
+      "topic": "Speech Recognition and Synthesis",
+      "citation_history": {
+        "2026": 571,
+        "2025": 192,
+        "2024": 11
+      },
+      "citation_percentile": 0.99954396,
+      "fwci": 99.0009,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "This paper introduces F5-TTS, a fully non-autoregressive text-to-speech system based on flow matching with Diffusion Transformer (DiT). Without requiring complex designs such as duration model, text encoder, and phoneme alignment, the text input is simply padded with filler tokens to the same length as input speech, and then the denoising is performed for speech generation, which was originally proved feasible by E2 TTS. However, the original design of E2 TTS makes it hard to follow due to its slow convergence and low robustness. To address these issues, we first model the input with ConvNeXt to refine the text representation, making it easy to align with the speech. We further propose an inference-time Sway Sampling strategy, which significantly improves our model’s performance and efficiency. This sampling strategy for flow step can be easily applied to existing flow matching based models without retraining. Our design allows faster training and achieves an inference RTF of 0.15, which is greatly improved compared to state-of-the-art diffusion-based TTS models. Trained on a public 100K hours multilingual dataset, our F5-TTS exhibits highly natural and expressive zero-shot ability, seamless code-switching capability, and speed control efficiency. We have released all codes and checkpoints to promote community development, at https://SWivid.github.io/F5-TTS/ ."
+    },
+    "citing": {
+      "title": "Accelerating Diffusion Transformer-Based Text-to-Speech with Transformer Layer Caching",
+      "year": 2025,
+      "published": "2025-09-10",
+      "doi": "10.48550/arxiv.2509.08696",
+      "openalex_id": "https://openalex.org/W4417071037",
+      "semantic_id": "",
+      "arxiv_id": "2509.08696",
+      "authors": [
+        {
+          "name": "Siratish Sakpiboonchit",
+          "affiliations": [
+            "National University of Singapore"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5120641783",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 1,
+      "count_source": "OpenAlex",
+      "venue": "arXiv",
+      "landing": [
+        "http://arxiv.org/abs/2509.08696"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://arxiv.org/pdf/2509.08696",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W4417071037"
+      ],
+      "topic": "Speech Recognition and Synthesis",
+      "citation_history": {
+        "2026": 1
+      },
+      "citation_percentile": null,
+      "fwci": null,
+      "work_type": "preprint",
+      "metrics_retrieved_at": "",
+      "abstract": "This paper presents a method to accelerate the inference process of diffusion transformer (DiT)-based text-to-speech (TTS) models by applying a selective caching mechanism to transformer layers. Specifically, I integrate SmoothCache into the F5-TTS architecture, focusing on caching outputs of self-attention and feed-forward network layers to reduce redundant computations during the denoising process. A calibration phase is introduced to analyze L1 relative errors between timesteps, guiding the selection of cache schedules that minimize quality degradation. To address the problem of inter-layer dependency, a unified caching schedule is adopted, applying the cache pattern derived from self-attention layers to both layer types. Experiments on LibriSpeech-PC and Seed-TTS datasets evaluate various cache thresholds and denoising step configurations. Results show that caching at higher denoising steps reduces inference time without compromising output quality, whereas caching at lower steps can negatively impact synthesis quality similarly to reducing the total number of denoising steps. Objective and subjective metrics confirm the effectiveness of SmoothCache in maintaining performance while improving computational efficiency. Comparisons between cached inference and reduced-step inference further highlight the benefits of selective caching, especially under high-step configurations. This work demonstrates that transformer layer caching is a practical solution for optimizing diffusion transformer-based TTS models without requiring architectural changes or retraining. Example inference results can be heard at https://siratish.github.io/F5-TTS_SmoothCache/ ."
+    },
+    "relations": [
+      "OpenAlex publication_date:asc",
+      "arXiv recent lead"
+    ],
+    "document": {
+      "source": "arXiv",
+      "url": "https://arxiv.org/pdf/2509.08696",
+      "sha256": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "file": "blobs/ea/eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b"
+    },
+    "excerpts": [
+      {
+        "quote": "Specifically, I integrate SmoothCache into the F5-TTS architecture, focusing on caching outputs of self-attention and feed-forward network layers to reduce redundant computations during the denoising process.",
+        "context": "Abstract. This paper presents a method to accelerate the inference process of diffusion transformer (DiT)-based text-to-speech (TTS) models by applying a selective caching mechanism to transformer layers. Specifically, I integrate SmoothCache into the F5-TTS architecture, focusing on caching outputs of self-attention and feed-forward network layers to reduce redundant computations during the denoising process. A calibration phase is introduced to analyze L1 relative errors between timesteps, guiding the selection of cache schedules that minimize quality degradation. To address the problem of inter-layer dependency, a unified caching schedule is adopted, applying the cache pattern derived from self-attention layers to both layer types. Experiments on LibriSpeech-PC and Seed-TTS datasets evaluate various cache thresholds and denoising step configurations. Results show that caching at higher denoising steps reduces inference time without compromising output quality, whereas caching at lower steps can negatively impact synthesis quality similarly to reducing the total number of denoising steps. Objective and subjective metrics confirm the effectiveness of SmoothCache in maintaining performance while improving computational efficiency. Comparisons between cached inference and reduced-step inference further highlight the benefits of selective caching, especially under high-step configurations. This work demonstrates that transformer layer caching is a practical solution for optimizing diffusion transformer-based TTS models without requiring architectural changes or retraining. Example inference results can be heard at https://siratish.github.io/F5-TTS_SmoothCache/.",
+        "page": 1,
+        "section": "章节未辨识",
+        "anchor": "F5-TTS",
+        "span_id": "S-30fa14999dc4",
+        "block": 4,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          4
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-72d48c69ab0c",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Overview of F5-TTS training (left) and inference (right).",
+        "context": "Fig. 1. Overview of F5-TTS training (left) and inference (right). The model is trained via text-guided speech infilling with Flow Matching loss. Input text is converted to padded character sequences and refined via ConvNeXt V2 before concatenation with speech input. Inference employs Sway Sampling to generate speech from noise.",
+        "page": 2,
+        "section": "1 Introduction",
+        "anchor": "F5-TTS",
+        "span_id": "S-a19dbafa776c",
+        "block": 10,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          10
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-72d48c69ab0c",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Building upon these, F5-TTS [15] offers a streamlined yet effective approach.",
+        "context": "Building upon these, F5-TTS [15] offers a streamlined yet effective approach. It discards explicit alignment modules and phoneme modeling by directly embedding padded character sequences via ConvNeXt V2 [16] and conditioning a DiT model with Flow Matching [17]. Its Sway Sampling inference strategy dynamically adjusts the sampling process for faster generation. F5-TTS achieves a real-time factor (RTF) of approximately 0.15 while maintaining high naturalness, speaker similarity, and intelligibility. An overview of the F5-TTS architecture is illustrated in Fig.1.",
+        "page": 2,
+        "section": "1 Introduction",
+        "anchor": "[15]",
+        "span_id": "S-a9232b4cadc0",
+        "block": 11,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          11
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-72d48c69ab0c",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "F5-TTS achieves a real-time factor (RTF) of approximately 0.15 while maintaining high naturalness, speaker similarity, and intelligibility.",
+        "context": "Building upon these, F5-TTS [15] offers a streamlined yet effective approach. It discards explicit alignment modules and phoneme modeling by directly embedding padded character sequences via ConvNeXt V2 [16] and conditioning a DiT model with Flow Matching [17]. Its Sway Sampling inference strategy dynamically adjusts the sampling process for faster generation. F5-TTS achieves a real-time factor (RTF) of approximately 0.15 while maintaining high naturalness, speaker similarity, and intelligibility. An overview of the F5-TTS architecture is illustrated in Fig.1.",
+        "page": 2,
+        "section": "1 Introduction",
+        "anchor": "F5-TTS",
+        "span_id": "S-e2a4ff002817",
+        "block": 11,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          11
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-72d48c69ab0c",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "An overview of the F5-TTS architecture is illustrated in Fig.1.",
+        "context": "Building upon these, F5-TTS [15] offers a streamlined yet effective approach. It discards explicit alignment modules and phoneme modeling by directly embedding padded character sequences via ConvNeXt V2 [16] and conditioning a DiT model with Flow Matching [17]. Its Sway Sampling inference strategy dynamically adjusts the sampling process for faster generation. F5-TTS achieves a real-time factor (RTF) of approximately 0.15 while maintaining high naturalness, speaker similarity, and intelligibility. An overview of the F5-TTS architecture is illustrated in Fig.1.",
+        "page": 2,
+        "section": "1 Introduction",
+        "anchor": "F5-TTS",
+        "span_id": "S-e48ab1d8d575",
+        "block": 11,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          11
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-72d48c69ab0c",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Despite these advancements, F5-TTS, like other DiT-based models, remains constrained by the computational burden of iterative denoising.",
+        "context": "Despite these advancements, F5-TTS, like other DiT-based models, remains constrained by the computational burden of iterative denoising. Prior work has explored various optimization strategies, including advanced solvers [18, 19], knowledge distillation [20], pruning [21], and quantization [22,23].",
+        "page": 2,
+        "section": "1 Introduction",
+        "anchor": "F5-TTS",
+        "span_id": "S-22746e72db33",
+        "block": 12,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          12
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-72d48c69ab0c",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "In this project, I investigate integrating SmoothCache into the F5-TTS pipeline without retraining the model.",
+        "context": "In this project, I investigate integrating SmoothCache into the F5-TTS pipeline without retraining the model. I evaluate caching strategies and assess their impact on inference speed and synthesis quality. Experimental results demonstrate that SmoothCache enables substantial inference acceleration with minimal degradation in output quality.",
+        "page": 2,
+        "section": "1 Introduction",
+        "anchor": "F5-TTS",
+        "span_id": "S-dab6f0168c01",
+        "block": 14,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          14
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-72d48c69ab0c",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "This project uses the same evaluation datasets as the F5-TTS paper: 1) LibriSpeech-PC test-clean [25], and 2) Seed-TTS test-en [26].",
+        "context": "This project uses the same evaluation datasets as the F5-TTS paper: 1) LibriSpeech-PC test-clean [25], and 2) Seed-TTS test-en [26].",
+        "page": 2,
+        "section": "2 Data",
+        "anchor": "F5-TTS",
+        "span_id": "S-b5cf90f80e4c",
+        "block": 15,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 2,
+        "blocks": [
+          15
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-72d48c69ab0c",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "The F5-TTS repository1 also provides a .lst metadata file, in which each row consists of six tab-separated fields: ref_utt ref_dur ref_txt gen_utt gen_dur gen_txt",
+        "context": "The F5-TTS repository1 also provides a .lst metadata file, in which each row consists of six tab-separated fields: ref_utt ref_dur ref_txt gen_utt gen_dur gen_txt",
+        "page": 3,
+        "section": "2.1 LibriSpeech-PC test-clean",
+        "anchor": "F5-TTS",
+        "span_id": "S-2837305af1f9",
+        "block": 19,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          19,
+          20
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-72d48c69ab0c",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "1https://github.com/SWivid/F5-TTS",
+        "context": "1https://github.com/SWivid/F5-TTS",
+        "page": 3,
+        "section": "2.2 Seed-TTS test-en",
+        "anchor": "F5-TTS",
+        "span_id": "S-af60f4c6fbbf",
+        "block": 31,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 3,
+        "blocks": [
+          31
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-72d48c69ab0c",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "In this project I integrate SmoothCache into the F5-TTS inference pipeline in two stages: a Calibration Phase to discover a robust cache schedule, and an Inference Phase to apply that schedule and accelerate synthesis.",
+        "context": "In this project I integrate SmoothCache into the F5-TTS inference pipeline in two stages: a Calibration Phase to discover a robust cache schedule, and an Inference Phase to apply that schedule and accelerate synthesis.",
+        "page": 4,
+        "section": "3 Methods and Algorithms",
+        "anchor": "F5-TTS",
+        "span_id": "S-fd90a4eb7f06",
+        "block": 32,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          32
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-72d48c69ab0c",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "I process a few audio samples through the standard F5-TTS denoising loop and record the L1 relative error between consecutive timesteps for each layer.",
+        "context": "In the Calibration Phase, I focus on the two most computationally intensive sub-layers of the Diffusion Transformer backbone: the self-attention (Attn) block and the feed-forward network (FFN) block, each followed by a residual connection. I process a few audio samples through the standard F5-TTS denoising loop and record the L1 relative error between consecutive timesteps for each layer. The resulting error curves, shown in Fig.3, highlight three trends: large errors at the beginning and end of the diffusion trajectory, consistently higher errors in Attn than in FFN, and an elevated baseline error when the number of steps is reduced. Using these insights, I select the default caching threshold α and generate an initial cache schedule for Attn and FFN.",
+        "page": 4,
+        "section": "3.1 Calibration Phase",
+        "anchor": "F5-TTS",
+        "span_id": "S-de2334667368",
+        "block": 34,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          34
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-72d48c69ab0c",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "In the Inference Phase, given a reference audio prompt (mel-spectrogram xref) and its transcription yref, along with a target text prompt ygen, I inject the unified (Attn base) cache schedule into the F5-TTS denoising loop.",
+        "context": "In the Inference Phase, given a reference audio prompt (mel-spectrogram xref) and its transcription yref, along with a target text prompt ygen, I inject the unified (Attn base) cache schedule into the F5-TTS denoising loop. At each diffusion step t, the model first denoises via an ODE solver with Sway Sampling. Before each residual connection in the Diffusion Transformer, I check whether t is marked for caching: if so, the corresponding layer output (Attn or FFN)",
+        "page": 4,
+        "section": "3.2 Inference Phase",
+        "anchor": "F5-TTS",
+        "span_id": "S-3f1c464d08cf",
+        "block": 36,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 4,
+        "blocks": [
+          36
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-72d48c69ab0c",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "F5-TTS Setup I use the publicly available F5-TTS v1 base model3 with exponential moving averaged (EMA) [28] weights.",
+        "context": "F5-TTS Setup I use the publicly available F5-TTS v1 base model3 with exponential moving averaged (EMA) [28] weights. Inference is performed with the Euler ODE solver, a CFG [29] strength of 2, and a Sway Sampling coefficient of −1. The final log mel spectrograms are converted to waveform via the pretrained vocoder Vocos [30]. All hyperparameters and solvers match those in the original F5-TTS paper to ensure a controlled baseline.",
+        "page": 5,
+        "section": "3.3 Experimental Setup",
+        "anchor": "F5-TTS",
+        "span_id": "S-0246584ef046",
+        "block": 39,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 5,
+        "blocks": [
+          39
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-72d48c69ab0c",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "All hyperparameters and solvers match those in the original F5-TTS paper to ensure a controlled baseline.",
+        "context": "F5-TTS Setup I use the publicly available F5-TTS v1 base model3 with exponential moving averaged (EMA) [28] weights. Inference is performed with the Euler ODE solver, a CFG [29] strength of 2, and a Sway Sampling coefficient of −1. The final log mel spectrograms are converted to waveform via the pretrained vocoder Vocos [30]. All hyperparameters and solvers match those in the original F5-TTS paper to ensure a controlled baseline.",
+        "page": 5,
+        "section": "3.3 Experimental Setup",
+        "anchor": "F5-TTS",
+        "span_id": "S-227552c6c79d",
+        "block": 39,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 5,
+        "blocks": [
+          39
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-72d48c69ab0c",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "2https://siratish.github.io/F5-TTS_SmoothCache/ 3https://huggingface.co/SWivid/F5-TTS imation error.",
+        "context": "2https://siratish.github.io/F5-TTS_SmoothCache/ 3https://huggingface.co/SWivid/F5-TTS imation error. Cache schedules for all experiments are as shown in Fig.5. For 32 NFE, I compare the baseline to two thresholds: α = 0.15, which results in caching approximately one-quarter of all steps, and α = 0.25, which caches around half of the steps. For 16 NFE, I experiment with α = 0.30 and α = 0.50 to obtain cache schedules covering comparable proportions of timesteps. Those schedules are applied across the entire LibriSpeech-PC test-clean and Seed-TTS test-en datasets for evaluation. Evaluation Metrics Objective evaluation includes Word Error Rate (WER), measured by transcribing generated speech with Whisper-large-v3 [31], and Speaker Similarity (SIM-o), computed as the cosine similarity between WavLM-large [32] speaker embeddings of synthesized and ground-truth audio. For subjective evaluation, I record predicted mean opinion scores using two open-source MOS predictors: UTMOS strong [33] and NISQA v2.0 (mos only) [34]. I also conduct a user study with 37 participants, each judging 30 randomly selected utterance pairs in A/B trials on speaker similarity and overall quality. More details of the user study on Sec.4.1.",
+        "page": 5,
+        "section": "3.3 Experimental Setup",
+        "anchor": "F5-TTS",
+        "span_id": "S-18d4cb5835f8",
+        "block": 42,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 6,
+        "blocks": [
+          42,
+          43
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-72d48c69ab0c",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "Having established that SmoothCache can effectively optimize F5-TTS inference time without significant degradation in quality, I further investigate whether caching steps genuinely preserve synthesis performance compared to simply skipping those steps entirely.",
+        "context": "Having established that SmoothCache can effectively optimize F5-TTS inference time without significant degradation in quality, I further investigate whether caching steps genuinely preserve synthesis performance compared to simply skipping those steps entirely. Specifically, according to Fig.5, since 32 NFE with caching threshold α = 0.15 results in 24 compute steps (due to 8 cached steps), it is natural to compare this setup with a 24 NFE baseline without caching. Similarly, 16 NFE with α = 0.30 yields 12 compute steps, motivating its comparison against a 12 NFE baseline without caching.",
+        "page": 7,
+        "section": "4.1 Ablation of Caching Steps",
+        "anchor": "F5-TTS",
+        "span_id": "S-0cc740ba0623",
+        "block": 62,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 7,
+        "blocks": [
+          62
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-72d48c69ab0c",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      },
+      {
+        "quote": "This study investigated the application of SmoothCache to accelerate F5-TTS inference by selectively caching transformer layer outputs without modifying or retraining the base model.",
+        "context": "This study investigated the application of SmoothCache to accelerate F5-TTS inference by selectively caching transformer layer outputs without modifying or retraining the base model. Through a calibration process based on L1 relative error analysis and a unified caching strategy to address inter-layer dependencies, SmoothCache achieved significant reductions in inference time while maintaining synthesis quality. Experiments on LibriSpeech-PC and Seed-TTS demonstrated that caching at higher NFE steps preserves quality more effectively than reducing denoising steps, whereas caching at lower NFE levels degrades performance comparably to step reduction. The results suggest that calibrated caching offers a practical approach to optimizing diffusion-based TTS models. Future work could enhance calibration strategies, explore more varied inference conditions, and refine evaluation methodologies to extend the applicability and effectiveness of SmoothCache.",
+        "page": 7,
+        "section": "5 Conclusion",
+        "anchor": "F5-TTS",
+        "span_id": "S-fe7fdfd090be",
+        "block": 69,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 7,
+        "blocks": [
+          69
+        ],
+        "marker_grouped": false,
+        "reference_id": "R-72d48c69ab0c",
+        "table_caption": "",
+        "probe_source": "reference_linked_name"
+      }
+    ],
+    "kind": "明确正面评价",
+    "status": "VERIFIED",
+    "reason": "The citing paper characterizes F5-TTS as a streamlined yet effective approach.",
+    "confidence": 0.9,
+    "classifier": "llm",
+    "labels": [
+      "明确正面评价"
+    ],
+    "support": {
+      "明确正面评价": [
+        "S-a9232b4cadc0"
+      ]
+    },
+    "findings": [
+      {
+        "label": "明确正面评价",
+        "span_id": "S-a9232b4cadc0",
+        "quote": "Building upon these, F5-TTS [15] offers a streamlined yet effective approach.",
+        "reason": "The citing paper characterizes F5-TTS as a streamlined yet effective approach.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "The citing paper characterizes F5-TTS as a streamlined yet effective approach.",
+        "citing_action": "The citing paper characterizes F5-TTS as a streamlined yet effective approach.",
+        "limitations": ""
+      }
+    ],
+    "reference": {
+      "reference_id": "R-72d48c69ab0c",
+      "method": "numbered:title_author",
+      "text": "Chen Y, Niu Z, Ma Z, Deng K, Wang C, Zhao J, et al. F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching. arXiv. 2024.",
+      "page": 8,
+      "number": 15,
+      "author_key": "chen",
+      "year_key": "2024"
+    },
+    "stage": "classified",
+    "author_overlap": "未发现作者重合线索"
+  },
+  "map": {
+    "S1": {
+      "evidence_id": "S-a9232b4cadc0",
+      "document_id": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "page": 2,
+      "section": "1 Introduction",
+      "text": "Building upon these, F5-TTS [15] offers a streamlined yet effective approach.",
+      "anchor": "[15]",
+      "paragraph_id": 11,
+      "source_hash": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "grouped": false,
+      "location": "body",
+      "end_page": 2
+    },
+    "S2": {
+      "evidence_id": "S-30fa14999dc4",
+      "document_id": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "page": 1,
+      "section": "章节未辨识",
+      "text": "Specifically, I integrate SmoothCache into the F5-TTS architecture, focusing on caching outputs of self-attention and feed-forward network layers to reduce redundant computations during the denoising process.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 4,
+      "source_hash": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "grouped": false,
+      "location": "body",
+      "end_page": 1
+    },
+    "S3": {
+      "evidence_id": "S-a19dbafa776c",
+      "document_id": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "page": 2,
+      "section": "1 Introduction",
+      "text": "Overview of F5-TTS training (left) and inference (right).",
+      "anchor": "F5-TTS",
+      "paragraph_id": 10,
+      "source_hash": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "grouped": false,
+      "location": "body",
+      "end_page": 2
+    },
+    "S4": {
+      "evidence_id": "S-fd90a4eb7f06",
+      "document_id": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "page": 4,
+      "section": "3 Methods and Algorithms",
+      "text": "In this project I integrate SmoothCache into the F5-TTS inference pipeline in two stages: a Calibration Phase to discover a robust cache schedule, and an Inference Phase to apply that schedule and accelerate synthesis.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 32,
+      "source_hash": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "grouped": false,
+      "location": "body",
+      "end_page": 4
+    },
+    "S5": {
+      "evidence_id": "S-0cc740ba0623",
+      "document_id": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "page": 7,
+      "section": "4.1 Ablation of Caching Steps",
+      "text": "Having established that SmoothCache can effectively optimize F5-TTS inference time without significant degradation in quality, I further investigate whether caching steps genuinely preserve synthesis performance compared to simply skipping those steps entirely.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 62,
+      "source_hash": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "grouped": false,
+      "location": "body",
+      "end_page": 7
+    },
+    "S6": {
+      "evidence_id": "S-79e0aba671becb26b5bc",
+      "document_id": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "page": 2,
+      "section": "1 Introduction",
+      "text": "Building upon these, F5-TTS [15] offers a streamlined yet effective approach. It discards explicit alignment modules and phoneme modeling by directly embedding padded character sequences via ConvNeXt V2 [16] and conditioning a DiT model with Flow Matching [17].",
+      "anchor": "[15]",
+      "paragraph_id": 11,
+      "source_hash": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "grouped": false,
+      "location": "body",
+      "end_page": 2,
+      "context_of": "S-a9232b4cadc0",
+      "same_block": true
+    },
+    "S7": {
+      "evidence_id": "S-f456ac3d6d4518ec707e",
+      "document_id": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "page": 1,
+      "section": "章节未辨识",
+      "text": "Specifically, I integrate SmoothCache into the F5-TTS architecture, focusing on caching outputs of self-attention and feed-forward network layers to reduce redundant computations during the denoising process. A calibration phase is introduced to analyze L1 relative errors between timesteps, guiding the selection of cache schedules that minimize quality degradation.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 4,
+      "source_hash": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "grouped": false,
+      "location": "body",
+      "end_page": 1,
+      "context_of": "S-30fa14999dc4",
+      "same_block": true
+    },
+    "S8": {
+      "evidence_id": "S-f597f9de9e13a65824e8",
+      "document_id": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "page": 2,
+      "section": "1 Introduction",
+      "text": "Overview of F5-TTS training (left) and inference (right). The model is trained via text-guided speech infilling with Flow Matching loss.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 10,
+      "source_hash": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "grouped": false,
+      "location": "body",
+      "end_page": 2,
+      "context_of": "S-a19dbafa776c",
+      "same_block": true
+    },
+    "S9": {
+      "evidence_id": "S-5a5594f512d82215877e",
+      "document_id": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "page": 7,
+      "section": "4.1 Ablation of Caching Steps",
+      "text": "Having established that SmoothCache can effectively optimize F5-TTS inference time without significant degradation in quality, I further investigate whether caching steps genuinely preserve synthesis performance compared to simply skipping those steps entirely. Specifically, according to Fig.5, since 32 NFE with caching threshold α = 0.15 results in 24 compute steps (due to 8 cached steps), it is natural to compare this setup with a 24 NFE baseline without caching.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 62,
+      "source_hash": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "grouped": false,
+      "location": "body",
+      "end_page": 7,
+      "context_of": "S-0cc740ba0623",
+      "same_block": true
+    },
+    "S10": {
+      "evidence_id": "S-1a639f0fbb3f6726672e",
+      "document_id": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "page": 7,
+      "section": "4.1 Ablation of Caching Steps",
+      "paragraph_id": 62,
+      "offset": 0,
+      "text": "Having established that SmoothCache can effectively optimize F5-TTS inference time without significant degradation in quality, I further investigate whether caching steps genuinely preserve synthesis performance compared to simply skipping those steps entirely.",
+      "anchor": "",
+      "source_hash": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b"
+    },
+    "S11": {
+      "evidence_id": "S-2cca21c05f1da2c1714e",
+      "document_id": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "page": 7,
+      "section": "4.1 Ablation of Caching Steps",
+      "paragraph_id": 62,
+      "offset": 262,
+      "text": "Specifically, according to Fig.5, since 32 NFE with caching threshold α = 0.15 results in 24 compute steps (due to 8 cached steps), it is natural to compare this setup with a 24 NFE baseline without caching.",
+      "anchor": "",
+      "source_hash": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b"
+    },
+    "S12": {
+      "evidence_id": "S-c84d3cce2f800e495e3d",
+      "document_id": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "page": 7,
+      "section": "4.1 Ablation of Caching Steps",
+      "paragraph_id": 62,
+      "offset": 470,
+      "text": "Similarly, 16 NFE with α = 0.30 yields 12 compute steps, motivating its comparison against a 12 NFE baseline without caching.",
+      "anchor": "",
+      "source_hash": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b"
+    },
+    "S13": {
+      "evidence_id": "S-da74d8e4a82811f3616f",
+      "document_id": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "page": 7,
+      "section": "4.1 Ablation of Caching Steps",
+      "paragraph_id": 63,
+      "offset": 0,
+      "text": "Table 2 summarizes the evaluation results from comparing these paired configurations.",
+      "anchor": "",
+      "source_hash": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b"
+    },
+    "S14": {
+      "evidence_id": "S-c6b5776b754a756c2b9c",
+      "document_id": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "page": 7,
+      "section": "4.1 Ablation of Caching Steps",
+      "paragraph_id": 63,
+      "offset": 86,
+      "text": "Across both pairs, all objective and subjective metrics appear closely matched.",
+      "anchor": "",
+      "source_hash": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b"
+    },
+    "S15": {
+      "evidence_id": "S-d0cffcac2e0d072d3888",
+      "document_id": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "page": 7,
+      "section": "4.1 Ablation of Caching Steps",
+      "paragraph_id": 63,
+      "offset": 166,
+      "text": "However, the user study results provide additional subjective insight: in the 32 NFE comparison, the cached version slightly outperforms the 24 NFE no-cache variant (53% vs.",
+      "anchor": "",
+      "source_hash": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b"
+    },
+    "S16": {
+      "evidence_id": "S-9769d4b0bb9684706963",
+      "document_id": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "page": 7,
+      "section": "4.1 Ablation of Caching Steps",
+      "paragraph_id": 63,
+      "offset": 340,
+      "text": "47% preference), suggesting a marginal perceptual benefit from using cached steps rather than eliminating them outright.",
+      "anchor": "",
+      "source_hash": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b"
+    },
+    "S17": {
+      "evidence_id": "S-0246584ef046",
+      "document_id": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "page": 5,
+      "section": "3.3 Experimental Setup",
+      "text": "F5-TTS Setup I use the publicly available F5-TTS v1 base model3 with exponential moving averaged (EMA) [28] weights.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 39,
+      "source_hash": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "grouped": false,
+      "location": "body",
+      "end_page": 5
+    },
+    "S18": {
+      "evidence_id": "S-1e048fb3810bc8a39499",
+      "document_id": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "page": 5,
+      "section": "3.3 Experimental Setup",
+      "text": "F5-TTS Setup I use the publicly available F5-TTS v1 base model3 with exponential moving averaged (EMA) [28] weights. Inference is performed with the Euler ODE solver, a CFG [29] strength of 2, and a Sway Sampling coefficient of −1.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 39,
+      "source_hash": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "grouped": false,
+      "location": "body",
+      "end_page": 5,
+      "context_of": "S-0246584ef046",
+      "same_block": true
+    },
+    "S19": {
+      "evidence_id": "S-227552c6c79d",
+      "document_id": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "page": 5,
+      "section": "3.3 Experimental Setup",
+      "text": "All hyperparameters and solvers match those in the original F5-TTS paper to ensure a controlled baseline.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 39,
+      "source_hash": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "grouped": false,
+      "location": "body",
+      "end_page": 5
+    },
+    "S20": {
+      "evidence_id": "S-fe7fdfd090be",
+      "document_id": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "page": 7,
+      "section": "5 Conclusion",
+      "text": "This study investigated the application of SmoothCache to accelerate F5-TTS inference by selectively caching transformer layer outputs without modifying or retraining the base model.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 69,
+      "source_hash": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "grouped": false,
+      "location": "body",
+      "end_page": 7
+    },
+    "S21": {
+      "evidence_id": "S-67a8d4457884bbaabe55",
+      "document_id": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "page": 7,
+      "section": "5 Conclusion",
+      "text": "This study investigated the application of SmoothCache to accelerate F5-TTS inference by selectively caching transformer layer outputs without modifying or retraining the base model. Through a calibration process based on L1 relative error analysis and a unified caching strategy to address inter-layer dependencies, SmoothCache achieved significant reductions in inference time while maintaining synthesis quality.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 69,
+      "source_hash": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "grouped": false,
+      "location": "body",
+      "end_page": 7,
+      "context_of": "S-fe7fdfd090be",
+      "same_block": true
+    },
+    "S22": {
+      "evidence_id": "S-b5cf90f80e4c",
+      "document_id": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "page": 2,
+      "section": "2 Data",
+      "text": "This project uses the same evaluation datasets as the F5-TTS paper: 1) LibriSpeech-PC test-clean [25], and 2) Seed-TTS test-en [26].",
+      "anchor": "F5-TTS",
+      "paragraph_id": 15,
+      "source_hash": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "grouped": true,
+      "location": "body",
+      "end_page": 2
+    },
+    "S23": {
+      "evidence_id": "S-22746e72db33",
+      "document_id": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "page": 2,
+      "section": "1 Introduction",
+      "text": "Despite these advancements, F5-TTS, like other DiT-based models, remains constrained by the computational burden of iterative denoising.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 12,
+      "source_hash": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "grouped": false,
+      "location": "body",
+      "end_page": 2
+    },
+    "S24": {
+      "evidence_id": "S-e89a6eb7a0e105a6dcbf",
+      "document_id": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "page": 2,
+      "section": "1 Introduction",
+      "text": "Despite these advancements, F5-TTS, like other DiT-based models, remains constrained by the computational burden of iterative denoising. Prior work has explored various optimization strategies, including advanced solvers [18, 19], knowledge distillation [20], pruning [21], and quantization [22,23].",
+      "anchor": "F5-TTS",
+      "paragraph_id": 12,
+      "source_hash": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "grouped": false,
+      "location": "body",
+      "end_page": 2,
+      "context_of": "S-22746e72db33",
+      "same_block": true
+    },
+    "S25": {
+      "evidence_id": "S-de2334667368",
+      "document_id": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "page": 4,
+      "section": "3.1 Calibration Phase",
+      "text": "I process a few audio samples through the standard F5-TTS denoising loop and record the L1 relative error between consecutive timesteps for each layer.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 34,
+      "source_hash": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "grouped": false,
+      "location": "body",
+      "end_page": 4
+    },
+    "S26": {
+      "evidence_id": "S-fe74437f7386d62693fa",
+      "document_id": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "page": 4,
+      "section": "3.1 Calibration Phase",
+      "text": "I process a few audio samples through the standard F5-TTS denoising loop and record the L1 relative error between consecutive timesteps for each layer. The resulting error curves, shown in Fig.3, highlight three trends: large errors at the beginning and end of the diffusion trajectory, consistently higher errors in Attn than in FFN, and an elevated baseline error when the number of steps is reduced.",
+      "anchor": "F5-TTS",
+      "paragraph_id": 34,
+      "source_hash": "eaa50ea85aabcefde9282d6592c98e1cefe8ed20e8b81f684cb708bc79d7137b",
+      "grouped": false,
+      "location": "body",
+      "end_page": 4,
+      "context_of": "S-de2334667368",
+      "same_block": true
+    }
+  },
+  "assessment": {
+    "facts": [
+      "POSITIVE_EVALUATION"
+    ],
+    "stage": "classified",
+    "state": "classified"
+  },
+  "seconds": 229.26,
+  "cost": {
+    "model": 8
+  }
+}

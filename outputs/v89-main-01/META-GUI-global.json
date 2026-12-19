@@ -1,0 +1,51 @@
+{
+  "contributions": [
+    "method",
+    "dataset",
+    "model"
+  ],
+  "ids": [
+    "C83",
+    "C20",
+    "C06",
+    "C96",
+    "C23",
+    "C21",
+    "C59",
+    "C58",
+    "C57",
+    "C34",
+    "C75",
+    "C32",
+    "C55",
+    "C18",
+    "C50",
+    "C67",
+    "C15",
+    "C04",
+    "C08",
+    "C25"
+  ],
+  "reasons": [
+    "Verified Dagan paper credits target model/dataset for multi-turn automation; notes limited app diversity.",
+    "Verified Gao-authored work uses MetaGUI as high-quality GUI content for fine-tuning dataset.",
+    "Praises META-GUI as unique mobile TOD dataset, bypassing API-based controls via direct GUI interaction.",
+    "Credits target as deeply related WebTOD work, covering six TOD domains and visual element features.",
+    "Describes META-GUI's Faster R-CNN/BERT multimodal fusion and task-execution plus dialogue data.",
+    "Follows original META-GUI splits; describes m-BASH ROI pooling in BERT multi-task system.",
+    "Reuses Meta-GUI's original experimental settings and compares against m-BASH baseline.",
+    "Credits precise task-oriented dialogue guidance; notes manual step identification limits scalability; evaluates on META-GUI.",
+    "Notes META-GUI introduced BLEU for response evaluation; describes static observation-action trajectories.",
+    "Recognizes META-GUI for conversational GUI evaluation; critiques static step-wise exact-match protocols.",
+    "Classifies Meta-GUI as offline single-path benchmark; critiques golden-path-only evaluation.",
+    "Cites META-GUI among exact-action-match datasets, arguing static matching misses true capabilities.",
+    "Focuses META-GUI on multi-turn dialogue interactions, distinguishing it from static mobile datasets.",
+    "Credits META-GUI dataset for automating mobile apps following conversational user instructions.",
+    "Notes Meta-GUI provides multi-round dialogue tasks among mobile agent benchmarks.",
+    "Notes Meta-GUI provides annotated GUI data with training/test splits for offline evaluation.",
+    "Describes META-GUI as dataset for training a multimodal conversational agent on mobile GUI.",
+    "Uses META-GUI conversational agent as main baseline, retraining on MoTiF; LLM outperforms.",
+    "Credits target's multimodal architecture but notes reliance on fine-grained environment parsing.",
+    "Lists META-GUI with Action Completion Rate and Turn Completion Rate metrics."
+  ]
+}

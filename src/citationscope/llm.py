@@ -61,7 +61,7 @@ class Model:
             {"role": "system", "content": prompt},
             {"role": "user", "content": json.dumps(payload, ensure_ascii=False)},
         ]}
-        if name in {"facts_v62","facts_v63","facts_v64","facts_v65","facts_v66","facts_v67"}:
+        if name in {"facts_v62","facts_v63","facts_v64","facts_v65","facts_v66","facts_v67","facts_v88"}:
             body["response_format"] = {"type": "json_object"}
         if self.settings.disable_thinking:
             body["enable_thinking"] = False
@@ -195,7 +195,7 @@ class Model:
                 if status and 400 <= status < 500 and status not in {408, 429}:
                     break
                 if status == 200:
-                    if name == "facts_v61" or (name in {"facts_v62","facts_v63","facts_v64","facts_v65","facts_v66","facts_v67"} and attempt):
+                    if name == "facts_v61" or (name in {"facts_v62","facts_v63","facts_v64","facts_v65","facts_v66","facts_v67","facts_v88"} and attempt):
                         break  # runtime owns the single format repair
                     if name == "facts_v6" and (attempt or payload.get("repair")):
                         break

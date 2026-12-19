@@ -256,6 +256,8 @@ def investigate(edge,scholarly,model,document,blocks,tried,contribution,*,adapte
         attach(idx,blocks)
     if enhanced:
         st["v87"]=True
+        st["v89"]=getattr(model,"v89",False)
+        st["v88"]=getattr(model,"v88",False)
         for span in extra:
             idx.fragments[span.span_id]["link"]=span.probe_source
     pool=st["pool"]
@@ -328,6 +330,12 @@ def investigate(edge,scholarly,model,document,blocks,tried,contribution,*,adapte
         if not isinstance(facts,list) or "facts" not in reply:
             step["errors"].append("facts:list_required")
             facts=[]
+        if st.get("v89"):
+            from .v89 import normalize
+            fixed=[normalize(q) for q in facts]
+            step["field_moves"]=[dict(index=i,fields=m,raw=facts[i]) for i,(_,m) in enumerate(fixed) if m]
+            facts=[q for q,_ in fixed]
+            step["optional"]=reply.get("optional",[])
         step["proposals"]=facts
         details=[]
         for raw in facts:
@@ -400,7 +408,11 @@ def investigate(edge,scholarly,model,document,blocks,tried,contribution,*,adapte
                     step["legacy_errors"]=list(step["errors"])
                     if st.get("pending") and "unresolved_at_close" in step["errors"]:
                         step["errors"].remove("unresolved_at_close")
-                    v87.settle(st,step,reply)
+                    if st.get("v88"):
+                        from .v88 import settle
+                        settle(st,step,reply)
+                    else:
+                        v87.settle(st,step,reply)
                 if st["records"]:
                     st["stop"]="PARTIAL" if step["errors"] else "FINISHED"
                 else:

@@ -43,10 +43,10 @@ def main():
     identities=read(root/"identity.json")
     assert digest(identities)==read(root/"identity-freeze.json")["identity"]
     ordered=[(k,i) for k,t in selection["targets"].items() for i in t["selected"]]
-    assert len(ordered)==40 and set(current)==set(ordered)
+    assert len(ordered)==20*len(selection['targets']) and set(current)==set(ordered)
     summary={}
     rows=[]
-    notes=["# V8.7 paired investigation records",""]
+    notes=[f"# V{selection['config']['version']} paired investigation records",""]
     for k,scope in selection["targets"].items():
         assert parent["targets"][k]==scope
         a=[previous[k,i]for i in scope["selected"]]

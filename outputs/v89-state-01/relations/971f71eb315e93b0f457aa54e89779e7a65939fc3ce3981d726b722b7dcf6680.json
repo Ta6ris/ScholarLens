@@ -1,0 +1,998 @@
+{
+  "key": "StateNet",
+  "id": "C35",
+  "fp": "971f71eb315e93b0f457aa54e89779e7a65939fc3ce3981d726b722b7dcf6680",
+  "title": "A Probabilistic End-To-End Task-Oriented Dialog Model with Latent Belief States towards Semi-Supervised Learning",
+  "eid": "E-4c5538d45703",
+  "origin": "initial",
+  "stage": "classified",
+  "stop": "FINISHED",
+  "claims": [
+    {
+      "kind": "BACKGROUND_MENTION",
+      "evidence": [
+        "S1"
+      ],
+      "statement": "The authors cite Ren et al. (2018) among independently trained belief tracking models proposed in recent years.",
+      "beneficiary": null,
+      "advantage": "",
+      "modification": "",
+      "clause": "",
+      "joint": true,
+      "revises": "",
+      "object": "",
+      "claim_id": "C-f8391f165f977a25a8e9",
+      "anchor_id": "S-cee36fadbd18",
+      "proof": "Different belief tracking models have been proposed in recent years, either trained independently (Mrkˇsi ́c et al., 2017; Ren et al., 2018;",
+      "page": 1,
+      "supporting_evidence_ids": [
+        "S-cee36fadbd18"
+      ],
+      "evidence_fragments": [
+        {
+          "evidence_id": "S-cee36fadbd18",
+          "document_id": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0",
+          "page": 1,
+          "section": "1 Introduction",
+          "text": "Different belief tracking models have been proposed in recent years, either trained independently (Mrkˇsi ́c et al., 2017; Ren et al., 2018;",
+          "anchor": "Ren et al., 2018",
+          "paragraph_id": 5,
+          "source_hash": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0",
+          "grouped": true,
+          "location": "body",
+          "end_page": 1
+        }
+      ],
+      "attribution_scope": "joint",
+      "reason": "The authors cite Ren et al. (2018) among independently trained belief tracking models proposed in recent years.",
+      "action": "The authors cite Ren et al. (2018) among independently trained belief tracking models proposed in recent years.",
+      "contribution": "The authors cite Ren et al. (2018) among independently trained belief tracking models proposed in recent years.",
+      "limitations": [],
+      "verification_status": "VERIFIED",
+      "verification_method": "v67_local",
+      "target_work_id": "10.18653/v1/d18-1299",
+      "citing_work_id": "10.18653/v1/2020.emnlp-main.740",
+      "roles": {
+        "ids": [
+          {
+            "raw": "S1",
+            "id": "S1",
+            "offset": 0,
+            "method": "exact"
+          }
+        ],
+        "binding": "S1",
+        "behavior": "S1",
+        "qualifier": null,
+        "original_grouped": true,
+        "text": "Different belief tracking models have been proposed in recent years, either trained independently (Mrkˇsi ́c et al., 2017; Ren et al., 2018;",
+        "page": 1,
+        "normalizations": [],
+        "per_anchor": {
+          "S1": {
+            "page": 1,
+            "issues": []
+          }
+        },
+        "fields": {},
+        "attribution": "S1 lists Ren et al., 2018 in a parenthetical list of models trained independently.",
+        "source": "S1"
+      },
+      "finding_id": "F-d42dc3e35e7d"
+    }
+  ],
+  "shown": [
+    "S-cee36fadbd18",
+    "S-0a21bd817aff",
+    "S-6488ebabe616"
+  ],
+  "B": false,
+  "A": false,
+  "independent": true,
+  "snippets": [
+    {
+      "span_id": "S-cee36fadbd18",
+      "text": "Different belief tracking models have been proposed in recent years, either trained independently (Mrkˇsi ́c et al., 2017; Ren et al., 2018;",
+      "page": 1,
+      "section": "1 Introduction",
+      "marker": "Ren et al., 2018",
+      "grouped": true,
+      "version": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0",
+      "location": "body",
+      "next_sentence": "",
+      "other_anchors": 2
+    },
+    {
+      "span_id": "S-0a21bd817aff",
+      "text": "Independent DST Models: For CamRest676, we compare to StateNet (Ren et al., 2018) and TripPy (Heck et al., 2020), which are the SOTA model without/with BERT respectively.",
+      "page": 6,
+      "section": "5.3 Baselines",
+      "marker": "Ren et al., 2018)",
+      "grouped": true,
+      "version": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0",
+      "location": "body",
+      "next_sentence": "For Multi-WOZ, we compare to BERT-free models TRADE (Wu et al., 2019), NADST (Le et al., 2020b) and CSFN-DST (Zhu et al., 2020), and BERT-based models including TripPy, the BERT version of CSFN and DST-Picklist (Zhang et al., 2019).",
+      "other_anchors": 2
+    },
+    {
+      "span_id": "S-6488ebabe616",
+      "text": "DST StateNet (Ren et al., 2018) 88.9 - - - - - - TripPy (Heck et al., 2020) 92.7±0.2 - - - - - -",
+      "page": 7,
+      "section": "6.1 Benchmark Performance",
+      "marker": "Ren et al., 2018)",
+      "grouped": true,
+      "version": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0",
+      "location": "body",
+      "next_sentence": "",
+      "other_anchors": 2
+    }
+  ],
+  "cases": [],
+  "status": "INDEPENDENT",
+  "issues": [
+    "Need the sentences immediately around the StateNet baseline comparison to determine whether a concrete result, metric, or qualification is explicitly linked to the comparison.",
+    "Need the benchmark table's column headers and surrounding text to confirm whether StateNet's 88.9 and TripPy's 92.7 are CamRest676 joint goal accuracy, so the comparison can be stated accurately rather than inferred from a table row alone.",
+    "need_independent_anchor_or_joint",
+    "negated_or_hypothetical",
+    "Stop: no material evidence gap remains for a background/baseline citation. A direct prose statement explicitly tying StateNet’s 88.9 table entry to a metric and comparative outcome would be needed to add a performance claim; the available prose and table structure do not provide that link."
+  ],
+  "steps": [
+    {
+      "visible": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "before": [],
+      "errors": [],
+      "added": [
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "field_moves": [],
+      "optional": [],
+      "details": [],
+      "seen_saved": 0,
+      "menu_key": "read_context:S2",
+      "question": "Need the sentences immediately around the StateNet baseline comparison to determine whether a concrete result, metric, or qualification is explicitly linked to the comparison.",
+      "where": "read_context:S2",
+      "actual": [
+        "read_context",
+        "S-0a21bd817aff"
+      ],
+      "receipt": [],
+      "saved_after": [],
+      "after": [],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "Need the sentences immediately around the StateNet baseline comparison to determine whether a concrete result, metric, or qualification is explicitly linked to the comparison."
+      ]
+    },
+    {
+      "visible": [
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "before": [],
+      "errors": [],
+      "added": [
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17"
+      ],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "read",
+      "field_moves": [],
+      "optional": [],
+      "details": [],
+      "seen_saved": 0,
+      "menu_key": "read_section:6.1 Benchmark Performance",
+      "question": "Need the benchmark table's column headers and surrounding text to confirm whether StateNet's 88.9 and TripPy's 92.7 are CamRest676 joint goal accuracy, so the comparison can be stated accurately rather than inferred from a table row alone.",
+      "where": "read_section:6.1 Benchmark Performance",
+      "actual": [
+        "read_section",
+        "6.1 Benchmark Performance"
+      ],
+      "receipt": [],
+      "saved_after": [],
+      "after": [],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "TEXT",
+      "unresolved": [
+        "Need the sentences immediately around the StateNet baseline comparison to determine whether a concrete result, metric, or qualification is explicitly linked to the comparison.",
+        "Need the benchmark table's column headers and surrounding text to confirm whether StateNet's 88.9 and TripPy's 92.7 are CamRest676 joint goal accuracy, so the comparison can be stated accurately rather than inferred from a table row alone."
+      ]
+    },
+    {
+      "visible": [
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "before": [],
+      "errors": [
+        "need_independent_anchor_or_joint",
+        "negated_or_hypothetical"
+      ],
+      "added": [],
+      "reviews": [
+        [],
+        [
+          "need_independent_anchor_or_joint"
+        ],
+        [
+          "negated_or_hypothetical"
+        ]
+      ],
+      "proposals": [
+        {
+          "kind": "BACKGROUND_MENTION",
+          "source": {
+            "id": "S1"
+          },
+          "joint": true,
+          "statement": "The authors cite Ren et al. (2018) among independently trained belief tracking models proposed in recent years.",
+          "reason": "S1 lists Ren et al., 2018 in a parenthetical list of models trained independently."
+        },
+        {
+          "kind": "POSITIVE_EVALUATION",
+          "source": {
+            "id": "S2",
+            "advantage": "SOTA model"
+          },
+          "beneficiary": "target",
+          "statement": "The citing authors describe StateNet as the SOTA model without BERT in their CamRest676 baseline comparison.",
+          "reason": "S2's relative clause 'which are the SOTA model without/with BERT respectively' maps StateNet to the SOTA model without BERT."
+        },
+        {
+          "kind": "BENCHMARK_COMPARISON",
+          "source": {
+            "id": "S2"
+          },
+          "joint": true,
+          "statement": "For CamRest676, the authors compare against StateNet and TripPy, respectively the SOTA models without and with BERT.",
+          "reason": "S2 explicitly states 'we compare to StateNet ... and TripPy ... which are the SOTA model without/with BERT respectively.'"
+        }
+      ],
+      "executed": true,
+      "action": "review",
+      "field_moves": [],
+      "optional": [],
+      "details": [
+        {
+          "ids": [
+            {
+              "raw": "S1",
+              "id": "S1",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "binding": "S1",
+          "behavior": "S1",
+          "qualifier": null,
+          "original_grouped": true,
+          "text": "Different belief tracking models have been proposed in recent years, either trained independently (Mrkˇsi ́c et al., 2017; Ren et al., 2018;",
+          "page": 1,
+          "normalizations": [],
+          "per_anchor": {
+            "S1": {
+              "page": 1,
+              "issues": []
+            }
+          },
+          "fields": {},
+          "attribution": "S1 lists Ren et al., 2018 in a parenthetical list of models trained independently.",
+          "source": "S1",
+          "accepted_id": "C-f8391f165f977a25a8e9"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S2",
+              "id": "S2",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S2": {
+              "page": 6,
+              "issues": [
+                "need_independent_anchor_or_joint"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S2": 6
+          },
+          "source": "S2"
+        },
+        {
+          "ids": [
+            {
+              "raw": "S2",
+              "id": "S2",
+              "offset": 0,
+              "method": "exact"
+            }
+          ],
+          "normalizations": [],
+          "per_anchor": {
+            "S2": {
+              "page": 6,
+              "issues": [
+                "negated_or_hypothetical"
+              ]
+            }
+          },
+          "fields": {},
+          "locations": {
+            "S2": 6
+          },
+          "source": "S2"
+        }
+      ],
+      "seen_saved": 0,
+      "question": "Stop: visible evidence supports only a background mention, a CamRest676 baseline comparison, and the citing authors' reported SOTA status for StateNet. New evidence tying StateNet's 88.9 to a specific metric would add a performance detail but would not change these claims.",
+      "where": "",
+      "review_close": true,
+      "pending": {
+        "P3.1": {
+          "kind": "POSITIVE_EVALUATION",
+          "source": {
+            "id": "S2",
+            "advantage": "SOTA model"
+          },
+          "statement": "The citing authors describe StateNet as the SOTA model without BERT in their CamRest676 baseline comparison.",
+          "error": "need_independent_anchor_or_joint"
+        },
+        "P3.2": {
+          "kind": "BENCHMARK_COMPARISON",
+          "source": {
+            "id": "S2"
+          },
+          "statement": "For CamRest676, the authors compare against StateNet and TripPy, respectively the SOTA models without and with BERT.",
+          "error": "negated_or_hypothetical"
+        }
+      },
+      "receipt": [
+        {
+          "index": 0,
+          "kind": "BACKGROUND_MENTION",
+          "source": "S1",
+          "status": "saved",
+          "id": "C-f8391f165f977a25a8e9",
+          "issues": []
+        },
+        {
+          "index": 1,
+          "kind": "POSITIVE_EVALUATION",
+          "source": "S2",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "need_independent_anchor_or_joint"
+          ]
+        },
+        {
+          "index": 2,
+          "kind": "BENCHMARK_COMPARISON",
+          "source": "S2",
+          "status": "rejected",
+          "id": null,
+          "issues": [
+            "negated_or_hypothetical"
+          ]
+        }
+      ],
+      "saved_after": [
+        "C-f8391f165f977a25a8e9"
+      ],
+      "after": [
+        "C-f8391f165f977a25a8e9"
+      ],
+      "new": [
+        "C-f8391f165f977a25a8e9"
+      ],
+      "revised": [],
+      "related": [],
+      "progress": "FACT",
+      "unresolved": [
+        "Need the sentences immediately around the StateNet baseline comparison to determine whether a concrete result, metric, or qualification is explicitly linked to the comparison.",
+        "Need the benchmark table's column headers and surrounding text to confirm whether StateNet's 88.9 and TripPy's 92.7 are CamRest676 joint goal accuracy, so the comparison can be stated accurately rather than inferred from a table row alone.",
+        "need_independent_anchor_or_joint",
+        "negated_or_hypothetical"
+      ]
+    },
+    {
+      "visible": [
+        "S2",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S1",
+        "S3",
+        "S4"
+      ],
+      "before": [
+        "C-f8391f165f977a25a8e9"
+      ],
+      "errors": [],
+      "added": [],
+      "reviews": [],
+      "proposals": [],
+      "executed": true,
+      "action": "finish",
+      "field_moves": [],
+      "optional": [],
+      "details": [],
+      "seen_saved": 1,
+      "question": "Stop: no material evidence gap remains for a background/baseline citation. A direct prose statement explicitly tying StateNet’s 88.9 table entry to a metric and comparative outcome would be needed to add a performance claim; the available prose and table structure do not provide that link.",
+      "where": "",
+      "legacy_errors": [
+        "unresolved_at_close"
+      ],
+      "resolved": {
+        "P3.1": {
+          "decision": "withdraw",
+          "reason": "The only support is a grouped baseline sentence that jointly labels StateNet and TripPy as SOTA without/with BERT; it lacks an independent, target-specific evaluative attribution."
+        },
+        "P3.2": {
+          "decision": "withdraw",
+          "reason": "The sentence records baseline selection for CamRest676 but no outcome, and the table row alone cannot establish a metric or comparative result."
+        }
+      },
+      "open_gaps": [],
+      "receipt": [],
+      "saved_after": [
+        "C-f8391f165f977a25a8e9"
+      ],
+      "after": [
+        "C-f8391f165f977a25a8e9"
+      ],
+      "new": [],
+      "revised": [],
+      "related": [],
+      "progress": "NONE",
+      "unresolved": [
+        "Need the sentences immediately around the StateNet baseline comparison to determine whether a concrete result, metric, or qualification is explicitly linked to the comparison.",
+        "Need the benchmark table's column headers and surrounding text to confirm whether StateNet's 88.9 and TripPy's 92.7 are CamRest676 joint goal accuracy, so the comparison can be stated accurately rather than inferred from a table row alone.",
+        "need_independent_anchor_or_joint",
+        "negated_or_hypothetical",
+        "Stop: no material evidence gap remains for a background/baseline citation. A direct prose statement explicitly tying StateNet’s 88.9 table entry to a metric and comparative outcome would be needed to add a performance claim; the available prose and table structure do not provide that link."
+      ]
+    }
+  ],
+  "visible": true,
+  "profiles": [],
+  "basis": {
+    "status": "INDEPENDENT",
+    "basis": "Disjoint stable author identifiers and publication affiliations"
+  },
+  "evidence": {
+    "evidence_id": "E-4c5538d45703",
+    "target": {
+      "title": "Towards Universal Dialogue State Tracking",
+      "year": 2018,
+      "published": "2018-01-01",
+      "doi": "10.18653/v1/d18-1299",
+      "openalex_id": "https://openalex.org/W2963641152",
+      "semantic_id": "",
+      "arxiv_id": "1810.09587",
+      "authors": [
+        {
+          "name": "Liliang Ren",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5055976235",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kaige Xie",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "",
+          "openalex_id": "https://openalex.org/A5032594507",
+          "semantic_id": ""
+        },
+        {
+          "name": "Chen Lü",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0003-1927-2391",
+          "openalex_id": "https://openalex.org/A5100605099",
+          "semantic_id": ""
+        },
+        {
+          "name": "Kai Yu",
+          "affiliations": [
+            "Shanghai Jiao Tong University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-7102-9826",
+          "openalex_id": "https://openalex.org/A5043098653",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 170,
+      "count_source": "OpenAlex",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "landing": [
+        "https://doi.org/10.18653/v1/d18-1299",
+        "http://arxiv.org/abs/1810.09587"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://www.aclweb.org/anthology/D18-1299.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1810.09587",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W2963641152"
+      ],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2026": 4,
+        "2025": 12,
+        "2024": 11,
+        "2023": 26,
+        "2022": 27,
+        "2021": 26,
+        "2020": 35,
+        "2019": 29
+      },
+      "citation_percentile": 0.97121787,
+      "fwci": 6.4019,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "Dialogue state tracker is the core part of a spoken dialogue system. It estimates the beliefs of possible user’s goals at every dialogue turn. However, for most current approaches, it’s difficult to scale to large dialogue domains. They have one or more of following limitations: (a) Some models don’t work in the situation where slot values in ontology changes dynamically; (b) The number of model parameters is proportional to the number of slots; (c) Some models extract features based on hand-crafted lexicons. To tackle these challenges, we propose StateNet, a universal dialogue state tracker. It is independent of the number of values, shares parameters across all slots, and uses pre-trained word vectors instead of explicit semantic dictionaries. Our experiments on two datasets show that our approach not only overcomes the limitations, but also significantly outperforms the performance of state-of-the-art approaches."
+    },
+    "citing": {
+      "title": "A Probabilistic End-To-End Task-Oriented Dialog Model with Latent Belief States towards Semi-Supervised Learning",
+      "year": 2020,
+      "published": "2020-01-01",
+      "doi": "10.18653/v1/2020.emnlp-main.740",
+      "openalex_id": "https://openalex.org/W3098807778",
+      "semantic_id": "",
+      "arxiv_id": "2009.08115",
+      "authors": [
+        {
+          "name": "Yichi Zhang",
+          "affiliations": [
+            "Tsinghua University"
+          ],
+          "orcid": "https://orcid.org/0000-0003-3214-1070",
+          "openalex_id": "https://openalex.org/A5100444201",
+          "semantic_id": ""
+        },
+        {
+          "name": "Zhijian Ou",
+          "affiliations": [
+            "Tsinghua University"
+          ],
+          "orcid": "https://orcid.org/0000-0002-9018-5074",
+          "openalex_id": "https://openalex.org/A5010173604",
+          "semantic_id": ""
+        },
+        {
+          "name": "Min Qiang Hu",
+          "affiliations": [
+            "China Mobile Research Institute"
+          ],
+          "orcid": "https://orcid.org/0000-0003-2122-0240",
+          "openalex_id": "https://openalex.org/A5091586702",
+          "semantic_id": ""
+        },
+        {
+          "name": "Junlan Feng",
+          "affiliations": [
+            "China Mobile Research Institute"
+          ],
+          "orcid": "https://orcid.org/0000-0001-5292-2945",
+          "openalex_id": "https://openalex.org/A5079750750",
+          "semantic_id": ""
+        }
+      ],
+      "cited_by_count": 80,
+      "count_source": "OpenAlex",
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "landing": [
+        "https://doi.org/10.18653/v1/2020.emnlp-main.740",
+        "http://arxiv.org/abs/2009.08115"
+      ],
+      "pdf_links": [
+        {
+          "url": "https://www.aclweb.org/anthology/2020.emnlp-main.740.pdf",
+          "source": "OpenAlex OA"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2009.08115",
+          "source": "OpenAlex OA"
+        }
+      ],
+      "sources": [
+        "https://openalex.org/W3098807778"
+      ],
+      "topic": "Speech and dialogue systems",
+      "citation_history": {
+        "2026": 4,
+        "2025": 11,
+        "2024": 15,
+        "2023": 16,
+        "2022": 23,
+        "2021": 11
+      },
+      "citation_percentile": 0.92068224,
+      "fwci": 2.5385,
+      "work_type": "conference-paper",
+      "metrics_retrieved_at": "",
+      "abstract": "Structured belief states are crucial for user goal tracking and database query in task-oriented dialog systems. However, training belief trackers often requires expensive turn-level annotations of every user utterance. In this paper we aim at alleviating the reliance on belief state labels in building end-to-end dialog systems, by leveraging unlabeled dialog data towards semi-supervised learning. We propose a probabilistic dialog model, called the LAtent BElief State (LABES) model, where belief states are represented as discrete latent variables and jointly modeled with system responses given user inputs. Such latent variable modeling enables us to develop semi-supervised learning under the principled variational learning framework. Furthermore, we introduce LABES-S2S, which is a copy-augmented Seq2Seq model instantiation of LABES. In supervised experiments, LABES-S2S obtains strong results on three benchmark datasets of different scales. In utilizing unlabeled dialog data, semi-supervised LABES-S2S significantly outperforms both supervised-only and semi-supervised baselines. Remarkably, we can reduce the annotation demands to 50% without performance loss on MultiWOZ."
+    },
+    "relations": [
+      "OpenAlex cites:W2963641152 page=1",
+      "OpenAlex publication_date:desc",
+      "OpenAlex publication_date:asc",
+      "OpenAlex cited_by_count:desc",
+      "cached graph W2963641152"
+    ],
+    "document": {
+      "source": "OpenAlex OA",
+      "url": "https://aclanthology.org/2020.emnlp-main.740.pdf",
+      "sha256": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0",
+      "file": "blobs/e2/e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0"
+    },
+    "excerpts": [
+      {
+        "quote": "Different belief tracking models have been proposed in recent years, either trained independently (Mrkˇsi ́c et al., 2017; Ren et al., 2018;",
+        "context": "Belief tracking (also known as dialog state tracking) is an important component in task-oriented dialog systems. The system tracks user goals through multiple dialog turns, i.e. infers structured belief states expressed in terms of slots and values (e.g. in Figure 1), to query an external database (Henderson et al., 2014). Different belief tracking models have been proposed in recent years, either trained independently (Mrkˇsi ́c et al., 2017; Ren et al., 2018;",
+        "page": 1,
+        "section": "1 Introduction",
+        "anchor": "Ren et al., 2018",
+        "span_id": "S-cee36fadbd18",
+        "block": 5,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 1,
+        "blocks": [
+          5
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-a207ccafcbde",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "Independent DST Models: For CamRest676, we compare to StateNet (Ren et al., 2018) and TripPy (Heck et al., 2020), which are the SOTA model without/with BERT respectively.",
+        "context": "Independent DST Models: For CamRest676, we compare to StateNet (Ren et al., 2018) and TripPy (Heck et al., 2020), which are the SOTA model without/with BERT respectively. For Multi-WOZ, we compare to BERT-free models TRADE (Wu et al., 2019), NADST (Le et al., 2020b) and CSFN-DST (Zhu et al., 2020), and BERT-based models including TripPy, the BERT version of CSFN and DST-Picklist (Zhang et al., 2019).",
+        "page": 6,
+        "section": "5.3 Baselines",
+        "anchor": "Ren et al., 2018)",
+        "span_id": "S-0a21bd817aff",
+        "block": 217,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 6,
+        "blocks": [
+          217
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-a207ccafcbde",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      },
+      {
+        "quote": "DST StateNet (Ren et al., 2018) 88.9 - - - - - - TripPy (Heck et al., 2020) 92.7±0.2 - - - - - -",
+        "context": "DST StateNet (Ren et al., 2018) 88.9 - - - - - - TripPy (Heck et al., 2020) 92.7±0.2 - - - - - -",
+        "page": 7,
+        "section": "6.1 Benchmark Performance",
+        "anchor": "Ren et al., 2018)",
+        "span_id": "S-6488ebabe616",
+        "block": 227,
+        "table_comparison": false,
+        "location": "body",
+        "end_page": 7,
+        "blocks": [
+          227
+        ],
+        "marker_grouped": true,
+        "reference_id": "R-a207ccafcbde",
+        "table_caption": "",
+        "probe_source": "citation_marker"
+      }
+    ],
+    "kind": "背景引用",
+    "status": "VERIFIED",
+    "reason": "The authors cite Ren et al. (2018) among independently trained belief tracking models proposed in recent years.",
+    "confidence": 0.9,
+    "classifier": "llm",
+    "labels": [
+      "背景引用"
+    ],
+    "support": {
+      "背景引用": [
+        "S-cee36fadbd18"
+      ]
+    },
+    "findings": [
+      {
+        "label": "背景引用",
+        "span_id": "S-cee36fadbd18",
+        "quote": "Different belief tracking models have been proposed in recent years, either trained independently (Mrkˇsi ́c et al., 2017; Ren et al., 2018;",
+        "reason": "The authors cite Ren et al. (2018) among independently trained belief tracking models proposed in recent years.",
+        "confidence": 0.9,
+        "source": "llm",
+        "target_contribution": "The authors cite Ren et al. (2018) among independently trained belief tracking models proposed in recent years.",
+        "citing_action": "The authors cite Ren et al. (2018) among independently trained belief tracking models proposed in recent years.",
+        "limitations": ""
+      }
+    ],
+    "reference": {
+      "reference_id": "R-a207ccafcbde",
+      "method": "title_author",
+      "text": "Liliang Ren, Kaige Xie, Lu Chen, and Kai Yu. 2018. Towards universal dialogue state tracking. In Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing, pages 2780– 2786.",
+      "page": 10,
+      "number": null,
+      "author_key": "ren",
+      "year_key": "2018"
+    },
+    "stage": "classified",
+    "author_overlap": "未发现作者重合线索"
+  },
+  "map": {
+    "S1": {
+      "evidence_id": "S-cee36fadbd18",
+      "document_id": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0",
+      "page": 1,
+      "section": "1 Introduction",
+      "text": "Different belief tracking models have been proposed in recent years, either trained independently (Mrkˇsi ́c et al., 2017; Ren et al., 2018;",
+      "anchor": "Ren et al., 2018",
+      "paragraph_id": 5,
+      "source_hash": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0",
+      "grouped": true,
+      "location": "body",
+      "end_page": 1
+    },
+    "S2": {
+      "evidence_id": "S-0a21bd817aff",
+      "document_id": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0",
+      "page": 6,
+      "section": "5.3 Baselines",
+      "text": "Independent DST Models: For CamRest676, we compare to StateNet (Ren et al., 2018) and TripPy (Heck et al., 2020), which are the SOTA model without/with BERT respectively.",
+      "anchor": "Ren et al., 2018)",
+      "paragraph_id": 217,
+      "source_hash": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0",
+      "grouped": true,
+      "location": "body",
+      "end_page": 6
+    },
+    "S3": {
+      "evidence_id": "S-6488ebabe616",
+      "document_id": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0",
+      "page": 7,
+      "section": "6.1 Benchmark Performance",
+      "text": "DST StateNet (Ren et al., 2018) 88.9 - - - - - - TripPy (Heck et al., 2020) 92.7±0.2 - - - - - -",
+      "anchor": "Ren et al., 2018)",
+      "paragraph_id": 227,
+      "source_hash": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0",
+      "grouped": true,
+      "location": "body",
+      "end_page": 7
+    },
+    "S4": {
+      "evidence_id": "S-92cc8a450f613c6d32b9",
+      "document_id": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0",
+      "page": 6,
+      "section": "5.3 Baselines",
+      "text": "Independent DST Models: For CamRest676, we compare to StateNet (Ren et al., 2018) and TripPy (Heck et al., 2020), which are the SOTA model without/with BERT respectively. For Multi-WOZ, we compare to BERT-free models TRADE (Wu et al., 2019), NADST (Le et al., 2020b) and CSFN-DST (Zhu et al., 2020), and BERT-based models including TripPy, the BERT version of CSFN and DST-Picklist (Zhang et al., 2019).",
+      "anchor": "Ren et al., 2018)",
+      "paragraph_id": 217,
+      "source_hash": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0",
+      "grouped": true,
+      "location": "body",
+      "end_page": 6,
+      "context_of": "S-0a21bd817aff"
+    },
+    "S5": {
+      "evidence_id": "S-6d19ba983128be07061c",
+      "document_id": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0",
+      "page": 6,
+      "section": "5.2 Evaluation Metrics",
+      "paragraph_id": 215,
+      "offset": 0,
+      "text": "based on its own belief predictions.",
+      "anchor": "",
+      "source_hash": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0"
+    },
+    "S6": {
+      "evidence_id": "S-1fc851177f0d1ab2b47f",
+      "document_id": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0",
+      "page": 6,
+      "section": "5.2 Evaluation Metrics",
+      "paragraph_id": 215,
+      "offset": 37,
+      "text": "For evaluating belief tracking performance, we use the commonly used joint goal accuracy, which is the proportion of dialog turns where all slot values are correctly predicted.",
+      "anchor": "",
+      "source_hash": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0"
+    },
+    "S7": {
+      "evidence_id": "S-72e83ebac0b6aa92a4e4",
+      "document_id": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0",
+      "page": 6,
+      "section": "5.2 Evaluation Metrics",
+      "paragraph_id": 215,
+      "offset": 214,
+      "text": "For evaluating response generation, we use BLEU (Papineni et al., 2002) to measure the general language quality.",
+      "anchor": "",
+      "source_hash": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0"
+    },
+    "S8": {
+      "evidence_id": "S-45322f8e36ffdf6e0a7d",
+      "document_id": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0",
+      "page": 6,
+      "section": "5.2 Evaluation Metrics",
+      "paragraph_id": 215,
+      "offset": 327,
+      "text": "The response quality towards task completion is measured by dataset-specific metrics to facilitate comparison with prior works.",
+      "anchor": "",
+      "source_hash": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0"
+    },
+    "S9": {
+      "evidence_id": "S-f45e0535f4b969dcce59",
+      "document_id": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0",
+      "page": 6,
+      "section": "5.2 Evaluation Metrics",
+      "paragraph_id": 215,
+      "offset": 455,
+      "text": "For CamRest676 and In-Car, we use Match and SuccF1 following Lei et al. (2018).",
+      "anchor": "",
+      "source_hash": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0"
+    },
+    "S10": {
+      "evidence_id": "S-1e4cb1bc99eac76398d9",
+      "document_id": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0",
+      "page": 6,
+      "section": "5.2 Evaluation Metrics",
+      "paragraph_id": 215,
+      "offset": 535,
+      "text": "For MultiWOZ, we use Inform and Success as in Budzianowski et al. (2018), and also a combined score computed through (Inform+Success)×0.5+BLEU as the overall response quality suggested by Mehri et al. (2019).",
+      "anchor": "",
+      "source_hash": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0"
+    },
+    "S11": {
+      "evidence_id": "S-0e2698310da7192a0f96",
+      "document_id": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0",
+      "page": 6,
+      "section": "6.1 Benchmark Performance",
+      "paragraph_id": 222,
+      "offset": 0,
+      "text": "We first train our LABES-S2S model under full su-",
+      "anchor": "",
+      "source_hash": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0"
+    },
+    "S12": {
+      "evidence_id": "S-1021f12490ecc6a02da3",
+      "document_id": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0",
+      "page": 6,
+      "section": "6.1 Benchmark Performance",
+      "paragraph_id": 223,
+      "offset": 0,
+      "text": "pervision and compare with other baseline models on the benchmarks.",
+      "anchor": "",
+      "source_hash": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0"
+    },
+    "S13": {
+      "evidence_id": "S-965c2e4d71b13e7a876a",
+      "document_id": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0",
+      "page": 6,
+      "section": "6.1 Benchmark Performance",
+      "paragraph_id": 223,
+      "offset": 68,
+      "text": "The results are given in Table 1 and Table 2.",
+      "anchor": "",
+      "source_hash": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0"
+    },
+    "S14": {
+      "evidence_id": "S-a4d14f65a70c436e28ee",
+      "document_id": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0",
+      "page": 6,
+      "section": "6.1 Benchmark Performance",
+      "paragraph_id": 223,
+      "offset": 114,
+      "text": "As shown in Table 1, LABES-S2S obtains new SOTA joint goal accuracy on CamRest676 and the highest match scores on both CamRest676 and In-Car datasets.",
+      "anchor": "",
+      "source_hash": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0"
+    },
+    "S15": {
+      "evidence_id": "S-ecf12551f48bd31a2846",
+      "document_id": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0",
+      "page": 6,
+      "section": "6.1 Benchmark Performance",
+      "paragraph_id": 223,
+      "offset": 265,
+      "text": "Its BLEU scores are also beyond or close to the previous SOTA models.",
+      "anchor": "",
+      "source_hash": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0"
+    },
+    "S16": {
+      "evidence_id": "S-f088e2d00f51fb866eda",
+      "document_id": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0",
+      "page": 6,
+      "section": "6.1 Benchmark Performance",
+      "paragraph_id": 223,
+      "offset": 335,
+      "text": "The relatively low SuccF1 is due to that in LABES-S2S, we do not apply additional dialog act modeling and reinforcement fine-tuning to encourage slot token generation as in other E2E models.",
+      "anchor": "",
+      "source_hash": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0"
+    },
+    "S17": {
+      "evidence_id": "S-0e0bb2032b264aab0728",
+      "document_id": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0",
+      "page": 6,
+      "section": "6.1 Benchmark Performance",
+      "paragraph_id": 224,
+      "offset": 0,
+      "text": "Table 2 shows the MultiWOZ results.",
+      "anchor": "",
+      "source_hash": "e2abcd566ad1c4a98ce3c7d4301291d3eab719ded161250d09043c40e9a704a0"
+    }
+  },
+  "assessment": {
+    "facts": [],
+    "stage": "classified",
+    "state": "classified"
+  },
+  "seconds": 140.46,
+  "cost": {
+    "model": 4
+  }
+}

@@ -16,6 +16,7 @@ SECRET_PARAMS = {"api_key", "apikey", "key", "email", "mailto", "token", "access
 ORDER_INTERVAL = {"api.semanticscholar.org": 1.1, "export.arxiv.org": 3, "api.opencitations.net": .6}
 MAX_PDF_BYTES = 25 * 1024 * 1024
 TRANSFER_TIMEOUT = 35
+GITHUB_HOST = "api.github.com"
 
 
 def public_url(url: str | httpx.URL) -> str:
@@ -44,6 +45,8 @@ class Web:
         self._calls = 0
         self.recent: dict[str, float] = {}
         self.cooldowns: dict[str, float] = {}
+        self.reported_cooldowns = set()
+        self.github_rate_limit = None
         self.last_error = ""
         self.cache_only = cache_only
         self.last_fetched_at = ""
@@ -145,9 +148,17 @@ class Web:
             self.store.event("http", {"source": source, "url": shown, "result": self.last_error})
             return None
         host = request.url.host
-        if self.cooldowns.get(host, 0) > time.monotonic():
+        if host == GITHUB_HOST:
+            state = self.store.get("github_rate_limit") or {}
+            if state.get("retry_at", 0) > time.time():
+                self.github_rate_limit = state
+                self.last_retry_after = state["retry_at"] - time.time()
+        if self.last_retry_after is not None or self.cooldowns.get(host, 0) > time.monotonic():
             self.last_error = "source_cooldown"
-            self.store.event("http", {"source": source, "url": shown, "result": self.last_error})
+            if host != GITHUB_HOST or host not in self.reported_cooldowns:
+                self.store.event("http", {"source": source, "url": shown, "result": self.last_error,
+                                          "retry_after": self.last_retry_after})
+                self.reported_cooldowns.add(host)
             return None
         for attempt in range(2):
             if self.calls >= self.budget:
@@ -179,9 +190,9 @@ class Web:
                     record["status"] = response.status_code
                     if validate and response.status_code == 202 and "text/html" in response.headers.get("content-type", ""):
                         raise ValueError("access_challenge")
-                    if self.health:
+                    if self.health or host == GITHUB_HOST:
                         record["quota"] = {key: response.headers[key] for key in (
-                            "x-ratelimit-remaining", "x-ratelimit-limit", "x-ratelimit-reset") if key in response.headers}
+                            "x-ratelimit-remaining", "x-ratelimit-limit", "x-ratelimit-reset", "retry-after") if key in response.headers}
                     response.raise_for_status()
                     body = bytearray()
                     limit = MAX_PDF_BYTES if pdf else 10 * 1024 * 1024
@@ -207,13 +218,29 @@ class Web:
                         raise ValueError("parse_error") from error
             except httpx.HTTPStatusError as error:
                 status = error.response.status_code
-                if status == 403 and host == "api.github.com" and error.response.headers.get("x-ratelimit-remaining") == "0":
+                headers = error.response.headers
+                if status == 403 and host == GITHUB_HOST and (headers.get("x-ratelimit-remaining") == "0" or headers.get("retry-after")):
                     status = 429
                 self.last_error = f"http_{status}"
                 if self.health:
                     header = error.response.headers.get("retry-after", "")
                     self.health.record(host, self.last_error, header)
                     self.last_retry_after = self.health.snapshot(host)["retry_after"] or retry_seconds(header, time.time())
+                if status == 429 and host == GITHUB_HOST:
+                    now = time.time()
+                    retry = retry_seconds(headers.get("retry-after", ""), now)
+                    reset = headers.get("x-ratelimit-reset", "")
+                    if headers.get("x-ratelimit-remaining") == "0" and reset.isdecimal() and len(reset) <= 12:
+                        retry = max(retry or 0, int(reset) - now)
+                    delay = max(1, retry) if retry is not None else 60
+                    self.github_rate_limit = {"host": host, "status": error.response.status_code,
+                                              "headers": record["quota"], "retry_at": now + delay}
+                    self.last_retry_after = delay
+                    self.store.put("github_rate_limit", self.github_rate_limit)
+                    record["retry_at"] = self.github_rate_limit["retry_at"]
+                    self.reported_cooldowns.add(host)
+                    self.store.event("http", {**record, "result": self.last_error})
+                    break
                 self.store.event("http", {**record, "result": self.last_error})
                 if status in {429, 503}:
                     retry_after = error.response.headers.get("retry-after", "")

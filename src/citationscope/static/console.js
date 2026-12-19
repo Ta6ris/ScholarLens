@@ -241,16 +241,17 @@ async function eco(){
   const result=data.ecosystem_impact
   const archived=meta.runs.includes(ecosystemRun)&&run!==ecosystemRun ?
     '/?run='+encodeURIComponent(ecosystemRun)+'&view=eco' : ''
-  const options={run,archived,assets:data.ecosystem,adoption:data.adoption}
+  const options={run,archived,assets:data.ecosystem,adoption:data.adoption,
+    view:new URLSearchParams(location.search).get('impact')}
   if(!document.querySelector('link[href^="/ecosystem-panel.css"]')){
     const stylesheet=document.createElement('link')
     stylesheet.rel='stylesheet'
-    stylesheet.href='/ecosystem-panel.css?v=20261218c'
+    stylesheet.href='/ecosystem-panel.css?v=shared-featured-cards'
     document.head.append(stylesheet)
   }
   root.innerHTML='<p role="status">正在加载生态影响面板…</p>'
   try {
-    const {renderEcosystemPanel}=await import('/ecosystem-panel.js?v=20261218c')
+    const {renderEcosystemPanel}=await import('/ecosystem-panel.js?v=shared-featured-cards')
     if(page==='eco'&&run===current)renderEcosystemPanel(root,result,options)
   } catch(error) {
     if(page!=='eco'||run!==current)return

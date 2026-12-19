@@ -36,11 +36,8 @@ class ImpactConfig(BaseModel, extra="forbid"):
     project_aliases: dict[str, list[str]] = Field(default_factory=dict)
 
 
-class EcosystemImpactCase(BaseModel):
+class ImpactEvidence(BaseModel):
     case_id: str
-    target_work: str
-    target_work_id: str
-    source_type: Literal["github_fork", "github_issue", "huggingface_model", "web_article"]
     impact_type: str
     title: str
     publisher: str | None = None
@@ -68,6 +65,12 @@ class EcosystemImpactCase(BaseModel):
                 and self.evidence_snapshot and self.evidence_sha256):
             raise ValueError("verified case requires original evidence and snapshot")
         return self
+
+
+class EcosystemImpactCase(ImpactEvidence):
+    target_work: str
+    target_work_id: str
+    source_type: Literal["github_fork", "github_issue", "huggingface_model", "web_article"]
 
 
 def canonical_url(url):
@@ -140,10 +143,13 @@ class Collector:
         return reply
 
     def github(self, path, *, params=None, readme=False, snapshot=False):
+        return self.github_api("repos/" + path, params=params, readme=readme, snapshot=snapshot)
+
+    def github_api(self, path, *, params=None, readme=False, snapshot=False):
         headers = {"Accept": "application/vnd.github.raw+json" if readme else "application/vnd.github+json"}
         if self.settings.github_token:
             headers["Authorization"] = "Bearer " + self.settings.github_token.get_secret_value()
-        url = "https://api.github.com/repos/" + path
+        url = "https://api.github.com/" + path
         options = dict(headers=headers, params=params, cache_days=self.config.github_cache_days)
         if snapshot:
             return self.snapshot(url, "GitHub", validate=json.loads, **options)
@@ -155,10 +161,10 @@ class Collector:
         return self.get("https://huggingface.co/" + path, "Hugging Face", structured=not card,
                         headers=headers, params=params, redirects=False, cache_days=self.config.hf_cache_days)
 
-    def classify(self, kind, url, allowed, documents, **context):
+    def classify(self, kind, url, allowed, documents, *, prompt="ecosystem_impact", **context):
         if not self.settings.llm_enabled or not self.config.llm_budget:
             return None
-        reply = self.model.ask("ecosystem_impact", dict(source_type=kind, allowed=sorted(allowed),
+        reply = self.model.ask(prompt, dict(source_type=kind, allowed=sorted(allowed),
                                documents=[{"id": key, "text": value} for key, value in documents.items()], **context))
         reply = as_dict(reply)
         category, doc_id = reply.get("impact_type"), reply.get("document_id")

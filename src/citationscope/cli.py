@@ -143,7 +143,9 @@ def execute_run(ctx: typer.Context, phase: str, store: Store) -> None:
         if settings.research_level and phase in {"run", "discover", "analyze"}:
             if settings.harness_version != "legacy":
                 import hashlib
-                exclude = {"ecosystem_impact"} if scope.ecosystem_impact is None else None
+                exclude = {"scholar_impact"}
+                if scope.ecosystem_impact is None:
+                    exclude.add("ecosystem_impact")
                 config["scope_sha256"] = hashlib.sha256(scope.model_dump_json(exclude=exclude).encode()).hexdigest()
             if revision:
                 store.event("harness_repair_resume", {"changes": revision, "completed_evidence_retained": True})

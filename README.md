@@ -92,6 +92,21 @@ python -m citationscope.console
 
 预算配置、缓存期限、证据判定和已知覆盖边界见 [生态影响力说明](ECOSYSTEM_IMPACT.md)。
 
+### 学者整体影响
+
+工作台「开源与产业」可切换「代表作影响」和「学者整体影响」。后者从运行的学者身份和官方主页入手，核对团队账号和公开项目，按已确认作者 ID 补充论文目录，聚合跨作品引用，再用 Tavily 搜索产业和技术社区的公开证据。专项结果归档在同一 `ecosystem_impact.json` 的 `scholar_impact` 下，统计独立。OpenAlex、GitHub、Hugging Face 和 Tavily 共用项目已有的客户端和缓存。
+
+~~~powershell
+python -m citationscope.scholar_impact kaiyu-v5-top5-all-20261217
+python -m citationscope.scholar_impact kaiyu-v5-top5-all-20261217 --only academic --cache-only
+python -m citationscope.scholar_impact kaiyu-v5-top5-all-20261217 --only open_source
+python -m citationscope.scholar_impact kaiyu-v5-top5-all-20261217 --only industry
+~~~
+
+默认最多处理 100 篇论文、每个已确认账号列出 30 项 GitHub/Hugging Face 资源，各深查 5 个。网页默认查询预算为 9 组，可配置至 10 组，每组最多 5 条，合并后默认深查 10 页。`--config` 接收独立预算 JSON，`--refresh` 刷新 HTTP 缓存。完整 `suite` 可通过调研配置中的 `"scholar_impact": {"enabled": true}` 启用。学术页面分别展示目录规模、纳入作品数量和有引用数据的作品数量。
+
+分模块重跑时，完整结果替换对应快照，部分结果与历史证据合并，失败或跳过时沿用有效快照。GitHub 保存账号分页和仓库任务进度。`academic_selection` 默认为 `resume`，优先延续已入选论文，可设为 `balanced` 重新按被引量和主题、年份、类型覆盖选篇。网页优先为项目分配使用、集成、教程与复现查询，并补充学者和团队查询。`web_followup_queries` 默认最多安排 1 组线索追查，计入总预算。工作台列出引用关系、去重引用论文、模型衍生和实际采用各自的覆盖情况。[俞凯运行整改核验](SCHOLAR_IMPACT_REMEDIATION.md)
+
 ## 运行
 
 ```powershell

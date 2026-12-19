@@ -46,6 +46,7 @@ class Model:
                              for e in self.store.events("llm") if e.get("result")=="parsed" and "input" in e}
 
     def ask(self, name: str, payload: dict) -> dict | None:
+        self.last_outcome = "model_unavailable"
         if not self.settings.llm_enabled:
             return None
         prompt = files("citationscope.prompts").joinpath(name + ".md").read_text(encoding="utf-8")
@@ -168,6 +169,7 @@ class Model:
                     raise ValueError("invalid classification schema")
             except (httpx.HTTPError, ValueError, KeyError, AttributeError, TypeError, IndexError) as error:
                 status = response.status_code if response is not None else None
+                self.last_outcome = "model_request_failed" if isinstance(error, httpx.HTTPError) else "invalid_json"
                 self._blocked = status in {401, 402, 403, 404} or (status == 400 and "arrearage" in response.text.casefold())
                 if self.managed and self._blocked:
                     self.shared.pause()

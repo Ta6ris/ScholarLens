@@ -1,4 +1,23 @@
 .eco-panel{--eco-border:#d7e3e4;--eco-soft:#f7faf9;--eco-gap:12px}
+.eco-scope{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.eco-scope button{font-size:14px;padding:5px 11px}
+.eco-scope [aria-pressed=true]{background:#e7f3ee;border-color:#92bfb3;color:#205c4a;font-weight:650}
+.eco-coverage-note{margin:6px 0 0;color:var(--muted);font-size:13px}
+.eco-panel p.eco-coverage-note{margin-top:5px}
+.eco-scholar-coverage dl.eco-meta{display:flex;gap:3px 18px;margin:7px 0}
+.eco-scholar-coverage dl.eco-meta div{display:flex;align-items:baseline;gap:5px}
+.eco-scholar-coverage .eco-meta dt{font-weight:500}
+.eco-scholar-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:var(--eco-gap)}
+.eco-scholar-metric-group{min-width:0;padding:11px 13px;background:#fff;border:1px solid var(--eco-border);border-radius:12px}
+.eco-scholar-metric-group .eco-meta{display:grid;gap:3px;margin:8px 0}
+.eco-scholar-metric-group .eco-meta div{justify-content:space-between}
+.eco-scholar-metric-group .eco-meta dd{font-weight:650;text-align:right;font-variant-numeric:tabular-nums}
+.eco-scholar-funnel{margin:8px 0;padding-inline-start:20px;color:var(--muted);font-size:12px}
+.eco-scholar-funnel strong{color:var(--ink)}
+.eco-coverage-errors{margin-top:6px;font-size:12px;overflow-wrap:anywhere}
+.eco-coverage-errors summary{color:var(--teal);font-weight:600}
+.eco-coverage-errors ul{padding-inline-start:17px}
+.eco-count-note + .eco-count-note{margin-top:2px}
 .eco-panel > h1{margin-bottom:2px}
 .eco-panel > .sub{margin-bottom:14px;overflow-wrap:anywhere}
 .eco-panel h2{font-size:17px;margin:0 0 8px}
@@ -10,7 +29,7 @@
   outline:2px solid var(--teal);outline-offset:3px
 }
 .eco-panel ::selection{background:#bce8db;color:#133a34}
-.eco-stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--eco-gap);margin:0}
+.eco-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--eco-gap);margin:0}
 .eco-stats div{display:flex;flex-direction:column;padding:9px 14px;background:#fff;border:1px solid var(--eco-border);border-radius:12px}
 .eco-stats dt{font-size:13px;color:var(--muted)}
 .eco-stats dd{margin:0;color:var(--ink);font-size:27px;line-height:1.15;font-weight:680;font-variant-numeric:tabular-nums}
@@ -23,6 +42,7 @@
 .eco-findings dd{margin:0;overflow-wrap:anywhere}
 .eco-section{margin-top:15px}
 .eco-highlights{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--eco-gap)}
+#eco-featured{scroll-margin-top:70px}
 .eco-highlight,.eco-record,.eco-browser,.eco-archive{background:#fff;border:1px solid var(--eco-border);border-radius:12px;min-width:0}
 .eco-highlight{padding:9px 12px;font-size:13px;overflow-wrap:anywhere}
 .eco-highlight h3{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
@@ -70,7 +90,7 @@
 .eco-archive summary{font-weight:650}
 @media(max-width:1150px){.eco-filters{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:630px){
-  .eco-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+  .eco-stats{gap:7px}
   .eco-stats div{padding:6px 9px}
   .eco-stats dd{font-size:23px}
   .eco-highlights{grid-template-columns:1fr}

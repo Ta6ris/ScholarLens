@@ -57,6 +57,11 @@ def result(run: str):
         source = path / (name + ".json")
         if source.is_file():
             data[name] = json.loads(source.read_text(encoding="utf8"))
+    impact = data.get("ecosystem_impact", {}).get("scholar_impact")
+    if impact and "confirmed_impact" in impact.get("statistics", {}):
+        from .scholar_impact import ScholarImpactCase, statistics
+        impact["statistics"] = statistics([ScholarImpactCase.model_validate(row) for row in impact.get("cases", [])],
+                                          impact.get("modules", {}))
     data["agent"] = [json.loads(line) for line in (path / "agent_decisions.jsonl").read_text(encoding="utf8").splitlines() if line]
     if "research_evaluation" in data:
         for name in ("research_traces", "impact_claims", "retrieval_observations"):

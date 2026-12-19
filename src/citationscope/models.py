@@ -109,6 +109,7 @@ class Scope(BaseModel):
     representative_exclusions: list[str] = Field(default_factory=list)
     research_sources: str = ""
     ecosystem_impact: dict | None = None
+    scholar_impact: dict | None = None
 
     @model_validator(mode="after")
     def ordered_years(self) -> Scope:

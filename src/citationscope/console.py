@@ -27,7 +27,7 @@ lock = Lock()
 processes = {}
 files = ("coverage", "manifest", "evidence", "high_value_evidence", "important_people",
          "important_teams", "representative_ranking", "validation", "experiments", "ecosystem", "adoption",
-         "research_evaluation")
+         "research_evaluation", "ecosystem_impact")
 
 
 def folder(run):

@@ -134,7 +134,7 @@ def findings(claims, index):
     return list(result.values())
 
 
-def review(model, edge, records, index, *, completeness=False, state=None):
+def review(model, edge, records, index, *, completeness=False, state=None, response_shape_retry=False):
     observed = set(index.bound) if state is None else (set(index.bound) | state.observed)
     available = [row for key, row in index.fragments.items() if key in observed]
     packet = dict(target=edge.target.title, citing=edge.paper.title, completeness=completeness,
@@ -143,4 +143,10 @@ def review(model, edge, records, index, *, completeness=False, state=None):
                   questioned=(state.questions if state else {}))
     if state:
         packet["revision_candidates"] = [state.claims[r["revises"]] for r in records if r.get("revises") in state.claims]
+    if response_shape_retry:
+        packet["response_format_correction"] = (
+            "Independently re-evaluate. Return a single flat object with a top-level verdict containing exactly "
+            "ACCEPT, REJECT, or INVESTIGATE. Also include potential_missing_claims, unresolved_questions, "
+            "and evidence_conflicts as arrays. Cite a supplied evidence_id or section for each missing claim."
+        )
     return model.ask("claim_review", packet)

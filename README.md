@@ -42,6 +42,24 @@ python -m citationscope.console
 - suite 运行选文留出对照、归档语义消融、固定已定位样本的 B0–B4 配对复核与故障测试。配对复核使用同一模型逐步加入上下文、贡献、版本补证和隐藏首轮标签的复核，输出合格率不代表正确率。--summarize 仅汇总已有结果，本地提供 tests/test_harness.py 时另执行故障测试。
 - 开源与产业页区分平台计数、模型卡声明和公开服务。缺失数据不作零分处理，项目标签、托管服务不能证明实际用户数或部署规模。平台关联与下游证据分别在 ecosystem.json 和 adoption.json。
 
+## 开源生态与产业专项采集
+
+专项采集以运行中正式选定的代表作为范围，调查 GitHub Fork 及其改动、Issues 中的使用与集成讨论、Hugging Face 模型卡中的衍生关系，以及技术博客、公开托管 API 和企业应用文档。配置 `GITHUB_TOKEN` 可提高 GitHub 请求配额，`HF_TOKEN` 为可选。网页采集从 `.env` 读取 `WEB_SEARCH_PROVIDER=tavily` 和 `TAVILY_API_KEY`。配置现有模型接口可启用 Fork 改动、Issue 讨论和网页的语义分析。模型不可用时，GitHub 公开 Fork 关系和明确的模型卡衍生关系仍可按原文核查。
+
+```powershell
+python -m citationscope.ecosystem_impact kaiyu-v5-top5-all-20261217
+python -m citationscope.ecosystem_impact kaiyu-v5-top5-all-20261217 --only github
+python -m citationscope.ecosystem_impact kaiyu-v5-top5-all-20261217 --only huggingface
+python -m citationscope.ecosystem_impact kaiyu-v5-top5-all-20261217 --only web --refresh
+python -m citationscope.console
+```
+
+`python -m citationscope.web_search --check` 会发出一次 Tavily 搜索和一次正文提取，用于验证真实 API 连通性。普通测试使用 Mock 响应。
+
+独立命令支持 `--cache-only` 和 `--config`。完整 `suite` 从该运行的调研配置读取 `"ecosystem_impact": {"enabled": true}`。在 [工作台](http://127.0.0.1:8765/?run=kaiyu-v5-top5-all-20261217&view=eco) 选择运行并查看「开源与产业」。结果写入 `outputs/<run_id>/ecosystem_impact.json`，包括案例、模块状态和错误记录。`verified` 表示有可回查的关系或行为证据，`candidate` 表示证据不足，`rejected` 表示已排除。普通 Fork 的已核验状态仅确认仓库关系。
+
+预算配置、缓存期限、证据判定和已知覆盖边界见 [生态影响力说明](ECOSYSTEM_IMPACT.md)。
+
 ## 运行
 
 ```powershell

@@ -19,19 +19,30 @@ const high = id => data.high_value_evidence.filter(x=>x.evidence_id===id)
 const impact = id => high(id).length ? tag('高价值') : ''
 const works = () => data.coverage.per_work
 const selected = () => data.representative_ranking.filter(x=>x.selected)
+const ecosystemRun = 'kaiyu-v5-top5-all-20261217'
 
 async function api(path, body){
   const options = body ? {method:'POST',headers:{'Content-Type':'application/json','X-Scholar-Console':'local'},body:JSON.stringify(body)} : {}
-  const r=await fetch('/api/'+path,options)
+  const r=await fetch('/api/'+path,{cache:'no-store',...options})
   if(!r.ok) throw new Error('请求失败 '+r.status+' '+JSON.stringify((await r.json()).detail))
   return r.json()
 }
 async function load(name){
-  const result=await api('result/'+name)
+  const requestedView=new URLSearchParams(location.search).get('view')
+  if(page==='eco'||requestedView==='eco')$('view').innerHTML='<p role="status">正在读取生态影响结果…</p>'
+  let result
+  try {
+    result=await api('result/'+name)
+  } catch(error) {
+    if(name!==$('runs').value)return
+    $('view').innerHTML='<p role="alert">'+esc(error.message)+'</p><button type="button" id="retry-run">重新加载</button>'
+    $('retry-run').onclick=()=>load(name)
+    return
+  }
   if(name!==$('runs').value)return
   baseline=null
   if(name!=='kaiyu-deep-1215' && result.manifest.scope.scholar==='Kai Yu' && meta.runs.includes('kaiyu-deep-1215')){
-    const previous=await api('result/kaiyu-deep-1215')
+    const previous=await api('result/kaiyu-deep-1215').catch(()=>null)
     if(name!==$('runs').value)return
     baseline=previous
   }
@@ -39,8 +50,7 @@ async function load(name){
   run=name
   step=0
   currentId=''
-  const view=new URLSearchParams(location.search).get('view')
-  show(Object.hasOwn(pages,view)?view:page)
+  show(Object.hasOwn(pages,requestedView)?requestedView:page)
 }
 async function init(){
   meta=await api('runs')
@@ -67,6 +77,7 @@ function show(tab){
   clearInterval(timer)
   graphObserver?.disconnect()
   page=tab
+  $('live').hidden=tab==='eco'
   $('section').textContent=pages[page][1]
   document.querySelector('nav').innerHTML=Object.entries(pages).filter(([k])=>k!=='new').map(([k,[icon,label]])=>`<button data-tab="${k}" class="${page===k?'active':''}"><span>${icon}</span>${label}</button>`).join('')
   if(!data&&tab!=='new')return
@@ -225,13 +236,27 @@ function graph(){
   $('target').onchange=$('layer').onchange=draw
   graphObserver=new ResizeObserver(draw);graphObserver.observe(canvas);draw()
 }
-function eco(){
-  const assets=data.ecosystem||[],adoption=data.adoption||[]
-  $('view').innerHTML=title('开源与产业','包括试查作品。关联依据用于确认成果关系，平台计数描述传播范围。')+
-  card('<h2>独立复用与公开应用证据</h2>'+(adoption.map(x=>entry(tag(x.type)+link(x.url,x.name)+'<p>'+esc(x.target)+'</p><blockquote>'+esc(x.quote)+'</blockquote><small>'+esc(x.at)+'</small>')).join('')||'本轮尚未核实下游复用或产业落地。'))+
-  '<br>'+card('<h2>跨平台资源 · '+assets.length+'</h2>'+table(['关联资源','代表作','平台指标','关联依据','快照'],assets.map(a=>[
-    tag(a.platform)+link(a.url,a.name),esc(workName(a.target))+' '+tag(a.selected?'正式':'试查',!a.selected),
-    a.platform==='GitHub'?'Stars '+count(a.stars)+' · Forks '+count(a.forks):'下载 '+count(a.downloads)+' · Likes '+count(a.likes),link(a.source,a.basis),esc(a.at?.slice(0,10))])))
+async function eco(){
+  const root=$('view'), current=run
+  const result=data.ecosystem_impact
+  const archived=meta.runs.includes(ecosystemRun)&&run!==ecosystemRun ?
+    '/?run='+encodeURIComponent(ecosystemRun)+'&view=eco' : ''
+  const options={run,archived,assets:data.ecosystem,adoption:data.adoption}
+  if(!document.querySelector('link[href^="/ecosystem-panel.css"]')){
+    const stylesheet=document.createElement('link')
+    stylesheet.rel='stylesheet'
+    stylesheet.href='/ecosystem-panel.css?v=20261218c'
+    document.head.append(stylesheet)
+  }
+  root.innerHTML='<p role="status">正在加载生态影响面板…</p>'
+  try {
+    const {renderEcosystemPanel}=await import('/ecosystem-panel.js?v=20261218c')
+    if(page==='eco'&&run===current)renderEcosystemPanel(root,result,options)
+  } catch(error) {
+    if(page!=='eco'||run!==current)return
+    root.innerHTML='<p role="alert">生态影响面板加载失败。请刷新页面重试。</p>'
+    console.error(error)
+  }
 }
 function trace(){
   const rows=data.agent.filter(x=>!currentId||x.evidence_ids?.includes(currentId))

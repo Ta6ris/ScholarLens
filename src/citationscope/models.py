@@ -59,7 +59,10 @@ class Settings(BaseSettings):
     research_workers: int = Field(default=1, ge=1, le=8)
     openalex_requests_per_minute: int = Field(default=60, ge=1, le=600)
     source_wait_seconds: float = Field(default=5, ge=0, le=30)
-    brave_search_api_key: SecretStr | None = None
+    web_search_provider: Literal["tavily"] = "tavily"
+    tavily_api_key: SecretStr | None = None
+    github_token: SecretStr | None = None
+    hf_token: SecretStr | None = None
 
     @model_validator(mode="after")
     def versioned_level(self) -> Settings:
@@ -104,6 +107,7 @@ class Scope(BaseModel):
     representative_overrides: dict[str, str] = Field(default_factory=dict)
     representative_exclusions: list[str] = Field(default_factory=list)
     research_sources: str = ""
+    ecosystem_impact: dict | None = None
 
     @model_validator(mode="after")
     def ordered_years(self) -> Scope:

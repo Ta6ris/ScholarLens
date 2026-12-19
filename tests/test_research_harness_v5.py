@@ -448,6 +448,37 @@ def test_gateway_reply_without_action_retains_evidence_validation(tmp_path):
     store.close()
 
 
+def test_completion_reply_recovers_nested_verdict_and_checks_conflicts():
+    from citationscope.research_runtime import completion_result
+
+    missing = [{"question": "Check the method", "section": "Methods"}]
+    result = completion_result({"claim_reviews": [], "completeness_review": {
+        "verdict": " investigate ", "potential_missing_claims": missing}})
+    assert result == {"verdict": "INVESTIGATE", "potential_missing_claims": missing}
+    assert completion_result({"verdict": "ACCEPT", "completeness_review": {"verdict": "REJECT"}}) is None
+    assert completion_result({"claim_reviews": []}) is None
+    assert completion_result({"verdict": "ACCEPT", "potential_missing_claims": "text"}) is None
+
+
+def test_completion_reply_retry_uses_fresh_cache_key(tmp_path):
+    from citationscope.research_runtime import completion
+
+    store = Store(tmp_path, "completion-retry")
+    doc, blocks = archived(store)
+    index = DocumentIndex(doc, blocks, locate_detail(blocks, TARGET, expanded=True))
+    calls = []
+    def ask(_, packet):
+        calls.append(packet)
+        if packet.get("response_format_correction"):
+            return {"verdict": "INVESTIGATE", "potential_missing_claims": [
+                {"question": "Check the method", "section": "Methods"},
+                {"question": "Imaginary evidence", "section": "Other paper"}]}
+        return {"claim_reviews": []}
+    check, missing = completion(scripted(store, ask), EDGE, ResearchState(EDGE.evidence_id), index, "Stop", True)
+    assert len(calls) == 2 and check["verdict"] == "INVESTIGATE" and missing == ["Check the method"]
+    store.close()
+
+
 def test_quota_pause_skips_new_requests_and_keeps_cached_results(tmp_path):
     store = Store(tmp_path, "quota")
     answers = iter([httpx.Response(200, json={"choices": [{"message": {"content": '{"action":"stop"}'}}]}),

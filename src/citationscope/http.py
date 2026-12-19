@@ -4,6 +4,7 @@ import hashlib
 import json
 import time
 from dataclasses import dataclass
+from datetime import datetime, timezone
 from urllib.parse import urlsplit
 
 import httpx
@@ -33,10 +34,10 @@ class Download:
 
 class Web:
     def __init__(self, store: Store, budget: int, email: str = "", transport=None, *, cache_only=False,
-                 health_rpm=None, shared=None) -> None:
+                 health_rpm=None, shared=None, refresh=False, url_guard=None, verify=True) -> None:
         self.store, self.budget = store, budget
         self.client = httpx.Client(
-            follow_redirects=True, timeout=httpx.Timeout(18, connect=5), transport=transport,
+            follow_redirects=True, timeout=httpx.Timeout(18, connect=5), transport=transport, verify=verify,
             headers={"User-Agent": "CitationScope/0.1" + (f" (mailto:{email})" if email else "")},
         )
         self.shared = shared
@@ -51,6 +52,10 @@ class Web:
         self.health_rpm = health_rpm
         self.health = SourceHealth(store, health_rpm) if health_rpm else None
         self.last_retry_after = None
+        self.refresh = refresh
+        self.refreshed = set()
+        if url_guard:
+            self.client.event_hooks["request"].append(lambda request: url_guard(request.url))
 
     @property
     def calls(self):
@@ -65,16 +70,18 @@ class Web:
         parsed = urlsplit(url)
         return parsed.scheme in {"https", "http"} and bool(parsed.hostname) and parsed.username is None
 
-    def get(self, url: str, source: str, *, params=None, headers=None, pdf=False, validate=None, redirects=True) -> Download | None:
-        if (self.health or self.shared) and self.supported(url):
-            canonical = public_url(self.client.build_request("GET", "https:" + url[5:] if url.startswith("http:") else url,
-                                                            params=params).url)
-            key = "http:" + hashlib.sha256((canonical + ("#pdf" if pdf else "")).encode()).hexdigest()
-            with self.store.lease(key, ttl=180):
-                return self._get(url, source, params=params, headers=headers, pdf=pdf, validate=validate, redirects=redirects)
-        return self._get(url, source, params=params, headers=headers, pdf=pdf, validate=validate, redirects=redirects)
+    def get(self, url: str, source: str, *, params=None, headers=None, pdf=False, validate=None,
+            redirects=True, cache_days=None) -> Download | None:
+        return self._request("GET", url, source, params=params, headers=headers, pdf=pdf, validate=validate,
+                             redirects=redirects, cache_days=cache_days)
 
-    def _get(self, url: str, source: str, *, params=None, headers=None, pdf=False, validate=None, redirects=True) -> Download | None:
+    def post_json(self, url: str, source: str, payload: dict, *, headers=None, validate=json.loads,
+                  cache_days=None) -> Download | None:
+        return self._request("POST", url, source, headers=headers, validate=validate, redirects=False,
+                             cache_days=cache_days, payload=payload)
+
+    def _request(self, method, url, source, *, params=None, headers=None, pdf=False, validate=None,
+                 redirects=True, cache_days=None, payload=None):
         self.last_error = ""
         self.last_fetched_at = ""
         self.last_retry_after = None
@@ -83,14 +90,29 @@ class Web:
             return None
         if urlsplit(url).scheme == "http":
             url = "https:" + url[5:]
-        request = self.client.build_request("GET", url, params=params, headers=headers)
+        request = self.client.build_request(method, url, params=params, headers=headers, json=payload)
         shown = public_url(request.url)
-        key = hashlib.sha256((shown + ("#pdf" if pdf else "")).encode()).hexdigest()
+        cache_input = shown + ("#pdf" if pdf else "")
+        if method == "POST":
+            cache_input = "POST\n" + shown + "\n" + json.dumps(payload, sort_keys=True)
+        key = hashlib.sha256(cache_input.encode()).hexdigest()
+        options = dict(pdf=pdf, validate=validate, redirects=redirects, cache_days=cache_days)
+        if self.health or self.shared:
+            with self.store.lease("http:" + key, ttl=180):
+                return self._download(request, shown, key, source, **options)
+        return self._download(request, shown, key, source, **options)
+
+    def _download(self, request, shown, key, source, *, pdf, validate, redirects, cache_days):
         config = self.store.get("research_config") if self.cache_only else None
         if config and config.get("layer") == "C":
             cached = self.store.db.execute("SELECT * FROM fixed_cache WHERE run=? AND key=?", (self.store.run, key)).fetchone()
         else:
             cached = self.store.db.execute("SELECT * FROM cache WHERE key=?", (key,)).fetchone()
+        if cached and not self.cache_only and (cache_days is not None or self.refresh):
+            fetched = datetime.fromisoformat(cached["fetched_at"])
+            expired = cache_days is not None and (datetime.now(timezone.utc) - fetched).total_seconds() >= cache_days * 86400
+            if expired or (self.refresh and key not in self.refreshed):
+                cached = None
         if cached:
             path = self.store.directory / cached["body"]
             if path.is_file():
@@ -152,7 +174,8 @@ class Web:
             record = {"source": source, "url": shown, "attempt": attempt + 1}
             try:
                 started = time.monotonic()
-                with self.client.stream("GET", url, params=params, headers=headers, follow_redirects=redirects) as response:
+                with self.client.stream(request.method, request.url, headers=request.headers,
+                                        content=request.content, follow_redirects=redirects) as response:
                     record["status"] = response.status_code
                     if validate and response.status_code == 202 and "text/html" in response.headers.get("content-type", ""):
                         raise ValueError("access_challenge")
@@ -184,6 +207,8 @@ class Web:
                         raise ValueError("parse_error") from error
             except httpx.HTTPStatusError as error:
                 status = error.response.status_code
+                if status == 403 and host == "api.github.com" and error.response.headers.get("x-ratelimit-remaining") == "0":
+                    status = 429
                 self.last_error = f"http_{status}"
                 if self.health:
                     header = error.response.headers.get("retry-after", "")
@@ -220,6 +245,8 @@ class Web:
                 with self.store.db:
                     self.store.db.execute("INSERT OR REPLACE INTO cache VALUES (?, ?, ?, ?)",
                                           (key, file.as_posix(), final, fetched))
+                if self.refresh:
+                    self.refreshed.add(key)
                 self.store.event("http", {**record, "result": "downloaded", "final_url": final,
                                            "file": file.as_posix(), "sha256": digest, "fetched_at": fetched})
                 return Download(data, final, file.as_posix(), digest)

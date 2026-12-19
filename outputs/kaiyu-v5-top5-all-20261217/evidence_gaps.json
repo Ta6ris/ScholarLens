@@ -18,7 +18,7 @@
   {
     "evidence_id": "E-02c3ff281832",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "The citing paper's single mention of ChemDFM (S-204f4e752d46) is a neutral background description in a survey of textual scientific LLMs. It reports training data size and instruction count consistent with the target's contribution. No evaluation, comparison, adaptation, retraining, or reuse is present. The sentence cites reference [94] (the target) but makes no evaluative, comparative, or methodological claims. Further searches for additional mentions in other sections yielded no new evidence; ",
     "overlap": "未发现作者重合线索",
     "missing": "用途归属",
     "unclassified": [
@@ -181,7 +181,7 @@
   {
     "evidence_id": "E-1081ebf108f7",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "Evidence in the introduction, data construction, Section 4, and Appendix B.1 shows F5-TTS is used as a data synthesis model and is part of the benchmark discussion and prompt examples. No evidence of retraining or method extension. Remaining ambiguity on whether F5-TTS appears in actual benchmark results (Section D) requires further section reading, but current evidence is sufficient for the main reuse and comparison behavior.",
     "overlap": "未发现作者重合线索",
     "missing": "用途归属",
     "unclassified": [
@@ -198,7 +198,7 @@
   {
     "evidence_id": "E-10f0a5452f68",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "The citation in the Introduction places F5-TTS among existing offline zero-shot TTS systems. The current paper uses it as background to motivate streaming TTS. No further research behavior (evaluation, comparison, reuse, retraining) is described for the target in the cited context.",
     "overlap": "标识符确认作者重合",
     "missing": "用途归属",
     "unclassified": [
@@ -249,7 +249,7 @@
   {
     "evidence_id": "E-143bee26ce2b",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "Unresolved questions in the full citing document but remaining limited value. Reviews focused on user simulation sections do not mention the Hidden Information State model or POMDP-based dialogue management; the single identified reference to the target authors is to Schatzmann and Young (2009) on agenda-based simulation, not the target work. Further citation searches could confirm absence but yield limited value given the document's scope.",
     "overlap": "未发现作者重合线索",
     "missing": "用途归属",
     "unclassified": [
@@ -477,7 +477,7 @@
   {
     "evidence_id": "E-1c574432bbb1",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "Initial evidence from the Baselines and Implementation Details sections confirms explicit acknowledgment and technical adoption of F5-TTS, but comparative results are not yet located. Further investigation of the Results and Analysis section is required to determine the nature and outcome of CapSpeech's comparison against F5-TTS.",
     "overlap": "未发现作者重合线索",
     "missing": "用途归属",
     "unclassified": [
@@ -489,7 +489,7 @@
   {
     "evidence_id": "E-1cb47a105982",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "Confirmed that LGESQL is explicitly mentioned in Related Work as an example of GNN-based schema-encoding methods with a brief description, but no evidence found of active use, evaluation, or baseline comparison in experiments. Searches for 'LGESQL' and section 5.1 yielded no experimental references; the paper focuses on ChatGPT and does not include LGESQL in comparisons. Further searches would likely not change this conclusion.",
     "overlap": "存在同名作者，待核验",
     "missing": "用途归属",
     "unclassified": [
@@ -499,7 +499,7 @@
   {
     "evidence_id": "E-1e358805c2bf",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "Comparison evidence confirms the citing paper evaluated F5-TTS as a TTS baseline, but no adverse evaluation, method adoption, or code reuse was found. Further searching showed no other mentions, so additional research has limited value.",
     "overlap": "未发现作者重合线索",
     "missing": "用途归属",
     "unclassified": [
@@ -559,7 +559,7 @@
   {
     "evidence_id": "E-2031fe9bd4b6",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "Unable to confirm whether F5-TTS was actually retrained or only cited as a comparison baseline. The available evidence is a table row with the citation marker only. Further searches in sections 4.4 and 4.5 did not yield additional verbatim context. Given the constraint of remaining attempts, further exploration has limited value.",
     "overlap": "未发现作者重合线索",
     "missing": "用途归属",
     "unclassified": [
@@ -634,7 +634,7 @@
   {
     "evidence_id": "E-26c2845a955f",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "Two relevant citations found. Evidence S-0b25c5cd4799 supports a background mention grouping LGESQL with other works; evidence S-fa62c87de0cc positively evaluates LGESQL's line graph neural network approach. However, no evidence of method adoption, extension, or experimental use was found in the cited sections. Remaining sections (INTRODUCTION, METHODS, EXPERIMENTS) could contain additional citations; a search across these sections may reveal further uses.",
     "overlap": "未发现作者重合线索",
     "missing": "用途归属",
     "unclassified": [
@@ -677,7 +677,7 @@
   {
     "evidence_id": "E-2cea38db575f",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "The available context only confirms that [12] is cited for the graph pruning auxiliary task in the Neural training section. No evidence directly links citation [12] to LGESQL or establishes a research behavior from the current paper toward the LGESQL work. Further searching may not resolve the binding without access to the bibliography, and remaining tool attempts are limited.",
     "overlap": "未发现作者重合线索",
     "missing": "用途归属",
     "unclassified": [
@@ -745,13 +745,11 @@
   },
   {
     "evidence_id": "E-33917956631c",
-    "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "stage": "classified",
+    "reason": "The cited passage groups Chen et al. 2024c (F5-TTS) with other diffusion TTS works that employ non-causal attention transformers, matching the target paper's architecture description.",
     "overlap": "未发现作者重合线索",
-    "missing": "用途归属",
-    "unclassified": [
-      "S-75e2f4649520"
-    ]
+    "missing": "",
+    "unclassified": []
   },
   {
     "evidence_id": "E-33d6c4f79c34",
@@ -811,7 +809,7 @@
   {
     "evidence_id": "E-3d02208e536c",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "The only captured evidence describes performance of both reasoning and non-reasoning variants of ChemDFM, but does not explicitly state that the current authors retrained the model. The prior submission lacked adjacent training evidence. Searching may clarify whether the paper reports retraining or simply uses a public checkpoint, but only 7 steps remain and the current evidence is insufficient to confirm retraining.",
     "overlap": "未发现作者重合线索",
     "missing": "用途归属",
     "unclassified": [
@@ -821,7 +819,7 @@
   {
     "evidence_id": "E-3dd00f7ba352",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "Verified two citations of F5-TTS in the citing paper: a grouped background mention in Section 1 and a specific methodological description in Section 2.2. The grouped citation attribution remains uncertain, and no evidence of the citing authors adopting, extending, evaluating, or retraining F5-TTS was found. Given the scope of the citing paper (speech enhancement) and limited remaining steps, further search is unlikely to yield additional behavioral claims.",
     "overlap": "未发现作者重合线索",
     "missing": "用途归属",
     "unclassified": [
@@ -1055,7 +1053,7 @@
   {
     "evidence_id": "E-4c80d48b1c22",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "The only citation of the target F5-TTS is reference [56] in a general sentence about audio-based forgeries; the full context shows no evaluation, use, or methodological discussion of F5-TTS. The paper does not evaluate or use F5-TTS beyond the brief mention. Since the target is not a video deepfake method, no deeper analysis is warranted. Further work has little value.",
     "overlap": "未发现作者重合线索",
     "missing": "用途归属",
     "unclassified": [
@@ -1075,7 +1073,7 @@
   {
     "evidence_id": "E-4de7e315f0eb",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "The only located citation of the target is a background grouping; no further sections show deeper interaction, and the search limit was reached without finding evaluation, adoption, or retraining evidence.",
     "overlap": "未发现作者重合线索",
     "missing": "用途归属",
     "unclassified": [
@@ -1163,7 +1161,7 @@
   {
     "evidence_id": "E-533e21e5a6ce",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "The current paper uses F5-TTS as a test model for its defense evaluation in zero-shot voice cloning. Specific SIM values are provided, confirming F5-TTS was actually used at inference time. Further investigation is unnecessary.",
     "overlap": "未发现作者重合线索",
     "missing": "用途归属",
     "unclassified": [
@@ -1261,7 +1259,7 @@
   {
     "evidence_id": "E-571c740a5c2c",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "Found one piece of evidence: ChemDFM is listed in a table as a model with weights. This indicates the target is referenced, but no detailed discussion of its role or performance was identified. Further search in other sections may clarify whether it is used in benchmark comparisons or as a baseline.",
     "overlap": "未发现作者重合线索",
     "missing": "用途归属",
     "unclassified": [
@@ -1287,7 +1285,7 @@
   {
     "evidence_id": "E-5a20841fd6aa",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "The only citation to the target appears as a general background mention in the introduction. The current paper does not adopt, extend, evaluate, or reuse the target's method, model, data, or code. Further investigation of other sections is unlikely to change the finding, as the remaining sections focus on the SMN model and experiments with no reference to the target.",
     "overlap": "未发现作者重合线索",
     "missing": "用途归属",
     "unclassified": [
@@ -1457,7 +1455,7 @@
   {
     "evidence_id": "E-66f94974f753",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "Only a table entry showing 'F5-TTS [79]' under Task-specific Fine-tuning was found. The surrounding text needed to assess accurate representation of F5-TTS's specific contribution is not available in the bound evidence. Further investigation of the surrounding text is required, but the current search capabilities did not yield additional context. Therefore, the accuracy of the citation's representation cannot be verified from available evidence.",
     "overlap": "未发现作者重合线索",
     "missing": "用途归属",
     "unclassified": [
@@ -1467,7 +1465,7 @@
   {
     "evidence_id": "E-66f96f9c5f8c",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "The two citations to Young et al. (2010) are general background references to POMDP-based belief tracking and robustness to noisy environments. The paper does not mention the Hidden Information State model specifically, nor does it adopt, extend, evaluate, or compare against its methods. Both citations are correctly classified as BACKGROUND_MENTION with neutral sentiment and discussion role. Further investigation is unnecessary.",
     "overlap": "标识符确认作者重合",
     "missing": "用途归属",
     "unclassified": [
@@ -1502,7 +1500,7 @@
   {
     "evidence_id": "E-698be48ac6ba",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "Verified two distinct uses of F5-TTS: a background mention in the introduction and a benchmark comparison in objective evaluations. No evidence found for method adoption, extension, positive/negative evaluation, dataset reuse, retraining, or code reuse within available sections. Further search of sections 3.1, 3.3, and 4 could refine comparison details but remaining budget is limited; current evidence sufficiently supports the two claims.",
     "overlap": "未发现作者重合线索",
     "missing": "用途归属",
     "unclassified": [
@@ -1589,7 +1587,7 @@
   {
     "evidence_id": "E-6ead0d6528a2",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "The target F5-TTS is referenced in the citing paper in background/introduction, as a baseline in experiments, and as a named reference for a specific data file. Sufficient context observations confirm non-retraining comparison and indirect positive/negative evaluation via metrics.",
     "overlap": "标识符确认作者重合",
     "missing": "用途归属",
     "unclassified": [
@@ -1620,7 +1618,7 @@
   {
     "evidence_id": "E-7001558f969b",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "The target work is mentioned in the citing paper via citation [48] in section V. DISCUSSION with the text 'This category covers a wide range of domains, for instance, goal/task dialogues [47], [48].' The only available evidence is this single background/classification mention. Attempting to read additional sections or search for more context did not yield new information, and the exact reference bindings for [48] remain unknown. Further exploration has limited value given the minimal role this c",
     "overlap": "未发现作者重合线索",
     "missing": "用途归属",
     "unclassified": [
@@ -1630,7 +1628,7 @@
   {
     "evidence_id": "E-701944ccd0d7",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "The survey cites the target likely as a generic background reference for dialogue pipeline architecture (Young et al., 2010), but explicit identification of the HIS model or any discussion of its POMDP-based dialogue management, inference methods, or practical framework aspects is absent. Searches for 'Hidden Information State' returned no hits, and the only potentially relevant passage is the ambiguous pipeline citation in Section 2.1. The survey's scope (SF/IC) does not require deep treatment ",
     "overlap": "未发现作者重合线索",
     "missing": "用途归属",
     "unclassified": [
@@ -1640,7 +1638,7 @@
   {
     "evidence_id": "E-7099bade4e9a",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "The citing paper only mentions LGESQL via a citation to Cao et al. (2021) in the related works section as one of several early GNN-based text-to-SQL methods. There is no evidence of experiments, baseline comparison, reuse, or evaluation involving LGESQL elsewhere in the paper. The citation is a background mention only.",
     "overlap": "未发现作者重合线索",
     "missing": "用途归属",
     "unclassified": [
@@ -1830,7 +1828,7 @@
   {
     "evidence_id": "E-80817a00d979",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "Only one reference to the target was found, a general background mention with no methodological adoption, extension, or evaluation. Further inspection of sections like 5. Results and Discussion or 6. Conclusions might reveal additional engagement, but the remaining budget is limited and the current evidence suggests little direct interaction.",
     "overlap": "未发现作者重合线索",
     "missing": "用途归属",
     "unclassified": [
@@ -1840,7 +1838,7 @@
   {
     "evidence_id": "E-8165ce50c3d4",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "A duplicate search for 'LGESQL' returned no hits, and the Related Work section and available text show no mention of LGESQL or text-to-SQL. The citing paper focuses on video QA and graph-based methods, so the target LGESQL is not used or evaluated. Further inspection of unrelated sections is unlikely to resolve the remaining questions; the target is absent from the cited and accessible content, making further work of little value.",
     "overlap": "未发现作者重合线索",
     "missing": "用途归属",
     "unclassified": [
@@ -1850,7 +1848,7 @@
   {
     "evidence_id": "E-818ee75a340e",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "Only one background mention on page 1 was located; the Related Work section and other pages may contain additional behavior but are not yet inspected. Further reading could confirm other claims, but the single observation supports a background mention only.",
     "overlap": "未发现作者重合线索",
     "missing": "用途归属",
     "unclassified": [
@@ -2008,7 +2006,7 @@
   {
     "evidence_id": "E-88dc30da5dc8",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "The citation in S-9ee56dbf276c is ambiguous regarding target binding; the broader context confirms a background mention, but the target's specific model is not discussed or evaluated. Further work is limited by the available evidence.",
     "overlap": "未发现作者重合线索",
     "missing": "用途归属",
     "unclassified": [
@@ -2181,7 +2179,7 @@
   {
     "evidence_id": "E-948a68f75797",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "Found two mentions of LGESQL (Cao et al., 2021): (1) in the Introduction as an example of graph-based encoders for text-to-SQL (background mention), and (2) in the TKK framework's experimental results table reporting 'LGESQL + ELECTRA 75.1' with a dash indicating no improvement score. The table entry appears to be a comparative baseline rather than a retrained model, but there is insufficient context to determine whether the authors reran the model. The citing paper's approach appears to be a di",
     "overlap": "未发现作者重合线索",
     "missing": "用途归属",
     "unclassified": [
@@ -2367,14 +2365,11 @@
   },
   {
     "evidence_id": "E-9e39574d889a",
-    "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "stage": "classified",
+    "reason": "The citation appears in a general statement defining terminology without any evaluation or adoption of the target framework's methodology. The cited sentence lists Young et al., 2010 and 2013 alongside other generative statistical models, indicating only a broad classification rather than direct engagement with the target framework.",
     "overlap": "标识符确认作者重合",
-    "missing": "用途归属",
-    "unclassified": [
-      "S-24268e79db1d",
-      "S-848c8dbae427"
-    ]
+    "missing": "",
+    "unclassified": []
   },
   {
     "evidence_id": "E-9ee94bfe1f6e",
@@ -2391,7 +2386,7 @@
   {
     "evidence_id": "E-9f333361abf9",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "Insufficient evidence found. Only one citation [25] to the target F5-TTS was identified, in a brief background sentence noting that in-context learning improves speaker similarity in zero-shot TTS models but is seldom used in VC. No evidence of the citing paper adopting, extending, positively evaluating, comparing, retraining, or reusing F5-TTS in experiments or methodology. Search and section inspection across available pages yielded no further mentions. Reached remaining-tool limit with no add",
     "overlap": "未发现作者重合线索",
     "missing": "用途归属",
     "unclassified": [
@@ -2409,7 +2404,7 @@
   {
     "evidence_id": "E-a1e870d2a540",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "The citation of F5-TTS is confirmed as a component reuse and positive evaluation, with exact proof from the paper's method section.",
     "overlap": "未发现作者重合线索",
     "missing": "用途归属",
     "unclassified": [
@@ -2790,7 +2785,7 @@
   {
     "evidence_id": "E-ba878df96616",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "The only located citation of F5-TTS is the background mention in the introduction, and the evaluation section explicitly lists the compared systems without including F5-TTS. No further use or evaluation was found.",
     "overlap": "未发现作者重合线索",
     "missing": "用途归属",
     "unclassified": [
@@ -2800,7 +2795,7 @@
   {
     "evidence_id": "E-bae106b9c9d5",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "The search for 'ChemDFM' returned no hits, and the only citation (Zhao et al. 2025) appears in a general background sentence in the Abstract. The paper likely does not explicitly discuss or evaluate ChemDFM as a target work. Further inspection of the introduction and related work sections could potentially reveal more engagement, but given the single abstract citation and no other mentions, additional searching is unlikely to yield substantive claims.",
     "overlap": "未发现作者重合线索",
     "missing": "用途归属",
     "unclassified": [
@@ -2842,12 +2837,10 @@
   {
     "evidence_id": "E-bdc9bf76c71a",
     "stage": "classified",
-    "reason": "The table lists F5-TTS (Chen et al., 2024) with Sim-O and Sim-R scores, directly comparing its performance with the current model.",
+    "reason": "The table lists F5-TTS (Chen et al., 2024) with Sim-O and Sim-R scores, directly comparing its performance with the current model. The citation appears in a general list of prior works supporting the claim that modern TTS models deliver exceptional capability; no specific assessment of F5-TTS is given.",
     "overlap": "未发现作者重合线索",
     "missing": "",
-    "unclassified": [
-      "S-5b0a2f956f5d"
-    ]
+    "unclassified": []
   },
   {
     "evidence_id": "E-be73f15ac7b5",
@@ -3023,7 +3016,7 @@
   {
     "evidence_id": "E-c7ca379fb42a",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "The citing paper lists ChemDFM among domain-specific science chatbots via citations [44,45] but provides no detailed evaluation, comparison, or performance outcomes. The context mentions the group of science chatbots evaluated in X-MAS-Bench, but does not name ChemDFM explicitly or describe any adoption, extension, or direct assessment. Further search is unlikely to yield more specific information, as the citation is a grouped reference and the paper's experiments do not break down individual ch",
     "overlap": "存在机构重合线索，待核验",
     "missing": "用途归属",
     "unclassified": [
@@ -3124,7 +3117,7 @@
   {
     "evidence_id": "E-ce6e83b7552d",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "The only located citation (S-62dee254adaf) is a joint background reference to Young et al. 2009 in a general POMDP discussion. No evidence of deeper engagement (method adoption, evaluation, retraining, etc.) was found in the available pages; further searches may be limited by remaining steps but a full-text search for the target's title or model name (e.g., 'Hidden Information State') could yield additional mentions.",
     "overlap": "标识符确认作者重合",
     "missing": "用途归属",
     "unclassified": [
@@ -3153,7 +3146,7 @@
   {
     "evidence_id": "E-d01429fa7837",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "F5-TTS [13] appears only as a background citation in the introduction, grouped with other NAR TTS methods. Searches for experimental mentions or interactions beyond the introduction returned no results. However, remaining sections (e.g., experiments, analysis) have not been fully inspected, and the abstract and conclusion were not checked. Further reading could still reveal a comparison or baseline use, but current evidence points to a background mention only.",
     "overlap": "未发现作者重合线索",
     "missing": "用途归属",
     "unclassified": [
@@ -3163,7 +3156,7 @@
   {
     "evidence_id": "E-d0389e049afd",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "The citing paper mentions LGESQL as a compared method in Section 5.1.2 with a bracketed citation, confirming a benchmark comparison and baseline usage. However, no experimental results for LGESQL were identified in the available sections, leaving whether the method was retrained or cited from prior results unclear. Given the 8 remaining steps and limited sections inspected, further targeted search of experimental setup tables may still help, but core behavior is sufficiently established.",
     "overlap": "未发现作者重合线索",
     "missing": "用途归属",
     "unclassified": [
@@ -3173,7 +3166,7 @@
   {
     "evidence_id": "E-d0ddd3bc4e5f",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "The benchmark comparison claim is fully verified by direct evidence: the main results table lists LGESQL (Cao et al., 2021) with explicit EM scores, and the text acknowledges the small gap to this baseline. Retraining and other behaviors are not supported by available evidence, so the investigation is complete.",
     "overlap": "未发现作者重合线索",
     "missing": "用途归属",
     "unclassified": [
@@ -3264,7 +3257,7 @@
   {
     "evidence_id": "E-d80a0f4f9d65",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "Remaining steps are limited; available evidence clearly shows ChemDFM is used as a comparison baseline with results sourced from the target paper. Further investigation is constrained by the remaining attempt count but existing observations are sufficient for the claim.",
     "overlap": "未发现作者重合线索",
     "missing": "用途归属",
     "unclassified": [
@@ -3537,7 +3530,7 @@
   {
     "evidence_id": "E-e90ecaa33b55",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "The only located evidence is a brief related-work mention; no support for adoption, extension, evaluation, or comparison. These limited findings indicate that further search has little value.",
     "overlap": "未发现作者重合线索",
     "missing": "用途归属",
     "unclassified": [
@@ -3547,7 +3540,7 @@
   {
     "evidence_id": "E-eb05aba79b15",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "The only located evidence is a background mention in Related Work. No adoption, extension, evaluation, dataset reuse, or baseline retraining could be verified.",
     "overlap": "未发现作者重合线索",
     "missing": "用途归属",
     "unclassified": [
@@ -3557,7 +3550,7 @@
   {
     "evidence_id": "E-ecd36b952b82",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "The only located citation is a background mention. No other evidence of the target was found in the Abstract, Introduction, Related Work, or other cited sections. Further searches may clarify exact target attribution but remaining budget is limited and additional value is low.",
     "overlap": "标识符确认作者重合",
     "missing": "用途归属",
     "unclassified": [
@@ -3874,7 +3867,7 @@
   {
     "evidence_id": "E-fcca78c7501a",
     "stage": "located_unknown",
-    "reason": "完成性复审未完成",
+    "reason": "Evidence shows the citing survey only mentions ChemDFM as an example without describing adoption, evaluation, comparison, or other research behavior. Inspecting surrounding sections may reveal category context but no further action is needed given the evidence is explicit.",
     "overlap": "未发现作者重合线索",
     "missing": "用途归属",
     "unclassified": [

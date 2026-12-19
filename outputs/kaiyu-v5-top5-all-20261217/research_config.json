@@ -5,8 +5,8 @@
   "harness": "V5",
   "disabled": [],
   "layer": "B",
-  "git_commit": "91ed65c1e7100266da0aec826ff2044b4773ddc0",
-  "source_sha256": "1205e0e8afd7a21c85e44b4b9ae458d4330ebc50d8f3484f99a5a62fc1aa2f14",
+  "git_commit": "d45d6c0957ddb01d54a00dce3fc9517659c7cc94",
+  "source_sha256": "1eec4a58c21fcb3992ecac80d4fd7fcf68f98ebbd8f3bc74d24024124f8b2fef",
   "prompt_sha256": {
     "attribution.md": "c3856a2f83902f57f99fb88cc1692a9f848c651c7c64bba432c94900df1cd149",
     "citation_analysis.md": "ac06b8603f72cc98f06fe3e2125507d5c97cd8140fe4bb04645a746832121fb4",
@@ -21,7 +21,7 @@
     "retrieval_research.md": "136799ba719f89d6969d64f7b219c8990775ff851933f6f6251d86f4af24e255",
     "stop_review.md": "dc110ae728dac11762a1f395645bb82ab22f86e8161eab77e07201fe82bc6060"
   },
-  "tool_version": "1205e0e8afd7a21c85e44b4b9ae458d4330ebc50d8f3484f99a5a62fc1aa2f14",
+  "tool_version": "1eec4a58c21fcb3992ecac80d4fd7fcf68f98ebbd8f3bc74d24024124f8b2fef",
   "input_sha256": "6962c68397a94bcf57e9ffb1c133be1d70016911f0c527fb735cd71443a20f61",
   "model_parameters": {
     "disable_thinking": false,

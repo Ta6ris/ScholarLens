@@ -31,6 +31,7 @@ def options(
     same_sample: Annotated[bool, typer.Option(help="按既有运行的全文样本复算")] = False,
     cache_only: Annotated[bool, typer.Option(help="学术来源只读本地缓存")] = False,
     research_input: Annotated[Path | None, typer.Option(help="B 层固定代表作或 C 层固定文档输入")] = None,
+    resume_repaired_harness: Annotated[bool, typer.Option(help="保留实验配置，记录修复后的代码版本并续跑")] = False,
 ) -> None:
     if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]{0,63}", run_id):
         raise typer.BadParameter("仅允许字母、数字、下划线及连字符", param_hint="--run-id")
@@ -48,7 +49,8 @@ def options(
         raise typer.BadParameter("--same-sample 需要 --reuse-from")
     if reuse_from == run_id:
         raise typer.BadParameter("--reuse-from 应使用不同运行编号")
-    ctx.obj = (settings, scope, run_id, data_dir, output_dir / run_id, reuse_from, same_sample, cache_only, research_input)
+    ctx.obj = (settings, scope, run_id, data_dir, output_dir / run_id, reuse_from, same_sample, cache_only, research_input,
+               resume_repaired_harness)
 
 
 def execute(ctx: typer.Context, phase: str) -> None:
@@ -66,7 +68,7 @@ def execute(ctx: typer.Context, phase: str) -> None:
 
 
 def execute_run(ctx: typer.Context, phase: str, store: Store) -> None:
-    settings, scope, run_id, data_dir, output_dir, reuse_from, same_sample, cache_only, research_input = ctx.obj
+    settings, scope, run_id, data_dir, output_dir, reuse_from, same_sample, cache_only, research_input, resume_repaired = ctx.obj
     web, source = None, None
     try:
         config = {"level":settings.research_level, "model":settings.openai_model, "steps":settings.research_steps}
@@ -84,14 +86,21 @@ def execute_run(ctx: typer.Context, phase: str, store: Store) -> None:
         if settings.harness_version != "legacy":
             from .research_experiments import signature
             config.update(signature(settings, fixture))
+        if resume_repaired and (not managed or phase != "analyze" or not store.get("analysis_plan")):
+            raise typer.BadParameter("修复续跑仅适用于已有调查计划的新版 analyze")
+        revision = {}
         if settings.research_level and phase in {"run","discover","analyze"}:
             if not settings.llm_enabled:
                 raise typer.BadParameter("自主调查需要配置模型")
             saved = store.get("research_config") or {}
             if saved.get("input_sha256") and not fixture:
                 config.update({key: saved[key] for key in ("input_sha256", "layer")})
-            if store.get("manifest") and {k: v for k, v in saved.items() if k != "scope_sha256"} != config:
-                raise typer.BadParameter("请使用新的运行编号，避免不同研究配置混用")
+            previous = {k: v for k, v in saved.items() if k != "scope_sha256"}
+            if store.get("manifest") and previous != config:
+                changed = {k for k in previous.keys() | config.keys() if previous.get(k) != config.get(k)}
+                if not resume_repaired or not changed <= {"git_commit", "source_sha256", "tool_version"}:
+                    raise typer.BadParameter("请使用新的运行编号，避免不同研究配置混用")
+                revision = {k: {"before": previous.get(k), "after": config.get(k)} for k in sorted(changed)}
         elif phase in {"run","discover","analyze"} and store.get("research_config"):
             raise typer.BadParameter("请使用原自主调查配置或新的运行编号")
         prior = store.get("manifest")
@@ -132,7 +141,10 @@ def execute_run(ctx: typer.Context, phase: str, store: Store) -> None:
         if settings.research_level and phase in {"run", "discover", "analyze"}:
             if settings.harness_version != "legacy":
                 import hashlib
-                config["scope_sha256"] = hashlib.sha256(scope.model_dump_json().encode()).hexdigest()
+                exclude = {"ecosystem_impact"} if scope.ecosystem_impact is None else None
+                config["scope_sha256"] = hashlib.sha256(scope.model_dump_json(exclude=exclude).encode()).hexdigest()
+            if revision:
+                store.event("harness_repair_resume", {"changes": revision, "completed_evidence_retained": True})
             store.put("research_config", config)
         if reuse_from:
             source = source or Store(data_dir, reuse_from)
@@ -145,7 +157,8 @@ def execute_run(ctx: typer.Context, phase: str, store: Store) -> None:
                        "llm_endpoint": public_url(str(settings.openai_base_url)) if settings.llm_enabled else "",
                        "openalex_key_present": bool(settings.openalex_api_key and settings.openalex_api_key.get_secret_value()),
                        "semantic_scholar_key_present": bool(settings.semantic_scholar_api_key and settings.semantic_scholar_api_key.get_secret_value()),
-                       "brave_key_present": bool(settings.brave_search_api_key and settings.brave_search_api_key.get_secret_value()),
+                       "web_search_provider": settings.web_search_provider,
+                       "tavily_key_present": bool(settings.tavily_api_key and settings.tavily_api_key.get_secret_value()),
                        "unpaywall_enabled": bool(settings.scholarly_email)}
             store.event("phase_start", {"phase": phase, **runtime})
             web = Web(store, scope.http_budget, settings.scholarly_email, cache_only=cache_only,

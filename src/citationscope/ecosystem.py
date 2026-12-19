@@ -25,17 +25,17 @@ def anchor(paper, text):
     return ""
 
 
-def investigate(web, paper):
+def investigate(web, paper, *, github=True, huggingface=True):
     repo, name = PROJECTS.get(paper.arxiv_id, ("", paper.title.split(":")[0]))
     repos = re.findall(r"github\.com/([\w.-]+/[\w.-]+)", paper.abstract)
     if repo:
         repos.append(repo)
-    if not repos and 3 <= len(name) <= 35:
+    if github and not repos and 3 <= len(name) <= 35:
         found = web.json("https://api.github.com/search/repositories", "GitHub",
                          params={"q": name + " in:name", "per_page": 2}) or {}
         repos.extend(item["full_name"] for item in found.get("items", []))
     records = []
-    for slug in dict.fromkeys(item.rstrip(".") for item in repos):
+    for slug in dict.fromkeys(item.rstrip(".") for item in repos if github):
         base = "https://api.github.com/repos/" + slug
         info = web.json(base, "GitHub") or {}
         if not info.get("html_url"):
@@ -48,7 +48,7 @@ def investigate(web, paper):
         records.append(dict(platform="GitHub", name=slug, url=info["html_url"], at=web.last_fetched_at,
                             basis=match or "论文摘要链接", stars=info["stargazers_count"], forks=info["forks_count"],
                             updated=info.get("pushed_at"), source=base + "/readme"))
-    if 3 <= len(name) <= 45:
+    if huggingface and 3 <= len(name) <= 45:
         for kind in ("models", "datasets", "spaces"):
             url = "https://huggingface.co/api/" + kind
             items = web.json(url, "Hugging Face", params={"search": name, "limit": 20, "full": "true"}) or []

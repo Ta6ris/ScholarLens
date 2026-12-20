@@ -88,5 +88,8 @@ def report(root):
         evidence=rows,high_value_evidence=cases,important_people=people,important_teams=[],ecosystem=[],
         impact_claims=claims,research_traces=traces,agent=agent,coverage=coverage).items():
         save(root/(key+'.json'),value)
+    if spec['version']=='9.8':
+        from .scholar_report import generate
+        generate(root)
     return summary
 

@@ -64,6 +64,15 @@ def result(run: str):
         return archive(path)
     if not (path / "coverage.json").exists():
         raise HTTPException(404)
+    if (path/"scope.json").is_file() and json.loads((path/"scope.json").read_bytes()).get("version") in {"9.2","9.3"}:
+        data={name:json.loads((path/(name+".json")).read_bytes())
+              for name in (*files,"agent","research_traces","impact_claims") if (path/(name+".json")).is_file()}
+        notes=path/"review_notes.json"
+        if notes.exists():
+            review=json.loads(notes.read_bytes())
+            for item in data["evidence"]:
+                item["note"]=review.get(item["code"],"")
+        return data
     data = {}
     for name in files:
         source = path / (name + ".json")
@@ -95,6 +104,8 @@ def pdf(digest: str):
     if not re.fullmatch("[a-f0-9]{64}", digest):
         raise HTTPException(404)
     path = Path("data/blobs") / digest[:2] / digest
+    if not path.is_file():
+        path=next((p for p in root.glob("*/cache/blobs/"+digest[:2]+"/"+digest) if p.is_file()),path)
     if not path.is_file():
         raise HTTPException(404)
     with path.open("rb") as stream:
@@ -164,6 +175,8 @@ def start(run, config):
 def launch(request: Request, form: Launch):
     guard(request)
     config = runs()["profiles"][form.profile] | form.model_dump(exclude={"profile"})
+    if config["fulltext_limit"]<config["representatives"]:
+        raise HTTPException(422,"正式调查预算少于代表作数")
     run = datetime.now().strftime("web-%Y%m%d-") + uuid4().hex[:8]
     jobs.mkdir(parents=True, exist_ok=True)
     path = jobs / (run + ".json")
@@ -186,6 +199,21 @@ def control(request: Request, run: str, action: Literal["pause", "resume"]):
             proc.terminate()
             proc.wait(timeout=10)
     return {"run": run}
+
+
+class Preview(BaseModel):
+    page: int = Field(ge=1)
+    quote: str = Field(max_length=3000)
+
+
+@app.post("/api/preview/{digest}")
+def preview(digest: str, body: Preview):
+    from .console_preview import render
+    path = pdf(digest).path
+    try:
+        return render(path, body.page, body.quote)
+    except (ValueError, IndexError, RuntimeError) as exc:
+        raise HTTPException(422, "Cannot render page") from exc
 
 
 app.mount("/", StaticFiles(directory=Path(__file__).with_name("static"), html=True), name="console")

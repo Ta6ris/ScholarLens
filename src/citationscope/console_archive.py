@@ -43,7 +43,9 @@ def result(path):
             work["picks"].append(dict(id=eid,title=r["title"],cid=code+" · "+r["id"],why=x["lead"]["why"],
                                       sources=x["sources"],grade="A" if r["A"] else "B" if r["B"] else ""))
             steps = r["steps"]
-            traces.append(dict(evidence_id=eid,stop=r["stop"],reason=steps[-1].get("question"),
+            spans = {key: {k: item.get(k) for k in ("page", "text", "section")}
+                     for key, item in r.get("map", {}).items()}
+            traces.append(dict(evidence_id=eid,stop=r["stop"],spans=spans,reason=steps[-1].get("question"),
                                steps=[dict(s,arg=s.get("where"),result=s.get("receipt")) for s in steps]))
             for i,s in enumerate(steps):
                 received = [str(q.get("kind"))+" · "+q["status"] for q in s.get("receipt",[])]

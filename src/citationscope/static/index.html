@@ -3,19 +3,22 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ScholarLens · 学术影响力调研</title>
-<link rel="stylesheet" href="/style.css?v=graph-controls">
+<link rel="stylesheet" href="/style.css?v=nav89">
 <link rel="stylesheet" href="/ecosystem-panel.css?v=scholar-impact-20261219">
-<script defer src="/console.js?v=archive89-graph"></script>
+<script defer src="/boards.js?v=nav89"></script>
+<script defer src="/console.js?v=nav89"></script>
 </head>
 <body>
-<aside>
-<div class="logo"><i></i>ScholarLens</div>
+<aside id="rail">
+<div class="brandline">
+<button id="menu" aria-label="导航菜单" aria-expanded="false" aria-controls="navigation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+<div class="logo"><i></i>ScholarLens</div></div>
 <button class="create" data-tab="new">＋　发起调研</button>
-<nav></nav>
+<nav id="navigation" aria-label="主导航"></nav>
 <div class="foot">本地研究工作台<br>上海交通大学 · NLP</div>
 </aside>
 <main>
-<header><b id="section">调研总览</b><select id="runs" aria-label="运行记录"></select></header>
+<header><div class="crumb"><span id="category">调研工作台</span><b id="section">调研总览</b></div><label class="run-label"><span>运行记录</span><select id="runs" aria-label="运行记录"></select></label></header>
 <div id="live"></div>
 <article id="view">正在读取本地调查…</article>
 </main>

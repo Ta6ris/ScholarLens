@@ -14,6 +14,7 @@ function benchmarkView(){
       ['98grounding','w/o Grounding','移除证据绑定与校验反馈，仅提交页码和原文']
     ]]
   ]
+  if(byArm.has('98memory'))experiments[1][2].push(['98memory','w/o Memory','只保留当前观察，不传历史、累计证据或已接受事实'])
   function panel([heading,note,arms]){
     const rows=arms.map(([id,name,hint])=>{
       const r=byArm.get(id)

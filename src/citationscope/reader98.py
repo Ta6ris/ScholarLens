@@ -12,6 +12,7 @@ def neighbors(spans,keys):
     return {j for i,k in enumerate(order) if k in keys for j in order[max(0,i-1):i+3] if spans[j]['page']==spans[k]['page']}
 
 def run(info,pages,call,arm='full'):
+    memoryless=arm=='memory'
     fixed=arm=='planning'
     plain=arm=='grounding'
     base={k:v for k,v in info.items() if k not in ('anchors','initial','contribution_types','reference','focus_name')}
@@ -34,8 +35,15 @@ def run(info,pages,call,arm='full'):
         data=dict(base,visible=list(visible.values()) if plain else visible,remaining=8-i,
                   history=[(t['action'],t['query'],t['added']) for t in trace],
                   partially_read=[p for p in agenda if any(k not in seen and v['page']==p for k,v in spans.items())])
+        if memoryless:
+            # Keep only static task inputs and this observation. No prior actions,
+            # dynamic coverage map, saved facts or rejected payloads.
+            data.pop('history')
+            if i:data.pop('partially_read')
         if repair:data['repair']=repair
         instruction=prompt
+        if memoryless:
+            instruction=instruction.split('During repair')[0]+' Only the current observation is available. Each tool result replaces it. On validation error submit the entire report again from current visible IDs.'
         if fixed:instruction+=(' Observe only; return JSON {gap}. Reading is scheduled.' if i<len(schedule) else ' Return final report now.')
         q=call(i,instruction,data)
         action=q.get('next')
@@ -58,14 +66,18 @@ def run(info,pages,call,arm='full'):
                 elif not any(duplicate(fact,old) for old in saved):saved.append(fact)
             if not plain and step['errors'] and not repair and i<7:
                 repair=dict(rejected=step['errors'],accepted=[z['statement'] for z in saved])
+                if memoryless:
+                    repair=dict(errors=[str(e[1]).split(':')[0] if isinstance(e,list) else e for e in step['errors']])
+                    saved.clear()
                 continue
             step['stop']='incomplete' if step['errors'] else 'complete'
             break
-        if action=='page':new=[k for k,v in spans.items() if v['page']==term and k not in seen][:40]
+        if action=='page':new=[k for k,v in spans.items() if v['page']==term and (memoryless or k not in seen)][:40]
         else:
             hits=[k for k,v in spans.items() if len(norm(term))>=3 and norm(term) in norm(v['quote'])][:18]
             new=neighbors(spans,hits) if arm!='observation' else hits
         step['added']=len(set(new)-seen)
-        seen.update(new)
+        if memoryless:seen=set(new)
+        else:seen.update(new)
     return dict(facts=saved,trace=trace,identity=q.get('identity',''))
 

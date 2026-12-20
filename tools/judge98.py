@@ -102,4 +102,8 @@ def evaluate(new=False):
             if not items.keys()<=votes.keys():raise RuntimeError(k)
             if not path.exists():save(path,votes)
     with ThreadPoolExecutor(14) as pool:list(pool.map(one,sorted(groups)))
+# Register the additional arm only after collection is complete.
+# The original blind rubric and source extraction stay locked.
+if len(list((out/'memory/results').glob('*.json')))==60:
+    newpairs.append('memory')
 if __name__=='__main__':evaluate('new' in sys.argv)

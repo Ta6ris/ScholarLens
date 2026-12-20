@@ -252,7 +252,7 @@ export const renderEcosystemPanel = (() => {
         new URL(row.sourceUrl).pathname.split('/')[1] : actor
       const subject=publisher||'文章发布者'
       if(category==='TECHNICAL_TUTORIAL')return subject+'发布了「'+work+'」的使用教程，公开了运行或实现方式。'
-      if(category==='PUBLIC_HOSTED_API')return subject+'公开提供基于「'+work+'」的在线 API。现有证据支持服务已公开，客户使用情况仍缺少证据。'
+      if(category==='PUBLIC_HOSTED_API')return subject+'公开提供基于「'+work+'」的在线 API。现有证据支持服务已公开。'
       return '原文显示，'+subject+'围绕「'+work+'」'+webActions[category]+'。'
     }
     return '现有原文可以回查，能够确认的具体影响仍需结合原始材料判断。'

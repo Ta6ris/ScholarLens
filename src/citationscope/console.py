@@ -60,7 +60,14 @@ def result(run: str):
         snapshot = root / "benchmark98/console.json"
         if not snapshot.is_file():
             raise HTTPException(404)
-        return json.loads(snapshot.read_bytes())
+        data = json.loads(snapshot.read_bytes())
+        impact = snapshot.with_name("ecosystem_impact.json")
+        if impact.is_file():
+            supplement = json.loads(impact.read_bytes())
+            data["ecosystem_impact"] = supplement
+            if "assets" in supplement:
+                data["ecosystem"] = supplement["assets"]
+        return data
     if run == "v89-full":
         from .console_archive import combined
         if not (root / "v89-state-01" / "freeze.json").exists():

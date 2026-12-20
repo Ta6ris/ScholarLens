@@ -15,7 +15,7 @@ body{margin:0;font:15px/1.65 "Segoe UI","Microsoft YaHei",sans-serif;color:var(-
 #rail nav button[aria-current]::before{content:"";position:absolute;left:0;height:19px;width:3px;background:#74e2c8;border-radius:2px}
 #rail .create{justify-content:center;gap:7px;background:#89e6d2;color:#0e3540;font-weight:650;margin:4px 0 2px}
 #rail .create svg{color:inherit;stroke-width:2}
-#rail .create:hover{background:#a5f1de}
+#rail .create:hover{background:#a5f1de;color:#0e3540}
 #rail #menu{display:none}
 .nav-group{display:grid;gap:3px;margin:22px 0}
 .group-label{font-size:12px;color:#92b2bc;letter-spacing:1.2px;padding:0 14px 5px}
@@ -33,7 +33,7 @@ body{margin:0;font:15px/1.65 "Segoe UI","Microsoft YaHei",sans-serif;color:var(-
   #rail #menu svg{color:#fff;width:21px;height:21px}
   #rail .create{margin:0;min-height:34px;padding:6px 11px;font-size:13px}
   #rail nav,.foot{display:none}
-  #rail.expanded nav{display:block;position:absolute;top:100%;left:0;width:min(325px,100%);max-height:calc(100dvh - 70px);overflow:auto;padding:0 14px 10px;background:#102c38;border-radius:0 0 14px 0;box-shadow:0 15px 32px #112a3636}
+  #rail.expanded nav{display:block;position:absolute;top:100%;left:0;width:min(325px,100%);max-height:calc(100dvh - 70px);overflow:auto;padding:0 14px 10px;background:#102c38;border-radius:0 0 14px 0;box-shadow:0 15px 32px #00000036}
   .nav-group{margin:12px 0;gap:2px}
   main>header{padding:10px 4%;gap:8px}
   .crumb span,.run-label span{display:none}

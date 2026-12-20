@@ -495,11 +495,11 @@ function paperGraph(){
 }
 async function eco(){
   const root=$('view'), current=run
-  if(data.frozen){
+  const result=data.ecosystem_impact
+  if(data.frozen&&!result){
     root.innerHTML=title('开源与产业','本轮仅调查论文引用，未运行生态分析。可切换至包含生态结果的运行记录。')
     return
   }
-  const result=data.ecosystem_impact
   const archived=meta.runs.includes(ecosystemRun)&&run!==ecosystemRun ?
     '/?run='+encodeURIComponent(ecosystemRun)+'&view=eco' : ''
   const options={run,archived,assets:data.ecosystem,adoption:data.adoption,
@@ -512,7 +512,7 @@ async function eco(){
   }
   root.innerHTML='<p role="status">正在加载生态影响面板…</p>'
   try {
-    const {renderEcosystemPanel}=await import('/ecosystem-panel.js?v=shared-featured-cards')
+    const {renderEcosystemPanel}=await import('/ecosystem-panel.js?v=hosted-api-copy')
     if(page==='eco'&&run===current)renderEcosystemPanel(root,result,options)
   } catch(error) {
     if(page!=='eco'||run!==current)return

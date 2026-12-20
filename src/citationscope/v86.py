@@ -106,13 +106,14 @@ def intact(rt,h):
     return path.is_file() and hashlib.sha256(path.read_bytes()).hexdigest()==path.name
 
 
-def verify_author_identity(rt,edge,doc,front,i,h,links):
+def verify_author_identity(rt,edge,doc,front,i,h,links,*,extra_binding=None):
     a=edge.paper.authors[i-1]
     org=h["affiliation"]
     if (not org or not intact(rt,h) or ("roster" in h and not intact(rt,h["roster"]))
             or sum(normalized(x.name)==normalized(a.name) for x in edge.paper.authors)!=1):
         return None
     loc=byline(front,a.name,org)
+    if not loc and extra_binding:loc=extra_binding(front,a.name,org)
     if not loc:
         return None
     ids=[v for v in (a.openalex_id,a.orcid,a.semantic_id) if v]

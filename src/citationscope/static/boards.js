@@ -77,8 +77,8 @@ function replay(){
       <div class="player"><button id="prev" aria-label="上一步">‹</button><button id="play" class="primary">▶ 播放</button><button id="next" aria-label="下一步">›</button><input type="range" id="seek" min="0" aria-label="回放进度"><b id="counter"></b></div>
       <div id="timeline"></div><div id="state"></div></section><section id="paper"></section></div>`
   let e,t,i=0,playing=false
-  const labels={anchor:'定位引用',read_context:'补读上下文',read_section:'阅读章节',read_page:'阅读页面',search_document:'全文检索',finish:'提交结论',review:'复核证据',redisplay:'重新查看'}
-  const endings={FINISHED:'正常结束',PARTIAL:'部分完成',LIMIT_REACHED:'达到上限',REJECTED:'未通过'}
+  const labels={page:'阅读页面',search:'全文检索',anchor:'定位引用',read_context:'补读上下文',read_section:'阅读章节',read_page:'阅读页面',search_document:'全文检索',finish:'提交结论',review:'复核证据',redisplay:'重新查看'}
+  const endings={complete:'完成',incomplete:'未完成',FINISHED:'正常结束',PARTIAL:'部分完成',LIMIT_REACHED:'达到上限',REJECTED:'未通过'}
   function stop(){clearInterval(timer);playing=false;$('play').textContent='▶ 播放'}
   function stepName(s){const k=(s.where||s.action).split(':')[0];return labels[k]||k}
   function draw(){
@@ -104,6 +104,14 @@ function replay(){
       ${s.errors?.length?'<details><summary>校验反馈 · '+s.errors.length+'</summary>'+esc(s.errors.join(' · '))+'</details>':''}
       ${facts.length?'<details><summary>截至本步仍在最终记录中的事实</summary>'+facts.map(q=>entry(chip(names[q.kind]||q.kind)+esc(q.statement))).join('')+'</details>':''}
       <div class="actions">${button(e.evidence_id,'最终调查结果 ↗')}<button class="link" data-board="papers">论文关系 →</button></div>`
+    if(data.benchmark){
+      $('state').innerHTML='<div class="row"><h2>'+esc(stepName(s))+'</h2>'+tag(last?endings[t.stop]||t.stop:'本轮可见 '+refs.length+' 个片段',true)+'</div>'+
+        (s.arg?entry('工具参数 · '+esc(s.arg)):'')+'<p class="reason">'+esc(s.question||'')+'</p>'+
+        (['page','search'].includes(s.action)?entry('新增片段 · '+esc(s.gained)):'')+
+        (s.errors.length?entry('校验反馈 · '+esc(s.errors.join(' · '))):'')+
+        (last?entry('最终提交 '+t.submitted+' 条事实，复核通过 '+t.accepted+' 条'):'')+
+        '<div class="actions">'+button(e.evidence_id,'最终调查结果 ↗')+'</div>'
+    }
     if(items.length)paperView($('paper'),e,items)
     else $('paper').innerHTML='<p>本步未保存可定位的阅读片段。</p>'
     $('state').onclick=event=>{
@@ -158,13 +166,15 @@ function graph(){
   if(graphMode==='papers')return paperGraph()
   const people=graphMode==='people'
   $('view').innerHTML=title('影响力图谱',people?'连线表示学者参与了引用论文，评价归属作者团队。':'技术主题按原文人工归纳。每条流带代表一篇引用工作的一种已确认用途。')+
-    tabs()+'<div id="relationTop" class="row"></div><div class="atlas"><section class="card chart" id="relations"></section><section class="card" id="inspector"></section></div>'
+    tabs()+'<div id="pendingPeople"></div><div id="relationTop" class="row"></div><div class="atlas"><section class="card chart" id="relations"></section><section class="card" id="inspector"></section></div>'
   if(people)peopleGraph()
   else flowGraph()
 }
 const curve=(a,b,c,d)=>`M${a} ${b} C${(a+c)/2} ${b},${(a+c)/2} ${d},${c} ${d}`
 const labelNode=(x,y,text,attr,color,width)=>`<button class="node" ${attr} style="left:${x}%;top:${y}px;width:${width}%;--tone:${color}" title="${esc(text)}">${esc(text)}</button>`
 function peopleGraph(){
+  const leads=data.evidence.filter(e=>e.pending?.length)
+  if(leads.length)$('pendingPeople').innerHTML='<details><summary>待核验学者线索 · '+leads.flatMap(e=>e.pending).length+' 条（未计入图谱）</summary>'+leads.map(e=>pendingInfo(e)+button(e.evidence_id,e.citing.title)).join('')+'</details>'
   const byPerson=new Map(),edges=[]
   works().forEach((w,i)=>forWork(w).forEach(e=>scholars(e).forEach(p=>{
     const id=p.person_id

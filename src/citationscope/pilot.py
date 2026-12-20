@@ -85,6 +85,8 @@ def trial(rows, scope, scholarly, model=None, *, prepare_only=False):
     old_defaults = not model or model.settings.harness_version in {"legacy", "V0"}
     hints = (json.loads(path.read_text(encoding="utf8")) if path.is_file()
              and (scope.research_sources or old_defaults and scope.scholar == "Kai Yu") else {})
+    if not prepare_only and getattr(scholarly,"prepare_trials",None):
+        scholarly.prepare_trials(choices)
     held_out = []
     for row in choices:
         target = Paper.model_validate(row["paper"])

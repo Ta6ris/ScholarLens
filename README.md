@@ -2,6 +2,47 @@
 
 上海交通大学自然语言处理课程项目。以俞凯教授为首轮调查对象，筛选其代表作，检索发表后引用这些论文的文献，核查正文引用及作者公开身份，生成可回查的中文调研报告。
 
+## 快速启动 Demo（V8.9）
+
+在项目根目录（含 `pyproject.toml`）打开终端。需要 Python 3.11 或更高版本。浏览已有结果无需配置 API Key、下载 PDF 或重新运行实验。
+
+**Windows PowerShell** 首次运行时执行全部三行，后续只需执行最后一行。
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -e ".[web]"
+.\.venv\Scripts\python.exe -m citationscope.console
+```
+
+**macOS / Linux** 同样只需首次创建环境并安装依赖。
+
+```bash
+python3 -m venv .venv
+.venv/bin/python -m pip install -e ".[web]"
+.venv/bin/python -m citationscope.console
+```
+
+保持终端运行，打开 [V8.9 三篇代表作调研总览](http://127.0.0.1:8765/?run=v89-full&view=home)。选择 StateNet、F5-TTS 或 META-GUI，查看 60 篇引用文献的检索过程、影响力图谱、原文证据和 Agent 决策轨迹。按 `Ctrl+C` 停止服务。
+
+- 如果看不到 `v89-full`，请确认从项目根目录启动，并保留仓库中的 `outputs/v89-main-01/` 和 `outputs/v89-state-01/` 两个完整归档。
+- 如果默认端口 8765 已被占用，可将启动命令中的 `-m citationscope.console` 替换为 `-m uvicorn citationscope.console:app --host 127.0.0.1 --port 8767`，再打开 [备用端口的 Demo](http://127.0.0.1:8767/?run=v89-full&view=home)。
+
+## 新调查默认自动选择代表作（V9.0）
+
+配置模型后，命令行和工作台新建任务共用 `discover → analyze → export` 流程。未设置 HARNESS_VERSION 时，新调查默认使用 V9.0。检查旧 .env 中是否仍显式指定旧版本。历史 Demo 的固定三篇仅供回放。
+
+```powershell
+.venv/Scripts/python -m citationscope.cli --config configs/auto.json --run-id auto-01 run
+```
+
+在学者范围配置中设置姓名、机构或主页、年份、名额和预算，无需提供论文标题。用 discover 代替 run 可只执行选作和引文检索。自动流程会消歧、合并发表版本、计算学术影响与近期增长等信号，按 pilot_works 选择试查或直接选作，然后复核代表作组合。使用相同编号续跑时复用已选作品，重新选作请换新编号。
+
+查看 outputs/auto-01/ 下的 representative_ranking.json 获取评分与入选理由。investigation_candidates.jsonl 保存 V9.0 候选及轨迹，仅与已定位引用和规则判断一致的结果进入通用分类，候选不直接计入高价值结果。
+
+后续版本保留自动发现作为正式入口，冻结代表作或固定 PDF 只用于显式配对实验。升级阅读器时运行 tests/test_v90.py 中的选作到报告集成测试。
+
+## 研究与历史实验
+
 [自主调研模式与小样本评测](RESEARCH_AGENT.md)
 
 [V8.7 配对实验报告](outputs/v87-main-01/ScholarLens_V8_7_Analysis_Handoff.md) · [40 篇逐篇对照](outputs/v87-main-01/paired.csv) · [决策与原文](outputs/v87-main-01/chains.md)
@@ -10,9 +51,9 @@
 
 [V7 选文与单 Agent 调查实验](V7_RUNBOOK.md) 提供独立的题录预检、固定池对照、正式自主入口和离线复盘命令。V7 复用 V6.7 关系阅读器，保留原命令行默认版本。
 
-## 当前主版本 V6.7
+## 历史版本 V6.7
 
-命令行未指定 `HARNESS_VERSION` 时使用 V6.7。已配置的环境变量优先，旧版运行请显式指定原版本。主流程由单个 Agent 选择调查动作，程序核对原文、记录提交回执并生成已确认事实清单。以 `research_traces.jsonl` 中的 `confirmed` 和 `high_value_evidence.json` 为准，结束理由可能早于最后一次裁决。
+复现 V6.7 时显式设置 `HARNESS_VERSION=V6.7`。已配置的环境变量优先，旧版运行请显式指定原版本。主流程由单个 Agent 选择调查动作，程序核对原文、记录提交回执并生成已确认事实清单。以 `research_traces.jsonl` 中的 `confirmed` 和 `high_value_evidence.json` 为准，结束理由可能早于最后一次裁决。
 
 完成下方安装并配置模型接口后，可用以下 PowerShell 命令从学者主页启动三篇代表作调查。配置文件开启 12 篇作品试查，计划每篇代表作取 15 条候选，最多核查 45 条。使用新的运行编号可隔离既有结果。
 

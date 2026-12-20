@@ -18,7 +18,7 @@ def preceding(span,blocks):
     return re.split(r"(?<=[.!?])\s+",head)[-1][-220:]
 
 
-def card(rt,d,x,db):
+def card(rt,d,x,db,*,scholar=None,people=None):
     edge=core.edge_for(d,x)
     doc=core.Document.model_validate(x["doc"])
     if not all(s["version"]==doc.sha256 for s in x["spans"]):
@@ -26,13 +26,13 @@ def card(rt,d,x,db):
     blocks=core.read_document(doc,edge.paper,rt.store)
     hints=[]
     for i,a in enumerate(edge.paper.authors,1):
-        if normalized(a.name)==normalized(core.SCHOLAR):
+        if normalized(a.name)==normalized(core.SCHOLAR if scholar is None else scholar):
             continue
         for claim in db.get(normalized(a.name),[]):
             hints.append(dict(position=i,name=a.name,title=claim["title"],
                 match="institution" if v81.aligned(a,claim) else "name only"))
     if hints:
-        verified={(q["author_position"],h["title"]) for q in v81.profiles(rt,edge,doc)
+        verified={(q["author_position"],h["title"]) for q in (v81.profiles(rt,edge,doc) if people is None else people)
                   for h in q["distinctions"]}
         for h in hints:
             if (h["position"],h["title"]) in verified:

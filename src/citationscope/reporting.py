@@ -598,6 +598,11 @@ def _export_snapshot(store: Store, output: Path) -> None:
     records = [e for e in events if e["event"] == "research_result"]
     if records:
         jsonlines(output / "research_traces.jsonl", records)
+        if any("candidate_report" in row for row in records):
+            jsonlines(output / "investigation_candidates.jsonl", (
+                {"evidence_id": key, "report": row["candidate_report"]}
+                for key, row in {r["evidence_id"]: r for r in records}.items()
+                if "candidate_report" in row))
         current = {e["evidence_id"]: store.get("research:" + e["evidence_id"]) or e
                    for e in records if e["evidence_id"] in evidence}
         jsonlines(output / "impact_claims.jsonl", (

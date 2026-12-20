@@ -45,11 +45,19 @@ class Model:
         self.resume_index = {json.dumps([e["prompt"],e["input"]],ensure_ascii=False,sort_keys=True): e
                              for e in self.store.events("llm") if e.get("result")=="parsed" and "input" in e}
 
-    def ask(self, name: str, payload: dict) -> dict | None:
+    def ask(self, name: str, payload: dict, *, experiment_prompt=None) -> dict | None:
         self.last_outcome = "model_unavailable"
         if not self.settings.llm_enabled:
             return None
-        prompt = files("citationscope.prompts").joinpath(name + ".md").read_text(encoding="utf-8")
+        if experiment_prompt:
+            prompt=experiment_prompt
+        elif name == "facts_v91":
+            from .v91 import FORMAT, GUIDE
+            prompt = FORMAT + GUIDE + " Later send deltas only. Use withdraw:[IDs] to correct prior facts."
+        elif name == "facts_v90":
+            from .v90 import TASK as prompt
+        else:
+            prompt = files("citationscope.prompts").joinpath(name + ".md").read_text(encoding="utf-8")
         if name=="facts_v67" and payload.get("target_contributions"):
             prompt += ("\nException to the joint-list restriction: explicit shared benchmark use "
                        "may be reported as joint ACTUAL_USE with the complete marked source.clause. "
@@ -61,7 +69,7 @@ class Model:
             {"role": "system", "content": prompt},
             {"role": "user", "content": json.dumps(payload, ensure_ascii=False)},
         ]}
-        if name in {"facts_v62","facts_v63","facts_v64","facts_v65","facts_v66","facts_v67","facts_v88"}:
+        if experiment_prompt or name in {"facts_v95","facts_v94","facts_v93","audit92","v85_order","v86_identity","facts_v62","facts_v63","facts_v64","facts_v65","facts_v66","facts_v67","facts_v88","facts_v90","facts_v91"}:
             body["response_format"] = {"type": "json_object"}
         if self.settings.disable_thinking:
             body["enable_thinking"] = False
@@ -195,7 +203,7 @@ class Model:
                 if status and 400 <= status < 500 and status not in {408, 429}:
                     break
                 if status == 200:
-                    if name == "facts_v61" or (name in {"facts_v62","facts_v63","facts_v64","facts_v65","facts_v66","facts_v67","facts_v88"} and attempt):
+                    if name == "facts_v61" or (name in {"facts_v62","facts_v63","facts_v64","facts_v65","facts_v66","facts_v67","facts_v88","facts_v90","facts_v91"} and attempt):
                         break  # runtime owns the single format repair
                     if name == "facts_v6" and (attempt or payload.get("repair")):
                         break

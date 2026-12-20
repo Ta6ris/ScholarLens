@@ -120,7 +120,7 @@ def signature(settings: Settings, fixture: LabInput | None = None):
                              "retries": settings.model_retries, "rpm": settings.openai_requests_per_minute,
                              "endpoint": str(settings.openai_base_url).split("?")[0]},
         "source_parameters": {"openalex_rpm": settings.openalex_requests_per_minute,
-                              **({"citation_graph_limit":settings.citation_graph_limit} if settings.harness_version=="V6.8" else {}),
+                              **({"citation_graph_limit":settings.citation_graph_limit} if settings.harness_version in {"V6.8", "V9.0", "V9.1"} else {}),
                               "retry_wait": settings.source_wait_seconds},
         "workers": settings.research_workers, "mixed_models": False,
     }

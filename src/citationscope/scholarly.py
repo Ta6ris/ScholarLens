@@ -312,7 +312,7 @@ class Scholarly:
                     return
             found.append((paper, [link]))
 
-        wide = getattr(self.settings,"harness_version",None)=="V6.8"
+        wide = getattr(self.settings,"harness_version",None) in {"V6.8", "V9.0", "V9.1", "V9.2", "V9.3", "V9.4", "V9.5", "V9.7","V9.8"}
         depth = self.settings.citation_graph_limit if wide else cap+4
         identifier = target.openalex_id
         self.citation_gap = ""

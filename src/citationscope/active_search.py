@@ -20,7 +20,7 @@ def expand(model, scholarly, scope, target, cohort):
     graph = [Paper.model_validate(x["paper"]) for x in cohort["pool"]
              if x["relations"] != ["research_search_unverified"]]
 
-    joint = getattr(model.settings,"harness_version",None)=="V6.8"
+    joint = getattr(model.settings,"harness_version",None) in {"V6.8", "V9.0", "V9.1", "V9.2", "V9.3", "V9.4", "V9.5", "V9.7","V9.8"}
     if joint and not state["leads"] and not state["finished"]:
         from .v68 import shortlist
         for p in shortlist(graph,target,80):

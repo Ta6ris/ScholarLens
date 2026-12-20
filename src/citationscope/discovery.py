@@ -97,6 +97,7 @@ def representative_shortlist(works: list[tuple[Paper, str]], scope: Scope) -> li
 
 def select_representatives(works: list[tuple[Paper, str]], scope: Scope, model: Model, scholarly=None) -> tuple[list[Representative], list[dict]]:
     adaptive = model.settings.mechanism("progress")
+    works = list(works)
     ranked = representative_shortlist(works, scope)
     if adaptive:
         for row in ranked:
@@ -195,6 +196,16 @@ def select_representatives(works: list[tuple[Paper, str]], scope: Scope, model: 
             row.setdefault("evidence_gap", "尚未取得充分试查材料")
             if row["selected"]:
                 row["portfolio_status"] = "SELECTED"
+    # Keep excluded version identifiers auditable without adding duplicate candidates.
+    if exclusions:
+        keys = {row["key"] for row in ranked}
+        for paper, source in works:
+            ids = {paper.key, paper.doi, paper.arxiv_id, paper.openalex_id, paper.semantic_id}
+            if paper.key not in keys and exclusions.intersection(ids):
+                audit = representative_shortlist([(paper, source)], scope)[0]
+                audit.update(selected=False, selection_reason="按配置排除的合并版本。", audit_only=True)
+                ranked.append(audit)
+                keys.add(paper.key)
     return output, ranked
 
 

@@ -51,7 +51,7 @@ const table = (heads,rows) => `<div class="scroller"><table><thead><tr>${heads.m
 const metrics = pairs => `<div class="metrics">${pairs.map(([title,value])=>`<div class="card metric"><small>${title}</small><strong>${count(value)}</strong></div>`).join('')}</div>`
 const bar = (label,n,total) => `<div class="row">${esc(label)}<b>${n} / ${total}</b></div><div class="track"><i style="width:${100*n/Math.max(1,total)}%"></i></div>`
 const title = (name,sub) => `<h1>${esc(name)}</h1><p class="sub">${esc(sub)}</p>`
-const displayName = s => String(s).replace(/Towards Universal Dialogue State Track(?:ing)?/gi,'StateNet')
+const displayName = s => String(s).replace(/^Towards Multi-modal Conversational Agents on Mobile GUI$/i,'META-GUI').replace(/Towards Universal Dialogue State Track(?:ing)?/gi,'StateNet')
 const workName = s => displayName(s).split(':')[0].slice(0,38)
 const high = id => (data.high_value_evidence||[]).filter(x=>x.evidence_id===id)
 const impact = id => high(id).length ? tag('高价值') : ''
@@ -95,6 +95,9 @@ async function load(name){
 }
 async function init(){
   meta=await api('runs')
+  const active=new URLSearchParams(location.search).get('run')
+  meta.runs=meta.runs.filter(name=>['v98-full','v89-full'].includes(name)||
+    (name===active&&sessionStorage.getItem('created:'+name)))
   $('runs').innerHTML=meta.runs.map(name=>opt(name,name)).join('')
   $('runs').onchange=()=>{
     const url=new URL(location.href)
@@ -154,7 +157,7 @@ function comparison(){
   rows.push(['正向论文 / 不同 PDF',a,b,diff(b,a),ratio(a,old.distinct_pdf_hashes),ratio(b,c.distinct_pdf_hashes)])
   return card('<div class="row"><h2>与首轮调查对比</h2>'+goto('eval','查看配对实验')+'</div><p>核查关系 '+old.attempted+' → '+c.attempted+'　不同 PDF '+old.distinct_pdf_hashes+' → '+c.distinct_pdf_hashes+'</p>'+table(['指标','首轮','本轮','增减','首轮占比','本轮占比'],rows)+'<small>首轮为 kaiyu-deep-1215。样本、模型和流程同时变化，差异不能单独归因于智能体。</small>')
 }
-const palette = {'背景引用':'#839bae','明确正面评价':'#098570','方法采用':'#3974c8','方法扩展':'#895fc4','基线比较':'#d68b37','数据集复用':'#bf5e84','知名学者引用':'#a36017'}
+const palette = {'高价值正面评价':'#007964','普通正面评价':'#208690','待核验学者线索':'#b17419','背景引用':'#839bae','明确正面评价':'#098570','方法采用':'#3974c8','方法扩展':'#895fc4','基线比较':'#d68b37','数据集复用':'#bf5e84','知名学者引用':'#a36017'}
 const paint = label => palette[label]||'#687c92'
 const chip = label => `<span class="chip" style="--tone:${paint(label)}">${esc(label==='明确正面评价'?'正面评价':label)}</span>`
 const scholars = e => (data.important_people||[]).filter(p=>p.evidence_id===e.evidence_id&&p.status==='VERIFIED')
@@ -162,12 +165,19 @@ const types = e => [...new Set([
   ...(scholars(e).length||high(e.evidence_id).some(h=>h.evidence_type.startsWith('DISTINGUISHED'))?['知名学者引用']:[]),
   ...high(e.evidence_id).flatMap(h=>(h.impact_types||[]).map(t=>({METHOD_ADOPTION:'方法采用',METHOD_EXTENSION:'方法扩展',POSITIVE_EVALUATION:'明确正面评价'})[t])).filter(Boolean)
 ])]
+const premiumPraise=e=>types(e).includes('明确正面评价')
+const pendingInfo=e=>(e.pending||[]).map(p=>entry(tag('待核验学者线索',true)+' '+esc(p.name)+'<p>名录线索 · '+esc(p.roster.join(' / '))+'。尚未确认与署名作者为同一人，不计入已核验学者。</p>')).join('')
+function shownLabels(e,all=true){
+  const labels=distinct([...types(e),...(all?citationLabels(e):[])])
+  if(all&&e.pending?.length)labels.push('待核验学者线索')
+  return labels.map(k=>k==='明确正面评价'?(premiumPraise(e)?'高价值正面评价':'普通正面评价'):k)
+}
 const workTabs = () => works().map((w,i)=>`<button data-work="${i}" aria-pressed="${!i}">${esc(workName(w.title))}</button>`).join('')
 const forWork = w => data.evidence.filter(e=>e.target.title===w.title)
 function quotes(e){
   const id=e.evidence_id
   const hits=high(id).map(h=>[h.page,h.evidence_span])
-  const facts=(data.impact_claims||[]).filter(c=>c.evidence_id===id).map(c=>[c.page,c.proof])
+  const facts=(data.impact_claims||[]).filter(c=>c.evidence_id===id).flatMap(c=>[[c.page,c.proof],...(c.evidence_fragments||[]).map(f=>[f.page,f.text])])
   const list=[...hits,...facts,...(e.excerpts||[]).map(s=>[s.page,s.quote])]
   const unique=new Map()
   for(const [p,q] of list)if(p&&q)unique.set(p+':'+q,[p,q])
@@ -175,6 +185,7 @@ function quotes(e){
 }
 
 function home(){
+  dimensions[5]=data.benchmark?'资源复用':'数据集复用'
   const c=data.coverage,s=data.manifest.scope
   const labels=Object.entries(c.verified_labels||{}).sort((a,b)=>b[1]-a[1])
   const total=labels.reduce((n,[,v])=>n+v,0)
@@ -190,7 +201,7 @@ function home(){
   $('view').innerHTML=`<div class="row"><div>${title(s.scholar_zh+'  '+s.scholar,s.institution_zh+'  ·  '+s.from_year+'–'+s.to_year+'  ·  '+data.manifest.started_at.slice(0,10))}</div>
     ${data.frozen?tag('V'+data.version+' · 冻结调查'):tag(data.validation?.valid?'自动回查通过':'本地调查')}</div>`+
     metrics([['代表作',works().length],['引用关系',c.candidates],['取得全文',c.pdf_obtained],['高价值引用论文',c.high_value.distinct_papers]])+
-    (data.frozen?'':comparison())+
+    (data.benchmark?card('<div class="row"><b>V9.8 · 端到端对比、主实验与架构消融</b>'+goto('eval','查看实验评测')+'</div>'):data.frozen?'':comparison())+
     card(`<div class="analysis">
       <div><h2>从全文到结论</h2>${bar('匹配全文',c.pdf_obtained,c.attempted)}${bar('定位引用',c.body_located,c.pdf_obtained)}${bar('核实用途',verified,c.body_located)}</div>
       <div><div class="row"><h2>引用用途</h2><small>${verified} 条核实关系 · ${total} 个用途标签</small></div>
@@ -220,13 +231,13 @@ function home(){
     const wanted=cell>=0?dimensions[cell]:labels[filter]?.[0]
     const excerpts=rows.map(e=>{
       const items=quotes(e)
-      const claim=data.impact_claims?.find(q=>q.evidence_id===e.evidence_id&&names[q.kind]===wanted)
+      const claim=data.impact_claims?.find(q=>q.evidence_id===e.evidence_id&&(names[q.kind]||q.kind)===wanted)
       const k=claim?items.findIndex(([p,q])=>p===claim.page&&q===claim.proof):0
       if(k>0)items.unshift(...items.splice(k,1))
       return items
     })
     list.innerHTML=rows.map((e,i)=>{
-      const badges=distinct([...types(e),...(wanted&&citationLabels(e).includes(wanted)?[wanted]:[])])
+      const badges=shownLabels(e)
       const items=excerpts[i]
       return `<button class="quote" data-index="${i}">${(badges.length?badges:citationLabels(e)).map(chip).join('')}<b>${esc(e.citing.title)}</b><span class="snippet">${esc(items[0]?.[1]||e.reason)}</span><small>${esc(scholars(e).map(p=>p.name).join(' · '))} ${items.length?'第 '+items[0][0]+' 页  ↗':'查看记录'}</small></button>`
     }).join('')||'<p class="sub">该代表作暂无匹配证据。</p>'
@@ -293,13 +304,13 @@ function paperView(pane,e,items=quotes(e),initial=0){
 }
 function rank(){
   if(data.frozen){
-    $('view').innerHTML=title('代表作筛选','本轮固定 '+works().length+' 篇代表作，沿用 V8.6 的引用筛选结果。')+
+    $('view').innerHTML=title('代表作筛选',data.benchmark?'按研究方向各选 1 篇代表作，再独立筛选引用论文。':'本轮固定 '+works().length+' 篇代表作，沿用 V8.6 的引用筛选结果。')+
       card(`<div class="seg" id="picks">${workTabs()}</div><div id="journey"></div>`)
     function journey(i){
       focusWork=i
       const w=works()[i]
       $('picks').querySelectorAll('button').forEach((b,n)=>b.setAttribute('aria-pressed',n===i))
-      $('journey').innerHTML=`<h2>${esc(displayName(w.title))}</h2><small>${esc(w.start)} — ${esc(w.until)}</small>
+      $('journey').innerHTML=`<h2>${esc(displayName(w.title))}</h2>${data.benchmark?tag(w.direction)+'<p>'+esc(w.shortlist[0]?.reason)+'</p><details><summary>方向排序前五名</summary>'+table(['论文','排序分'],w.shortlist.slice(0,5).map(r=>[esc(r.title),r.score?.toFixed(3)??'—']))+'</details>':'<small>'+esc(w.start)+' — '+esc(w.until)+'</small>'}
       <div class="journey">${[['多源检索',w.raw],['去重候选',w.pool],['进入排序',w.ranked],['正文调查',w.picks.length]].map(([label,n],j)=>`<div><small>0${j+1}　${label}</small><strong>${count(n)}</strong><div class="track"><i style="width:${100*n/Math.max(w.raw,1)}%"></i></div></div>`).join('')}</div>
       <details><summary>检索来源与状态</summary>${table(['来源','状态','返回量'],w.sources.map(s=>[esc(s.source),esc(s.status),esc(s.count)]))}</details>
       <details><summary>入选引用与依据 · ${w.picks.length} 篇</summary>${w.picks.map((p,i)=>entry(tag(i+1,true)+button(p.id,p.title)+'<p>'+esc(p.why)+'</p>')).join('')}</details>`
@@ -339,12 +350,12 @@ function rank(){
 function evidence(){
   $('view').innerHTML=title('证据浏览','打开关系可检查引用位置、原文、语义判定与身份依据。')+
     `<div class="tools"><input id="query" placeholder="检索论文、原文或编号"><select id="work"><option value="">全部代表作</option>${works().map(w=>opt(w.title,workName(w.title))).join('')}</select>
-    <select id="type"><option value="">全部用途</option>${['高价值','待复核','未取得全文',...Object.keys(data.coverage.verified_labels)].map(t=>opt(t,t)).join('')}</select></div>`+card('<div id="list"></div>')
+    <select id="type"><option value="">全部用途</option>${['高价值','高价值正面评价','普通正面评价','待核验学者线索','待复核','未取得全文',...Object.keys(data.coverage.verified_labels)].map(t=>opt(t,t)).join('')}</select></div>`+card('<div id="list"></div>')
   function draw(){
     const t=$('type').value,w=$('work').value,q=$('query').value.toLowerCase()
-    const rows=data.evidence.filter(e=>(!w||displayName(e.target.title)===w)&&(!q||JSON.stringify([e.code,e.candidate,e.evidence_id,e.citing.title,e.excerpts,e.reason]).toLowerCase().includes(q))&&
-      (!t||e.labels.includes(t)||(t==='高价值'&&high(e.evidence_id).length)||(t==='待复核'&&e.status==='NEEDS_REVIEW')||(t==='未取得全文'&&!e.document)))
-    $('list').innerHTML='<h2>'+rows.length+' 条核查记录</h2>'+rows.map(e=>entry((e.code?tag(e.code,true)+tag(e.stop,true):'')+impact(e.evidence_id)+(e.note?tag('复核有争议',true):'')+button(e.evidence_id,e.citing.title)+'<br>'+tag(workName(e.target.title),true)+(e.labels.length?e.labels.map(l=>tag(l)).join(''):tag(e.document?'待复核':'未取得全文',true))+'<small>'+esc(e.evidence_id)+'</small>')).join('')
+    const rows=data.evidence.filter(e=>(!w||displayName(e.target.title)===w)&&(!q||JSON.stringify([e.code,e.candidate,e.evidence_id,e.citing.title,e.pending,e.excerpts,e.reason]).toLowerCase().includes(q))&&
+      (!t||shownLabels(e).includes(t)||e.labels.includes(t)||(t==='高价值'&&high(e.evidence_id).length)||(t==='待复核'&&e.status==='NEEDS_REVIEW')||(t==='未取得全文'&&!e.document)))
+    $('list').innerHTML='<h2>'+rows.length+' 条核查记录</h2>'+rows.map(e=>entry((e.code?tag(e.code,true)+tag(e.stop,true):'')+(e.grade?tag(e.grade+' 类高价值'):impact(e.evidence_id))+(e.note?tag('复核有争议',true):'')+button(e.evidence_id,e.citing.title)+'<br>'+tag(workName(e.target.title),true)+(shownLabels(e).map(l=>tag(l)).join('')+(e.labels.length?'':tag(e.document?'待复核':'未取得全文',true)))+'<small>'+esc(e.evidence_id)+'</small>')).join('')
   }
   $('work').onchange=$('type').onchange=$('query').oninput=draw
   draw()
@@ -362,7 +373,7 @@ async function detail(id){
   $('detail').innerHTML=`<h2>${esc(e.citing.title)}</h2>${tag(e.target.title,true)}
   ${page==='graph'?'<div>'+citationLabels(e).map(label=>tag(label,true)).join('')+'</div>':''}
   <div class="dual"><div id="pdf">${link(url,'打开公开全文')}</div><div><h3>核查结果 · ${esc(id)}</h3><p>${esc(e.reason)}</p>${e.note?entry(tag('复核有争议')+esc(e.note)):''}${data.frozen?tag(e.code?e.code+' · '+e.candidate:e.candidate)+' '+tag(e.independence,true)+(e.assessment?.state==='documented_use'?tag('已有使用事实，分类器未映射'):''):''}
-  <p>${tag(e.author_overlap||'作者重合情况未知',true)}</p>
+  ${shownLabels(e).map(chip).join("")}${pendingInfo(e)}<p>${tag(e.author_overlap||'作者重合情况未知',true)}</p>
   ${independence?entry(tag(independence.status,true)+' '+esc(independence.basis||independence.limitation||'')):''}
   ${research?entry('<b>调查停止</b> '+tag(research.stop,true)+'<p>'+esc(research.reason)+'</p>'+
       Object.entries(research.questions||{}).map(([q,status])=>'<p>'+esc(q)+' '+tag(status,true)+'</p>').join('')+
@@ -425,11 +436,11 @@ function graphPapers(rows){
 }
 
 function paperGraph(){
-  $('view').innerHTML=title('影响力图谱','按主要证据类型归组，每篇引用工作展示一次。选择节点可查看其他用途与学者身份。')+
+  $('view').innerHTML=title('影响力图谱','同一篇论文可连接多个类别，总数按论文去重。选择论文可突出全部关联。')+
     (data.frozen?tabs():'')+
     `<div class="row graph-controls"><div class="seg" id="graph-works">${workTabs()}</div>
     <div class="seg" id="graph-layers">${graphLayers.map(([key,label])=>`<button data-layer="${key}">${label}</button>`).join('')}</div></div>
-    <div class="atlas"><section class="card" id="network"></section><section class="card" id="inspector"></section></div>`
+    <p id="graphStats"></p><div class="atlas"><section class="card" id="network"></section><section class="card" id="inspector"></section></div>`
   const current=data.evidence.find(e=>e.evidence_id===focusEvidence)
   let index=focusWork,layer=current&&!types(current).length&&!high(current.evidence_id).length?'all':'high'
   const net=$('network'),info=$('inspector')
@@ -439,35 +450,29 @@ function paperGraph(){
     document.querySelectorAll('#graph-works button').forEach((b,i)=>b.setAttribute('aria-pressed',index===i))
     document.querySelectorAll('#graph-layers button').forEach(b=>b.setAttribute('aria-pressed',layer===b.dataset.layer))
     const papers=graphPapers(all.filter(e=>layer==='all'||types(e).length||high(e.evidence_id).length))
+    const praised=graphPapers(all.filter(e=>citationLabels(e).includes('明确正面评价')))
+    $('graphStats').innerHTML=tag('已核实正面评价 '+praised.length+' 篇')+'　'+tag('其中高价值 '+graphPapers(all.filter(premiumPraise)).length+' 篇')+'　'+tag('待核验学者线索 '+all.flatMap(e=>e.pending||[]).length+' 条',true)
     const groups=new Map()
     papers.sort((a,b)=>types(b.rows[0]).length-types(a.rows[0]).length)
     papers.forEach((p,i)=>{
-      const e=p.rows[0],k=types(e)[0]||e.kind||'其他'
-      if(!groups.has(k))groups.set(k,[])
-      groups.get(k).push(i)
+      const labels=distinct(p.rows.flatMap(e=>shownLabels(e,layer==='all')))
+      for(const k of labels.length?labels:['其他']){
+        if(!groups.has(k))groups.set(k,[])
+        groups.get(k).push(i)
+      }
     })
     info.innerHTML=''
     if(!papers.length){net.textContent=graphLayers.find(l=>l[0]===layer)[2];return}
-    const step=papers.length>10?44:60
-    let y=22
-    const branches=[...groups].map(([k,ids])=>{
-      const nodes=ids.map(i=>({i,y:(y+=step)-step/2}))
-      y+=18
-      return {k,nodes,mid:(nodes[0].y+nodes.at(-1).y)/2}
-    })
-    const height=Math.max(410,y+4),center=height/2
+    const height=Math.max(410,papers.length*46+24,groups.size*54+24),center=height/2
+    const paperY=i=>12+(i+.5)*(height-24)/papers.length
     const paths=[],nodes=[]
-    for(const {k,nodes:items,mid} of branches){
-      const cy=mid+(height-y)/2
-      const color=paint(k)
-      paths.push(`<path d="M18 ${center} C28 ${center},24 ${cy},37 ${cy}" stroke="${color}" stroke-width="${2+items.length}"/>`)
-      nodes.push(`<div class="branch" style="top:${cy}px;--tone:${color}">${esc(k.replace('明确',''))} · ${items.length}</div>`)
-      for(const item of items){
-        const ny=item.y+(height-y)/2,p=papers[item.i]
-        paths.push(`<path data-edge="${item.i}" d="M38 ${cy} C54 ${cy},48 ${ny},61 ${ny}" stroke="${color}" stroke-width="2"/>`)
-        nodes.push(`<button class="leaf" data-node="${item.i}" title="${esc(p.name)}" style="top:${ny}px;--tone:${color}">${esc(p.name)}</button>`)
-      }
-    }
+    Array.from(groups).forEach(([k,ids],j)=>{
+      const cy=12+(j+.5)*(height-24)/groups.size,color=paint(k)
+      paths.push(`<path d="M18 ${center} C28 ${center},24 ${cy},37 ${cy}" stroke="${color}" stroke-width="3"/>`)
+      nodes.push(`<div class="branch" style="top:${cy}px;--tone:${color}">${esc(k)} · ${ids.length}</div>`)
+      for(const i of ids)paths.push(`<path data-edge="${i}" d="M38 ${cy} C54 ${cy},48 ${paperY(i)},61 ${paperY(i)}" stroke="${color}" stroke-width="2"/>`)
+    })
+    papers.forEach((p,i)=>nodes.push(`<button class="leaf" data-node="${i}" title="${esc(p.name)}" style="top:${paperY(i)}px;--tone:${paint(shownLabels(p.rows[0])[0])}">${esc(p.name)}</button>`))
     net.innerHTML=`<div class="tree" style="height:${height}px"><svg viewBox="0 0 100 ${height}" preserveAspectRatio="none">${paths.join('')}</svg>
       <div class="rootwork"><b>${esc(workName(w.title))}</b><small>${papers.length} 篇引用</small></div>${nodes.join('')}</div>`
     function inspect(i){
@@ -476,7 +481,7 @@ function paperGraph(){
       const p=papers[i],e=p.rows[0],q=quotes(e)[0]
       chooseEvidence(e)
       info.innerHTML=`<small>引用工作　/　${esc(e.citing.year)}</small><h2>${esc(p.name)}</h2>
-        ${[...new Set([...types(e),...citationLabels(e)])].map(chip).join('')}
+        ${distinct(p.rows.flatMap(r=>shownLabels(r))).map(chip).join('')}${p.rows.map(pendingInfo).join('')}
         ${scholars(e).map(s=>entry('<b>'+esc(s.name)+'</b><br>'+esc(s.distinctions?.[0]?.title||s.affiliations?.[0]||''))).join('')}
         ${q?'<blockquote>'+esc(q[1].slice(0,450))+'</blockquote><small>原文第 '+q[0]+' 页</small>':''}
         ${actions(e)}<div>${p.rows.map(r=>button(r.evidence_id,'查看引用证据 ↗')).join(' ')}</div>`
@@ -516,6 +521,7 @@ async function eco(){
   }
 }
 function evaluation(){
+  if(data.benchmark)return benchmarkView()
   if(data.frozen){
     const rows=works().map(w=>{
       const {previous:a,current:b}=data.summary[w.key]
@@ -579,7 +585,7 @@ function launch(){
     submit.disabled=true
     try{
       const x=await api('start',Object.fromEntries(new FormData(form)))
-      launchedRun=x.run
+      launchedRun=x.run;sessionStorage.setItem('created:'+x.run,'1')
       $('message').textContent='已启动 '+x.run
       await live()
     }catch(e){$('message').textContent=e.message;submit.disabled=false}

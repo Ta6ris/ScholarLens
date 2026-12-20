@@ -45,6 +45,8 @@ def runs():
         names.insert(0, root / "v87-main-01")
     if all((root / name / "freeze.json").is_file() for name in ("v89-main-01","v89-state-01")):
         names.insert(0, root / "v89-full")
+    if (root / "benchmark98/console.json").is_file():
+        names.insert(0, root / "v98-full")
     return {"runs": [p.name for p in names], "model": settings.openai_model,
             "enabled": settings.llm_enabled, "rpm": settings.openai_requests_per_minute,
             "profiles": {n: json.loads(Path(f"configs/{n}.json").read_text(encoding="utf8"))
@@ -54,6 +56,11 @@ def runs():
 @app.get("/api/result/{run}")
 def result(run: str):
     path = folder(run)
+    if run == "v98-full":
+        snapshot = root / "benchmark98/console.json"
+        if not snapshot.is_file():
+            raise HTTPException(404)
+        return json.loads(snapshot.read_bytes())
     if run == "v89-full":
         from .console_archive import combined
         if not (root / "v89-state-01" / "freeze.json").exists():
@@ -64,7 +71,7 @@ def result(run: str):
         return archive(path)
     if not (path / "coverage.json").exists():
         raise HTTPException(404)
-    if (path/"scope.json").is_file() and json.loads((path/"scope.json").read_bytes()).get("version") in {"9.2","9.3"}:
+    if (path/"scope.json").is_file() and json.loads((path/"scope.json").read_bytes()).get("version") in {"9.2","9.3","9.4","9.5"}:
         data={name:json.loads((path/(name+".json")).read_bytes())
               for name in (*files,"agent","research_traces","impact_claims") if (path/(name+".json")).is_file()}
         notes=path/"review_notes.json"
@@ -104,6 +111,8 @@ def pdf(digest: str):
     if not re.fullmatch("[a-f0-9]{64}", digest):
         raise HTTPException(404)
     path = Path("data/blobs") / digest[:2] / digest
+    if not path.is_file():
+        path = root / "benchmark98/main/cache/blobs" / digest[:2] / digest
     if not path.is_file():
         path=next((p for p in root.glob("*/cache/blobs/"+digest[:2]+"/"+digest) if p.is_file()),path)
     if not path.is_file():

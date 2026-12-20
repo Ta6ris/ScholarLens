@@ -282,7 +282,11 @@ def inspect(edge: Citation, scholarly: Scholarly, model: Model, previous: Eviden
             if not document:
                 document, blocks = try_links(edge.paper, known_links(edge.paper), scholarly, tried)
             if getattr(model.settings, "research_level", 0) and model.settings.llm_enabled:
-                if model.settings.harness_version in {"V6.7","V6.8"}:
+                if model.settings.harness_version in {"V9.0", "V9.1"}:
+                    from .v90 import inspect_live as investigate
+                    if not document:
+                        document, blocks = try_links(edge.paper, fallback_links(edge.paper, scholarly), scholarly, tried)
+                elif model.settings.harness_version in {"V6.7","V6.8"}:
                     if model.settings.harness_version == "V6.8":
                         from .v68 import investigate
                     else:

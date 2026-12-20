@@ -1,0 +1,20 @@
+{
+  "scholar": "Kai Yu",
+  "scholar_zh": "俞凯",
+  "institution": "Shanghai Jiao Tong University",
+  "homepage": "https://x-lance.sjtu.edu.cn/~kaiyu/",
+  "representatives": 3,
+  "candidates_per_work": 20,
+  "fulltext_limit": 60,
+  "pilot_works": 10,
+  "pilot_size": 3,
+  "http_budget": 4000,
+  "llm_budget": 540,
+  "metadata_pool": 200,
+  "seed": 42,
+  "from_year": 2015,
+  "to_year": 2026,
+  "model": "deepseek-v4.1-flash-1017",
+  "institution_zh": "上海交通大学",
+  "harness_version": "V9.4"
+}

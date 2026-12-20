@@ -22,8 +22,9 @@ def directory(html,society):
         y=re.search(r"(20\d\d) Fellows",h.get_text(" ",strip=True))
         if not y:
             continue
-        for tag in h.find_next_siblings():
-            if tag.name=="h2":
+        heading=h.parent if "mw-heading" in h.parent.get("class",[]) else h
+        for tag in heading.find_next_siblings():
+            if tag.name=="h2" or tag.find("h2"):
                 break
             if tag.name=="ul":
                 for li in tag.find_all("li",recursive=False):
@@ -63,12 +64,12 @@ def registry(rt):
     return db
 
 
-def expand(rt,key):
+def expand(rt,key,*,snapshot=None):
     path=core.ROOT/(key+"-snapshot.json")
-    d=read(path)
+    d=read(path) if snapshot is None else snapshot
     if d.get("expanded"):
         return d
-    rt.ledger.tag=key+"/expand"
+    if snapshot is None:rt.ledger.tag=key+"/expand"
     target=Paper.model_validate(d["target"])
     versions=[Paper.model_validate(v) for v in d["versions"]]
     def add(source,rows):
@@ -86,7 +87,7 @@ def expand(rt,key):
         params={"search_query":'all:"'+query+'"',"max_results":100,"sortBy":"submittedDate","sortOrder":"descending"})
     add("arXiv recent lead",[preprint(row,page.url) for row in atom_rows(page.data)] if page else [])
     d["expanded"]=True
-    save(path,d)
+    if snapshot is None:save(path,d)
     return d
 
 def affiliation_key(text):
@@ -102,7 +103,7 @@ def aligned(person,claim):
             and any(affiliation_key(a)==label for a in person.affiliations))
 
 
-def shortlist(d,c,db):
+def shortlist(d,c,db,*,scholar=None):
     from .v71 import order
     order(d)
     eligible=[]
@@ -111,7 +112,7 @@ def shortlist(d,c,db):
         paper=Paper.model_validate(x["paper"])
         if not c["years"][0]<=paper.year<=c["years"][1]:
             continue
-        hints=[(a,row) for a in paper.authors if normalized(a.name)!=normalized(core.SCHOLAR)
+        hints=[(a,row) for a in paper.authors if normalized(a.name)!=normalized(core.SCHOLAR if scholar is None else scholar)
                for row in db.get(normalized(a.name),[])]
         x["role_hint"]=bool(hints)
         x["institution_hint"]=any(aligned(a,row) for a,row in hints)
@@ -162,12 +163,14 @@ def screen(rt,c):
                 print("screened",i,flush=True)
 
 
-def profiles(rt,edge,doc):
+def profiles(rt,edge,doc,*,directory_db=None):
     """Require an independent official distinction, institutional match, byline and identifier."""
     from .high_value import linked_profiles
     from .research_profiles import person_key
-    db=registry(rt)
-    modern=getattr(core,"V83",False)
+    from .v85 import byline_org
+    match=aligned if directory_db is None else byline_org
+    db=registry(rt) if directory_db is None else directory_db
+    modern=directory_db is not None or getattr(core,"V83",False)
     front=("\n" if modern else " ").join(b.text for b in core.read_document(doc,edge.paper,rt.store) if b.page==1)[:2000]
     if modern:
         from .v83 import numbered_byline
@@ -181,16 +184,16 @@ def profiles(rt,edge,doc):
             continue
         verified=[]
         for q in db.get(name,[]):
-            if not aligned(a,q):
+            if not match(a,q):
                 continue
             org=affiliation_key(q["affiliation"])
-            if getattr(core,"V85",False):
+            if directory_db is not None or getattr(core,"V85",False):
                 from .v85 import byline_org
                 org=byline_org(a,q)
             plain=text.count(" "+name+" ")==1 and " "+org+" " in text
             if not plain and not (modern and numbered_byline(front,name,org)):
                 continue
-            if sum(aligned(a,h) for h in db[name] if h["title"]==q["title"])!=1:
+            if sum(bool(match(a,h)) for h in db[name] if h["title"]==q["title"])!=1:
                 continue
             path=rt.store.directory/q["snapshot"]
             if not path.is_file() or core.hashlib.sha256(path.read_bytes()).hexdigest()!=path.name:

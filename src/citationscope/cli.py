@@ -38,12 +38,19 @@ def options(
     try:
         settings = Settings()
         if "harness_version" not in settings.model_fields_set:
-            settings = Settings(harness_version="V6.7")
+            settings = Settings(harness_version="V6.7" if research_input else
+                                "V9.1" if reuse_from or cache_only or not settings.openai_api_key else "V9.8")
         raw = json.loads(config.read_bytes()) if config else None
+        if isinstance(raw,dict) and raw.get("harness_version") in {"V9.2","V9.3","V9.4","V9.5","V9.6","V9.7","V9.8"}:
+            settings=Settings(harness_version=raw["harness_version"])
         if isinstance(raw, dict) and settings.harness_version not in {"legacy", "V0"}:
             if not raw.get("scholar"):
                 raise typer.BadParameter("新版调研配置须明确指定学者")
             raw = {"scholar_zh": "", "institution": "", "institution_zh": "", "homepage": None, **raw}
+        if settings.harness_version in {"V9.2","V9.3","V9.4","V9.5","V9.6","V9.7","V9.8"} and isinstance(raw,dict):
+            if raw.get("model"):
+                settings=settings.model_copy(update={"openai_model":raw["model"]})
+            raw.setdefault("pilot_works",8)
         scope = Scope.model_validate(raw) if config else None
     except (ValidationError, OSError, ValueError) as error:
         raise typer.BadParameter(f"配置读取失败 ({type(error).__name__})") from error
@@ -71,6 +78,34 @@ def execute(ctx: typer.Context, phase: str) -> None:
 
 def execute_run(ctx: typer.Context, phase: str, store: Store) -> None:
     settings, scope, run_id, data_dir, output_dir, reuse_from, same_sample, cache_only, research_input, resume_repaired = ctx.obj
+    if settings.harness_version in {"V9.2","V9.3","V9.4","V9.5","V9.6","V9.7","V9.8"} and phase in {"run","discover"} and not scope and not (output_dir/"scope.json").exists() and not store.get("manifest"):
+        raise typer.BadParameter("请使用 --config 指定目标学者与调查范围")
+    if settings.harness_version in {"V9.2","V9.3","V9.4","V9.5","V9.6","V9.7","V9.8"} and phase in {"run","discover","analyze","report","stats"} and (
+            scope or (output_dir/"scope.json").exists()):
+        from .v92 import Pipeline
+        from .report92 import report
+        if phase in {"report","stats"}:
+            report(output_dir)
+            typer.echo(str(output_dir/"coverage.json"))
+            return
+        if not scope:
+            spec=json.loads((output_dir/"scope.json").read_bytes())
+            scope=Scope.model_validate(spec["scope"])
+            settings=Settings(harness_version="V"+spec["version"],openai_model=spec["model"])
+        if reuse_from or research_input or cache_only or not scope.pilot_works:
+            raise typer.BadParameter("在线调查需要全新来源和代表作试调查")
+        if scope.fulltext_limit < scope.representatives:
+            raise typer.BadParameter("正式调查预算少于代表作数")
+        scope=scope.model_copy(update={"candidates_per_work":min(scope.candidates_per_work,
+                              scope.fulltext_limit//scope.representatives)})
+        if store.get("manifest") and not (output_dir/"scope.json").exists():
+            raise typer.BadParameter("请为新版调查使用新运行编号")
+        pipeline=Pipeline(output_dir,scope,settings)
+        if not store.get("manifest"):
+            store.put("manifest",dict(scope=scope.model_dump(mode="json"),started_at=timestamp()))
+        pipeline.run(phase)
+        store.event("phase_end",dict(phase=phase))
+        return
     web, source = None, None
     try:
         config = {"level":settings.research_level, "model":settings.openai_model, "steps":settings.research_steps}
@@ -78,7 +113,7 @@ def execute_run(ctx: typer.Context, phase: str, store: Store) -> None:
         fixture = None
         if research_input:
             if reuse_from or settings.harness_version == "legacy":
-                raise typer.BadParameter("--research-input 需要 V0–V6.8，且不能与 --reuse-from 组合")
+                raise typer.BadParameter("--research-input 需要启用研究模式，且不能与 --reuse-from 组合")
             from .research_experiments import LabInput
             try:
                 fixture = LabInput.model_validate_json(research_input.read_bytes())

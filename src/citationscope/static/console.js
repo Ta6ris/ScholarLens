@@ -201,7 +201,7 @@ function home(){
   $('view').innerHTML=`<div class="row"><div>${title(s.scholar_zh+'  '+s.scholar,s.institution_zh+'  ·  '+s.from_year+'–'+s.to_year+'  ·  '+data.manifest.started_at.slice(0,10))}</div>
     ${data.frozen?tag('V'+data.version+' · 冻结调查'):tag(data.validation?.valid?'自动回查通过':'本地调查')}</div>`+
     metrics([['代表作',works().length],['引用关系',c.candidates],['取得全文',c.pdf_obtained],['高价值引用论文',c.high_value.distinct_papers]])+
-    (data.benchmark?card('<div class="row"><b>V9.8 · 端到端对比、主实验与架构消融</b>'+goto('eval','查看实验评测')+'</div>'):data.frozen?'':comparison())+
+    (data.benchmark?card('<div class="row"><b>ScholerLens · 主实验与消融实验</b>'+goto('eval','查看实验评测')+'</div>'):data.frozen?'':comparison())+
     card(`<div class="analysis">
       <div><h2>从全文到结论</h2>${bar('匹配全文',c.pdf_obtained,c.attempted)}${bar('定位引用',c.body_located,c.pdf_obtained)}${bar('核实用途',verified,c.body_located)}</div>
       <div><div class="row"><h2>引用用途</h2><small>${verified} 条核实关系 · ${total} 个用途标签</small></div>

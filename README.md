@@ -1,7 +1,7 @@
 # ScholarLens · 学者引用调研智能体
 
 上海交通大学自然语言处理课程项目 · V9.8
-代码仓库：[Ta6ris/NLP-ScholarLens](https://github.com/Ta6ris/NLP-ScholarLens)
+代码仓库：[Ta6ris/ScholarLens](https://github.com/Ta6ris/ScholarLens)
 
 输入学者姓名、消歧线索、研究方向和调查范围，系统按方向筛选代表作，检索后续引用论文并核查正文。单个智能体根据当前证据决定是否搜索、翻页、补充核验或停止。输出包含引用用途、原文、页码、作者身份依据和调查轨迹。
 
@@ -13,8 +13,8 @@
 需要 Python 3.11 或更高版本，验收环境为 Windows、Python 3.13。固定 PyMuPDF 2.2，以保持 PDF 分段与片段 ID 一致。以下命令使用 Windows PowerShell。已下载项目的用户直接在含有 `pyproject.toml` 的仓库根目录执行安装命令。
 
 ```powershell
-git clone https://github.com/Ta6ris/NLP-ScholarLens.git
-cd NLP-ScholarLens
+git clone https://github.com/Ta6ris/ScholarLens.git
+cd ScholarLens
 ```
 
 首次安装：

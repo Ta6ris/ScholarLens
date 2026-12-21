@@ -186,13 +186,12 @@ Start-Process .\outputs\kaiyu98-01\scholar-report\report.html
 
 | 实验 | 取得全文 | 高价值论文 | 意图微平均 F1 | 事实忠实度 |
 | --- | ---: | ---: | ---: | ---: |
-| 端到端 · ScholarLens | 60 | 21 | 75.84% | 93.94% |
+| 端到端 · ScholarLens | 60 | 23 | 75.84% | 93.94% |
 | Direct LLM | 46 | 3 | 63.23% | 79.65% |
 | ReAct | 50 | 1 | 66.27% | 82.61% |
 | Planner | 57 | 2 | 45.13% | 68.71% |
-| 固定材料 · ScholarLens | 60 | 20 | 75.62% | 95.88% |
 | w/o Observation | 60 | 12 | 64.60% | 90.16% |
-| w/o Memory | 60 | 9 | 56.33% | 95.52% |
+| w/o Memory | 60 | 9 | 56.33% | 93.52% |
 | w/o Planning | 60 | 15 | 66.67% | 92.99% |
 | w/o Grounding | 60 | 20 | 76.65% | 91.15% |
 

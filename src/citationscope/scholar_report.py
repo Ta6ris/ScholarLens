@@ -148,12 +148,11 @@ def case(r):
     s, doc = r["summary"], r["pdf"] or {}
     url = doc.get("url", "").split("#")[0]
     relation = {
-        "UNKNOWN": "独立性未知",
         "INDEPENDENT": "系统判为独立",
         "POSSIBLE_OVERLAP": "作者可能重合",
         "TARGET_SELF_CITATION": "目标作者自引",
         "COAUTHOR": "存在合作关系",
-    }.get(s["independence"], "独立性未知")
+    }.get(s["independence"], "")
     accepted = [f for f in r["facts"] if f["accepted"]]
     key = lambda f: (
         not f["high"],
@@ -207,7 +206,9 @@ def case(r):
             people.append(f"""{h(person["name"])}（第 {person["author_position"]} 作者，{h("、".join(person["affiliations"]))}） ·
             {link(d.get("source"), d["title"])} {h(d.get("year") or "现行名录，获衔时间未知")}
             {"（获衔晚于发表）" if d.get("after_publication") else ""}""")
-    out.append("<small>" + ("；".join(people) or "未核实知名学者头衔") + "　·　" + relation + "</small>")
+    identity = "　·　".join(filter(None, ("；".join(people), relation)))
+    if identity:
+        out.append("<small>" + identity + "</small>")
     if not people:
         first = next(iter(r["paper"].get("authors", [])), {})
         out.append(

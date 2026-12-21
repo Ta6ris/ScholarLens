@@ -1,0 +1,66 @@
+[
+  {
+    "arm": "98full",
+    "N": 60,
+    "pdf": 60,
+    "H": 23,
+    "F1": 75.84,
+    "faith_rate": 93.94
+  },
+  {
+    "arm": "98direct",
+    "N": 60,
+    "pdf": 46,
+    "H": 3,
+    "F1": 63.23,
+    "faith_rate": 79.65
+  },
+  {
+    "arm": "react",
+    "N": 60,
+    "pdf": 50,
+    "H": 1,
+    "F1": 66.27,
+    "faith_rate": 82.61
+  },
+  {
+    "arm": "planner",
+    "N": 60,
+    "pdf": 57,
+    "H": 2,
+    "F1": 45.13,
+    "faith_rate": 68.71
+  },
+  {
+    "arm": "98observation",
+    "N": 60,
+    "pdf": 60,
+    "H": 12,
+    "F1": 64.6,
+    "faith_rate": 90.16
+  },
+  {
+    "arm": "98memory",
+    "N": 60,
+    "pdf": 60,
+    "H": 9,
+    "F1": 56.33,
+    "faith_rate": 93.52
+  },
+  {
+    "arm": "98planning",
+    "N": 60,
+    "pdf": 60,
+    "H": 15,
+    "F1": 66.67,
+    "faith_rate": 92.99
+  },
+  {
+    "arm": "98grounding",
+    "N": 60,
+    "pdf": 60,
+    "H": 20,
+    "F1": 76.65,
+    "faith_rate": 91.15
+  }
+]

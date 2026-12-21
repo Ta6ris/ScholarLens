@@ -76,6 +76,7 @@ def result(run: str):
         if not snapshot.is_file():
             raise HTTPException(404)
         data = json.loads(snapshot.read_bytes())
+        data["benchmark"] = {"metrics": json.loads((archive / "experiments.json").read_bytes())}
         impact = snapshot.with_name("ecosystem_impact.json")
         if impact.is_file():
             supplement = json.loads(impact.read_bytes())

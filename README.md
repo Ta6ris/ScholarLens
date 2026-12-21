@@ -1,6 +1,6 @@
 # ScholarLens · 学者引用调研智能体
 
-上海交通大学自然语言处理课程项目 · V9.8
+上海交通大学自然语言处理课程项目
 代码仓库：[Ta6ris/ScholarLens](https://github.com/Ta6ris/ScholarLens)
 
 输入学者姓名、消歧线索、研究方向和调查范围，系统按方向筛选代表作，检索后续引用论文并核查正文。单个智能体根据当前证据决定是否搜索、翻页、补充核验或停止。输出包含引用用途、原文、页码、作者身份依据和调查轨迹。
@@ -38,14 +38,14 @@ macOS / Linux 使用 `python3 -m venv .venv`，后续将命令中的 `.\.venv\Sc
 
 | 页面 | 可查看的内容 |
 | --- | --- |
-| [V9.8 调研总览](http://127.0.0.1:8765/?run=v98-full&view=home) | 俞凯教授的 StateNet、F5-TTS、META-GUI 三篇代表作及 60 篇引用工作 |
-| [影响力图谱](http://127.0.0.1:8765/?run=v98-full&view=graph) | 多标签引用关系、知名学者与待核验线索 |
-| [调查回放](http://127.0.0.1:8765/?run=v98-full&view=replay) | 逐轮阅读动作、证据片段和校验反馈 |
-| [实验评测](http://127.0.0.1:8765/?run=v98-full&view=eval) | 端到端基线对比及观察、记忆、规划、证据绑定四项消融 |
+| [调研总览](http://127.0.0.1:8765/?view=home) | 俞凯教授的 StateNet、F5-TTS、META-GUI 三篇代表作及 60 篇引用工作 |
+| [影响力图谱](http://127.0.0.1:8765/?view=graph) | 多标签引用关系、知名学者与待核验线索 |
+| [调查回放](http://127.0.0.1:8765/?view=replay) | 逐轮阅读动作、证据片段和校验反馈 |
+| [实验评测](http://127.0.0.1:8765/?view=eval) | 端到端基线对比及观察、记忆、规划、证据绑定四项消融 |
 
-V9.8 展示数据来自 [console.json](results/demo/console.json)。仓库不附原始 PDF，缺少本地缓存时部分整页预览不可用，仍可查阅已归档的原文摘录与页码。评测采用模型独立复核，未经人工标注。端到端实验各系统独立检索，消融实验共用固定材料，两组完整系统的数值可能不同。
+展示数据来自 [console.json](results/demo/console.json)。仓库不附原始 PDF，缺少本地缓存时部分整页预览不可用，仍可查阅已归档的原文摘录与页码。评测采用模型独立复核，未经人工标注。端到端实验各系统独立检索，消融实验共用固定材料，实验评测页读取[最新实验汇总](results/demo/experiments.json)，总览与轨迹保留原逐篇归档。
 
-如果 8765 端口被占用，可运行以下命令并访问 [备用地址](http://127.0.0.1:8799/?run=v98-full&view=home)。
+如果 8765 端口被占用，可运行以下命令并访问 [备用地址](http://127.0.0.1:8799/?view=home)。
 
 ```powershell
 .\.venv\Scripts\python.exe -m uvicorn citationscope.console:app --host 127.0.0.1 --port 8799
@@ -56,11 +56,11 @@ V9.8 展示数据来自 [console.json](results/demo/console.json)。仓库不附
 安装后在仓库根目录执行以下命令。此步骤读取已核查记录、开源与产业证据及人工整理的中文解读，不调用模型，也不需要下载 PDF。
 
 ```powershell
-.\.venv\Scripts\python.exe -m citationscope.scholar_report results/demo --focus F5-TTS --notes configs/kaiyu98-notes.json --output outputs/submission
+.\.venv\Scripts\python.exe -m citationscope.scholar_report results/demo --focus F5-TTS --notes configs/report-notes.json --output outputs/submission
 Start-Process .\outputs\submission\report.html
 ```
 
-输出包括 `report.html` 和 `records.json`。主实验有 21 篇实质采用、扩展或正面评价。报告另收录 2 篇有已核验知名学者署名的论文，合计 23 篇；额外两篇分别讨论局限和资源复用，不计入实验正评。解读文件只适用于这份归档，不参与检索、调查或打分。
+输出包括 `report.html` 和 `records.json`。原逐篇归档有 21 篇实质采用、扩展或正面评价。报告另收录 2 篇有已核验知名学者署名的论文，合计 23 篇；额外两篇分别讨论局限和资源复用，不计入实验正评。解读文件只适用于这份归档，不参与检索、调查或打分。
 
 ## 3. 配置在线调研
 
@@ -86,7 +86,7 @@ notepad .env
 
 ## 4. 输入示例与调研命令
 
-仓库提供完整输入 [configs/benchmark98.json](configs/benchmark98.json)。以下示例可另存为 UTF-8 编码的 JSON。方向数须与代表作数量一致，每个方向独立选取一篇，正文总配额为 60 篇。
+仓库提供完整输入 [configs/research.json](configs/research.json)。以下示例可另存为 UTF-8 编码的 JSON。方向数须与代表作数量一致，每个方向独立选取一篇，正文总配额为 60 篇。
 
 ```json
 {
@@ -108,7 +108,6 @@ notepad .env
   "llm_budget": 540,
   "token_budget": 8000000,
   "seed": 42,
-  "harness_version": "V9.8",
   "model": "deepseek-v4.1-flash-1017"
 }
 ```
@@ -116,13 +115,13 @@ notepad .env
 **执行完整调研并生成报告**：
 
 ```powershell
-.\.venv\Scripts\python.exe -m citationscope.cli --config configs/benchmark98.json --run-id kaiyu98-01 run
+.\.venv\Scripts\python.exe -m citationscope.cli --config configs/research.json --run-id kaiyu-01 run
 ```
 
 运行结束后打开生成的中文报告：
 
 ```powershell
-Start-Process .\outputs\kaiyu98-01\scholar-report\report.html
+Start-Process .\outputs\kaiyu-01\scholar-report\report.html
 ```
 
 如需更换学者，复制并修改输入 JSON 中的姓名、机构、主页和方向，替换 `--config` 路径并使用新的 `--run-id`。中断后可用相同配置和运行编号重复执行原命令，复用已保存的检查点。在线数据和模型输出会变化，新运行结果可能与 Demo 归档不同。
@@ -130,8 +129,8 @@ Start-Process .\outputs\kaiyu98-01\scholar-report\report.html
 也可以分阶段运行。先筛选代表作和候选，再完成正文调查、核验和报告生成。
 
 ```powershell
-.\.venv\Scripts\python.exe -m citationscope.cli --config configs/benchmark98.json --run-id kaiyu98-02 discover
-.\.venv\Scripts\python.exe -m citationscope.cli --config configs/benchmark98.json --run-id kaiyu98-02 analyze
+.\.venv\Scripts\python.exe -m citationscope.cli --config configs/research.json --run-id kaiyu-02 discover
+.\.venv\Scripts\python.exe -m citationscope.cli --config configs/research.json --run-id kaiyu-02 analyze
 ```
 
 ## 5. 输出文件与离线导出
@@ -149,7 +148,7 @@ Start-Process .\outputs\kaiyu98-01\scholar-report\report.html
 已有完整本地调查目录时，可离线重新生成报告，无需再次调用模型。此命令需要原始运行目录中的中间记录，仅有 Demo 快照时请按第 2 节浏览。
 
 ```powershell
-.\.venv\Scripts\python.exe -m citationscope.scholar_report outputs/kaiyu98-01 --output outputs/kaiyu98-01/scholar-report
+.\.venv\Scripts\python.exe -m citationscope.scholar_report outputs/kaiyu-01 --output outputs/kaiyu-01/scholar-report
 ```
 
 ## 6. 开源与产业影响
@@ -157,9 +156,9 @@ Start-Process .\outputs\kaiyu98-01\scholar-report\report.html
 完成第 4 节后，可在同一运行目录补充代码仓库、衍生模型、学术社区及产业应用证据，再次导出报告。可按需在本地设置 `GITHUB_TOKEN`、`HF_TOKEN` 与 `TAVILY_API_KEY`，未授权或缺少检索服务时覆盖范围可能受限。
 
 ```powershell
-.\.venv\Scripts\python.exe -m citationscope.ecosystem_impact kaiyu98-01
-.\.venv\Scripts\python.exe -m citationscope.scholar_impact kaiyu98-01
-.\.venv\Scripts\python.exe -m citationscope.scholar_report outputs/kaiyu98-01
+.\.venv\Scripts\python.exe -m citationscope.ecosystem_impact kaiyu-01
+.\.venv\Scripts\python.exe -m citationscope.scholar_impact kaiyu-01
+.\.venv\Scripts\python.exe -m citationscope.scholar_report outputs/kaiyu-01
 ```
 
 ## 7. 实验复现
@@ -182,7 +181,7 @@ Start-Process .\outputs\kaiyu98-01\scholar-report\report.html
 .\.venv\Scripts\python.exe -m experiments.evaluate paired
 ```
 
-固定组分别移除专业引用观察、跨轮记忆、自主规划、证据绑定与在线反馈。新增 `--replay` 到消融命令末尾可对本地已生成的记录进行离线重放。评测生成各组的 `*-metrics.csv` 与 `*-details.csv`。归档数字来自既有实验，在线复现可能受到模型、限流、网页和版本变化影响。
+固定组分别移除专业引用观察、跨轮记忆、自主规划、证据绑定与在线反馈。在消融命令末尾追加 `--replay`可对本地已生成的记录进行离线重放。评测生成各组的 `*-metrics.csv` 与 `*-details.csv`。归档数字来自既有实验，在线复现可能受到模型、限流、网页和版本变化影响。
 
 | 实验 | 取得全文 | 高价值论文 | 意图微平均 F1 | 事实忠实度 |
 | --- | ---: | ---: | ---: | ---: |

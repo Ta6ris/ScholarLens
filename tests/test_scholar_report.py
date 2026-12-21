@@ -14,12 +14,13 @@ def test_frozen_report(tmp_path):
     root = Path("results/demo")
     if not (root / "records.json").exists():
         pytest.skip("optional frozen run unavailable")
-    path = generate(root, tmp_path, focus="F5-TTS", notes="configs/kaiyu98-notes.json")
+    path = generate(root, tmp_path, focus="F5-TTS", notes="configs/report-notes.json")
     html = path.read_text("utf8")
     ids = re.findall(' id="([^"]+)"', html)
     assert len(ids) == len(set(ids))
     assert set(re.findall('href="#([^"]+)"', html)) <= set(ids)
     assert html.index("F5-TTS") < html.index("StateNet")
+    assert "未核实知名学者头衔" not in html and "独立性未知" not in html
     assert html.count("影响摘要　") == 3
     assert html.count('class="archive"') == 3
     assert "直接检索代表作" in html and "对话系统方向" in html

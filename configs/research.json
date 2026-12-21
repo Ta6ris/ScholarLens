@@ -16,7 +16,6 @@
   "to_year": 2026,
   "model": "deepseek-v4.1-flash-1017",
   "institution_zh": "\u4e0a\u6d77\u4ea4\u901a\u5927\u5b66",
-  "harness_version": "V9.8",
   "directions": [
     "\u5bf9\u8bdd\u7cfb\u7edf",
     "\u8bed\u97f3\u5408\u6210",

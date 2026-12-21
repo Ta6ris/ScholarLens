@@ -1,7 +1,0 @@
-inputs/
-*.sqlite*
-**/*.sqlite3*
-**/trace.json
-**/result.json
-baseline.csv
-replay_diff.csv

@@ -13,7 +13,7 @@ from .store import Store, timestamp
 from .source_health import SourceHealth, retry_seconds
 
 SECRET_PARAMS = {"api_key", "apikey", "key", "email", "mailto", "token", "access_token"}
-ORDER_INTERVAL = {"api.semanticscholar.org": 1.1, "export.arxiv.org": 3, "api.opencitations.net": .6}
+ORDER_INTERVAL = {"api.semanticscholar.org": 1.1, "export.arxiv.org": 3, "api.opencitations.net": 0.6}
 MAX_PDF_BYTES = 25 * 1024 * 1024
 TRANSFER_TIMEOUT = 35
 GITHUB_HOST = "api.github.com"
@@ -34,11 +34,26 @@ class Download:
 
 
 class Web:
-    def __init__(self, store: Store, budget: int, email: str = "", transport=None, *, cache_only=False,
-                 health_rpm=None, shared=None, refresh=False, url_guard=None, verify=True) -> None:
+    def __init__(
+        self,
+        store: Store,
+        budget: int,
+        email: str = "",
+        transport=None,
+        *,
+        cache_only=False,
+        health_rpm=None,
+        shared=None,
+        refresh=False,
+        url_guard=None,
+        verify=True,
+    ) -> None:
         self.store, self.budget = store, budget
         self.client = httpx.Client(
-            follow_redirects=True, timeout=httpx.Timeout(18, connect=5), transport=transport, verify=verify,
+            follow_redirects=True,
+            timeout=httpx.Timeout(18, connect=5),
+            transport=transport,
+            verify=verify,
             headers={"User-Agent": "CitationScope/0.1" + (f" (mailto:{email})" if email else "")},
         )
         self.shared = shared
@@ -73,18 +88,58 @@ class Web:
         parsed = urlsplit(url)
         return parsed.scheme in {"https", "http"} and bool(parsed.hostname) and parsed.username is None
 
-    def get(self, url: str, source: str, *, params=None, headers=None, pdf=False, validate=None,
-            redirects=True, cache_days=None) -> Download | None:
-        return self._request("GET", url, source, params=params, headers=headers, pdf=pdf, validate=validate,
-                             redirects=redirects, cache_days=cache_days)
+    def get(
+        self,
+        url: str,
+        source: str,
+        *,
+        params=None,
+        headers=None,
+        pdf=False,
+        validate=None,
+        redirects=True,
+        cache_days=None,
+    ) -> Download | None:
+        return self._request(
+            "GET",
+            url,
+            source,
+            params=params,
+            headers=headers,
+            pdf=pdf,
+            validate=validate,
+            redirects=redirects,
+            cache_days=cache_days,
+        )
 
-    def post_json(self, url: str, source: str, payload: dict, *, headers=None, validate=json.loads,
-                  cache_days=None) -> Download | None:
-        return self._request("POST", url, source, headers=headers, validate=validate, redirects=False,
-                             cache_days=cache_days, payload=payload)
+    def post_json(
+        self, url: str, source: str, payload: dict, *, headers=None, validate=json.loads, cache_days=None
+    ) -> Download | None:
+        return self._request(
+            "POST",
+            url,
+            source,
+            headers=headers,
+            validate=validate,
+            redirects=False,
+            cache_days=cache_days,
+            payload=payload,
+        )
 
-    def _request(self, method, url, source, *, params=None, headers=None, pdf=False, validate=None,
-                 redirects=True, cache_days=None, payload=None):
+    def _request(
+        self,
+        method,
+        url,
+        source,
+        *,
+        params=None,
+        headers=None,
+        pdf=False,
+        validate=None,
+        redirects=True,
+        cache_days=None,
+        payload=None,
+    ):
         self.last_error = ""
         self.last_fetched_at = ""
         self.last_retry_after = None
@@ -108,12 +163,17 @@ class Web:
     def _download(self, request, shown, key, source, *, pdf, validate, redirects, cache_days):
         config = self.store.get("research_config") if self.cache_only else None
         if config and config.get("layer") == "C":
-            cached = self.store.db.execute("SELECT * FROM fixed_cache WHERE run=? AND key=?", (self.store.run, key)).fetchone()
+            cached = self.store.db.execute(
+                "SELECT * FROM fixed_cache WHERE run=? AND key=?", (self.store.run, key)
+            ).fetchone()
         else:
             cached = self.store.db.execute("SELECT * FROM cache WHERE key=?", (key,)).fetchone()
         if cached and not self.cache_only and (cache_days is not None or self.refresh):
             fetched = datetime.fromisoformat(cached["fetched_at"])
-            expired = cache_days is not None and (datetime.now(timezone.utc) - fetched).total_seconds() >= cache_days * 86400
+            expired = (
+                cache_days is not None
+                and (datetime.now(timezone.utc) - fetched).total_seconds() >= cache_days * 86400
+            )
             if expired or (self.refresh and key not in self.refreshed):
                 cached = None
         if cached:
@@ -131,9 +191,17 @@ class Web:
                 data = None
             if data is not None and (redirects or cached["final_url"] == shown):
                 self.last_fetched_at = cached["fetched_at"]
-                self.store.event("http", {"source": source, "url": shown, "result": "cache_hit",
-                                           "final_url": cached["final_url"], "file": cached["body"],
-                                           "fetched_at": cached["fetched_at"]})
+                self.store.event(
+                    "http",
+                    {
+                        "source": source,
+                        "url": shown,
+                        "result": "cache_hit",
+                        "final_url": cached["final_url"],
+                        "file": cached["body"],
+                        "fetched_at": cached["fetched_at"],
+                    },
+                )
                 return Download(data, cached["final_url"], cached["body"], path.name)
 
         if pdf and not self.cache_only:
@@ -156,8 +224,15 @@ class Web:
         if self.last_retry_after is not None or self.cooldowns.get(host, 0) > time.monotonic():
             self.last_error = "source_cooldown"
             if host != GITHUB_HOST or host not in self.reported_cooldowns:
-                self.store.event("http", {"source": source, "url": shown, "result": self.last_error,
-                                          "retry_after": self.last_retry_after})
+                self.store.event(
+                    "http",
+                    {
+                        "source": source,
+                        "url": shown,
+                        "result": self.last_error,
+                        "retry_after": self.last_retry_after,
+                    },
+                )
                 self.reported_cooldowns.add(host)
             return None
         for attempt in range(2):
@@ -168,11 +243,19 @@ class Web:
             if self.health:
                 self.last_error, self.last_retry_after = self.health.acquire(host)
                 if self.last_error:
-                    self.store.event("http", {"source": source, "url": shown, "result": "source_cooldown",
-                                               "error": self.last_error, "retry_after": self.last_retry_after})
+                    self.store.event(
+                        "http",
+                        {
+                            "source": source,
+                            "url": shown,
+                            "result": "source_cooldown",
+                            "error": self.last_error,
+                            "retry_after": self.last_retry_after,
+                        },
+                    )
                     return None
             else:
-                delay = ORDER_INTERVAL.get(host, .25) - (time.monotonic() - self.recent.get(host, 0))
+                delay = ORDER_INTERVAL.get(host, 0.25) - (time.monotonic() - self.recent.get(host, 0))
                 if delay > 0:
                     time.sleep(delay)
             self.recent[host] = time.monotonic()
@@ -185,14 +268,31 @@ class Web:
             record = {"source": source, "url": shown, "attempt": attempt + 1}
             try:
                 started = time.monotonic()
-                with self.client.stream(request.method, request.url, headers=request.headers,
-                                        content=request.content, follow_redirects=redirects) as response:
+                with self.client.stream(
+                    request.method,
+                    request.url,
+                    headers=request.headers,
+                    content=request.content,
+                    follow_redirects=redirects,
+                ) as response:
                     record["status"] = response.status_code
-                    if validate and response.status_code == 202 and "text/html" in response.headers.get("content-type", ""):
+                    if (
+                        validate
+                        and response.status_code == 202
+                        and "text/html" in response.headers.get("content-type", "")
+                    ):
                         raise ValueError("access_challenge")
                     if self.health or host == GITHUB_HOST:
-                        record["quota"] = {key: response.headers[key] for key in (
-                            "x-ratelimit-remaining", "x-ratelimit-limit", "x-ratelimit-reset", "retry-after") if key in response.headers}
+                        record["quota"] = {
+                            key: response.headers[key]
+                            for key in (
+                                "x-ratelimit-remaining",
+                                "x-ratelimit-limit",
+                                "x-ratelimit-reset",
+                                "retry-after",
+                            )
+                            if key in response.headers
+                        }
                     response.raise_for_status()
                     body = bytearray()
                     limit = MAX_PDF_BYTES if pdf else 10 * 1024 * 1024
@@ -219,13 +319,19 @@ class Web:
             except httpx.HTTPStatusError as error:
                 status = error.response.status_code
                 headers = error.response.headers
-                if status == 403 and host == GITHUB_HOST and (headers.get("x-ratelimit-remaining") == "0" or headers.get("retry-after")):
+                if (
+                    status == 403
+                    and host == GITHUB_HOST
+                    and (headers.get("x-ratelimit-remaining") == "0" or headers.get("retry-after"))
+                ):
                     status = 429
                 self.last_error = f"http_{status}"
                 if self.health:
                     header = error.response.headers.get("retry-after", "")
                     self.health.record(host, self.last_error, header)
-                    self.last_retry_after = self.health.snapshot(host)["retry_after"] or retry_seconds(header, time.time())
+                    self.last_retry_after = self.health.snapshot(host)["retry_after"] or retry_seconds(
+                        header, time.time()
+                    )
                 if status == 429 and host == GITHUB_HOST:
                     now = time.time()
                     retry = retry_seconds(headers.get("retry-after", ""), now)
@@ -233,8 +339,12 @@ class Web:
                     if headers.get("x-ratelimit-remaining") == "0" and reset.isdecimal() and len(reset) <= 12:
                         retry = max(retry or 0, int(reset) - now)
                     delay = max(1, retry) if retry is not None else 60
-                    self.github_rate_limit = {"host": host, "status": error.response.status_code,
-                                              "headers": record["quota"], "retry_at": now + delay}
+                    self.github_rate_limit = {
+                        "host": host,
+                        "status": error.response.status_code,
+                        "headers": record["quota"],
+                        "retry_at": now + delay,
+                    }
                     self.last_retry_after = delay
                     self.store.put("github_rate_limit", self.github_rate_limit)
                     record["retry_at"] = self.github_rate_limit["retry_at"]
@@ -270,12 +380,23 @@ class Web:
                 fetched = timestamp()
                 self.last_fetched_at = fetched
                 with self.store.db:
-                    self.store.db.execute("INSERT OR REPLACE INTO cache VALUES (?, ?, ?, ?)",
-                                          (key, file.as_posix(), final, fetched))
+                    self.store.db.execute(
+                        "INSERT OR REPLACE INTO cache VALUES (?, ?, ?, ?)",
+                        (key, file.as_posix(), final, fetched),
+                    )
                 if self.refresh:
                     self.refreshed.add(key)
-                self.store.event("http", {**record, "result": "downloaded", "final_url": final,
-                                           "file": file.as_posix(), "sha256": digest, "fetched_at": fetched})
+                self.store.event(
+                    "http",
+                    {
+                        **record,
+                        "result": "downloaded",
+                        "final_url": final,
+                        "file": file.as_posix(),
+                        "sha256": digest,
+                        "fetched_at": fetched,
+                    },
+                )
                 return Download(data, final, file.as_posix(), digest)
             if attempt == 0:
                 time.sleep(1)

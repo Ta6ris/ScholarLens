@@ -1,4 +1,5 @@
 """Bounded concurrent network I/O. PDF parsing stays in the main process."""
+
 from concurrent.futures import ThreadPoolExecutor
 from .fulltext import known_links
 from .http import Web
@@ -13,7 +14,7 @@ def prefetch(web, papers, workers=4, *, transfer_timeout=None):
         choices = known_links(paper)
         if choices:
             links[choices[0].url] = choices[0].source
-    tasks = list(links.items())[:max(0, (web.budget - web.calls) // 2)]
+    tasks = list(links.items())[: max(0, (web.budget - web.calls) // 2)]
 
     def download(task):
         store = Store(web.store.directory, web.store.run)

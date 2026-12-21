@@ -1,5 +1,0 @@
-{"event_id": 2809, "at": "2026-12-17T09:05:20+00:00", "event": "model_validation", "evidence_id": "E-6119ab36b4b2", "call": 1, "action": "accept", "checks": [{"span_id": "S-7eeb3baa1cbf", "kind": "BACKGROUND_MENTION", "result": "accepted", "reasons": []}]}
-{"event_id": 2821, "at": "2026-12-17T09:05:56+00:00", "event": "model_validation", "evidence_id": "E-e13eea1d12dc", "call": 2, "action": null, "checks": [], "result": "missing_or_invalid_response"}
-{"event_id": 2824, "at": "2026-12-17T09:06:33+00:00", "event": "model_validation", "evidence_id": "E-e13eea1d12dc", "call": 3, "action": null, "checks": [], "result": "missing_or_invalid_response"}
-{"event_id": 2844, "at": "2026-12-17T09:07:10+00:00", "event": "model_validation", "evidence_id": "E-01e63f7a212f", "call": 4, "action": null, "checks": [], "result": "missing_or_invalid_response"}
-{"event_id": 2847, "at": "2026-12-17T09:08:15+00:00", "event": "model_validation", "evidence_id": "E-01e63f7a212f", "call": 5, "action": null, "checks": [], "result": "missing_or_invalid_response"}

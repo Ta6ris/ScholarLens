@@ -1,4 +1,5 @@
 """Archive platform claims separately from bibliographic evidence."""
+
 import math
 import re
 from .models import normalized
@@ -31,8 +32,14 @@ def investigate(web, paper, *, github=True, huggingface=True):
     if repo:
         repos.append(repo)
     if github and not repos and 3 <= len(name) <= 35:
-        found = web.json("https://api.github.com/search/repositories", "GitHub",
-                         params={"q": name + " in:name", "per_page": 2}) or {}
+        found = (
+            web.json(
+                "https://api.github.com/search/repositories",
+                "GitHub",
+                params={"q": name + " in:name", "per_page": 2},
+            )
+            or {}
+        )
         repos.extend(item["full_name"] for item in found.get("items", []))
     records = []
     for slug in dict.fromkeys(item.rstrip(".") for item in repos if github):
@@ -45,9 +52,19 @@ def investigate(web, paper, *, github=True, huggingface=True):
         match = anchor(paper, text)
         if not match and slug not in paper.abstract:
             continue
-        records.append(dict(platform="GitHub", name=slug, url=info["html_url"], at=web.last_fetched_at,
-                            basis=match or "论文摘要链接", stars=info["stargazers_count"], forks=info["forks_count"],
-                            updated=info.get("pushed_at"), source=base + "/readme"))
+        records.append(
+            dict(
+                platform="GitHub",
+                name=slug,
+                url=info["html_url"],
+                at=web.last_fetched_at,
+                basis=match or "论文摘要链接",
+                stars=info["stargazers_count"],
+                forks=info["forks_count"],
+                updated=info.get("pushed_at"),
+                source=base + "/readme",
+            )
+        )
     if huggingface and 3 <= len(name) <= 45:
         for kind in ("models", "datasets", "spaces"):
             url = "https://huggingface.co/api/" + kind
@@ -58,10 +75,18 @@ def investigate(web, paper, *, github=True, huggingface=True):
                 if not proof:
                     continue
                 prefix = "" if kind == "models" else kind + "/"
-                records.append(dict(platform=kind, name=item["id"], at=web.last_fetched_at,
-                                    url="https://huggingface.co/" + prefix + item["id"], basis=proof,
-                                    downloads=item.get("downloads"), likes=item.get("likes"),
-                                    source=url + "/" + item["id"]))
+                records.append(
+                    dict(
+                        platform=kind,
+                        name=item["id"],
+                        at=web.last_fetched_at,
+                        url="https://huggingface.co/" + prefix + item["id"],
+                        basis=proof,
+                        downloads=item.get("downloads"),
+                        likes=item.get("likes"),
+                        source=url + "/" + item["id"],
+                    )
+                )
     return records
 
 

@@ -236,3 +236,30 @@ article>.card+.card{margin-top:18px}
 .scoremap td.matched{background:#e1f5ee;box-shadow:inset 0 0 0 1px var(--teal)}
 @media(max-width:1290px){.scorepair{grid-template-columns:minmax(0,1fr);gap:12px}.scoreheat{border:0;padding:0;grid-template-columns:24% repeat(4,1fr)}}
 @media(max-width:760px){.scoreheat{grid-template-columns:max-content repeat(4,1fr);font-size:12px}.scoreheat small{font-size:11px}}
+
+#bridges{margin:10px 0}
+.bridge{display:grid;grid-template-columns:1fr .58fr 1.28fr .58fr 1.32fr .58fr 1.28fr .58fr 1fr;align-items:center;padding:16px;border-radius:12px;border:1px solid transparent}
+.bridge.chosen{background:#eff8f6;border-color:#cae7df}
+.bridge button{font-weight:600;font-size:14px;padding:11px 4px;line-height:1.35;min-height:48px;overflow-wrap:anywhere}
+.bridge .origin{background:#153c4e;color:white;border:0}
+.bridge .personNode{border-radius:35px;background:#dbefea;color:#087360;border-color:#b9ddd5}
+.bridge.chosen .personNode{background:#087564;color:white;border-color:transparent;box-shadow:0 4px 10px #14685d25}
+.bridge button:hover{outline:2px solid #5eb5a5;outline-offset:2px}
+.bridge small{position:relative;text-align:center;padding-bottom:22px;font-size:12px}
+.bridge small:after{content:"";position:absolute;top:50%;height:2px;left:0;right:0;background:#acc9ca}
+.chosen small:after{background:#42a997}
+.bridgeBio{margin:20px 0 10px}
+.bridgeBio b{font-size:19px}
+#bridgeDetails .dual{margin:10px 0}
+#bridgeDetails .card{display:flex;flex-direction:column;align-items:flex-start}
+#bridgeDetails .row{width:100%}
+#bridgeDetails h3{margin:10px 0;line-height:1.45}
+#bridgeDetails .chip{margin-bottom:4px}
+#bridgeDetails blockquote{width:100%;max-height:165px;overflow:auto;font-size:15px}
+#bridgeDetails .actions{margin-bottom:0}
+@media(max-width:760px){
+ .bridge{grid-template-columns:1fr;padding:10px 15%;margin-bottom:10px}
+ .bridge button{min-height:36px;padding:7px}
+ .bridge small{padding:2px 0 2px 12px;text-align:left;left:50%;width:50%}
+ .bridge small:after{top:0;bottom:0;height:auto;width:2px}
+}

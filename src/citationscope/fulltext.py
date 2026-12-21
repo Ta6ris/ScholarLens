@@ -50,11 +50,11 @@ def page_order(records: list[tuple], width: float) -> list[tuple[tuple, int]]:
 
     def column(record: tuple) -> int:
         x0, _, x1, _ = record[:4]
-        if x1 - x0 < width * .20:
+        if x1 - x0 < width * 0.20:
             return 0
-        if x1 <= mid + width * .035:
+        if x1 <= mid + width * 0.035:
             return 1
-        if x0 >= mid - width * .035:
+        if x0 >= mid - width * 0.035:
             return 2
         return 0
 
@@ -67,7 +67,7 @@ def page_order(records: list[tuple], width: float) -> list[tuple[tuple, int]]:
     bands = []
     pending = []
     for record, side in sorted(tagged, key=lambda pair: pair[0][1]):
-        full = side == 0 and record[2] - record[0] > width * .55
+        full = side == 0 and record[2] - record[0] > width * 0.55
         if full:
             bands.extend(sorted(pending, key=lambda pair: (pair[1], pair[0][1])))
             pending = []
@@ -90,8 +90,11 @@ def pdf_blocks(data: bytes, *, order="columns") -> tuple[list[Block], int]:
         pages = len(document)
         for page in document:
             records = [record for record in page.get_text("blocks") if record[6] == 0]
-            ordered = page_order(records, page.rect.width) if order == "columns" else [
-                (record, 0) for record in sorted(records, key=lambda item: (item[1], item[0]))]
+            ordered = (
+                page_order(records, page.rect.width)
+                if order == "columns"
+                else [(record, 0) for record in sorted(records, key=lambda item: (item[1], item[0]))]
+            )
             for record, column in ordered:
                 lines = [line.strip() for line in record[4].strip().splitlines() if line.strip()]
                 if not lines or len(lines) == 1 and lines[0].isdigit():
@@ -105,26 +108,39 @@ def pdf_blocks(data: bytes, *, order="columns") -> tuple[list[Block], int]:
         for number, value in enumerate(lines):
             is_reference = bool(REFERENCE.fullmatch(value))
             if is_reference:
-                following = lines[number + 1:] + [line for *_, row in raw[index + 1:index + 8] for line in row]
+                following = lines[number + 1 :] + [
+                    line for *_, row in raw[index + 1 : index + 8] for line in row
+                ]
                 # A contents entry can be exactly "References" with a separate page number.
                 # An actual bibliography starts with reference-like text nearby.
                 probe = []
                 for candidate in following[:14]:
-                    if (REFERENCE.fullmatch(candidate) or HEADING.fullmatch(candidate)
-                            or SECTION.fullmatch(candidate) or LETTER_SECTION.fullmatch(candidate)):
+                    if (
+                        REFERENCE.fullmatch(candidate)
+                        or HEADING.fullmatch(candidate)
+                        or SECTION.fullmatch(candidate)
+                        or LETTER_SECTION.fullmatch(candidate)
+                    ):
                         break
                     probe.append(candidate)
-                is_reference = bool(re.search(r"\[\d{1,4}\]\s+[A-Z]|(?:19|20)\d{2}[a-z]?\s*[.,)]|10\.\d{4,9}/",
-                                              " ".join(probe)))
+                is_reference = bool(
+                    re.search(
+                        r"\[\d{1,4}\]\s+[A-Z]|(?:19|20)\d{2}[a-z]?\s*[.,)]|10\.\d{4,9}/", " ".join(probe)
+                    )
+                )
                 if not is_reference:
                     continue
-            appendix = bool(len(value.split()) <= 14 and (APPENDIX.match(value) or LETTER_SECTION.fullmatch(value)))
+            appendix = bool(
+                len(value.split()) <= 14 and (APPENDIX.match(value) or LETTER_SECTION.fullmatch(value))
+            )
             heading = bool(HEADING.fullmatch(value) or SECTION.fullmatch(value))
             if heading and len(lines) > 1 and not re.match(r"^(?:[IVX]+\.|\d+(?:\.\d+)*\.? )", value):
                 heading = False
             if is_reference or appendix or (heading and not reference):
                 if current:
-                    blocks.append(Block(page, len(blocks), section, "\n".join(current), reference, box, column))
+                    blocks.append(
+                        Block(page, len(blocks), section, "\n".join(current), reference, box, column)
+                    )
                     current = []
                 section, reference = value, is_reference
             else:
@@ -160,7 +176,7 @@ def matches_version(blocks: list[Block], paper: Paper) -> bool:
     body = normalized(clean(text))
     surname = normalized(paper.authors[0].name).split()[-1]
     match = title_in(body, " ".join(target[:5])) and title_in(body, surname)
-    return match and len(set(target) & set(body.split())) / len(set(target)) >= .85
+    return match and len(set(target) & set(body.split())) / len(set(target)) >= 0.85
 
 
 def known_links(paper: Paper) -> list[PDFLink]:
@@ -175,7 +191,9 @@ def known_links(paper: Paper) -> list[PDFLink]:
             result.append(PDFLink(url=f"https://aclanthology.org/{identifier}.pdf", source="ACL Anthology"))
     if re.fullmatch(r"10\.21437/[a-z]+\.(?:19|20)\d{2}-\d+", paper.doi):
         archive = paper.doi.split("/")[-1].replace(".", "_", 1)
-        result.append(PDFLink(url=f"https://www.isca-archive.org/{archive.split('-')[0]}/", source="ISCA Archive"))
+        result.append(
+            PDFLink(url=f"https://www.isca-archive.org/{archive.split('-')[0]}/", source="ISCA Archive")
+        )
     for url in paper.landing:
         identifier = arxiv_id(url)
         if identifier:
@@ -226,7 +244,9 @@ def fallback_links(paper: Paper, scholarly: Scholarly):
                 yield PDFLink(url=urljoin(response.url, pdf["content"]), source="开放平台 PDF 元数据")
 
 
-def try_links(paper: Paper, links, scholarly: Scholarly, tried: dict[str, str]) -> tuple[Document | None, list[Block]]:
+def try_links(
+    paper: Paper, links, scholarly: Scholarly, tried: dict[str, str]
+) -> tuple[Document | None, list[Block]]:
     for link in links:
         if link.url in tried or (link.source == "ISCA Archive" and link.url.endswith("/")):
             continue
@@ -251,7 +271,10 @@ def try_links(paper: Paper, links, scholarly: Scholarly, tried: dict[str, str]) 
 
 
 def save_blocks(store: Store, digest: str, blocks: list[Block], pages: int) -> None:
-    store.put(f"document_text_v3:{digest}", {"sha256": digest, "pages": pages, "blocks": [asdict(block) for block in blocks]})
+    store.put(
+        f"document_text_v3:{digest}",
+        {"sha256": digest, "pages": pages, "blocks": [asdict(block) for block in blocks]},
+    )
 
 
 def read_document(document: Document, paper: Paper, store: Store, *, order="columns") -> list[Block]:

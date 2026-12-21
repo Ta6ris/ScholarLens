@@ -17,7 +17,9 @@ AUTHORS = re.compile(
 DATE = re.compile(r"(?<![\d./])((?:19|20)\d{2}[a-z]?)(?!\.\d)(?=[.\s,;)\]]|$)", re.I)
 DOI = re.compile(r"\b10\.\d{4,9}/[-._;()/:a-z0-9]+", re.I)
 NUMERIC = re.compile(r"\[\s*\d{1,4}(?:\s*[-–—,;]\s*\d{1,4})*\s*\]")
-AUTHOR_YEAR = re.compile(rf"\b{NAME}(?:\s+et\s+al\.?|\s+(?:and|&)\s+{NAME})?\s*(?:\(\s*|,\s+)(?:19|20)\d{{2}}[a-z]?\b")
+AUTHOR_YEAR = re.compile(
+    rf"\b{NAME}(?:\s+et\s+al\.?|\s+(?:and|&)\s+{NAME})?\s*(?:\(\s*|,\s+)(?:19|20)\d{{2}}[a-z]?\b"
+)
 SENTENCES = re.compile(r"(?<!\bet al\.)(?<!\be\.g\.)(?<!\bi\.e\.)(?<=[.!?])\s+(?=[A-Z“\[(])")
 CAPTION = re.compile(r"^(?:Table|Tab\.)\s*([IVX]+|\d+[a-z]?)\s*(?:[:.]|$|\s)", re.I)
 METRICS = re.compile(r"\b\d+(?:\.\d+|%)\s*(?:\([\d.]+\)\s*)?(?:[|–-]\s*)?\d+(?:\.\d+|%)")
@@ -47,12 +49,18 @@ def author_key(line: str) -> str:
 
 
 def entries(blocks: list[Block]) -> list[Entry]:
-    lines = [(line, block.page, n == 0) for block in blocks if block.reference
-             for n, line in enumerate(block.text.splitlines())]
+    lines = [
+        (line, block.page, n == 0)
+        for block in blocks
+        if block.reference
+        for n, line in enumerate(block.text.splitlines())
+    ]
     if not lines:
         return []
     declared = [int(match[1] or match[2]) for line, _, _ in lines if (match := NUMBERED.match(line))]
-    numbered = len(set(declared)) >= 3 or 1 in declared or any(re.match(r"^\[\d+\]", line) for line, _, _ in lines)
+    numbered = (
+        len(set(declared)) >= 3 or 1 in declared or any(re.match(r"^\[\d+\]", line) for line, _, _ in lines)
+    )
     result = []
     current: list[str] = []
     page, number, author = lines[0][1], None, ""
@@ -70,7 +78,7 @@ def entries(blocks: list[Block]) -> list[Entry]:
 
     for index, (line, line_page, block_start) in enumerate(lines):
         marker = NUMBERED.match(line) if numbered else None
-        first = line[marker.end():].lstrip() if marker else line
+        first = line[marker.end() :].lstrip() if marker else line
         key = author_key(first)
         if not numbered and not key and block_start:
             following = lines[index + 1][0] if index + 1 < len(lines) else ""
@@ -80,7 +88,9 @@ def entries(blocks: list[Block]) -> list[Entry]:
         # author. Author-year references start at block boundaries, or follow
         # a finished entry within a block.
         previous = clean("\n".join(current))
-        completed_entry = bool(DATE.search(previous)) and bool(current and current[-1].rstrip().endswith((".", ")", "–")))
+        completed_entry = bool(DATE.search(previous)) and bool(
+            current and current[-1].rstrip().endswith((".", ")", "–"))
+        )
         if marker or (not numbered and key and (not current or completed_entry)):
             finish()
             current, page = [], line_page
@@ -92,7 +102,11 @@ def entries(blocks: list[Block]) -> list[Entry]:
 
 
 def target_surname(target: Paper) -> str:
-    return normalized(target.authors[0].name).split()[-1] if target.authors and normalized(target.authors[0].name) else ""
+    return (
+        normalized(target.authors[0].name).split()[-1]
+        if target.authors and normalized(target.authors[0].name)
+        else ""
+    )
 
 
 def match_entry(bibliography: list[Entry], target: Paper, relaxed: bool) -> tuple[ReferenceMatch | None, str]:
@@ -101,10 +115,14 @@ def match_entry(bibliography: list[Entry], target: Paper, relaxed: bool) -> tupl
     surname = target_surname(target)
     for entry in bibliography:
         dois = {canonical_doi(match[0].rstrip(".,;)")) for match in DOI.finditer(entry.text)}
-        arxiv = bool(target.arxiv_id and re.search(
-            rf"(?:arxiv[\s:/]+|abs/){re.escape(target.arxiv_id)}(?:v\d+)?(?![\d.](?=\d)|\d)",
-            entry.text, re.I,
-        ))
+        arxiv = bool(
+            target.arxiv_id
+            and re.search(
+                rf"(?:arxiv[\s:/]+|abs/){re.escape(target.arxiv_id)}(?:v\d+)?(?![\d.](?=\d)|\d)",
+                entry.text,
+                re.I,
+            )
+        )
         exact = title_in(entry.text, target.title)
         same_author = bool(surname and entry.author == surname)
         date_close = bool(target.year and entry.year and abs(int(entry.year[:4]) - target.year) <= 1)
@@ -118,10 +136,9 @@ def match_entry(bibliography: list[Entry], target: Paper, relaxed: bool) -> tupl
             score, method = 3, "title_author" if same_author else "exact_title"
         elif relaxed and same_author and date_close:
             actual = normalized(entry.text)
-            if (len(title.split()) < 5 or not (
-                title_in(actual, " ".join(title.split()[:5]))
-                and title_overlap(title, actual) >= .72
-            )):
+            if len(title.split()) < 5 or not (
+                title_in(actual, " ".join(title.split()[:5])) and title_overlap(title, actual) >= 0.72
+            ):
                 continue
             if target.doi and dois:
                 continue
@@ -137,11 +154,20 @@ def match_entry(bibliography: list[Entry], target: Paper, relaxed: bool) -> tupl
         return None, "reference_ambiguous"
     key = entry.author or surname
     year = entry.year
-    if year and any(other is not entry and other.author == key and other.year == year for other in bibliography):
+    if year and any(
+        other is not entry and other.author == key and other.year == year for other in bibliography
+    ):
         year = ""
     digest = hashlib.sha256(f"{entry.page}:{entry.number}:{entry.text}".encode()).hexdigest()[:12]
-    return ReferenceMatch(reference_id=f"R-{digest}", method=method, text=entry.text, page=entry.page,
-                          number=entry.number, author_key=key, year_key=year), ""
+    return ReferenceMatch(
+        reference_id=f"R-{digest}",
+        method=method,
+        text=entry.text,
+        page=entry.page,
+        number=entry.number,
+        author_key=key,
+        year_key=year,
+    ), ""
 
 
 def title_overlap(title: str, entry: str) -> float:
@@ -152,10 +178,17 @@ def title_overlap(title: str, entry: str) -> float:
 
 def model_alias(target: Paper) -> str:
     prefix = target.title.split(":", 1)[0].split()
-    if ":" in target.title and len(prefix)==1 and re.fullmatch(r"[A-Z][a-z]{2,}[A-Z][a-z]+[A-Za-z0-9]*", prefix[0]):
+    if (
+        ":" in target.title
+        and len(prefix) == 1
+        and re.fullmatch(r"[A-Z][a-z]{2,}[A-Z][a-z]+[A-Za-z0-9]*", prefix[0])
+    ):
         return prefix[0]
     for token in prefix[:5]:
-        if re.fullmatch(r"(?:[A-Z]{2,}[a-z]{2,}[A-Za-z0-9]*|[A-Z][a-z]{2,}[A-Z]{2,}[A-Za-z0-9]*|[A-Z][A-Za-z0-9]+-[A-Z][A-Za-z0-9]+)", token):
+        if re.fullmatch(
+            r"(?:[A-Z]{2,}[a-z]{2,}[A-Za-z0-9]*|[A-Z][a-z]{2,}[A-Z]{2,}[A-Za-z0-9]*|[A-Z][A-Za-z0-9]+-[A-Z][A-Za-z0-9]+)",
+            token,
+        ):
             return token
     return ""
 
@@ -171,9 +204,15 @@ def number_in(marker: str, target: int) -> bool:
 def numeric_setting(text: str, marker: str) -> bool:
     # Time ranges and architecture vectors are not bibliography indices.
     numbers = re.findall(r"\d+", marker)
-    return bool(NUMERIC.fullmatch(marker) and (
-        (len(numbers) >= 3 and len(set(numbers)) < len(numbers))
-        or re.search(re.escape(marker) + r"\s*(?:min(?:utes?)?|seconds?|ms|hours?|Hz|kHz|layers?|°C)\b", text, re.I)))
+    return bool(
+        NUMERIC.fullmatch(marker)
+        and (
+            (len(numbers) >= 3 and len(set(numbers)) < len(numbers))
+            or re.search(
+                re.escape(marker) + r"\s*(?:min(?:utes?)?|seconds?|ms|hours?|Hz|kHz|layers?|°C)\b", text, re.I
+            )
+        )
+    )
 
 
 def named_usage(text: str, target: Paper) -> str:
@@ -185,27 +224,39 @@ def named_usage(text: str, target: Paper) -> str:
     action = re.match(
         rf"^(?:We|Our (?:model|system)) (?:employ|use|utilize|adopt|leverage|extend|build on)s? "
         rf"{re.escape(alias)}\s*(?:\[\d+\]|\([^();]{{1,60}}(?:19|20)\d{{2}}[a-z]?\))"
-        rf"(?: to [^()[\];]{{3,120}}?)?(?=,? (?:and|while) (?:we )?(?:evaluat|test|train|use|compare))",text)
+        rf"(?: to [^()[\];]{{3,120}}?)?(?=,? (?:and|while) (?:we )?(?:evaluat|test|train|use|compare))",
+        text,
+    )
     if action and not grouped(action[0]):
         return action[0]
     direct = re.match(
         rf"^We (?:employ|use|utilize|adopt|leverage) {re.escape(alias)} "
         rf"\([^();]{{1,60}}(?:19|20)\d{{2}}[a-z]?\) to [^()[\];]{{8,160}}?"
-        rf"(?= \([A-Z][^()]*?(?:19|20)\d{{2}}[a-z]?\))", text)
+        rf"(?= \([A-Z][^()]*?(?:19|20)\d{{2}}[a-z]?\))",
+        text,
+    )
     return direct[0] if direct and not grouped(direct[0]) else ""
 
 
 def markers(text: str, reference: ReferenceMatch, target: Paper, *, relaxed: bool) -> list[str]:
-    found = [match[0] for match in NUMERIC.finditer(text)
-             if reference.number is not None and number_in(match[0], reference.number)
-             and not numeric_setting(text, match[0])]
+    found = [
+        match[0]
+        for match in NUMERIC.finditer(text)
+        if reference.number is not None
+        and number_in(match[0], reference.number)
+        and not numeric_setting(text, match[0])
+    ]
     if reference.author_key and reference.year_key:
-        pattern = (rf"\b{re.escape(reference.author_key)}(?:\s+et\s+al\.?|\s+(?:and|&)\s+{NAME})?"
-                   rf"(?:\s*,\s*|\s*\(\s*|\s+){reference.year_key}\b\)?")
+        pattern = (
+            rf"\b{re.escape(reference.author_key)}(?:\s+et\s+al\.?|\s+(?:and|&)\s+{NAME})?"
+            rf"(?:\s*,\s*|\s*\(\s*|\s+){reference.year_key}\b\)?"
+        )
         found.extend(match[0] for match in re.finditer(pattern, text, re.I))
     identifiers = [target.doi, target.arxiv_id]
     for identifier in filter(None, identifiers):
-        found.extend(match[0] for match in re.finditer(rf"(?<![\w.]){re.escape(identifier)}(?!\w)", text, re.I))
+        found.extend(
+            match[0] for match in re.finditer(rf"(?<![\w.]){re.escape(identifier)}(?!\w)", text, re.I)
+        )
     alias = model_alias(target)
     if not found and relaxed and alias:
         found.extend(match[0] for match in re.finditer(rf"(?<![\w-]){re.escape(alias)}(?![\w-])", text))
@@ -214,15 +265,18 @@ def markers(text: str, reference: ReferenceMatch, target: Paper, *, relaxed: boo
 
 def grouped(text: str) -> bool:
     numbers = list(NUMERIC.finditer(text))
-    return (len(numbers) > 1 or bool(numbers and AUTHOR_YEAR.search(text))
-            or any(re.search(r"[,;–—-]", match[0]) for match in numbers)
-            or len(re.findall(r"\b(?:19|20)\d{2}[a-z]?\b", text)) > 1)
+    return (
+        len(numbers) > 1
+        or bool(numbers and AUTHOR_YEAR.search(text))
+        or any(re.search(r"[,;–—-]", match[0]) for match in numbers)
+        or len(re.findall(r"\b(?:19|20)\d{2}[a-z]?\b", text)) > 1
+    )
 
 
 def independent_clauses(sentence: str) -> list[str]:
     boundaries = [0]
     for separator in re.finditer(r";\s+|,\s+(?:and|while|whereas)\s+", sentence, re.I):
-        prefix = sentence[:separator.start()]
+        prefix = sentence[: separator.start()]
         if prefix.count("(") == prefix.count(")") and prefix.count("[") == prefix.count("]"):
             boundaries.extend((separator.start(), separator.end()))
     boundaries.append(len(sentence))
@@ -232,7 +286,7 @@ def independent_clauses(sentence: str) -> list[str]:
 def table_caption(blocks: list[Block], index: int) -> str:
     block = blocks[index]
     options = []
-    for relative, other in enumerate(blocks[max(0, index - 14):index + 7]):
+    for relative, other in enumerate(blocks[max(0, index - 14) : index + 7]):
         if other is block or other.page != block.page or other.reference:
             continue
         if other.column and block.column and other.column != block.column:
@@ -245,28 +299,50 @@ def table_caption(blocks: list[Block], index: int) -> str:
     return min(options)[2] if options else ""
 
 
-def locate_detail(blocks: list[Block], target: Paper, *, expanded=False, relaxed=False, binding=None) -> Location:
+def locate_detail(
+    blocks: list[Block], target: Paper, *, expanded=False, relaxed=False, binding=None
+) -> Location:
     reference, reason = (binding, "") if binding else match_entry(entries(blocks), target, relaxed)
     if not reference:
         return Location([], None, reason)
     output: list[Excerpt] = []
     seen = set()
 
-    def add(quote: str, paragraph: str, anchors: list[str], source: list[Block], location: str, caption: str = "") -> None:
+    def add(
+        quote: str, paragraph: str, anchors: list[str], source: list[Block], location: str, caption: str = ""
+    ) -> None:
         block = source[0]
         key = (block.page, location, quote)
         if key in seen:
             return
         seen.add(key)
-        excerpt_id = hashlib.sha256(f"{block.page}:{block.number}:{location}:{quote}".encode()).hexdigest()[:12]
-        comparison = bool(caption and METRICS.search(quote) and not re.search(r"overview|list of|taxonomy", caption, re.I))
-        output.append(Excerpt(
-            quote=quote, context=paragraph, page=block.page, end_page=source[-1].page, section=block.section,
-            anchor="; ".join(anchors), span_id=f"S-{excerpt_id}", block=block.number,
-            blocks=[part.number for part in source], table_comparison=comparison,
-            location=location, marker_grouped=grouped(quote), reference_id=reference.reference_id, table_caption=caption,
-            probe_source="reference_linked_name" if anchors == [model_alias(target)] else "citation_marker",
-        ))
+        excerpt_id = hashlib.sha256(f"{block.page}:{block.number}:{location}:{quote}".encode()).hexdigest()[
+            :12
+        ]
+        comparison = bool(
+            caption and METRICS.search(quote) and not re.search(r"overview|list of|taxonomy", caption, re.I)
+        )
+        output.append(
+            Excerpt(
+                quote=quote,
+                context=paragraph,
+                page=block.page,
+                end_page=source[-1].page,
+                section=block.section,
+                anchor="; ".join(anchors),
+                span_id=f"S-{excerpt_id}",
+                block=block.number,
+                blocks=[part.number for part in source],
+                table_comparison=comparison,
+                location=location,
+                marker_grouped=grouped(quote),
+                reference_id=reference.reference_id,
+                table_caption=caption,
+                probe_source="reference_linked_name"
+                if anchors == [model_alias(target)]
+                else "citation_marker",
+            )
+        )
 
     for index, block in enumerate(blocks):
         if block.reference:
@@ -275,26 +351,50 @@ def locate_detail(blocks: list[Block], target: Paper, *, expanded=False, relaxed
         lines = block.text.splitlines()
         numeric_lines = [line for line in lines if METRICS.search(line)]
         caption = table_caption(blocks, index) if numeric_lines or len(lines) >= 4 else ""
-        table_rows = bool(caption and (len(numeric_lines) >= 2
-                            or len(numeric_lines) == 1 and text.count("|") >= 4 and len(text.split()) < 45))
+        table_rows = bool(
+            caption
+            and (
+                len(numeric_lines) >= 2
+                or len(numeric_lines) == 1
+                and text.count("|") >= 4
+                and len(text.split()) < 45
+            )
+        )
         if table_rows:
             for line_index, line in enumerate(lines):
                 row = clean(line)
                 # A PDF can merge multiple cells into one text line. Keep only
                 # the target row when an inline separator gives a clear boundary.
                 if "; " in row and "|" in row:
-                    row = next((part for part in row.split("; ")
-                                if METRICS.search(part) and markers(part, reference, target, relaxed=True)), row)
+                    row = next(
+                        (
+                            part
+                            for part in row.split("; ")
+                            if METRICS.search(part) and markers(part, reference, target, relaxed=True)
+                        ),
+                        row,
+                    )
                 anchors = markers(row, reference, target, relaxed=True)
                 if not anchors:
                     continue
-                if not METRICS.search(row) and line_index + 1 < len(lines) and re.match(r"^\s*[\d.–-]", lines[line_index + 1]):
+                if (
+                    not METRICS.search(row)
+                    and line_index + 1 < len(lines)
+                    and re.match(r"^\s*[\d.–-]", lines[line_index + 1])
+                ):
                     row = clean(f"{line} {lines[line_index + 1]}")
                 if METRICS.search(row):
                     add(row, f"{caption}\n{row}", anchors, [block], "table", caption)
             continue
-        if caption and len(lines) >= 4 and sum(bool(markers(line, reference, target, relaxed=False))
-                                                or bool(NUMERIC.search(line)) for line in lines) >= 3:
+        if (
+            caption
+            and len(lines) >= 4
+            and sum(
+                bool(markers(line, reference, target, relaxed=False)) or bool(NUMERIC.search(line))
+                for line in lines
+            )
+            >= 3
+        ):
             # Literature inventory without performance measurements.
             for line in lines:
                 row = clean(line)
@@ -306,9 +406,15 @@ def locate_detail(blocks: list[Block], target: Paper, *, expanded=False, relaxed
             continue
         source = [block]
         following = blocks[index + 1] if index + 1 < len(blocks) else None
-        if (following and following.section == block.section and not following.reference
-                and following.page <= block.page + 1 and not re.search(r"[.!?]$|\)$", text)
-                and re.match(r"^(?:[a-z]|\[\d)", following.text) and len(text) > 45):
+        if (
+            following
+            and following.section == block.section
+            and not following.reference
+            and following.page <= block.page + 1
+            and not re.search(r"[.!?]$|\)$", text)
+            and re.match(r"^(?:[a-z]|\[\d)", following.text)
+            and len(text) > 45
+        ):
             # Column/page continuation is allowed only when the first block
             # has no terminal punctuation and the next starts mid-sentence.
             source.append(following)
@@ -321,7 +427,7 @@ def locate_detail(blocks: list[Block], target: Paper, *, expanded=False, relaxed
             if len(source) > 1 and sentence in clean(following.text):
                 continue
             supporting = [block] if sentence in text else source
-            context = paragraph if expanded else " ".join(sentences[max(0, n - 1):n + 2])
+            context = paragraph if expanded else " ".join(sentences[max(0, n - 1) : n + 2])
             if len(sentence) <= 1800:
                 add(sentence, context[:6000], anchors, supporting, "body")
             if expanded and grouped(sentence):
@@ -330,8 +436,3 @@ def locate_detail(blocks: list[Block], target: Paper, *, expanded=False, relaxed
                     if direct and len(clause) <= 300 and not grouped(clause):
                         add(clause, context[:6000], direct, supporting, "body")
     return Location(output, reference, "" if output else "anchor_not_found")
-
-
-def locate(blocks: list[Block], target: Paper, *, expanded=False) -> tuple[list[Excerpt], bool]:
-    result = locate_detail(blocks, target, expanded=expanded, relaxed=expanded)
-    return result.excerpts, result.reference is not None

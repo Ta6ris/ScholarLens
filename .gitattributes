@@ -1,2 +1,2 @@
-outputs/v86-main-01/** -text
-outputs/v87-main-01/** -text
+* text=auto eol=lf
+*.json -text

@@ -37,7 +37,7 @@ function updateNavigation(tab){
     else b.removeAttribute('aria-current')
   })
 }
-let baseline, liveRun, launchedRun, meta, data, run, page='home', currentId=''
+let liveRun, launchedRun, meta, data, run, page='home', currentId=''
 const esc = value => displayName(value ?? '—').replace(/[&<>"']/g, c => '&#'+c.charCodeAt(0)+';')
 const tag = (s,dim=false) => `<span class="tag ${dim?'dim':''}">${esc(s)}</span>`
 const link = (url,title) => /^https?:\/\//i.test(url) ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(title)} ↗</a>` : ''
@@ -57,8 +57,7 @@ const high = id => (data.high_value_evidence||[]).filter(x=>x.evidence_id===id)
 const impact = id => high(id).length ? tag('高价值') : ''
 const workOrder = w => ({'F5-TTS':0,StateNet:1,'META-GUI':2})[workName(w.title)]??3
 const works = () => [...data.coverage.per_work].sort((a,b)=>workOrder(a)-workOrder(b))
-const selected = () => data.representative_ranking.filter(x=>x.selected)
-const ecosystemRun = 'kaiyu-v5-top5-all-20261217'
+const ecosystemRun = 'v98-full'
 
 async function api(path, body){
   const options = body ? {method:'POST',headers:{'Content-Type':'application/json','X-Scholar-Console':'local'},body:JSON.stringify(body)} : {}
@@ -79,15 +78,9 @@ async function load(name){
     return
   }
   if(name!==$('runs').value)return
-  baseline=null
-  if(!result.frozen && name!=='kaiyu-deep-1215' && result.manifest.scope.scholar==='Kai Yu' && meta.runs.includes('kaiyu-deep-1215')){
-    const previous=await api('result/kaiyu-deep-1215').catch(()=>null)
-    if(name!==$('runs').value)return
-    baseline=previous
-  }
   focusWork=0;focusEvidence=''
   const requestedBoard=new URLSearchParams(location.search).get('board')
-  graphMode=result.frozen&&['flow','people'].includes(requestedBoard)?requestedBoard:'papers'
+  graphMode=result.frozen&&['flow','people','bridges'].includes(requestedBoard)?requestedBoard:'papers'
   data=result
   run=name
   currentId=''
@@ -96,7 +89,7 @@ async function load(name){
 async function init(){
   meta=await api('runs')
   const active=new URLSearchParams(location.search).get('run')
-  meta.runs=meta.runs.filter(name=>['v98-full','v89-full'].includes(name)||
+  meta.runs=meta.runs.filter(name=>['v98-full'].includes(name)||
     (name===active&&sessionStorage.getItem('created:'+name)))
   $('runs').innerHTML=meta.runs.map(name=>opt(name,name)).join('')
   $('runs').onchange=()=>{
@@ -145,18 +138,6 @@ function show(tab){
   ;({home,rank,graph,evidence,replay,eco,eval:evaluation,new:launch})[page]()
   window.scrollTo(0,0)
 }
-function comparison(){
-  if(!baseline || !data.coverage.attempted)return ''
-  const old=baseline.coverage,c=data.coverage
-  const diff=(x,y)=> (x>y?'+':'')+(x-y)
-  const ratio=(n,d)=>d?(100*n/d).toFixed(1)+'%':'—'
-  const pair=(label,k,den)=>[label,old[k],c[k],diff(c[k],old[k]),ratio(old[k],old[den]),ratio(c[k],c[den])]
-  const rows=[pair('匹配全文 / 已查','pdf_obtained','attempted'),pair('定位正文 / 全文','body_located','pdf_obtained')]
-  rows.push(['核实用途 / 定位',old.status.VERIFIED,c.status.VERIFIED,diff(c.status.VERIFIED,old.status.VERIFIED),ratio(old.status.VERIFIED,old.body_located),ratio(c.status.VERIFIED,c.body_located)])
-  const a=old.high_value.distinct_papers,b=c.high_value.distinct_papers
-  rows.push(['正向论文 / 不同 PDF',a,b,diff(b,a),ratio(a,old.distinct_pdf_hashes),ratio(b,c.distinct_pdf_hashes)])
-  return card('<div class="row"><h2>与首轮调查对比</h2>'+goto('eval','查看配对实验')+'</div><p>核查关系 '+old.attempted+' → '+c.attempted+'　不同 PDF '+old.distinct_pdf_hashes+' → '+c.distinct_pdf_hashes+'</p>'+table(['指标','首轮','本轮','增减','首轮占比','本轮占比'],rows)+'<small>首轮为 kaiyu-deep-1215。样本、模型和流程同时变化，差异不能单独归因于智能体。</small>')
-}
 const palette = {'高价值正面评价':'#007964','普通正面评价':'#208690','待核验学者线索':'#b17419','背景引用':'#839bae','明确正面评价':'#098570','方法采用':'#3974c8','方法扩展':'#895fc4','基线比较':'#d68b37','数据集复用':'#bf5e84','知名学者引用':'#a36017'}
 const paint = label => palette[label]||'#687c92'
 const chip = label => `<span class="chip" style="--tone:${paint(label)}">${esc(label==='明确正面评价'?'正面评价':label)}</span>`
@@ -201,7 +182,7 @@ function home(){
   $('view').innerHTML=`<div class="row"><div>${title(s.scholar_zh+'  '+s.scholar,s.institution_zh+'  ·  '+s.from_year+'–'+s.to_year+'  ·  '+data.manifest.started_at.slice(0,10))}</div>
     ${data.frozen?tag('V'+data.version+' · 冻结调查'):tag(data.validation?.valid?'自动回查通过':'本地调查')}</div>`+
     metrics([['代表作',works().length],['引用关系',c.candidates],['取得全文',c.pdf_obtained],['高价值引用论文',c.high_value.distinct_papers]])+
-    (data.benchmark?card('<div class="row"><b>ScholerLens · 主实验与消融实验</b>'+goto('eval','查看实验评测')+'</div>'):data.frozen?'':comparison())+
+    (data.benchmark?card('<div class="row"><b>ScholerLens · 主实验与消融实验</b>'+goto('eval','查看实验评测')+'</div>'):'')+
     card(`<div class="analysis">
       <div><h2>从全文到结论</h2>${bar('匹配全文',c.pdf_obtained,c.attempted)}${bar('定位引用',c.body_located,c.pdf_obtained)}${bar('核实用途',verified,c.body_located)}</div>
       <div><div class="row"><h2>引用用途</h2><small>${verified} 条核实关系 · ${total} 个用途标签</small></div>
@@ -304,7 +285,7 @@ function paperView(pane,e,items=quotes(e),initial=0){
 }
 function rank(){
   if(data.frozen){
-    $('view').innerHTML=title('代表作筛选',data.benchmark?'按研究方向各选 1 篇代表作，再独立筛选引用论文。':'本轮固定 '+works().length+' 篇代表作，沿用 V8.6 的引用筛选结果。')+
+    $('view').innerHTML=title('代表作筛选',data.benchmark?'按研究方向各选 1 篇代表作，再独立筛选引用论文。':'本轮固定 '+works().length+' 篇代表作，按配置筛选引用。')+
       card(`<div class="seg" id="picks">${workTabs()}</div><div id="journey"></div>`)
     function journey(i){
       focusWork=i
@@ -319,33 +300,7 @@ function rank(){
     journey(focusWork)
     return
   }
-  const rows=data.representative_ranking
-  $('view').innerHTML=title('代表作筛选','按学术排序展示候选。试查中的技术词与作者姓名只用于排序，生态缺失项不记零分。')+
-  card(`<div class="tools"><label>生态权重模拟 <input type="range" min="0" max="60" value="20" id="weight"></label><b id="percent"></b><label><input type="checkbox" id="only"> 只看入选</label></div><div id="ranking"></div>`)
-  function draw(){
-    $('percent').textContent=$('weight').value+' / 100 基准权重'
-    const list=rows.map((r,i)=>{
-      if(!r.signals)return {r,i,score:null}
-      let sum=0,total=0
-      for(const [k,w] of Object.entries({academic:25,ecosystem:+$('weight').value,use_signal:20,author_lead:15,contribution:10,access:10})){
-        if(r.signals[k]!=null){sum+=r.signals[k]*w;total+=w}
-      }
-      if(r.axes){
-        const basic=(sum-20*r.signals.use_signal-10*r.signals.access)/(total-30)
-        return {r,i,score:.45*basic+.55*r.axes.evidence}
-      }
-      return {r,i,score:sum/total}
-    }).filter(x=>!$('only').checked||x.r.selected)
-    list.sort((a,b)=>(b.score??-1)-(a.score??-1))
-    $('ranking').innerHTML='<p class="sub">模拟分仅供比较，实际入选还考虑研究方向和成熟作品。展开论文查看试调查。</p>'+table(['论文 / 取舍','学术排名','被引','试查定位','学术','证据潜力','生态','模拟分'],list.map(({r,i,score})=>[
-      `<details><summary>${r.selected?tag('入选'):''}${esc(r.paper.title)}</summary><p>${esc(r.selection_reason)}</p>
-      ${r.portfolio_status?'<p>'+tag(r.portfolio_status,true)+' '+esc((Array.isArray(r.evidence_gap)?r.evidence_gap:[r.evidence_gap]).join(' · '))+'</p>':''}
-      ${r.probes?'<p>实际调查分 '+r.investigation+' · 生态记录 '+r.resources.length+' · 身份线索 '+r.author_leads+' · 评测隔离 '+r.held_out+' 条</p>':''}
-      ${(r.probes||[]).map(p=>entry(esc(p.paper)+tag(p.located?'已定位':'未定位',!p.located)+(p.positive?tag('正向候选'):'')+(p.overlap?tag(p.overlap,true):'')+link(p.pdf?.url,'原文')+'<p>'+esc(p.quote||'')+'</p>')).join('')}</details>`,
-      i+1,count(r.paper.cited_by_count),r.probes?r.probes.filter(x=>x.located).length+' / '+r.probes.length:'—',...['academic','evidence','ecosystem'].map(k=>r.axes?.[k]?.toFixed(3)??'—'),score?.toFixed(3)||'—']))
-  }
-  $('weight').oninput=$('only').onchange=draw
-  draw()
+  $('view').innerHTML=title('代表作筛选','各代表作检索与入选数量')+table(['代表作','去重候选','入选调查'],works().map(w=>[esc(w.title),w.pool,w.attempted]))
 }
 function evidence(){
   $('view').innerHTML=title('证据浏览','打开关系可检查引用位置、原文、语义判定与身份依据。')+
@@ -522,43 +477,7 @@ async function eco(){
 }
 function evaluation(){
   if(data.benchmark)return benchmarkView()
-  if(data.frozen){
-    const rows=works().map(w=>{
-      const {previous:a,current:b}=data.summary[w.key]
-      const diff=(x,y)=>esc(x+' → '+y)
-      return [esc(w.key),diff(a.B,b.B),diff(a.A,b.A),diff(a.substantive,b.substantive),diff(a.stops.FINISHED||0,b.stops.FINISHED||0),diff(a.steps,b.steps)]
-    })
-    $('view').innerHTML=title('实验评测','V8.6 → V'+data.version+' · 同一批 '+data.evidence.length+' 篇 PDF · deepseek-v4.1-flash-1017')+
-      card(table(['代表作','B 类（含 A）','A 类','非背景事实篇数','正常收尾','决策轮数'],rows)+
-      (data.version==='8.7'?'<p>原有 11 篇 B 类均保留，按论文和正向类型计保留 13 / 16 项。新增 3 篇中有 1 篇归属存疑。两版均无已确认独立的 B 类。</p>'+
-      '<p>按旧收尾规则重算新轨迹，19 篇可正常结束。新规则允许 3 篇撤回主张，另有 5 篇因明确缺口转为部分完成。</p>':'<p>对照使用相同的 PDF 和冻结顺序。非背景事实包括数据复用、基线与比较；只有符合标准的方法采用、扩展或正向评价计入 B 类。</p>')+
-      data.evidence.filter(e=>e.note).map(e=>entry(button(e.evidence_id,e.citing.title)+esc(e.note))).join(''))
-    return
-  }
-  const c=data.coverage,v=data.validation,x=data.experiments
-  const lab=data.research_evaluation
-  $('view').innerHTML=title('实验评测','自动指标衡量覆盖和可回查性。人工语义评分待独立标注。')+
-  metrics([['决策次数',c.decisions],['回查关系',v?.checked_evidence],['验证错误',v?.errors?.length],['模型响应解析',c.model_request_outcomes.parsed||0]])+
-  (data.frozen?card('<div class="row"><b>固定代表作 · 各调查 20 篇</b>'+goto('rank','查看检索过程')+'</div><p>沿用 V8.6 的候选顺序与身份核验。高价值数量为自动判定。'+(data.version==='8.7'?'含 1 篇争议案例。':'StateNet 补跑，另两篇复用原调查。')+'作者独立性请逐篇查看。</p>'+table(['代表作','B 类（含 A）','A 类','非背景事实篇数','正常收尾'],works().map(w=>{const m=data.summary[w.key].current;return [esc(w.key),m.B,m.A,m.substantive,m.stops.FINISHED||0]}))+goto('graph','查看影响力图谱')+'　'+goto('eval','查看实验评测')):comparison())+ '<br>'+card('<h2>未核实原因</h2>'+Object.entries({fulltext_unavailable:'未取得全文',reference_unresolved:'参考文献未匹配',reference_only:'未找到正文',located_unknown:'引用用途存疑'}).map(([k,v])=>{
-    const items=data.evidence.filter(e=>e.stage===k)
-    return '<details><summary>'+v+' · '+items.length+'</summary>'+items.map(e=>entry(button(e.evidence_id,e.citing.title)+'<p>'+esc(e.reason)+'</p>')).join('')+'</details>'
-  }).join(''))+'<br>'+
-  card('<h2>模型请求</h2>'+Object.entries(c.model_request_outcomes).map(([k,n])=>tag(k+' · '+n)).join('')+
-    '<p>定位率 '+((c.location_rate_of_pdfs||0)*100).toFixed(1)+'%　已定位关系分类核实率 '+((c.classification_rate_of_located||0)*100).toFixed(1)+'%</p>')+
-  (lab?'<br>'+card('<h2>研究架构 · '+esc(lab.protocol.harness)+' / '+esc(lab.protocol.layer)+'</h2>'+
-    metrics([['独立正向论文',lab.outcomes.independent_positive_works],['去重引用论文',lab.outcomes.unique_citing_works],
-             ['已核实主张',lab.outcomes.verified_claims],['主动检索核实新增',lab.retrieval.new_confirmed_relations]])+
-    '<details><summary>主动检索与发现路径</summary>'+Object.entries(data.active_leads||{}).map(([key,leads])=>
-      '<h3>'+esc(key)+'</h3>'+leads.map(l=>entry('<b>'+esc(l.paper.title)+'</b> '+tag(l.overlaps_graph?'图谱重叠':'主动检索线索',true)+
-        l.paths.map(p=>'<p>'+esc(p.source)+' · '+esc(p.query)+' '+link(p.provenance?.[0]?.url,'来源')+'</p>').join(''))).join('')).join('')+
-    (data.retrieval_observations||[]).map(o=>entry(tag(o.status,true)+' '+esc(o.source)+' · '+esc(o.query))).join('')+'</details>'):'')+
-  (x?x.groups.map(g=>'<br>'+card('<h2>'+esc(g.name)+'</h2><p class="sub">'+esc(g.note)+'</p>'+table(g.columns.map(esc),g.rows.map(r=>r.map(v=>/^E-[a-f0-9]{12}$/.test(v)?button(v,v):esc(v))))+experimentDetails(g))).join(''):'')
-}
-function experimentDetails(g){
-  if(g.orders)return '<details><summary>核查顺序与原始证据</summary>'+Object.entries(g.orders).map(([k,ids])=>entry('<b>'+esc(k)+'</b><br>'+ids.map(id=>button(id,id)).join(' '))).join('')+'</details>'
-  if(Array.isArray(g.details))return '<details><summary>逐条核对各组判断与复核原因</summary>'+g.details.map(d=>entry('<b>'+esc(d.id)+'</b>'+d.cells.map((cell,i)=>'<details><summary>'+esc(g.rows[i][0])+' · '+esc(cell.map(f=>f.label).join('、')||'未通过')+'</summary>'+cell.map(f=>'<blockquote>'+esc(f.quote)+'</blockquote>'+esc(f.reason)).join('')+'<p>'+esc(d.gaps[i])+'</p></details>').join(''))).join('')+'</details>'
-  if(g.details)return '<details><summary>查看独立样本与模型原文</summary>'+Object.entries(g.details).map(([k,items])=>entry('<b>'+esc(k)+'</b>'+items.map(x=>'<details><summary>'+esc(x.title)+'</summary>'+tag(x.located?'已定位':'未定位',!x.located)+link(x.pdf?.url,'原文')+(x.classified||[]).map(f=>'<blockquote>'+esc(f.quote)+'</blockquote>'+tag(f.label)+esc(f.reason)).join('')+'</details>').join(''))).join('')+'</details>'
-  return ''
+  $('view').innerHTML=title('实验评测','请切换至 V9.8 归档查看对比实验。')
 }
 function launch(){
   $('view').innerHTML=title('发起调研','启动一个独立调查。使用相同的本地响应缓存，新结果另存。')+
@@ -570,7 +489,7 @@ function launch(){
     <label>调查起始年份<input type="number" min="1800" required name="from_year" value="2005"></label>
     <label>代表作数量<input required type="number" min="1" max="6" name="representatives"></label>
     <label>正式全文预算<input required type="number" min="1" max="100" name="fulltext_limit"></label></div>
-    <p id="budget"></p><p>${tag(meta.enabled?meta.model:'规则模式')} ${meta.rpm?'每分钟上限 '+meta.rpm+' 次':''} · 模型配置读取本地 .env</p>
+    <p id="budget"></p><p>${tag(meta.enabled?meta.model:'未配置模型，请先设置 .env')} ${meta.rpm?'每分钟上限 '+meta.rpm+' 次':''} · 模型配置读取本地 .env</p>
     <button class="primary">开始调查</button> <span id="message"></span></form>`)
   const form=document.querySelector('form')
   function preset(){
@@ -579,6 +498,7 @@ function launch(){
     $('budget').textContent='每篇候选 '+p.candidates_per_work+' 条 · 试查每篇 '+p.pilot_size+' 条 · 单次执行模型请求上限 '+p.llm_budget
   }
   form.elements.profile.onchange=preset;preset()
+  if(!meta.enabled)form.querySelector('button').disabled=true
   form.onsubmit=async event=>{
     event.preventDefault()
     const submit=form.querySelector('button')

@@ -5,6 +5,7 @@ from threading import Lock
 @dataclass
 class RunBudget:
     """Atomic quota and pause state for workers within one launch."""
+
     limit: int
     calls: int = 0
     blocked: bool = False

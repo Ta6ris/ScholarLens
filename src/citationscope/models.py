@@ -32,10 +32,14 @@ class Kind(StrEnum):
     @property
     def function(self) -> str:
         return {
-            Kind.ADOPTION: "METHOD_ADOPTION", Kind.EXTENSION: "METHOD_EXTENSION",
-            Kind.VALIDATION: "PERFORMANCE_VALIDATION", Kind.BASELINE: "BENCHMARK_COMPARISON",
-            Kind.RESOURCE: "DATASET_REUSE", Kind.PRAISE: "POSITIVE_EVALUATION",
-            Kind.NEGATIVE: "NEGATIVE_CITATION", Kind.BACKGROUND: "BACKGROUND_MENTION",
+            Kind.ADOPTION: "METHOD_ADOPTION",
+            Kind.EXTENSION: "METHOD_EXTENSION",
+            Kind.VALIDATION: "PERFORMANCE_VALIDATION",
+            Kind.BASELINE: "BENCHMARK_COMPARISON",
+            Kind.RESOURCE: "DATASET_REUSE",
+            Kind.PRAISE: "POSITIVE_EVALUATION",
+            Kind.NEGATIVE: "NEGATIVE_CITATION",
+            Kind.BACKGROUND: "BACKGROUND_MENTION",
             Kind.UNKNOWN: "UNKNOWN",
         }[self]
 
@@ -44,7 +48,7 @@ class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", env_file_encoding="utf-8", extra="ignore")
     openai_api_key: SecretStr | None = None
     openai_base_url: HttpUrl = HttpUrl("https://api.openai.com/v1")
-    openai_model: str = ""
+    openai_model: str = "deepseek-v4.1-flash-1017"
     openai_requests_per_minute: int = Field(default=0, ge=0, le=600)
     openalex_api_key: SecretStr | None = None
     semantic_scholar_api_key: SecretStr | None = None
@@ -54,8 +58,10 @@ class Settings(BaseSettings):
     research_level: int = Field(default=0, ge=0, le=5)
     research_steps: int = Field(default=9, ge=2, le=24)
     disable_thinking: bool = False
-    harness_version: Literal["legacy", "V0", "V1", "V2", "V3", "V4", "V5", "V6", "V6.1", "V6.2", "V6.3", "V6.4", "V6.5", "V6.6", "V6.7", "V6.8", "V9.0", "V9.1", "V9.2", "V9.3", "V9.4", "V9.5", "V9.6", "V9.7","V9.8"] = "legacy"
-    harness_disable: set[Literal["retrieval", "progress", "claims", "people", "entities"]] = Field(default_factory=set)
+    harness_version: Literal["V9.8"] = "V9.8"
+    harness_disable: set[Literal["retrieval", "progress", "claims", "people", "entities"]] = Field(
+        default_factory=set
+    )
     citation_graph_limit: int = Field(default=50, ge=1, le=200)
     research_workers: int = Field(default=1, ge=1, le=8)
     openalex_requests_per_minute: int = Field(default=60, ge=1, le=600)
@@ -72,11 +78,7 @@ class Settings(BaseSettings):
         return self
 
     def mechanism(self, name: str) -> bool:
-        if self.harness_version in {"V6","V6.1", "V6.2", "V6.3", "V6.4", "V6.5", "V6.6", "V6.7", "V6.8", "V9.0", "V9.1", "V9.2", "V9.3", "V9.4", "V9.5", "V9.6", "V9.7","V9.8"}:
-            return name in {"retrieval", "progress", "people", "entities"} and name not in self.harness_disable
-        versions = {"retrieval": 1, "progress": 2, "claims": 3, "people": 4, "entities": 5}
-        return (self.harness_version != "legacy" and int(self.harness_version[1:]) >= versions[name]
-                and name not in self.harness_disable)
+        return name in {"retrieval", "progress", "people", "entities"} and name not in self.harness_disable
 
     @property
     def llm_enabled(self) -> bool:
@@ -233,7 +235,9 @@ class Finding(BaseModel):
 
     @property
     def finding_id(self) -> str:
-        digest = hashlib.sha256(f"{self.span_id}\n{self.label.function}\n{self.quote}".encode()).hexdigest()[:12]
+        digest = hashlib.sha256(f"{self.span_id}\n{self.label.function}\n{self.quote}".encode()).hexdigest()[
+            :12
+        ]
         return f"F-{digest}"
 
 
@@ -267,40 +271,6 @@ class Evidence(BaseModel):
     author_overlap: str = ""
 
 
-class EvidenceType(StrEnum):
-    DISTINGUISHED = "DISTINGUISHED_CITER_POSITIVE"
-    SUBSTANTIVE = "SUBSTANTIVE_POSITIVE_IMPACT"
-
-
-class HighValueEvidence(BaseModel):
-    author_overlap: str = ""
-    case_id: str
-    evidence_id: str
-    target_paper_id: str
-    citing_paper_id: str
-    evidence_type: EvidenceType
-    impact_types: list[str]
-    important_person_ids: list[str] = Field(default_factory=list)
-    important_team_ids: list[str] = Field(default_factory=list)
-    identity_evidence_ids: list[str] = Field(default_factory=list)
-    supporting_finding_ids: list[str]
-    span_id: str
-    evidence_span: str
-    context: str
-    page: int
-    section: str
-    pdf_sha256: str
-    source_url: str
-    citation_marker: str
-    attribution_scope: str
-    target_contribution: str
-    citing_action: str
-    attribution_reason: str
-    confidence: float
-    verification_status: Status
-    limitations: list[str]
-
-
 class Decision(BaseModel):
     trigger: str
     observation: str
@@ -332,8 +302,9 @@ def normalized(value: str) -> str:
 
 
 def canonical_doi(value: str | None) -> str:
-    return re.sub(r"^(?:https?://(?:dx\.)?doi\.org/|doi:\s*)", "", unquote(value or "").strip(),
-                  flags=re.I).lower()
+    return re.sub(
+        r"^(?:https?://(?:dx\.)?doi\.org/|doi:\s*)", "", unquote(value or "").strip(), flags=re.I
+    ).lower()
 
 
 def title_matches(left: str, right: str) -> bool:
@@ -341,7 +312,7 @@ def title_matches(left: str, right: str) -> bool:
     if a == b:
         return bool(a)
     short, long = sorted((a, b), key=len)
-    return len(short.split()) >= 6 and long.startswith(short + " ") and len(short) >= .80 * len(long)
+    return len(short.split()) >= 6 and long.startswith(short + " ") and len(short) >= 0.80 * len(long)
 
 
 def same_paper(left: Paper, right: Paper) -> bool:
@@ -355,11 +326,18 @@ def same_paper(left: Paper, right: Paper) -> bool:
         # A homepage may omit a short project acronym before the subtitle.
         long, short = sorted((left.title, right.title), key=len, reverse=True)
         prefix, sep, body = long.partition(":")
-        if not (sep and re.fullmatch(r"[A-Za-z0-9-]{2,16}", prefix.strip())
-                and len(normalized(body).split()) >= 5 and normalized(body) == normalized(short)
-                and left.year and left.year == right.year and left.authors and right.authors
-                and normalized(left.authors[0].name)
-                and normalized(left.authors[0].name) == normalized(right.authors[0].name)):
+        if not (
+            sep
+            and re.fullmatch(r"[A-Za-z0-9-]{2,16}", prefix.strip())
+            and len(normalized(body).split()) >= 5
+            and normalized(body) == normalized(short)
+            and left.year
+            and left.year == right.year
+            and left.authors
+            and right.authors
+            and normalized(left.authors[0].name)
+            and normalized(left.authors[0].name) == normalized(right.authors[0].name)
+        ):
             return False
     if left.year and right.year and abs(left.year - right.year) > 3:
         return False
@@ -376,12 +354,14 @@ def merge_papers(left: Paper, right: Paper) -> Paper:
         for author in left.authors:
             match = other.get(normalized(author.name))
             if match:
-                author = author.model_copy(update={
-                    "affiliations": list(dict.fromkeys(author.affiliations + match.affiliations)),
-                    "orcid": author.orcid or match.orcid,
-                    "openalex_id": author.openalex_id or match.openalex_id,
-                    "semantic_id": author.semantic_id or match.semantic_id,
-                })
+                author = author.model_copy(
+                    update={
+                        "affiliations": list(dict.fromkeys(author.affiliations + match.affiliations)),
+                        "orcid": author.orcid or match.orcid,
+                        "openalex_id": author.openalex_id or match.openalex_id,
+                        "semantic_id": author.semantic_id or match.semantic_id,
+                    }
+                )
             authors.append(author)
     values = {
         field: getattr(left, field) or getattr(right, field)
@@ -391,18 +371,24 @@ def merge_papers(left: Paper, right: Paper) -> Paper:
         values["doi"] = right.doi
         values["year"] = right.year or left.year
     count = left if left.cited_by_count is not None else right
-    return left.model_copy(update={
-        **values,
-        "authors": authors,
-        "cited_by_count": count.cited_by_count,
-        "count_source": count.count_source,
-        "metrics_retrieved_at": count.metrics_retrieved_at,
-        "abstract": left.abstract or right.abstract,
-        "citation_history": left.citation_history or right.citation_history,
-        "citation_percentile": left.citation_percentile if left.citation_percentile is not None else right.citation_percentile,
-        "fwci": left.fwci if left.fwci is not None else right.fwci,
-        "work_type": left.work_type or right.work_type,
-        "landing": list(dict.fromkeys(left.landing + right.landing)),
-        "sources": list(dict.fromkeys(left.sources + right.sources)),
-        "pdf_links": list({link.url: link for link in reversed(left.pdf_links + right.pdf_links)}.values()),
-    })
+    return left.model_copy(
+        update={
+            **values,
+            "authors": authors,
+            "cited_by_count": count.cited_by_count,
+            "count_source": count.count_source,
+            "metrics_retrieved_at": count.metrics_retrieved_at,
+            "abstract": left.abstract or right.abstract,
+            "citation_history": left.citation_history or right.citation_history,
+            "citation_percentile": left.citation_percentile
+            if left.citation_percentile is not None
+            else right.citation_percentile,
+            "fwci": left.fwci if left.fwci is not None else right.fwci,
+            "work_type": left.work_type or right.work_type,
+            "landing": list(dict.fromkeys(left.landing + right.landing)),
+            "sources": list(dict.fromkeys(left.sources + right.sources)),
+            "pdf_links": list(
+                {link.url: link for link in reversed(left.pdf_links + right.pdf_links)}.values()
+            ),
+        }
+    )

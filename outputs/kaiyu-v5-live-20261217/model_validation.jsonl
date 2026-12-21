@@ -1,1 +1,0 @@
-{"event_id": 10107, "at": "2026-12-17T14:51:43+00:00", "event": "model_validation", "evidence_id": "E-e13eea1d12dc", "call": 1, "action": "review", "checks": [{"span_id": "S-278aa613d1b0", "kind": "BACKGROUND_MENTION", "result": "accepted", "reasons": []}]}

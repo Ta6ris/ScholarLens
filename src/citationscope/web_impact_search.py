@@ -1,4 +1,5 @@
 """Search and verify public articles about technical and industrial use."""
+
 import ipaddress
 import json
 import re
@@ -12,10 +13,21 @@ from .ecosystem import anchor
 from .impact_common import canonical_url
 from .web_search import provider
 
-QUERIES = ("tutorial OR implementation", "integration OR framework",
-           "deployment OR API OR hosting", "company OR production OR case study")
-TYPES = {"TECHNICAL_TUTORIAL", "THIRD_PARTY_REPRODUCTION", "THIRD_PARTY_INTEGRATION",
-         "PUBLIC_HOSTED_API", "INDUSTRIAL_ADOPTION", "PRODUCTION_DEPLOYMENT", "MENTION_ONLY"}
+QUERIES = (
+    "tutorial OR implementation",
+    "integration OR framework",
+    "deployment OR API OR hosting",
+    "company OR production OR case study",
+)
+TYPES = {
+    "TECHNICAL_TUTORIAL",
+    "THIRD_PARTY_REPRODUCTION",
+    "THIRD_PARTY_INTEGRATION",
+    "PUBLIC_HOSTED_API",
+    "INDUSTRIAL_ADOPTION",
+    "PRODUCTION_DEPLOYMENT",
+    "MENTION_ONLY",
+}
 INDUSTRIAL = {"INDUSTRIAL_ADOPTION", "PRODUCTION_DEPLOYMENT"}
 ACTION = {
     "TECHNICAL_TUTORIAL": r"\b(?:install|run|pip|tutorial|you can)\b",
@@ -25,8 +37,11 @@ ACTION = {
     "INDUSTRIAL_ADOPTION": r"\b(?:we (?:use|adopted|integrated)|our (?:product|service|customers))\b",
     "PRODUCTION_DEPLOYMENT": r"\b(?:in production|production deployment|production traffic|live customers)\b",
 }
-HYPOTHETICAL = re.compile(r"\b(?:how to|can be|could be|can deploy|you can|plan to|"
-                          r"would|could|might|guide|example|demo|not|never|don't|doesn't|didn't|isn't)\b", re.I)
+HYPOTHETICAL = re.compile(
+    r"\b(?:how to|can be|could be|can deploy|you can|plan to|"
+    r"would|could|might|guide|example|demo|not|never|don't|doesn't|didn't|isn't)\b",
+    re.I,
+)
 
 
 def guard_public_request(url):
@@ -39,8 +54,10 @@ def guard_public_request(url):
         addresses = {entry[4][0] for entry in socket.getaddrinfo(url.host, None, type=socket.SOCK_STREAM)}
     except OSError as error:
         raise ValueError("destination_dns_error") from error
-    if not addresses or any(not ipaddress.ip_address(address).is_global or
-                            ipaddress.ip_address(address).is_multicast for address in addresses):
+    if not addresses or any(
+        not ipaddress.ip_address(address).is_global or ipaddress.ip_address(address).is_multicast
+        for address in addresses
+    ):
         raise ValueError("nonpublic_destination")
 
 
@@ -69,8 +86,11 @@ def article(html):
             if isinstance(row, dict) and (row.get("headline") or row.get("datePublished")):
                 structured.update(row)
     visible_date = soup.find("time", attrs={"itemprop": "datePublished"})
-    published = meta("article:published_time", "datePublished") or structured.get("datePublished") or (
-        visible_date.get("datetime") or visible_date.get_text(" ", strip=True) if visible_date else None)
+    published = (
+        meta("article:published_time", "datePublished")
+        or structured.get("datePublished")
+        or (visible_date.get("datetime") or visible_date.get_text(" ", strip=True) if visible_date else None)
+    )
     modified = meta("article:modified_time", "dateModified") or structured.get("dateModified")
     publisher = structured.get("publisher")
     publisher = publisher.get("name") if isinstance(publisher, dict) else None
@@ -94,10 +114,14 @@ def iso_date(value):
 
 
 def collect(ctx, paper, project):
-    search = provider(ctx.web, ctx.settings, search_cache_days=ctx.config.search_cache_days,
-                      page_cache_days=ctx.config.page_cache_days)
+    search = provider(
+        ctx.web,
+        ctx.settings,
+        search_cache_days=ctx.config.search_cache_days,
+        page_cache_days=ctx.config.page_cache_days,
+    )
     leads = {}
-    for query in search_queries(project)[:ctx.config.web_queries]:
+    for query in search_queries(project)[: ctx.config.web_queries]:
         result = search.search(query, ctx.config.web_results)
         if result.status not in {"SUCCESS", "EMPTY"}:
             ctx.error("", result.failure_detail.get("error", result.status))
@@ -109,13 +133,17 @@ def collect(ctx, paper, project):
                 lead["queries"].append(query)
                 lead["rank"] = min(rank, lead["rank"])
     ctx.count("web_candidates", len(leads))
-    ordered = sorted(leads.items(), key=lambda entry: (entry[1]["rank"], -len(entry[1]["queries"])))[:ctx.config.web_pages]
+    ordered = sorted(leads.items(), key=lambda entry: (entry[1]["rank"], -len(entry[1]["queries"])))[
+        : ctx.config.web_pages
+    ]
     extracted = search.extract(url for url, _ in ordered)
     for url, reason in extracted.errors.items():
         ctx.error(url, reason)
     ctx.count("provider_extracted", len(extracted.pages))
-    return [inspect(ctx, paper, project, url, lead, extracted.pages.get(url), search.name + "_search")
-            for url, lead in ordered]
+    return [
+        inspect(ctx, paper, project, url, lead, extracted.pages.get(url), search.name + "_search")
+        for url, lead in ordered
+    ]
 
 
 def inspect(ctx, paper, project, url, lead, extracted, discovery):
@@ -127,16 +155,38 @@ def inspect(ctx, paper, project, url, lead, extracted, discovery):
         body_source = "provider_extract"
     else:
         snapshot = ctx.snapshot(url, "public web article", cache_days=ctx.config.page_cache_days)
-        title, publisher, published, modified, text = article(snapshot[0].data) if snapshot else ("", "", None, None, "")
+        title, publisher, published, modified, text = (
+            article(snapshot[0].data) if snapshot else ("", "", None, None, "")
+        )
         body_source = "direct_html" if snapshot else None
     source_url = (canonical_url(snapshot[0].url) or url) if snapshot else url
-    basic = dict(title=title or lead["row"]["title"], publisher=publisher or urlsplit(source_url).hostname,
-                 published_at=published, details={"queries": lead["queries"], "modified_at": modified, "body_source": body_source,
-                                                  "search_url": url, "search_metadata": lead["row"]})
+    basic = dict(
+        title=title or lead["row"]["title"],
+        publisher=publisher or urlsplit(source_url).hostname,
+        published_at=published,
+        details={
+            "queries": lead["queries"],
+            "modified_at": modified,
+            "body_source": body_source,
+            "search_url": url,
+            "search_metadata": lead["row"],
+        },
+    )
     if snapshot and len(text) < 100:
         ctx.error(source_url, "article_body_unavailable")
-    classification = ctx.classify("web_article", source_url, TYPES, {"article": text}, project=project,
-                                  target=paper.title, publisher=basic["publisher"]) if len(text) >= 100 else None
+    classification = (
+        ctx.classify(
+            "web_article",
+            source_url,
+            TYPES,
+            {"article": text},
+            project=project,
+            target=paper.title,
+            publisher=basic["publisher"],
+        )
+        if len(text) >= 100
+        else None
+    )
     if classification:
         result, _, quote = classification
         impact_type = result["impact_type"]
@@ -147,22 +197,53 @@ def inspect(ctx, paper, project, url, lead, extracted, discovery):
             publisher_type = None
         verified = linked and impact_type in ACTION and re.search(ACTION[impact_type], quote, re.I)
         if impact_type in INDUSTRIAL:
-            direct_claim = bool(verified and publisher_type == "company" and re.search(r"\b(?:we|our)\b", quote, re.I)
-                                and re.search(r"\b(?:use|uses|using|deployed|adopted|integrated|runs?|running|serves?)\b", quote, re.I)
-                                and not HYPOTHETICAL.search(quote))
+            direct_claim = bool(
+                verified
+                and publisher_type == "company"
+                and re.search(r"\b(?:we|our)\b", quote, re.I)
+                and re.search(
+                    r"\b(?:use|uses|using|deployed|adopted|integrated|runs?|running|serves?)\b", quote, re.I
+                )
+                and not HYPOTHETICAL.search(quote)
+            )
             if direct_claim and not publisher and body_source == "provider_extract":
-                metadata = ctx.snapshot(source_url, "public web article", cache_days=ctx.config.page_cache_days)
+                metadata = ctx.snapshot(
+                    source_url, "public web article", cache_days=ctx.config.page_cache_days
+                )
                 if metadata:
                     _, publisher, page_date, modified, _ = article(metadata[0].data)
-                    basic.update(publisher=publisher or basic["publisher"], published_at=published or page_date)
+                    basic.update(
+                        publisher=publisher or basic["publisher"], published_at=published or page_date
+                    )
                     basic["details"].update(modified_at=modified, metadata_snapshot=metadata[0].file)
             verified = direct_claim and bool(publisher)
         basic["details"]["use_case"] = str(result.get("use_case") or "")[:500]
-        return ctx.case(paper, "web_article", source_url, discovery, impact_type=impact_type,
-                        description=str(result.get("summary") or "")[:500], evidence=snapshot,
-                        evidence_url=source_url, evidence_text=quote, publisher_type=publisher_type,
-                        confidence="medium" if verified else "low",
-                        verification_status="verified" if verified else "rejected" if impact_type == "MENTION_ONLY" else "candidate",
-                        **basic)
-    return ctx.case(paper, "web_article", source_url, discovery, impact_type="MENTION_ONLY",
-                    description="网页线索待核查", evidence=snapshot, **basic)
+        return ctx.case(
+            paper,
+            "web_article",
+            source_url,
+            discovery,
+            impact_type=impact_type,
+            description=str(result.get("summary") or "")[:500],
+            evidence=snapshot,
+            evidence_url=source_url,
+            evidence_text=quote,
+            publisher_type=publisher_type,
+            confidence="medium" if verified else "low",
+            verification_status="verified"
+            if verified
+            else "rejected"
+            if impact_type == "MENTION_ONLY"
+            else "candidate",
+            **basic,
+        )
+    return ctx.case(
+        paper,
+        "web_article",
+        source_url,
+        discovery,
+        impact_type="MENTION_ONLY",
+        description="网页线索待核查",
+        evidence=snapshot,
+        **basic,
+    )

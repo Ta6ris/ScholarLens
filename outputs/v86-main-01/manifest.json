@@ -1,9 +1,0 @@
-{
-  "reader": "04b6b22d7396decacbd9632c630ada570d313eb61699afbfe670f9e5ac02dc91",
-  "selection": "5b8055023a8d204011314c397d316196be1ed6074a3ed93c56eebc7696a63435",
-  "model": "deepseek-v4.1-flash-1017",
-  "limits": {
-    "model": 420,
-    "http": 600
-  }
-}

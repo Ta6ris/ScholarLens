@@ -14,7 +14,7 @@ const chooseEvidence=e=>{
 const replayBtn=e=>traceFor(e)?.steps?.length&&data.frozen?`<button class="link" data-replay="${esc(e.evidence_id)}">▶ 调查回放</button>`:''
 const sourceBtn=(e,i=0)=>`<button class="link" data-source="${esc(e.evidence_id)}" data-quote="${i}">原文定位 ↗</button>`
 const actions=(e,i=0)=>`<div class="actions">${sourceBtn(e,i)}${replayBtn(e)}</div>`
-const tabs=()=>`<div class="seg board-tabs">${[['papers','论文关系'],['people','知名学者网络'],['flow','贡献传播']].map(([id,title])=>`<button data-board="${id}" aria-pressed="${graphMode===id}">${title}</button>`).join('')}</div>`
+const tabs=()=>`<div class="seg board-tabs">${[['papers','论文关系'],['bridges','跨代表作联系'],['people','知名学者网络'],['flow','贡献传播']].map(([id,title])=>`<button data-board="${id}" aria-pressed="${graphMode===id}">${title}</button>`).join('')}</div>`
 document.addEventListener('click',event=>{
   const b=event.target.closest('button')
   if(!b)return
@@ -63,7 +63,7 @@ function replay(){
   const choices=works().map(w=>forWork(w).filter(e=>traceFor(e)?.steps?.length))
   const all=choices.flat()
   if(!data.frozen||!all.length){
-    $('view').innerHTML=title('调查回放','当前记录未包含逐步调查日志，请选择 v89-full。')
+    $('view').innerHTML=title('调查回放','当前记录未包含逐步调查日志，请选择 v98-full。')
     return
   }
   if(!all.some(e=>traceFor(e).spans)){
@@ -150,19 +150,9 @@ function replay(){
   work(choices[focusWork]?.length?focusWork:choices.findIndex(a=>a.length))
 }
 
-// Display-only topic labels reviewed against the V8.9 source spans.
-// Membership, classification and counts always come from the current archive.
-const themes={
-  'S-993e96968c9e':'分离编码器','S-e67b9704a764':'领域扩展性','S-71e1e3b89436':'L2 距离',
-  'S-83b3397652cb':'生成骨干','S-fcddeeee68a5':'文本语音对齐','S-1ce5071d6404':'参考文本条件',
-  'S-0e728b27dcf0':'音色克隆','S-f6f11ddb484e':'生成骨干','S-e0f88ac80f0d':'生成骨干',
-  'S-e93f74abe35d':'生成骨干','S-cf6d1ec95f88':'生成骨干','S-8410340c6a70':'输出层设计',
-  'S-800165ca7af3':'自然度与语码切换','S-1c196144956c':'Sway Sampling',
-  'S-a9232b4cadc0':'架构简洁性','S-cd7c9d83bfa5':'流匹配框架','S-b96e6930189f':'音色克隆',
-  'S-dc49efd61f6517eb':'移动交互数据集'
-}
 function graph(){
   if(!data.frozen)graphMode='papers'
+  if(graphMode==='bridges')return bridgeGraph()
   if(graphMode==='papers')return paperGraph()
   const people=graphMode==='people'
   $('view').innerHTML=title('影响力图谱',people?'连线表示学者参与了引用论文，评价归属作者团队。':'技术主题按原文人工归纳。每条流带代表一篇引用工作的一种已确认用途。')+
@@ -231,7 +221,7 @@ function flowGraph(){
       for(const h of high(e.evidence_id)){
         for(const type of h.impact_types||[]){
           if(flows.some(f=>f.e===e&&f.type===type))continue
-          flows.push({e,h,type,keys:[themes[h.span_id]||'其他贡献',names[type]||type,e.citing.title]})
+          flows.push({e,h,type,keys:['其他贡献',names[type]||type,e.citing.title]})
         }
       }
     }
@@ -283,4 +273,72 @@ function flowGraph(){
   }
   top.onclick=ev=>{if(ev.target.dataset.work!=null)redraw(+ev.target.dataset.work)}
   redraw(focusWork)
+}
+
+// Join citing papers on a shared OpenAlex author, never on a display name.
+function bridgeGraph(){
+  const groups=works().map(forWork),paths=[],seen=new Set()
+  const authors=p=>p.authors||[]
+  for(const [i,left] of groups.entries()){
+    for(const right of groups.slice(i+1)){
+      for(const a of left)for(const b of right){
+        if(a.citing.title===b.citing.title||['doi','arxiv_id','openalex_id'].some(k=>a.citing[k]&&a.citing[k]===b.citing[k]))continue
+        for(const person of authors(a.citing)){
+          const id=person.openalex_id
+          if(!id||!authors(b.citing).some(p=>p.openalex_id===id))continue
+          const key=[a.evidence_id,id,b.evidence_id].join('|')
+          if(seen.has(key))continue
+          seen.add(key)
+          const both=[a,b].every(e=>authors(e.target).some(p=>p.openalex_id===id))
+          paths.push({a,b,person,id,both})
+        }
+      }
+    }
+  }
+  const short=e=>e.citing.title.split(':')[0].split(/\s+to\s+/i)[0]
+  const node=(text,kind,side,full=text)=>`<button class="${kind}" data-side="${side}" title="${esc(full)}">${esc(text)}</button>`
+  const edge=text=>`<small>${text}</small>`
+  $('view').innerHTML=title('影响力图谱','跨代表作联系通过两篇后续论文的共同署名建立，不代表两篇代表作互相引用。')+tabs()+
+    card(`<div class="row"><h2>跨代表作联系</h2><small>${data.evidence.length} 条引用记录　/　${paths.length} 条路径</small></div>
+    <div id="bridges">${paths.map(({a,b,person},i)=>`<div class="bridge" data-route="${i}">
+      ${node(workName(a.target.title),'origin','a')}${edge('被引用')}
+      ${node(short(a),'paperNode','a',a.citing.title)}${edge('署名')}
+      ${node(person.name,'personNode','center')}${edge('署名')}
+      ${node(short(b),'paperNode','b',b.citing.title)}${edge('引用')}
+      ${node(workName(b.target.title),'origin','b')}</div>`).join('')||'未找到具有相同 OpenAlex 作者 ID 的跨作品引用论文。'}</div>
+      <small>点击作者对照两侧证据，点击论文直接定位原文。</small>`)+
+    '<div id="bridgeDetails"></div>'
+  if(!paths.length)return
+  function inspect(index){
+    const {a,b,id,person,both}=paths[index]
+    const profile=scholars(a).find(p=>p.name===person.name&&scholars(b).some(q=>q.person_id===p.person_id))
+    document.querySelectorAll('.bridge').forEach((row,j)=>{
+      row.classList.toggle('chosen',index===j)
+      row.querySelector('.personNode').setAttribute('aria-pressed',index===j)
+    })
+    const evidenceCard=e=>{
+      const items=quotes(e)
+      const n=Math.max(0,items.findIndex(([,q])=>q.length>50))
+      const [p,q]=items[n]||[]
+      const pos=authors(e.citing).findIndex(x=>x.openalex_id===id)+1
+      return card(`<div class="row"><b>${esc(workName(e.target.title))}</b><small>${esc(e.citing.year)} · 第 ${pos} 作者</small></div>
+        <h3>${button(e.evidence_id,e.citing.title)}</h3>
+        <div>${shownLabels(e).map(chip).join('')}</div>
+        ${q?'<blockquote>'+esc(q)+'</blockquote><small>原文第 '+esc(p)+' 页</small>':''}
+        ${actions(e,n)}`)
+    }
+    $('bridgeDetails').innerHTML=`<div class="row bridgeBio"><div><b>${esc(person.name)}</b>　${tag(both?'两端代表作作者':'后续论文共同作者',!both)}
+      ${profile?.distinctions?.map(d=>link(d.source,d.title)).join(' ')||''}</div>
+      ${link(id,'OpenAlex · '+id.split('/').pop())}</div>
+      <div class="dual">${evidenceCard(a)}${evidenceCard(b)}</div>`
+  }
+  $('bridges').onclick=ev=>{
+    const row=ev.target.closest('[data-route]')
+    if(!row)return
+    const index=+row.dataset.route
+    inspect(index)
+    const side=ev.target.closest('button')?.dataset.side
+    if(side==='a'||side==='b')$('bridgeDetails').querySelectorAll('[data-source]')[side==='a'?0:1].click()
+  }
+  inspect(Math.max(0,paths.findIndex(({a,b})=>[a,b].some(e=>e.evidence_id===focusEvidence))))
 }

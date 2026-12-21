@@ -1,4 +1,5 @@
 """Shared budgets, evidence matching and records for ecosystem collection."""
+
 from __future__ import annotations
 
 import hashlib
@@ -61,8 +62,12 @@ class ImpactEvidence(BaseModel):
         if not canonical_url(self.source_url):
             raise ValueError("public source URL required")
         if self.verification_status == "verified" and not (
-                self.evidence_text.strip() and self.evidence_url and canonical_url(self.evidence_url)
-                and self.evidence_snapshot and self.evidence_sha256):
+            self.evidence_text.strip()
+            and self.evidence_url
+            and canonical_url(self.evidence_url)
+            and self.evidence_snapshot
+            and self.evidence_sha256
+        ):
             raise ValueError("verified case requires original evidence and snapshot")
         return self
 
@@ -81,21 +86,33 @@ def canonical_url(url):
         port = parts.port
     except ValueError:
         return ""
-    if (parts.scheme not in {"http", "https"} or not parts.hostname or parts.username is not None
-            or any(char.isspace() for char in parts.netloc)):
+    if (
+        parts.scheme not in {"http", "https"}
+        or not parts.hostname
+        or parts.username is not None
+        or any(char.isspace() for char in parts.netloc)
+    ):
         return ""
     host = parts.hostname.lower()
     host = f"[{host}]" if ":" in host else host
     if port and port != (443 if parts.scheme == "https" else 80):
         host += f":{port}"
-    params = sorted((key, value) for key, value in parse_qsl(parts.query, keep_blank_values=True)
-                    if key.lower() not in SECRET_PARAMS | {"fbclid", "gclid"} and not key.lower().startswith("utm_"))
+    params = sorted(
+        (key, value)
+        for key, value in parse_qsl(parts.query, keep_blank_values=True)
+        if key.lower() not in SECRET_PARAMS | {"fbclid", "gclid"} and not key.lower().startswith("utm_")
+    )
     return urlunsplit((parts.scheme, host, parts.path.rstrip("/") or "/", urlencode(params), ""))
 
 
 def slug(value):
-    return value if isinstance(value, str) and re.fullmatch(r"[\w.-]+/[\w.-]+", value, re.ASCII) and all(
-        part not in {".", ".."} for part in value.split("/")) else ""
+    return (
+        value
+        if isinstance(value, str)
+        and re.fullmatch(r"[\w.-]+/[\w.-]+", value, re.ASCII)
+        and all(part not in {".", ".."} for part in value.split("/"))
+        else ""
+    )
 
 
 def project_names(config, paper, assets):
@@ -158,17 +175,36 @@ class Collector:
     def hf(self, path, *, params=None, card=False):
         token = self.settings.hf_token
         headers = {"Authorization": "Bearer " + token.get_secret_value()} if token else {}
-        return self.get("https://huggingface.co/" + path, "Hugging Face", structured=not card,
-                        headers=headers, params=params, redirects=False, cache_days=self.config.hf_cache_days)
+        return self.get(
+            "https://huggingface.co/" + path,
+            "Hugging Face",
+            structured=not card,
+            headers=headers,
+            params=params,
+            redirects=False,
+            cache_days=self.config.hf_cache_days,
+        )
 
     def classify(self, kind, url, allowed, documents, *, prompt="ecosystem_impact", **context):
         if not self.settings.llm_enabled or not self.config.llm_budget:
             return None
-        reply = self.model.ask(prompt, dict(source_type=kind, allowed=sorted(allowed),
-                               documents=[{"id": key, "text": value} for key, value in documents.items()], **context))
+        reply = self.model.ask(
+            prompt,
+            dict(
+                source_type=kind,
+                allowed=sorted(allowed),
+                documents=[{"id": key, "text": value} for key, value in documents.items()],
+                **context,
+            ),
+        )
         reply = as_dict(reply)
         category, doc_id = reply.get("impact_type"), reply.get("document_id")
-        if isinstance(doc_id, str) and isinstance(category, str) and category in allowed and doc_id in documents:
+        if (
+            isinstance(doc_id, str)
+            and isinstance(category, str)
+            and category in allowed
+            and doc_id in documents
+        ):
             if quote := exact_excerpt(reply.get("evidence_text"), documents[doc_id]):
                 return reply, doc_id, quote
         self.error(url, "model_output_or_quote_invalid")
@@ -178,11 +214,16 @@ class Collector:
         identity = f"{paper.key}\n{source_type}\n{canonical_url(source_url)}"
         return EcosystemImpactCase(
             case_id="EI-" + hashlib.sha256(identity.encode()).hexdigest()[:20],
-            target_work=paper.title, target_work_id=paper.key, source_type=source_type,
-            source_url=source_url, discovery_method=discovery_method,
+            target_work=paper.title,
+            target_work_id=paper.key,
+            source_type=source_type,
+            source_url=source_url,
+            discovery_method=discovery_method,
             collected_at=evidence[1] if evidence else timestamp(),
             evidence_snapshot=evidence[0].file if evidence else None,
-            evidence_sha256=evidence[0].sha256 if evidence else None, **fields)
+            evidence_sha256=evidence[0].sha256 if evidence else None,
+            **fields,
+        )
 
     def snapshot(self, url, source, **kwargs):
         page = self.get(url, source, **kwargs)
